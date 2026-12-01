@@ -3,6 +3,9 @@
 docintel data select --count 5   add sampled pages to data/manifest.yaml
 docintel data fetch              download page images into data/raw/
 docintel data gold               build ground-truth text into data/gold/text/
+docintel data draft-fields       pre-fill field ground truth for review
+docintel run tesseract|vlm       run an extractor; results into results/runs/
+docintel eval                    score stored results into results/results.md
 """
 
 from __future__ import annotations
@@ -13,6 +16,7 @@ from pathlib import Path
 
 from docintel import __version__
 from docintel.data import commons, gold
+from docintel.data.fields_gold import draft, fields_path, load_field_gold, save_field_gold
 from docintel.data.gold import load_pages
 from docintel.data.http import make_client
 from docintel.data.manifest import ArticleRef, PageEntry, load_manifest, save_manifest
@@ -26,7 +30,9 @@ from docintel.data.wikisource import (
 from docintel.eval.report import markdown, summarize
 from docintel.extractors.base import Extractor
 from docintel.extractors.multimodal import DEFAULT_MODEL, OllamaVisionExtractor
+from docintel.extractors.pipeline import OcrThenFields
 from docintel.extractors.tesseract import TesseractExtractor
+from docintel.fields.rules import extract_records
 from docintel.runs import load_runs, run_pages
 
 
@@ -97,9 +103,31 @@ def _data_gold(args: argparse.Namespace) -> int:
     return 0
 
 
+def _data_draft_fields(args: argparse.Namespace) -> int:
+    manifest = load_manifest(args.manifest)
+    for entry in manifest.pages:
+        text_file = gold.text_path(args.data_dir, entry)
+        out = fields_path(args.data_dir, entry.id)
+        if out.exists():
+            state = "reviewed" if load_field_gold(out).reviewed else "draft, not reviewed"
+            print(f"{entry.id}: kept existing file ({state})")
+            continue
+        if not text_file.exists():
+            print(f"{entry.id}: no ground-truth text yet; run `docintel data gold`")
+            continue
+        drafted = draft(entry.id, text_file.read_text(encoding="utf-8"))
+        save_field_gold(drafted, out)
+        print(
+            f"{entry.id}: drafted {len(drafted.records)} records, "
+            f"{len(drafted.review_hints)} hints to check -> {out}"
+        )
+    return 0
+
+
 def _make_extractor(args: argparse.Namespace) -> Extractor:
     if args.extractor == "tesseract":
-        return TesseractExtractor(lang=args.lang, psm=args.psm)
+        ocr = TesseractExtractor(lang=args.lang, psm=args.psm)
+        return OcrThenFields(ocr, extract_records, "rules") if args.fields == "rules" else ocr
     return OllamaVisionExtractor(model=args.model, max_side_px=args.max_side)
 
 
@@ -150,6 +178,9 @@ def build_parser() -> argparse.ArgumentParser:
     select.set_defaults(func=_data_select)
     data_commands.add_parser("fetch", help="download page images").set_defaults(func=_data_fetch)
     data_commands.add_parser("gold", help="build ground-truth text").set_defaults(func=_data_gold)
+    data_commands.add_parser(
+        "draft-fields", help="pre-fill field ground truth for review (never overwrites)"
+    ).set_defaults(func=_data_draft_fields)
 
     run = commands.add_parser("run", help="run an extractor over the data set")
     run.add_argument("--manifest", type=Path, default=Path("data/manifest.yaml"))
@@ -161,6 +192,9 @@ def build_parser() -> argparse.ArgumentParser:
     tess = run_commands.add_parser("tesseract", help="classic OCR (path A, text only)")
     tess.add_argument("--lang", default="Fraktur")
     tess.add_argument("--psm", type=int, default=3)
+    tess.add_argument(
+        "--fields", choices=["rules", "none"], default="rules", help="field step after OCR"
+    )
     tess.set_defaults(func=_run)
     vlm = run_commands.add_parser("vlm", help="local vision model in Ollama (path B)")
     vlm.add_argument("--model", default=DEFAULT_MODEL)

@@ -117,3 +117,24 @@ def test_markdown_has_summary_and_per_page_rows() -> None:
     assert "| p2 | failed |" in text
     assert "| p3 | n/a |" in text
     assert "--compute-usd-per-hour" in text
+
+
+def test_field_section_waits_for_reviewed_ground_truth() -> None:
+    runs = {"x": [result("p1", "abcd", 1)]}
+    text = markdown([summarize("x", runs["x"], PAGES)], runs, PAGES, None)
+    assert "0 of 3 pages have field ground truth marked reviewed" in text
+
+
+def test_field_scores_use_reviewed_pages_only() -> None:
+    from docintel.schema import PartialDate, PersonRecord
+
+    gold = [PersonRecord(name="Karl M.", birth_date=PartialDate(year=1730))]
+    pages = {**PAGES, "p1": PAGES["p1"].model_copy(update={"gt_records": gold})}
+    found = result("p1", "abcd", 1).model_copy(update={"records": gold})
+    other = result("p2", "abcdefgh", 1).model_copy(update={"records": gold})
+    s = summarize("x", [found, other], pages)
+    assert s.field_pages == 1
+    assert s.fields_exact is not None
+    assert s.fields_exact.overall.f1 == 1.0
+    text = markdown([s], {"x": [found, other]}, pages, None)
+    assert "| `x` | 1 | 1.00 | 1.00 | 1.00 | 1.00 | 0 |" in text
