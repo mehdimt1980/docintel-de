@@ -1,0 +1,50 @@
+"""Ground-truth page text, and loading pages for evaluation."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+from docintel.data.manifest import Manifest, PageEntry
+from docintel.data.wikisource import Article
+from docintel.schema import Page
+
+
+def page_text(entry: PageEntry, articles: dict[int, Article]) -> str:
+    """Running header, then each article's text on this page, in printed order."""
+    if entry.running_header is None:
+        raise ValueError(f"{entry.id}: running header not transcribed yet")
+    parts = [entry.running_header]
+    for ref in entry.articles:
+        article = articles[ref.revid]
+        if article.title != ref.title:
+            raise ValueError(
+                f"{entry.id}: revision {ref.revid} is {article.title}, not {ref.title}"
+            )
+        parts.append(article.pages()[entry.printed_page])
+    return "\n".join(parts) + "\n"
+
+
+def image_path(data_dir: Path, entry: PageEntry) -> Path:
+    return data_dir / "raw" / f"{entry.id}.jpg"
+
+
+def text_path(data_dir: Path, entry: PageEntry) -> Path:
+    return data_dir / "gold" / "text" / f"{entry.id}.txt"
+
+
+def load_pages(manifest: Manifest, data_dir: Path) -> list[Page]:
+    """Pages for evaluation, with ground-truth text where it has been built."""
+    pages = []
+    for entry in manifest.pages:
+        gold = text_path(data_dir, entry)
+        pages.append(
+            Page(
+                page_id=entry.id,
+                image_path=image_path(data_dir, entry),
+                source_url=f"https://commons.wikimedia.org/wiki/File:{manifest.scan.commons_file}"
+                f"?page={entry.pdf_page}",
+                licence=manifest.scan.licence,
+                gt_text=gold.read_text(encoding="utf-8") if gold.exists() else None,
+            )
+        )
+    return pages
