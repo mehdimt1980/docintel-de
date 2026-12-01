@@ -110,10 +110,15 @@ proofreading every page.**
 
 ## Review status
 
-| Pages | Text checked against the scan | Fields annotated |
+| Pages | Text checked against the scan | Fields |
 |---|---|---|
-| 528 | Yes, in full (one correction) | Drafted by rules, not reviewed |
-| The other 39 | Page number, header, footer and both page boundaries | Drafted by rules, not reviewed |
+| 528 | Yes, in full (one correction) | Marked reviewed by the project owner, 2026-12-01 |
+| The other 39 | Page number, header, footer and both page boundaries | Marked reviewed by the project owner, 2026-12-01 |
+
+At review, every page's records were kept exactly as the rules drafted them
+(no record added, removed or changed). The field ground truth therefore equals
+the rules' output on the ground-truth text; see the README for what that means
+for the field scores.
 
 The data set has 40 pages. The rules that pre-fill the field drafts were written
 from the first 5 pages (209, 298, 528, 538, 566) and not tuned on the other 35,
