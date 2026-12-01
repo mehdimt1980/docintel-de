@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0298",
+  "extractor": "ocr:tesseract:frk:psm3",
+  "text": "298 Gadebuh.\n\nGadebuſch: Dethlev v. G., Herx von Loſit, + 1249, gehört wahr-\nſcheinlich zu einer Seitenlinie des rügiſchen Fürſtenhauſes, da ex ebenſo, tie\ndie mfundlich als Agnaten deſſelben nachweisbaren Geſchlechter von Putbus und\nvon dem Bughe, einen Adler über einer Schachtafel im Wappen führte, und in\nden Uxfunden ſtets als erſter Zeuge mit der Bezeichnung „dominus“ nach den\nregierenden Herrſchern erſcheint. Er ſc<loß ſieh in dem früheren Zeitraune ſeines\nSeben3 beſonders nahe an das meclenburgiſche Fürſtenhaus, welches ebenfalls\nim verwandtſhaftlichen Zufammenhang mit Rügen geſtanden haben foll und\nGegleitete wahrſcheinlich Heinrich Borvin I. auf feinem Zuge gegen Livland.\n%ach deſſen Tode im ZJ. 1227 führte er die Bormundſc<haft über feine unmün-\ndigen Enkel Johann 1. von Mecklenburg, Nicolaus 1. von Werle, Heinrich Bor-\nvin III. von Roftod und Pribislav 11, von Parchim , in Gemeinſchaft mit an=\ndezen Edlen des Landes und exhielt zugleich das angeſehene Amt eines Burg=\ngrafen oder Caſtellans vort Gadebuſch, fowie den umfangreichen Grundbeſit von\nVikenſee, Noſeuow, Alt-Pokrent, Wokenſtedt und Kofſebade, Au dem däniſchen\nKriege vom I. 1234--36 , welchen Waldemar 11. gegen LitbeX und Pommern\njührte, und in dem Holſtein, Mecklenburg und Rügen mit dem König verbündet\nweret, nahm G, und ſein Vetter (eoysangninens) , dex Biſchof Brunward von\nSchwerin einen lebhaſten Antheil, dieſer, indem ex die Grenzen ſeiner Didveeſe\nüber die zu Cammin gehörenden Länder Loſt, Gütkow, Laffan und Wolgaſt\nauszudehnen ſuchte, jener, indem er das Land Loſiltz (Loiß) zwiſchen der Trebel\nund Schwinge beſetzte, und von Medlenburg, ſpäter von Pommern zu Lehn em-\nyfing. Zu Folge deſſen werdeke ex den Schluß ſeines Lebens den pommerſchen\nLanden zu, gründete im I, 1242 die Stadt Lok, erweiterte dezen Feldmark\nund verſich ihr das lübiſche Recht, jowie als ſtädtiſches Siegel einen Theil feines\nWappens, den Adlerftügel, welchen ex durch zwei Säulen, refp. Thürme, zu\nbeiben Seiten vermehrte. In der Folge erſcheint er auh als Beiſtand der\npommerſchen Herzöge, Barnim 1. und Wartislaw 313. 1. A. als Zenge bei\neiter Schenkung an das Kloſter Broda, und ftarb bald, nachdem er vem Lübecer\nTom eine Rente verliehen hatte, am 9, Anguft 1249. Die Herrſchaft Loſiy\nging zuerſt an ſeine Söhne Werner und Heinrich von Loſik und ſpäter an\ndas Sürſtenthum Rügen über, bis fie 1325 mit Pommern vereinigt wurde.\nVon Dethlevy von Gadebuſch's Bruder, Heinrich von Büßow, ftammte Dethlev von\nMarlow und von einem driiten Bruder die Geſchlechter von Dechow und der\nGrafen von Hahn.\n\nUH, Merklenb. Jahrb. XIV, 83--34. A. G, Shwarz in Dähnerts Pom.\nBibl. II, 147. Fabrieins, Rüg. Urt. Ul, 33-35. QCod., Pom, Dipl.\nNo. 399, 426. K&lempin, Pom. Urf.buch, Ne. 477. 35009. 441. Lübecker\nMemorialbuch, Fol. 183. Melenb. Jahrb. XX1, 187. Metlenb., Urt.buch\nNr. 639. 4 Pyl.\n\nGavebnich: Friedrich Konrad G., lipländiſcher Geſchihtsjorſcher, wurde\ngeboren zu Altenfähren auf Rügen 1719 und ſtarb zu Dorpat 1788. Er\nſtubirte zu Greiſswald, kam 1748 als Hauslehrer uach Livland, wirkte ſeit 1754\nals Furiſt in Dorpat, wurde 1766 Syndicus und 1771 Bürgermeiſter der Stadt.\nNeben ſeiner großen praftiſGen Beruſsthätigkeit war G. ein ynermüdlicher Ar-\nbeiter und Forſcher von einer erſtaunlichen ſhriftitelleriſchen Fruchtbarfeit. Jur\nder geringſte Theil feiner Arbeiten liegt in den gedruckten 15 Bänden hiſtoriſcher\nSchriften vor, viel mehr, über 130 Bände , zumeiſt auch geſchichtlichen Inhalts\nhinterließ er handſchriftlih und darunter ſehr tüchtige Arbeiten , wie namentlich\njeine „Geſchichte de3 livländiſchen Adels\" in 27 Bänden. Für ven wiſſenſchaft\n(ichen Werth ſeiner Studien war e3 entſchieden von günſtigem Einfluß, daß er\nvon der allgemeinen Geſchichte ansging, eine große Reich3hiftorie verfaßte, die\n",
+  "records": [],
+  "latency_s": 4.115645416997722,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0298.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}

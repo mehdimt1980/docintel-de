@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0566",
+  "extractor": "ocr:tesseract:deu:psm3",
+  "text": "566 Gerelli -— Gengenbadh.\n\njefbe auffapt und ihm echt Tünftlerifch alle abitratten Begriffe jich jofort zur\nlebendigen Gejtalt verdichten. — Am 3, 1858 ward er binch ben Großherzog\nnach Weimar berufen, two er fich, wie fchon lange vorher, fajt nur der iener-\nholung jeiner Jugendarbeiten widmete, aber doch Wwenigjtens nicht mehr mit\nNoth und Wımuth Au Fänipfen Hakie, wie in jeinem ganzen Manegalter, ein\nKampf, den er aber mut jo itoifchem Geldenmuth führte, daß er nie die attile\nHeiterfeit und Schaffenzluft des merfwirdigen Mannes zu trüben bernochte, der\nan echter Eeelengröße fee meijten Zeitgenojjen weit überbot- Pet.\nSenelli: Hans Chriftian ©, Architet, F am 30. December 1823 im\nAlter von 60 Gaben. Cr it nichr Theorelifer und jeine Kenntniffe umjaßten\nnicht allein Die Baukımjt, fondent alle Gebiete der Hunft. Gr begleitete jeinen\njüngeren Bruder, den Maler Jarız ©. (Bater des Bunnadentura G.) mach Kon,\num Tich Hier als Hünjtler zu vollenden. Zurüdgelehrt, Hielt er fich meijt tu\nMadlig im FinkenftenIhen Haufe anf. WE AMrditet war er nur wenig thätig,\ndagegen war jein Willen auf dem Gebiete der Altertyumswiifenihatten ums\nsaffend, wie er auch alljeitige Bildung mit dent feinften Sefchmad vereint. Auf\ndie Fünftlerifebe Enttoiclung jeines Neffen Bunaventura ©. nahm er den enis\nichiedenjten und glütdlichiten Einflub. G. war and) ala Kunftigriititefler thälig ;\nhervorzuheben ift in diefer Hinjicht jeine Schrift: „Idee einer Afademie der\nbilpenden Künfte“, Braunjchweig 1300. Dann gab er das Theater zu Nihen,\nnach Arhhiteltur, Scenerie und Barftellungstunft mit Kupfeın 1818 hevanz.\nWejfely.\nGenerfih: Johann ©., geb. anı 15. Ang. 1761 zu Kesmart in Ungare,\nmachte feine Studien am yceum zu Preßburg und unter Grieebadh, Döderlein,\nEihhern in Jena. Nachdem er von 1788—1821 die Profejlur der Hiftortichen\nund pHtlojophiichen Wilfenichaiten am Lyceum zu Sıamarf beffeidet hatte, wurde\nex al3 erjter Srofelfor an dte am 25. Septbr. 1819 gegründete protcjtantiich-\ntheologiiche Lehranjtalt in Wien Für die Fächer der Sichhengefchichte und des\nKicchenreht3 berufen, wofelhft er nach zwerjähriger MWirkfanteit anı 18. Mai\n1823 geitorben tft. Er war einer dev verdienftvplljten Hfterreichiichen Schulmiänner\nfeiner Zeit, gleich achtungswerth wegen jeiner ausgeßreiteien Senutnifje, al\ntwegen jeimes wmoraliichen Charatiert. 3.6. Menvich, fein College ar dev Miruer\nevangeliip:theologiihen Lehranstalt, Hefennt von ihm, nie mehr Herzenägitte\nund findlichen Sinn, umd Selten folge Thätigfeit und joldden Amtseifer bei jo\nvorgerüsiten Alter gefunden zu haben. Ex entinltete eine fruchtbare Tchriftiteler\nviche Thätigteit anf bifteriichen („Seichichte der öfterreichifihen Monarchie”,\nSs Bbe,, 1815—17. „Zrajan, ein biographilches Gemälde”, 2 Bde, 1811),\npädagogifcheni („Beiträge zur Schulpädagogil”, 1792, „Ueber die jekige Ber:\nfafjung der proteftantühen Schulanftaltien in Ungarn”, 1803) und praktiich-\ntheologiichen („Reden über wichtige Gegenjtände der Religion”, 1817. „Eufes\nbt03, jür Fremde Dev Religion”, 2 Boe, 1824) Gehtet,\nAabach, Biographiiches Zeriton des Kaiferthums Dejterveich, THL 5,\n©. 133, wo fi au) die übrige Diographiiche Litteratiu ea findet.\n8. Arantk,.\nSengeubsh: Tauphilus ©, Dieter de 16. Jahrhundert. Er lebte\nin Bafel, wo ev zwijchen 1509 und 23 dichtele nud ala Buchdruder eine jehr\nege Thätigleit entwidelte. Ueber fein Leben millen wir tvoß der zahlreichen\nSchriften, die wir bon ihm befißen, jo gut wie gar nichte, Geine Schritten\nAnd ziemlid) mannigfaliiger Art. Zunächft Meijlerliedev, don denen eine? eine\nSeigichte von fünf Inden behandelt, die das Bild Mtarta’3 beichinpiten, Hier\nzeigt Äh G. no als eifriger Hatholif, während ev Später ein ebeno eifriger\nAnhänger der Reformation imurde. In emem anderen Meijterliede erzäglt er\n",
+  "records": [],
+  "latency_s": 3.2815277810004773,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0566.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 447"
+  }
+}

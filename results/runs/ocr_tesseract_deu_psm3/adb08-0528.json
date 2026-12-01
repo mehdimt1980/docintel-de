@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0528",
+  "extractor": "ocr:tesseract:deu:psm3",
+  "text": "538 Geißler — Beilt.\n\nRegierungsrathe Johann Georg &,, mit welchem jie im 3. 1795 nach Gotda\nzog und nad Niederlegung jeiner Steffe im $. 1816 nad) Dresben, danıt im\n5. 1819 auf das don ihm erfanfte Gut Nadibor bei Bubilfin in der Oberlaufib.\nShren edlen Charakter und ihre edlen Getühle brweilen ihre Gedichte, die erjt nad,\nihrem Tode von dem Hofrath und Oberbibliothelar Friedrid) Jacobs gejanmelt\nund Herausgegeben wurden (1325). „Mit zarter weiblicher Scheu“ — jagt\nSacobs — „verbarg fie die Blirthen ihres Geiftes uud der glücklichen Stunden\nihrer Ginfamfeit. Sie tannte die Gitelkeit nicht, daher hat bei ihren Leben\nNiemand davon Kunde beflommen“,\n\nv, Schindel, Die deutfhen Schriitjtellerinnen des 19. Hahrhunderts,\n\ngeipzig 1825, ZH. IN, ©. 101. Bed.\n\nGeisler: Sohaun Gottfried ©,, geb. am 14. Juni 1726 zu Sangenau\nin der Cherianjig, F am 2. Sept. 1800 zu Gotha, war ber Sohn des Pfarrers\nGohant Daniel ©. zu Görlik (geft. am 7. Sebr. 1760), Er erhielt feine exfte\nBildung zu Görlit, jkudirte dann Jeit 1744 zu Leipzig, wurde bajelbit Barca-\nfourens (1747), dann Magijter (1748) und trat nach Vollendung feiner Studien\nals Hansledrer in das Stiegfiß’fche Haus zu Leipzig. 1751 wurde er ala Gon-\nreetor nach Yeipzig berufen. Auf die nahprüdlihe Empfehlung Erauejti’3 wurde\ner 1768 Director des Dynmaliuns zu Gotha ind erhielt als fjolcher den Fitel\nKicchenvath (1772). Dbgleich der Herzog Ernft II. ihn jeiner befonderen Ges\nwogenheit und Freumdichaft würdigte, fo folgte ex doc im $. 1779 einem Rufe\nala Neetor nah Schnlpforta, weiche Stelle ev Dis zum %. 1786 beffeidete, Ivo\nihn Hergog Emit II. als Hofratd und Director der Bibliothek zurüdvief, Als\njolcher jtard er. Seine großen Berdienfte um das Gymnmafını hat Chr. Berd.\nSchulze im jener Gefehidhte de3 Gnmnafiums zu Gotha, Die um die Bihliothet\nFriedrich Sucobs im cerften Bande feiner „Beiträge” geichildert. Seite mertd-\nvollen Schriften beftehen meilt aus Programmen.\n\n&. Meujel, Serifon. Bed.\n\nSeiinat: Julius ©, Buchdander in Hildeshetin, drudte von 1650—52,\nNeber jein 2eben tt wenig befannt geworden, nur foviel, daß ev im %. 1650\nvon den Göljel’fchen Erben eine Druderei in Hildedheim übernommen hatte, ihr\naber Schon gegen Ende des 3. 1682 ein früher Tod dem fauıı begonnenen Ges\nIchäfte entrig, das von 1453 au unter der Srema: Julius ©. jel. Wittme bis\n1656 fortgejeßt wurde, vo dann Eiih Hanım die Buchdruderei ühernahın, der\nvon 18556— 66 diukte. Wahriheintiid famı Ramm durd) KHeiwath; der Wittme\n&. in den Befit dev Druderei, die unter dev Five; Grid) Ramm jel. Aittie\nin ben 3. 1666 und 67 worfommt, ba hir doch wohl diefelbe Perfon auftritt,\nwelche wir als Julius Geikmar’s Witwe kennen lernten, allein e8 muß bei einer\nBermuthung bleiben, da ein Beweis darüber nicht erbracht werben fan, noch\nanch dariiber, an men die Druckerei im %. 1667 überging.\n\nVgl. Gvotefend, Gejchichte ver Buchdrndereien in hannoverichen und\nBraunjchtweigtichen Landen, Hannover 1840. Gräfe, Lehrbuch der Likterainr-\ngeihichte IIT. Erfte Mbih. ©. 193. Keldner.\n\nGeiit: Anguft (Chriftion) ©, Landfchaitgmaler, geb. am 15. Det. 1835\nzu Witrzburg, erhielt die exrjte Anleitung von feinem Vater Andrea G., einem\ntvefflichen Tchiermaler; bejuchte Die polytechnifche Schule dafelbit; fiedelte 1853\nnah München über, wo cv ala Schüler non Fri Bamberger jein Ines Talent\njo vajch entwidelte, baß er jchon nad zwei Fahren als jelbjtändiger Künjtler\naufteot. 1854 durchgog G. das Ahängebivge, 1857 Unterfranken, deffen male-\nriche „Burgeninen” er in einer Sammlung geijtreiher Nadivungen wiebergak,\n",
+  "records": [],
+  "latency_s": 2.8407371830035117,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0528.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 436"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0528",
+  "extractor": "ocr:tesseract:Fraktur:psm3",
+  "text": "598 Geißlex — Geiſt.\n\nRegierungsrathe Johann Georg G., mit welchem ſie im JF. 1793 nah Gotha\nzog und nah Niederlegung ſeiner Stelle im F. 1816 na< Dreéden, dann im\n3. 1819 auf das von ihm exfauſte Gut Nadibor bei Budiſſin in dex Oberlauſiß.\nZFhren edlen Charakter und ihre edlen Getühle beweiſen ihre Gedichte, die erſt nach\nihrem Tode von dem Hofrath und Oberbibliothetar Friedrich Jacobs geſammelt\nund herausgegeben wurden (1825). „Mit zarter weiblicher Scheu“ — ſagt\nJacobs — „verbarg fie die Blitthen ihres Geiſtes und der gli>lichen Stunden\nihrer Einfamfeit. Sie tannte die Eitelkeit niht, daher hat bei ihrem Leben\nNiemand davon Kunde bekommen“.\n\nv, Schindel, Die dentf<en Schriftſtellexinnen des 19, Jahrhunderts,\n\nLeipzig 1825, Zh 1), S. 101. Be.\n\nGeißler: Johaun Gottfried G, geb, am 14. Zuni 1726 zu Langenau\nin der Oberlauſiß, } am 2. Sept. 1800 zu Gotha, war der Sohn des Pfarrers\nJohaun Daniel G. zu Görliß (geſt. am 7. Febr. 1760), Ex erhielt feine exſte\nBildung zu Görliß, ſtudirte dann ſeit 1744 zu Leipzig, wurde daſelbſt Barca-\nſauxeus (1747), dann Magiſter (1748) und trat na< Vollendung feiner Studien\nals Hauslehver in das Stiegliß'ſhe Haus zu Leipzig. 1751 wurde ex als Con-\nrector nach Leipzig berufen. Auf die na<hdrü>liche Empfehlung Ernejſti's wurde\nex 1768 Dixectox des Gymnaſiums zu Gotha 1itnd exhieſlt als ſolcher den Titel\nKirchenxath (1772). Obgleich der Herzog Ernſt 11, ihn ſeiner beſonderen Ge-\nwogetheit und Freutdſchaft würdigte, fo folgte ex do< im J. 1779 einem Ruje\nals NReetox nah Schulpforta, welche Stellc ex bis zunr J, 1786 befſleidete, wo\nihn Herzog Ernſt Il. als Hoſrath und Director dex Bibliothek zurit>rief, Als\nJolcher ſtarb er. Seine großen Verdienſte um das Gymnaſium hat Chr. Ferd.\nSGulze m ſeiner Geſchichte des Gymnaſiums zu Gotha, die um die Bibliothek\nFriedrich Jacobs im erſten Bande ſeiner „Beiträge“ geſchildert, Seine werth-\nvollen Schriften beſtehen meiſt aus Progranumen-\n\nS. Meujel, Lexikon. Be >.\n\nGeißmar: Julius G, Buchdrutex in Hildesheim, dru>te von 1650—s2,\nUeber ſein Leben tſt wenig bekannt geworden, nur foviel, daß ex im J. 1650\nvon den Gö)ſel'ſchen Erben eine LDruterei in HildeZhecim übernommen hatte, ihn\naber ſchon gegen Ende des JF. 1652 ein früher Tod dem faunt begonnenen Ge-\nſchäfte entriß, das von 1655 au unter der Firma: Zulius G. ſel. Wittwe bis\n1656 ſortgeſeßt wurde, wo dann Erich Ramm die Buchdruerei übernahm , dex\nvon 1656—66 dru>te, Wahrſcheinlih fam Ramm durch Heirath dex Witkwe\nG. in den Beſiß der Druerei, die unter dex Firma; Erich Ramm ſel. Wittwe\nin den FJ. 1666 und 67 vorfommt, da hier doh wohl dieſelbe Perſon auftritt,\nwelche wix als Julius Geißnmar's Wittwe kennen lernten, allein es myß bei einer\nVermuthung bleiben, da ein Beweis darübex nicht exbrgcht werden kann, noh\nau< darüber, an wen die Drutkerei im J, 1667 überging.\n\nBgl. Grotefend, Geſchichte der Buchdru>ereien in hannoverſchen und\nbraunſchweigiſchen Landen, Hatinovex 1840, Gräſſe, Lehrbuch der Likteratur-\ngeſhi<te 111. Erſte Abih. S. 1983, Kel<ner.\n\nGeiſt: Auguſt (Chriſtian) G., Landfchaitsmaler, geb. am 15. Oct, 1835\nzu Würzburg, erhielt die exſte Anleitung von ſeinem Vater Andreas G., einem\ntrefflichen Thiermaler; beſuhie die polyte<niſ<e Schule daſelbſt; ſiedelte 1853\nna<h München über, wo cx als Schüler von Friß Bamberger ſein ſchönes Talent\njo raſ< entwidelte, daß ex ſhon nah zwei Fahren als ſelbſtändiger Künſtler\nauſtrat. 1854 dux<zog G. das Rhöngebirge, 1857 Unterfranken, deſen male-\nviſe „Burgruinen“ er in einer Sammkung geiſtreicher Nadirungen wiedergab,\n",
+  "records": [],
+  "latency_s": 4.225633816000482,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0528.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 436"
+  }
+}

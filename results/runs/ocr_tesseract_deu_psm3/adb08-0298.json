@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0298",
+  "extractor": "ocr:tesseract:deu:psm3",
+  "text": "298 Sabeburh.\n\nGadebufh: Deihlev on. ©, Hear von Zojiß, + 1249, gehört wahr\niheinlich zu eimer Geitenlinie des rügiichen Zürftenhaujes, da er ebenio, toie\ndie mfundfich ala Monaten deifelben nachweigbaren Gejchlechter von Putbus und\nvon dem Bughe, einen Adler über einer Schachtarel im Wappen führte, und in\nden Urkunden ftetS als eriter Zeuge mit ber Bezeichnung „dominus” nad) den\nregierenden Herefehern erjcheint. Er Fchloß jich in dem früheren Seltraume jeines\nZebens bejonders nahe an das medlenburgifche Fürftenhans, tweldes ebenfalls\nim berwandtichaltlichen Zufanmenhang mit Rügen geftanden haben joll und\nbegleitete wahriheinih Heinvih DBoroin I. auf jeinem Huge gegen gipland.\nNach deifen Tode im S. 1227 führte er die Xormundichajt ber feine unmün-\ndigen Eufel Zohann I. von Vtedlenburg, Rieolans IL. von Werle, Heinid) Bor\npin IH. von Koftod uud Pribielav II, von Parchim, in Gemeinjchait mit an-\nderen Edlen des Yandes und erhielt zugleich das angelehene Amt eines Burg-\ngrafen ober Gajtellans von Gabdebufch, Forwie den umfangreichen Srundheftk von\nPBiteniee, Nofenorw, Mlt-Bokrent, Wolenftedt und Koflebade, Ar dem dämfchen\nKriege vom %. 1234—36, welchen Waldertar II. gegen Sitbed und Pommern\niührte, und in dem Holftein, Medlenburg und Rügen mit dem König verbündet\nweren, nahın ©. und jein Wetter (consangninens), der Bifhof Brunmward bon\nSchwerin einen lebhajten Antheit, diefer, indem er die Grenzen feiner Diöeefe\niiber die zit Gammin gehörenden Länder Lojih, Güblow, Lalfan und MWolgajt\nauszudehnen juchte, jener, indben er das Land Lofik (Xoik) zwilchen der Trebel\nund Schwinge bejegte, und von Medlenburg, jpäter von Yommern zu Zehn em\npfing. Zu Folge deifen wendete er den Schluß feines Lebens den pommmerichen\nZanden zu, gründete im $, 1242 die Stadt Lorh, erweiterte deren Yeldmart\nmd derfieh ihr das Lübifche Recht, jowie als ftäbtifches Siegel einen Theil feines\nWappens, den Adlerftügel, weldhen ex buch zwei Säulen, ven. Ihürme, zu\nbeiden Seiten vermehrte, Sn der Folge ajcheint er au als Berftand ber\npommerfchen Herzoge, Bawim I. und Wartislam III. m WM. al& Zeuge bei\neiner Schenkung an das Slojter Broda, und farb bald, nachdem er dein Kübeder\nDom eine ente verliehen hatte, am 9, Auguft 1249. Die Hewfchait Xofit\nging zuerit an jeine Söhne Werner und Heinrich von Lois und jpäter an\ndas Fürltenidum Rügen über, 58 fie 1325 mit Pommern vereinigt tunrde,\nBon Dethlev von Sadebufch's Bruder, Heimvich don Bühoto, ftammte Dethlen don\nMarlow und von einem dritten Bruder die Gejchlehter von Dechomw umd ber\nGrafen bon Hahn.\n\nih, Merlenb. Jahık. XIV, 83—94. U. 6, Schwarz in Dähneris PBom,\nBibl. II, 147. Fabrieins, Küg. Urf. UI, 33—35. Cod, Pom, Dipl.\nNo. 399, 426. Slempin, Pom. Urkbuch, Ver. 477. 500. 441. Sübeder\nNenorielduch, Fol. 183. Meediend. Sahıb. AXL, 187. Medlenb. Mrl.duc)\nIr. 630. ; Byl,\n\nGndebufdh: Friedrid) Konrad ©., Iivländifher Gefhichteiorfcher, wurde\ngeboren zu Wltenfähren auf Rügen 1719 und jtarb zu Dorpat 1788. Er\nitubirte zu Greifswald, kam 1748 als Hauglehrer nach Linland, wirkte jeit 1754\nals Aurift in Dorpat, wınde 1766 Synbiens und 1771 Bürgermeifter der Stadt.\nSteben jenes großen praftifhen Berufsthätigkeit war ©. ein nnermädlicher Ar-\nbeiter und Forscher von einer erftaunlichen Fchriftftellerifchen Bruhtbarfeit, Nur\nder geringste Thetl feiner Arbeiten liegt in den gebrudten 15 Bänden hiltorifcher\nSchriften vor, biel mehr, über 130 Bände, zumeiit auch geihihtlichen Indalts\nhinterließ er haudichriftlich und danınter jehr tüchtige Ylrbeiten, tie namentlich\njeine „Gejchichte des Livländifchen Adels” in 27 Bänden, Für den willenjchaft-\nlien Werth jeiner Studien war e& entfchieden von günitigem Einfluh, daß er\nvon der allgemeinen Geiichte ausging, eine große Reuhshiftorie verfaßte, die\n",
+  "records": [],
+  "latency_s": 3.051043308005319,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0298.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}
