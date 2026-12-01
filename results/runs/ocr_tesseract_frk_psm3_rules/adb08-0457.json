@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0457",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gebhard, 457\n\nSegat, auf dem Goneil zu Troyes im Mai 1107 nicht ein, fo daß Rafc<ali2\nauh ultere Dinge hervorſuchte, die Magdeburger und die Mindener Angelegenheit,\num G, mit ſtarfen Verweiſen zu beſtrafen : nur die Erinnerung an feine frühern\nBerdienſte und die Fitrbitte der verfammelten Väter --- verſicherte dex Papſt =-\nhätten ihn abgehalien, G. vom Amte zu ſuspendiren. G. ſcheint von da an\nvolſends ſich ganz ruhig einzig jeinem Sprengel gewidmet zu haben, bis ex im\n„Jahre vor Bertold I1. ſtarb. = G. iſt, wie einex der hervorragendſten Vertreter\nder gregorianiſchen Bolitif unter den deutſchen Biſchöfen, ſo auch mit der PY0=\npincialen Fir<hengeſhiete Shwabenz, beſonders mit der Entſtehung oder Ent-\nwitlung einer Reihe von Klöitern (jo war er außer bei den genannten noh\n3. B, bei Ochſenhauſen 1093, bei AlpirSbacß 1995 mitrathenb und weihend)\nvielfach auf das engſte verbunden. Die hervorragende Begabung , beſonder8 die\npolitiſ<e Tüchtigkeit der Zähringer trat in G. auf dem kirchlichen Felde glän-\nzend Herpor.\n\nCine im Codex Hirsangiensis rühmend erwähnte Yita Gebehardi iff leiber\nverloven, jeboch nach Giefebrecht's Vermuthung möglicher Weife in den Cazus\nmonast, Petriehus., Lib. 111, benngt. In nahen perſönlichen Beziehungen zu\nG. jiand außerdem, wie wir mehrfach jahen , der Chroniſt Bernold, jo daß\nauch deſſen Annalen 1084 - 1100, fowie die bei Uſſermann : Germar. Saerge\n1Prodromus, Bd. I1, geſammelten Streitſchriften mandes bieten. Die all\ngemeinen Reichsgefchichten, ebenſo Jperiell die Continnatio casuum 5. Galli. fo=\nwie für zähringiſ<e Dinge der Rotulus Sanpetrinus (bei Leichtfen: Die Zäh-\nringer, S. 60-31), für Hirſchauiſches und St. Blaſiauiſche3 der Codex\nDirzaugieneis (Bibl. d. litterax. Vereins in Stuttgart, Bd. 1) und das Chron.\nBürgelense (ed. R. Heer: Anonymus Myrenzis denudatus, S. 365--84), für\nSt. Georgen die Notitige fundatiouis 3. Georgii (ed. Bader: Mone's Ztſchr.\n|. Geſch. d. Oberrhein3, Bb. IX. S. 194-2253) u. a, m., fommen außerdem\n\nin Betracht. -- Zuſammenhängende SHilderungen geben Neugart: Epizcop.\nConstant., Bd, 1. S. 467--502, und Sarl 3, im Freiburger Diöcef.-Archiv\nBd. 1. S. 305--404). Meyer von Knonau.\n\nGebhard : B. von Eichſtädt: 1. Vietor I1.. Papſt.\n\nGebhard: Truchſeß von Waldburg, Erzbiſchof und Kurfürſt von Köln\n157(--83 , hat Jeine exſten und bisher für alle Nachfolger maßgebenden Bio=\ngraphen im Lager feines ſiegreichen Gegners gefunden. Daher wird ein endgültiges\nUrtheil über Gharafier und Thaten des Manne3 erft abgegeben werben können\nnaß Beendigung der von verſchiedenen Seiten in Angriff genommenen archiva-\nliſHen Forichungen über die Geſchichte des kölniſchen Krieges. G. ſtantmte aus\nder älieven, Jacobinifſchen vder Trauchburgiſchen Linie des zur I<wäbiſchen\nGrajenbank gehörigen freiherrlichen Geſchlechtes der. Grbivuchſeffen von Wald-\nburg, Geboren am 10. (oder 11.?) November 1547 als zweiter Sohn des in\nöfterrei<ifchen und faiſerlichen Dienſten mehrfach verwendeten Herrn Wilhelm\nTruchſeß und dex Gräfin Johanna von Fürſtenberg wurde G. in jungen Jahren\nzum geiſtlichen Stande veſtinmut. 3m I. 1558 übernahm, au3 Anlaß der\nAusſöhnung nach längeren Erbſüreitigfeiten, feine3 Vaterz3 berühmter Bruder\nOtto, Cardinal pon Augsburg, die Verpflihtung, den Knaben „zur Geiſtlichkeit\nund dem Studixen“ zu erziehen und zu geiſtlichen Beneficien und Würden zu\nbefördern. Dieſes Verſprechen erfitllie Cardinal Otto, G. wurde, nach der\nSitte der Zeit, auf verſchiedene deutſche und auswärtige Univerſitäten geſhidt\n(Dillingen, Ingolſtadt und Löwen werden genannt), und erwarb fich tüchtige\nKenntniſſe. Im ZJ. 1567 begab er ſich naß Ztalien, wo er namentlich die\nUniverſität Perugia eine Zeitlang beſuchte, =- viellei<t auch Bologna. Dagegen\n",
+  "records": [],
+  "latency_s": 5.758187126004486,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0457.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 443"
+  }
+}

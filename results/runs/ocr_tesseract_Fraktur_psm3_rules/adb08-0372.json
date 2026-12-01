@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0372",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "ST Gartbald TI. — Gaxt.\n\nhaite zur Gemahlin Waldrade, die Tochter des Langobardentônigs Wacho, welche\nvordem mit König Theodebald von Auſter und nac deſſen Tode (7 5655) mit\n&hlotax 1. vermählt war, Als Witlwe cines Verwandten hatte ſie dex leßtere\nnach fuxzer Ehe gemäß fixchlicher Vorſchrift verlaſſen und mit G. verheirathet.\nAus ihrer Ehe mit dem Baiernherzog erwuchs Theodelinde, welche die Gemahlin\ndes Langobardenkönigs Authari wurde und deren Eifer fitr die katholiſche Ne-\nligion in Verbindung mit anderen Umſtänden zu dem Schluſſe berechtigt, daß\nauh ihr Vater G. ſchon dem Chrijtenthume huldigte. Auch eine Schweſter\nTheodelindens heirathete einen Langobarden, den Herzog Ewin von Trient, ihr\nBruder Gundwald ward bei demſelben Bolke zum Herzog von Aſti erhoben und\ndes Tehteren Sohn, Garibalds Enkel, Aribert, gründete ſpäter eine laugobardiſche\nFöntgsdynajtie. Wol wegen feiner engen Verbindung mit den Langobarden ſoll\nG, zuleßt dur< die Frauïen bedrängt, nach jüngeren Berichten von ſehx zweitel-\nhafter Glaubwiirdigleit ſammt feinen Söhnen dur< den Fraufentönig Childebert\nverjagt worden jein, Lex langobardiſche Geſchichtſchreiber Paul g1bt ihm wie\nfeinem Nachfolger Tajjilo 1. den Königstitel, fei es, daß die beiden in der That\ngleich den alteu Markomannen- nud Quadenfünſten fich no< Könige nannte,\nfei es, daß Paul nur zum Ausdru> bringen will, daß ihre politiſche Stellung\ndiefe vaieriſchen Herrſcher mehx dem faugobardiſcheu rex als dem laugobardiſ<hen\ndux näherte,\nPanl, diacou., Hist. Laugobardor. I. 21; ITT. 10. 309. Büdinger, Bur\nKritif altbaier. Geſch, Siynngsber. d. Wiener Afad., 1857, S. 368 ﬀﬀ.\nWaih in Göttinger Gel. Nachr. 1850, S. 342; 1869, S. 137.\nRiez lex,\nGaribald IL (civa Beginn des 7. Jahrhundexts!, der dritte befaunte\nBaiernherzog, Sohn und Nachfolger Taſſito's 1, in dem wol ein Sohn, ¡eden-\njalls ein Verwandter Garibald's T,, zu fuchen iſt, Aus feiner Regierung ſind\nunx Kämpfe mit den Slaven im Südoſten überliefert, Dieſelben ſchlugen dte\nBaiern bei Aguntum (Junichen oder Lienz im Puſterthale?} und verheerten\nderen Marken, wurden jedoch bald von dieſen beſicgt und zurücgedxängt.\nPaul, diacon, TY, 490. MEC:\nGarthe: Balthaſar G., zu Frankenberg in Oberheſſen am 25. April\n1550 geboren, beſuchte die Schule zu Kaſſel, wo er ain Hofe des Landgrafen\nPhilipp zugleich als (vorzüglicher) Sängerfuabe ſungirte, und übernahm, nah-\ndem er feine theologiſchen Studien zu Marburg beendet hatte, die Stelle eines\nMajors dex Stipendiatenanſtalt daſelbſt, woxauſ ex 1578 die Pſarrei zu Kirtorſ\nin Oberheſſen und dant 1583 die exſte Predigerſtelle zu Alsfeld übertragen ex-\nhielt, von wo aus er zugleich die Kirchen= und Schulviſitationsgeſchäfte des\ngleichnamigen Bezixls beſorgte. Ex ſtarb hier am 30, Octbr, 1598. Außer\nmehreren Caſualreden hiuterfieß er ein „Lexicon latino-gracenmu“, welches 1602\nzu Frankfurt und hernach no< öſter exſchien.\nStrieder, Heſſ. Gelehrtengef<ichte, Bd. 1Y. S. 296, H.\nGart: Thiebold G., Bürgex zu Schlettſtadt und Dramatiker. Sein\n„Joſeph“ (Straßburg 1540, Angshurg 1542, Nürnberg o. Z., Straßburg\n1559) gehört zu den bedeutendſten und einflußreichſten deutſhen Spielen des\n16, Jahrhunderts. Ex folgt im allgemeinen dem Voxbilde dex bexühmteu\nComoecdia sacra gleihes Namens von dem Amſterdamer Schullehrer Cornelius\nCrocus (1536), iſt aber im einzelnen ganz ſelbſtändig, Ex führt uns zur Ex-\npoſition glei< in die böfe Stimmung der Brüder gegen Joſeph cin, zeigt, wie\nſie dieſer durch eme unvorſichtige Traumerzählung noh verſchärft, und verfolgt\ndann die Geſchichte feines Helden bis zum Empfange Jacobs und ſeiner Söhuce\nbei Pharao, Dex Glanzpunkt ift der zweite Act, wo Sophora, die Gattin Poti-\n",
+  "records": [],
+  "latency_s": 5.657628565997584,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0372.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440"
+  }
+}

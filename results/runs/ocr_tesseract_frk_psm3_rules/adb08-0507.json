@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0507",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Geiger. 507\n\ndeſſen Leben, 1843. =- N, Nekrolog KX1 (1848), 1, S. 381--890, -\nWeßer und Welte, Kirhenſexikon IV, 354. =- Werner, Geſchißte der kathol.\nTheologie S. 360, Reuſch.\nGeiger: Johann Burkaxd G., Zuriſt, geb. am 5, Febr. 1743 in\nNürnberg, geſt. am 13. Septhr. 1809 in Erlangen, ward, nachdem er ſeinen\nVater, den Waldfc<reibexr Johann G, 1752 verloren, in vem Hauſe feines\nmütterlichen Großvaters Schunter in feiner Vaterſtadt exzogen und beſuchte das\ndortige Gymnäasium Aegidianum unter Solger. 1759 bezog er die Umwverſität\nExlangen um Juriäpridenz zu ſtudiren und ward ſhon am 11. Noyphr. 1762 zum\nDoctoy promovpirt, im December deſſelben Jahres zum anßerordentlichen Profeſſor\nernannt und ein Jahr darauf zum oxdentlichen Profeſſox in dex juriſüſchen Fa-\ncultät befördert. Die ungewöhnlich frühzeitige Anſtellung, welche ex, wierman annahm,\ndem GCinflufſe feines Schwiegervaters, des Hoſrath Seidel, Quäſtor3 der Uni-\nverfität, ynd der Gunſt des Geheimrath Grafen von Ellrod verdankte, exregte\nwie die Perſonalacten ergeben, großen Unwillen. Zudeß gelang e3 ihm durch\ntüchtige Führung feines Amtes den Eindruct des etwas anomaten Grwerbs zu\nÜberwinden, Er ward Mitglied des Spruchcollegium3 und des Senats, erhielt\n17790 den Hofrathästitel, ward 1777 von der philsojophifchen Facultät mit dem\nDoetortitel beehrt, 1778 Scholarch des Erlanger Gymnaſiums und rückte alſmählig\nin dis veſſex beſvldeten Profeſſuren feiner Facultät vor. Das3 Decanat bekleidete ex\nzwanzigmal, oft das Amt des Procanzlers8 und fünfmal das Prorectorat. Ex\nwird uns geſchildert als gewandier und beliebter Lehrer, begabt mit dem glütct=\nlichſten Gedächtniß, von eifexnem Fleiße, der ſein Studierzimmer nur verließ um\nfich zu feinen Vorleſungen zu begeben, welche ex 3 bis 4 Stunden täglich mit\ngrößter Treue Hielt, jedoch auszufeßen pflegte, wenn ein Gewitter im Anzuge war,\ndeſſen Ausbruch ihn ſeit feinex Kindheit mit unüberwindlicher Angſt erfüllte,\nSeine Lehrthätigkeit umfaßte die Cneytlopädie, ven Prozeß, das Kirchenrecht,\nallgemeine Recht8geſ<ichte und Geſchichte ves deutſchen Reichs. Daneben hielt\ner praftiſhe Uebungen und war in ſo ausgebehntem Maße al3 Rechtsconſulett\nund Mitglied des Sprüchcollegiums thätig, daß ihm ſür umfaſſende Ülterariſche\nArbeiten keine Zeit blieb. Außer einigen Diſſertationen und Gutachten ſowie\neinigen Beiträgen für die Zeitſchrift „Die neueſte juriſtiſche Litteratux“ (Erlanger\n1776-84), hat er mit ſeinem Schwiegerſohne Chr. Fr. Glü> heraus8gegeben :\n„Merkwürdige Recht3fälle und Abhandlungen aus allen Theilen der Recht8=\ngelehrfamfeit, mit beigefügten Urtheilen und Gutachten der Erlangey Zurijten=\nFacultät“, Erlangen 1792-1896. 3 Theile, Nachdem ihm im I. 1898 ein\nSchlaganfall die linke Seite gelähmt, dex Tod ihm ſeine Frau nach 46jähriger\nChe im Februax 1809 entriſſen hatte, ftarb er von Kummer gebeugt, aber\nthätig bis zum leßten Tage feines Zeben3, an welchem er noch 4 Stunden lang\nVorleſungen gehalten batie. Die Perſonakacten ergeben, daß feine Bermögens=\nverhältniſje bei einem Gehalte von 1200 Zl. jehr mißlich geworden waren, wäh=\nzend er früher ein austömmlichez Vermögen von feinem Vater ererbt Hatte.\nVal. Memoriam J. B. Geizeri --+- Prorector F. Th. Loschge =- com-\nmendat, Crlangen 1869, 4. Stinhing.\nGeiger: Lazarus G., geb. am 21. Mai 1829 in Frankfurt a. M., geſt. am\n29. Anguſt 1879. G., der Sohn eine8 jüdiſ<en Privatgelehrten, erhielt bis\nzum 14, Jahre feine Bildung auf der katholiſchen Selectenſ<ule ſeiner Vatex=\nſtadt, wurde, gegen ſeine Neigung von den Eltern zum Kaufmanns8ſtande bes\nſtimmt, Buchhändler, verließ aber diefen Beruf ſehr bald, um ſich auf dem\nGymnaſium zu Frankfurt zu einem gelehrten Beruſe vorzubereiten, ſtudierte in\nBonn, Heidelberg, Würzburg namentlich Philoſophie und Sprachwiſjenſchaft.\nVon 1861 bis zu ſeinem Tode war er Lehrer der dentſchen Sprache, mathe-\n",
+  "records": [
+    {
+      "name": "Lazarus G.",
+      "birth_date": {
+        "year": 1829,
+        "month": 5,
+        "day": 21,
+        "approximate": false
+      },
+      "birth_place": "Frankfurt",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 21. Mai 1829 in Frankfurt"
+    }
+  ],
+  "latency_s": 6.029570669001259,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0507.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 448"
+  }
+}

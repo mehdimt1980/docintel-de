@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0191",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Yuilting — Hüifting. 191\nBertaflers Ttärker ala in dem gedrudten Werk fi) ausfpricht, befinden fich auf\nder Göttinger Biblioiher.\nNeuer Nefrolog der Deutfchen, 1838, Magenmanı,\nauifting: Georg 5, geb. zu Mürnfter um 1610, geft. zu Liezboru am\n6. Eeptör. 1668, trat am lebigenannten Orte 1629 in den Benedictinevoden,\nfegie ein Sahr ipäter Die Gelübde ab und empfing 1635 Die Priefterweihe, Gr\nHatte nachmeislih nur das Amt eines Nellners, dann ungefähr ein Jah\nlang da3 Eoniejjariat in dem Benebietinejfenklofter auf dem Gerimbenberge bei\nDenabrüd befleidet, al er nach dem Tode jeine: AHbtes Herman zur Geift am\n29, März 1651 die Würde des AbtS erlangte, im weiche er zu Münfter durch den\nBiichot Ehriftoph Bemard v. Galen eingeweiht wınde. %. hat mit löblicher Gewandt-\nheit da3 Steuer de3 Klofterg als Religioje wie al? LCefonom geführt und fi vor\nanderen Mitrbenträgern nanıentlid; dad außgezeichnet, daß ex die Geichichte\nLiesborns md einiger ihm umtergeorbnnefer irauenklöfter bejchrieb — ein Hiito-\nviiches Streben, wozu ihm m Miinfter vielleicht die Mxbeiten de$ Dombechanten\nvon Mallinkvodt und das welthiftorrihe Treiben der Gejandten, welche zu\nMünjter und Dsnabrüd den welttäliichen Frieden vorbereiteten, näheren Unter\ngab. Sie biz 1522 veıhende Mojterchronit Lieborns hat er in den „Memora-\nbilia Liesbormensia” (Ds.) jelbitändig bi2 zu jeinem Itegierungsantritte jort-\ngelebt, die früheren Zeiten zwar an dem Faden dev älteren Chroniten behandelt,\njedoch mit jo vielen neuen Zufägen aus Urkunden und Handigriiten, da% au\nder diesfeitige IHeil einen gewifien originalen Werth beaniprudt. Ohne Frage\njtamımnen von jener Hand auch die Hronifafen Reihreibungen der Benedietineffen-\nflöfter Meberwajler und Hegivi zu Münjter, Biunenberg bei Waxenbort und\nretmarichen im Bentheimfchen, welde um 1732 P. Woljigang Zurmühlen,\nein Anverwandter des gelehrien Scholaiter® Rünning, fait wörtlih im bie\n„Deseriptiones Abbatiarum Liesborn, Marienfeldt, WÜeberwasser. Saner-Ilien,\nYinnenberg er Wittmarschen . . .* (Ms) übernahm. Während er fiir Binnen-\nberg über eine dronolugijche Anrtzählang der Aebtijfinnen, bei Wieimarjihen über\ndie Etiftung und Etiftungsnrfunde nicht hinausfämmt, hat er bei allen übrigen\nKlöftern den Stoff nad den Regierungsjahren der Nebte und Nebtijjinnen ab»\ngetheilt und mit Nusfcheibung der politifchen Glemente namentlich die Eultur,\nden geiftlichen und fäenlaven Zujtand berüdfichtigt, vechtorts Urkunden, glaub-\nbafte Randbemerfungen zu den älteren Chronifen und vorgefundene Hijtorijche\nAufzeichnungen in feine Darftellung aufgenommen, jo in die Memorabilia eine\n„Relatio de religniis Liesbornae venerandis‘‘ und zum Leben jeines Vorgänger:\nHermann dejjen geichichkliche Notata über die Klojtermühlen, Auberden tragen\ndie Bitcher und diplomatiichen Schriften dez Klojter& jo treffende Erläuterungen\nund DBemterlungen don feiner Hand, dab man ihn unbedingt zu den gründlichjien\nHiltoriogeaphen deifelben zählen muß,\nDal. meine Cheonilten des Hlojters Lirsborn 1866, ©. 68 fi, v6 fl.\nNRordhHoft.\nAldting: Wilhelm F., Botaniker, geb. am 18. Juli 1839 zu Pünjter\nim Wejtfalen, geit. ebendajelöft am 17. Novbr. 1870, Sohn de2 Juitizvathes\nErumd 5 Nah Ahiolvirung dee Gymmafiunms Teiner Vaterftadt bezog er die\nUniveriität Bonn, um Kechtswiffenichaft zu Ttudiven, wandte jih aber bald ganz\nder peüiher mit Vorliebe nebenher getriebenen Botanik zu, Seine weitere wiljen=\nihaftlihe Ausbildung faud mr an der Mfademie zu Mänftnr und befonders an\nven Univerfitäten Münden und Berlin. An legterer erwarb er fid) am 9. Aug.\n1365 mit der werthvollen Abhandlung „De nounullis apotlıeeii hehenum evol-\nvendi rationibus” den philofophiichen Dortorgrad. An den Kahren 1867 mb\n1868 veröffentlichte ex in der botanifchen Zeitung zmet Abhandlungen: „Zur\n",
+  "records": [
+    {
+      "name": "Wilhelm F.",
+      "birth_date": {
+        "year": 1839,
+        "month": 7,
+        "day": 18,
+        "approximate": false
+      },
+      "birth_place": "Pünjter",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 18. Juli 1839 zu Pünjter"
+    }
+  ],
+  "latency_s": 4.651437893000548,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0191.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

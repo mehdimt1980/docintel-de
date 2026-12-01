@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0573",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Senzjchedel — Gengler, 573\n\njeder ehrgeizige PBeinz forutte bei der abloluten Wahljreiheii des Volkes den\nSriff nad) der Frune wagen und, fand er Muhang, den Bürgerkrieg eulzünden.\n®, leinte den Seniorat bei den Mauren fernen, mit welchen er in Arieg und\nSriede in jtelern Verfehre jtand und wählte gerade diejeg Princip, meil 23 mehr\nals jedes andere die Berninug eines Waffenunjähigen auf den Thron und bie\nRotgiwendigkeit einer Regeniihait ausjhlieft, ©. fiarh im Sanmar 477, Sein\nName war no 60 Zahre lang der Glanz und ber gefürdhtete Schild des von\nm gegründeten Reiches.\nDie Literatur |. bei Gelimer; dazu Hermann Schulze, De testamente\nGenseriei, $ena 1859, und hierüber Dahn, in v. Pözl’s Münchener Kit.\nViertefahrsihrift 1860. Dahn.\n(sensfhedel; Burdard G, Verfafler einer werthpollen Sammlung bon\nSpruchgebichten aus dem eriien PWiertel deg 17. Sahrhunderte. Ueber feine\nSebensumidtände ijt nicht3 weiter befanni al& da wenige, was er jelbit auf dem\nTitel feines Buches angibt: dag er aus Echtveinturt gebürtig war oder Doch\ndafelbjt als „Eeclesiastes* und „Philolomus“ lebte; die Borrede jeines Wirches\naber jihrieb er 1618 in Warmbrum bei Hirichberg in Schlefien, Seine Chuift\ntft betitelt: „Ethica Uhristiana Rhytlmica, Ein hriftliches jchönes Reimbud ...\nYus dielen guten nüßlihen Büchern zujammengettagen ... ud M, Burg-\nhartium Gensschedelium Suinphordianum Osterofraneum: Ecelesiastem et Phi-\nlologum”. Xeipzig 1618. 5. Mie er jelbit in der Dedtcation bemerkt, waren\ndie Cuellen für feine Sprüde und Eprihwörker die Schriften der Reformatoren,\nältere Sprudhbichter, jowie bejonderd? Stammbücher und er hält jte fern bon\nallem Anftößigen, Rohen und Gemeinen, wobucch gerade fo viele Volfsbiicher\njeiner Zeit fi) hervartgım zu miälfen glaubten. Gin andermweitiges Iberl Gens\nIhedel’&, dejlen er in der Zueigmung Ded genannten als bereit heranagegehen\nErvähnung hut und wozu das Beiprochene den weltlichen Theil bilden tolle,\nfind (Weller, Annalen IT. ©. 190): „Ehrijtliche Gebett in Zeutfche Reymien ge\ntabt .. .” Sreyberg 1619. 8.\nHoffmann dv, Fallersleben, Spenden zur beutjchen Sikteraturgefdhichte,\nS. 21—26, wojelkit au 19 der Ethica Christiana abgedrudt find.\n3 Srand.\nGenhler: Sodann Andreae ©, Zheologe und Hifiorifer, geb. am\n12, Mai 1748 zu Sidbrghaufen, + amı 19. Mai 1831. Den eriten Unter\nrigt empfing er in jener Baterjiadt und auf dem Gymmualium zu Coburg,\nworan lich dann dag Yadılludiun der Theulogie auf der Jenaer Hochichule\nihloß. 1768 fehrte er nach feinem Geburtsorte zurüf, um bier biß zu jeinem\nZode in berichiedenen Stellungen zu torrfen; fo u, a, 1777 al& Xehrer des Exrb-\npringen Sriedrih von Hilddurghaufen. Um Kirche, Schule und Staat hat er\nich während diefer Zeit mannigfahe Werdienite erinorben, bejonders fett ihm\n1790 dur Ernennung zum Hofprediger zugleih der Eintritt in das Eoufiflortunt\neröffnet war. 1707 wurde er zuu Confiltorialveth und Cherhofprediger, 1800\nzum geheimen Kirchenrath, 1819 zum Generafjuperintendenten befördert. Gifrige\nÜitierartjche Thätigleit aut geihichtlidem Gebiet ijt e8 aber vor allem, die ©.\neinen dauernden Namen fihert. Schon von jeiner jrübelten Studienzeit an trieb\ner neben dem Fachttubium mit Borliebe Gefchichte und Genealogie, und zahl-\nveihe Arbeiten zeigen, daß e2 ihm an Begabung und Gelehrfamfeit in diejer\nRichtung feineswegs fehlte. Seine Keiftungen bewegen fich bejonders auf bem\nGebiete der ojttränfiichen Geichichte, und man darf ihn da neben jene qleic-\nzeitigen WFurjiher, wie Schultes, Sprenger, Stumpf u. W. jtellen, die die Er-\ntorihung der Geihichte diefer Provinz auf jofider auellenmäkiger Grundlage mit\nErfolg anftrebten. Sem SHauptterf it die „Geichichte Des fränkifchen Gaues\n",
+  "records": [],
+  "latency_s": 4.323741825995967,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0573.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440"
+  }
+}

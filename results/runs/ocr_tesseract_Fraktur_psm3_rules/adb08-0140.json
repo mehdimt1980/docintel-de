@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0140",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "140 Frommann.\n\nandezn cobiuxgiſchen Dorje, nach Garuſtädt, verfeßt. Herbſt 1756 wurde ex als\nLehrer der griechiſchen und dex orientaliſchen Sprachen an das Gymnaſium zu\nCoburg beruſen, Ende 1761 zum Director dieſor Atiſialt exrnanut. Va es her-\nfömmli< wax, daß dex Dixectox Pr, theologiae ſei, ecrwarb ſi< F. im Jahre\n1762 dieſe Würde an der Univerſität Altorſ. 1771 folgte ex einem Rufe als\nAbt an das mit einex berühmten Schulanſtalt verbundeue (proteſtantiſche) Stift\nFloſterbergen bei Magdeburg, wo ex 1. Oetbx, 1774 ſtarb. Seine zahlreichen\nSchrüiten — durchgängig Disputationen und Programme — verzeihuet Th. Chx,\nHarles, De yvitis philolocorum nostra aetate clarissìimorum Vol, II p. 73 #8,\nBurfian,\n\nFroutuitann: C, F. E. F., iſt am 14. Septembex 1765 ztt Züllichant ges\nboven, ivo fein Großvater ſeit 1726, fein Batex ſeit 1757 die Buchhandlung\nves 1719 vom Nadlermeiſter Samuel Steinbart gegründeien Waifenhauſes ge=\nführt, dex leßtere ſie 1785 cigenthimſi<h cxworben haite, Seine Schulbildung\nverdankte ex dem Privatunterricht des reſormirten Predigers WMellin, eines\nKantianers, von 1780 bis 1782 dem Gymnaſium 1n Neuruppin, an welchen\nStuve und Liebexrkithn die begabtejten Lehrer waren, und ſich ueben der geiſtigen\nund ſitilichen Ausbildung ihrer Schüler auh deren leibliche Stärkitrng und Ab-=\nhäxtung angelegen ſem ließen, Fm October 1782 fam er agus Prima nach\nBerliu als Lehrling in die Buchhandlung des allgemein geahteten Mylins, bet\ndem Männer wie Gedife, Bieſter, Teller, Spalding, Zöllner, Engel, Dohm,\nKuhnt mit feinen beiden Zögſingen, deu Brüdern v. Humboldt, u. A. häufig\nvexrtehrien, denen der gni vorgebildete und aufgeiwve>te Jüngling gefallen mochte.\nNamentlich wax ihm Engel gewogen, wohl wegen ihrer gemeinſchaftlihen Vox-\nliebe für die Schauſpielkunſt, die damals in der Döbbelin’ſchen Truppe mit\nFle> und andern ihre exſten Vliihen trieh. Als älterex College arbeitete neben\nihm, feit Mylius* Tode (December 17814) als Fiührec der Buhhaudkung, Friedx.\nVieweg. Sie {loſen eine Freundſchaft fürs Leben und vexerblen ſie auf thre\nSöhne. Nach Beendigung dex Lehrzeit un Herbſt 1785 blieb F. als Gehülſe\nim Geſchäſte in dex frohen Hoffnung, im Früßjahre mit ſeinem Vatex die Leip=\nziger Meſſe zu beſuchen nnd ihm daun foxtan znx Seite zu ſtehen. Da ſtarb\ndieſex plôßlih am 5. März 17836 mit Hinterlaſſung ſeiner Wittwe, noch eines\njüngeren Sohnes und einex Tochter, deren Unterhalt vom Fortbeſtehen des Gez\nfhâäſtes abhing. Die Aufgabe, diefes durch feinen Eintritt in die ihm völlig\nrenden Bexrhältniſſe deffelben zu führen, lag ſ<wex auf dem no< niht volle\n21 Jahre zählenden Jünglinge und es bedurfte des ernſten Zuxedens des väter-\nli geſinnten Friedr, Nicolai, ihn dazu zu ermuthigen, Einmal entſchloſſen und\nzu Mutter und Schweſter zurücfgefehrt — dex Bruder hatte die landwirthſchaft=\nliche Laufbahn ergriffen — arbeitete er, gefördert durch die Freunde der Familie,\ndie nächſten aht Jahre untex Aufgebot allex Kräſte mit folchem Ciſex und ſo\ngutein Grfulge, daß ex 1794 die Handlung fammt Haus und Weinberg feinen\nMiterben abkaufen fonnie, Nun exſt hatte ex freie Haud zu größeren Ver=-\n[agëunteritehmungen, au? die ſein Sint gerichtet war, 1md fand au< den dazu\nztöthigen Credit in dem Vextranen auf ſeine Tüchtigkeit, Sein Gedanke war es,\ndas erſte griechiſch-deutſche Wörterbuch zu verlegen und er gewann dafür den\nProfeſſor in Franfſurt a, O. Schueider Saxo. — Wie eben ſein offenex Sinn\nund das eigene Bedürſniß ihn ſchon in der Knabenzeit den Freundſchaîtsbund\nmit dem Nachbarsſohn Ebel, ſpäter mit mehreren Mitſchülern hatte f{<ließen\nlaſſen, ſo brate ihm auch das Geſchäſtsleben und das gemeinſchaftliche höhere\nSireben zahlreiche Verbindungen mit Gleichgeſinnten, von denen hier der Gyu-\nuqaſialdirector Fiſcher und dex dramatiſche Dichter Conteſſa in Hirſchberg genannt\nwerden möge, mit denen er au in den auf Hebig dex Zntelligenz und Moral\n",
+  "records": [],
+  "latency_s": 4.456020754005294,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0140.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 429"
+  }
+}

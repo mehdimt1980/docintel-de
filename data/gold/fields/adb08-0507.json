@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0507",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Johann Burkard G.",
+      "birth_date": "1743-02-05",
+      "birth_place": "Nürnberg",
+      "death_date": "1809-09-13",
+      "death_place": "Erlangen"
+    },
+    {
+      "name": "Lazarus G.",
+      "birth_date": "1829-05-21",
+      "birth_place": "Frankfurt",
+      "death_date": "1870-08-29",
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…e Frau nach 46jähriger Ehe im Februar 1809 entrissen hatte, starb er von Kummer gebeugt, aber thätig bis zum letzten Tage sei…"
+  ],
+  "notes": ""
+}

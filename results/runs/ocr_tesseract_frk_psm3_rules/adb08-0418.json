@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0418",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "418 Gaubiſch.\n\ntabilitätslehre, ohne jedo< zu einer Vermittelung aller dieſer Grundſähe zu\ngelangen ; mit feinen Erfänterungen und Grlflärungen bewegte ex ſich zumeiſt auf\nder Oberfläche, [9 daß die inneren Unklarheiten und Widerſprüche verdeckt blieben,\nund fomit wußte ex vem Ganzen den Schein einer Abrundung und Bollendung\nzu geben, der um ſo beſtehender auf die Maſſe zvirkte, als der Verfaſſer allen\nSchulen und Richtungen Rechnung getragen hatte. So erſrente fich dieſe Arbeit\ngroßen Beifalls und iſt für Jahrzehnte das geſchättefte Wert über allgemeine\nPathologie geblieben. =- Von ſeinen übrigen Arbeiten (ein vollſtändiges Ber-\nzeichwiß derſelben findet fich in Biographie m&dicale IV. p 358) find eine fleitte\nAbhandlung iber den Ginfluß körperlicher Leiden auf die Seele („De reginmuine\nmentis quod medicorum est.“ Scermo 1. Il. T.erd. 1747. 1764), <umſd-\nphannacologiſche Unterſuchungen über Mieerwaſſer und einige andere Heilmittel\n(in Adyersar. vari argymenti ber, Leydg. 1771. Seatſch Jena 1772) und\neine lateintfche Veberfezung der Bibel der Natur von Swammerdam (Lugd. 1737\nin 2 Yoll.) exwähnenzwerth.\nUeber jein Leben vgl. Jan Bleatand, Oratio qua memoria Il. D. Gaubhii . . .\ncommendatur. Harderoviei 1792, Deutſch Stendal 1794.\nA. Hir].\nGanbiſch (Gubiſius): Urban G,, wurde zu Ortrand in Sachſen, im\nFreiſe der Stadt Meißen 1502 geboren. Sein Vater hieß Alexius G.; ſeine\nEltern hielten ihn zu eißigent Schulbeſuch an, da aber der Vater ſrühe ſtarb,\nfah ſich die Mutter bald genöthigt ihren Sohn in das Auguſtmerkloſter zu\nHatun zu thun, wo er bis 1539 blieb, Um dieſe Zeit fing vie Neformatiorn zu\nMeißen an und G. floß mit einem anderen Orxrdensbruder aus dem Kloſtex. Da\nfügte es fich, daß Luther ihn kennen lernte uad ihn mit nach Leipzig nahm. Hier\ntrat G. auf Luthers Beranlaſſung in die Dructerei von Jacob Berwald (ſj. Bd. 11\nS. 554) ein, um die Buchdruerkunſt kennen zu lernen. Gr begriff dieſe Kunſt\njehr bald und ging, nachdem ex ſte vollſtändig ausitben gelexnt hatte, auf Reifen.\nUm die Zeit der Magdeburgiſchen Belagerung, alſo im I. 2551, verfügte G,\nfich wieder nach Leipzig, wo er von 1551-55 druckte, und ſeines Lehrhexren\nJacob Berwald's Schwägerin, Margarethe Itiederſteter , ehelichte. Bald darauf\nerhielt er einen Ruf vom. Grafen und Herren von Monsjeld, ſich na< ECisleben\nzu begeben and dort eine Buchdruckerei zu errichten. Unterdeſſen war ſeine erſte\nFrau geſtorben und er heirathete im I. 1566 eine Tochter des Simon Gaßmann,\neines Rathes der Stadt Ortrand, ſeiner Geburtöſtadt. Aus dieſen beiden Ehen\nhatte ex 9 Söhne und 4 Töchter- Hier in Eiäleben blühte ſeine Buchdxitkerei\nganz beſonders, Er deute witer Anderem die beiden exſten Theile dex Geſammt=\nausgnbe von Lather3 Schriften (1584. 1565), ſowie 1566 die exfte Ausgabe\nvon Luthers Tiſchreden. Schon bei Lebzeiten übergab er ſeine Buchdruckerei an\nfeinen Sohn Jacob. Auch zu Halle g./S. hatte ex uw das JI. 1578 eine\nFilinldyu&ferei errichtet, doch ſcheinen aus derſelben feine bedeutenden Werke\nHervorgegangernt zu jein, auch hat ſir nicht lange beſtanden. Nach dem Augs3-\nburger Meßtatolog, Herbſtverzeichniß 1378 iſt auſgeſithrt: „Deß heyligen Cate-\n<hi8mi oder Layen Bibel, nuß vnd hoheit, YAuß den Geiſtreichen Büchern D.\nMartini Lutheri deß Wiane3 Gottes, in Frage vnd Antwort verfaſſet vurch M.\nConradum Porta , Pfarrheren zu Gißleben. 8. zu Hall in Sachſen bey Urban\nGaubiſch. 1573.“ Er ftarb im 90. Jahre feines Alters im I. 1592 hoch\ngeadhjtet und geehrt.\nVal. Geßier, Buchdruerkunſt 1, S. 37. 98. Falkenſtein, Geſchichte\nder Buchdruckerfunft, S. 182. Schleupner, Leichenpredigt 2c- Schwetſchke,\nBuchvruergeſchichte von Halle, S. 50, 51.\n",
+  "records": [],
+  "latency_s": 5.514252879002015,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0418.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 444"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0405",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Gakmarn. 405\n\n(Italien 1759) — „JIssipile\" (Stalien 1760) — „Ezio\" (Stalien 1761) —\n„Catone in Utiea* (Italien 1761) — „L’Ölimpiader (Wien 1764) — „N\nmondo della luna”“ (Benebig 1765) — „Il trionfo d’amore* (Ehönhrunn, zur\nBermählung Sojephs II, 1767 in Venedig) — „Amor e Psyche (Wien 1757)\n— „Gli Ueeccllatori* (Venedig 1768) — „Il filosofo mamorato“ (Benedin 1768,\nABten 1771) — „La notie critica“ (Wien 1768, deutih: „Die unzihige Nacht“\n1733) — -I viaggiatori ridieoli\" (Wien 1769) — „Un pazzo ne fa cento“\n(Benedig 1769) — „La eontessina\" (Mährifch-Neuftadt 1770, Wien 1771;\nbeutih von Hiller: „Die junge Gräfin“) —- „L’amor artigiano“ (Ron, Wien\n1770; deuti von Neefe: „Die Liebe unter den Handiverfälenten“, Wien 1779)\n— „Le Fescatriei* (Wien 1771) — „l Rovinati* (Wien 1772) — „L’amore\ne venere‘ (Wien 1772) — „La casa di Campagna* (MWien 1773). Jm Au:\njeum der Gejellihaft der Mufikfreunde zu Wien befindet fih Gakınann’a Gyns-\nbiüfte, ein ausbındavoller Ihöner Kopf und fein in Del gemaltes Bild. Der\nSaydn-Bereim befibt fein nach einer Zeichnung von Antonius Didel in Kupfer\ngeftochenes Porträt von $. Balzer. ©. Hatte fih im September 1768 mit Bar\nbara Damm, der Tochter eines gedildeien, aus abelichem Geihleht entiproifenen\nGemerbömannes vermählt. Diefer Ehe entiprojfen ein Sohn und zwei Töchter.\nTr Sohn farb im erften Lebensjahre; die zweite Tochter fam exit nach bes\nBaters Zode zur Welt. Für lehtere erbot fich die Kaijerin jelbft als Zanfpathe\n‚ and jorgte überhaupt für die Hamilie mit fatjerlicher Sropmuth, Die Tächter\nmırden zuerit von Karl Zuiberth, Capellmetjier am Sejuiten-Lollegium im Gelang\nunterrihtet, jpäter aber von Sofeph IL. Saliert zur Höheren Ausbildung zus\ngewielen, Ealieri, Gakmann’s winrdigfter Schüler, wurde jomtt Gelegenheit\ngeboten, die Liebe feines Lehrer, der ihm in Italien Hilfreiche Hand gefeiftel\nund für jein fünftlevifes Wirken väterlich gelorgt Hatte, auf die jchönite Weife\nan bdejjen Töchtern zu entgelten. Beide wurden im Herbit 1790 am Hottheater\niitr fleinere Eingparthien angejtelt; die ältere, Maria Mina, blieb Bier bis\n1807 in einer mehr nutergeorbneten Stellung, verehelichte ji mit dem DVioli-\nniften, Soimmjilns Peter Sur und jlarb am 29. Yug. 1852 im 81. Lebensjahre.\nThevefe, die jüngere und begabtere, fang gleichzeitig in ber italtenifchen md\ndeuifchen Tper, erlangte einige Bedeutung aber erjt bei der eriten Auffiihrung\nder Zauberflöte in der inneren Stadt (Hürnthnerthor-Theater) am 24. Februar\n1801, ‚Sie fang bomala mit Erjolg die „Königin der Nacht“ und trat bann\nin noch mehreren großen Rollen auf, als „Gräfin“ (Figaro’s Hochzeit), „Gloira”\n(Don Snen, DOpferfeit), „Vlaria” (Maria von Montalban), „Ditellia\" (Titus),\nfang auch in Echuppanzigh’3 Angorten-Concerten und wurde von ber hohen\nArijtokvatie und der Kaiferin vielfach ausgezeichnet. Daß Haydn fie nicht in\njenen beiden großen Drakorien jingen ließ, jondern ihre Nebenbuhlerin, Mile,\nSaal, und bei den fürftlichen Privafaufführungen Mile. GHerardi dorzog, konnte\nfe nicht verjeämerzen, Ihr Stern glänzte nur funze Zeit; fie jang bis 1308\nin der Oper, bann aber no ab und zu in Goncertm. Sie hatte ji) am\n11, Juni 1800 mit Sof. Rofenbaum, Eszterhazy'schen Beamten, vermählt.\nNach dem fajt gleichzeitigen Tod ber beiden Gatten zugen fich die ESchmeltern\ngänzlid ins Privatleben zuriick und pflegten bie Aunjt mit gleichgeitimmten\nBerehreın, Thereje ftarh am 6. Oct, 1357 im 63. Lebensjahre, Die Wittime\n&. überlebte ihren Wann volle 39 Jahre und genof durch diefe lange Zeit ala\neine der erften die Segnungen des von ihrem Manne gegründeten Unterftüßungs-\nbereins. e. 5 Pohl.\nGapmanı: BPolyhromins ©, Iheolog, geb. zu Mainz am 21. Nuguft\n1740, 7 nach 1822, legte am 30. Mpril 1753 zu Andernach das Trdenagelübde\nbei den Aranciscaneın ab, befleidete derjhiedene Werter in feinem Orden, war\n",
+  "records": [],
+  "latency_s": 4.2656817699971725,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0405.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

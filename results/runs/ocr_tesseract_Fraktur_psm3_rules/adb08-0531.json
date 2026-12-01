@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0531",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Geldorp. SOI\n\nfaſſung fei dem apoſtoliſhen Glauben durchaus gemäß\". FJeßt kehrte ex aber\nniht na< Middelburg zurü>, fondern erwarb fih von feinem Freunde, Steven\nvan Zuylen von Nyevelt, Commenthur des deutſchen Hauſes zu Utrecht, die\nPaſtorſtelle der Martinikirche “zu Tiek in Gelderland. Scine reformatoriſche\nWintfamfeit machte ihn bald der Heterodoxie verdächtig; der Biſchof von Utrecht\nunterſagte {hm na< widex thn erhobener Anklage die freie Predigt, und als au\nHerzog Karl von Geldera ſi zur Bekämpfung der Keberei aufmachte, entzog ſich\nG. 1526 der drohenden Geſahr. Jm folgenden Jahre hielt ex ſi< zu Worms\nauf, wo ex fi<h verheirathete, und zu Straßburg, wo ex ſich mühſam dur\nPrivatunterricht ernühren mußte, Das Rectorat an der St. Annaſchule zu\nAugéburg, welches ex 1531 erhielt, brachte feinen Lebenzumſtänden nux geringe\nVeſſerung. Als ex aber vom Landgrafen Philipp von Heſſen an dex Marburger\nUniverſität 1532 zum Profeſſor der Geſchichte und 1534 der Theologie ernannt\nwar, fing eine beſſere Zeit für ihn an. — Großen Antheil hatte er von jeht\nan an den Religtonsangelegenheiten Deutſchlands. 1537 wohnte er der Zu-\nſammentunſt in Schmalkalden und 1540 dem evangeliſchen Convent zu Hagenau\nbei, war au< unter den Unterzeichnern der heſjiſchen Kirchenordnung von 15839.\nrrig iſt die Erzählung, ſein Tod fet die Folge der Mißhandlungen geweſen,\nwelche er auf einer Reiſe in der Nähe von Braunſchweig vou Näubern zu er-\nleiden hatte; denn dieſer Vorfall iſt unſtreitig ſchon in das FJ. 1525 zu ſehen,\nals er gus Witienberg nah Holland Heumfchrte. Vielmehr raſſte die Peſt ihn\n1542 zu Marburg hin, wo ſi feine Ruheſtäite in der St. Eliſabeihkirche be-\nfindet. G. zeichnete ſich in mancher Hinſicht dur große Gelehrjamfeit gus.\nVeſondexs aber hat ex Verdienſte als Hiſtoriker. Scriverius hat uns in ſeiner\nBatavia illustrata mehrere feinere SŸhriſten Geldenhauer's aufbewahrt, wie die\nnHietovia episc, Ulirajectinensiuni“, „Historia Batavica“, „De situ Zeclandiae®,\n«Pompa excquiarum Catholici regis Tispaniorun Ferdinandi© unto andere.\nWichtiger iſt fein „Itinerarium“, von Kiſt und Royaards (Arehiel DI. IX.\nbl, 509 ff.) abgedrudt, welches feine Neife nah Wittenberg erzählt. Seine\nHauptarbeit iſt jedo< die „Vita Philippi a Burgundia episc. Ultraject.* zu\nStraßburg herauêgegeben, auh von Freherus und Struvius, Rer. Germ. Serip-\ntores 1nd Matthaeus, Analecta I, \\vtedex abgedru>t, Wiewol ſeine Bez\nurtheilung dieſes ¡hm fo nahe befreundeten Prälaten niht ganz unparthetiſ<\niſt, zeichnet ſich dieſe Arbeit doh dur lebendige Darſtellung, wihtigen nhalt\nund große Sachlichkeit aus, — Auch als Apologet verdient G. Beachtung, in=\ndem ſein Uebertiritt zur Reformation niht nur einen Bruch nit feinem Freunde\nEraëznus, fondern au< einen Federfxieg mit dieſem hervorrief. Als G. nemli<\nin feinen „Epistolae Erasmi“ und „Annotationes Erasmi”, wel<he 1529 zu\nStraßburg erſchienen, einige Stellen aus Erasmus' Schriften anführte, welche\ndent Keyermord tadelten, erwe>te er dadur< den heftigen Unwillen des Rotter-\ndamer's, welcher betanntlih den Verdaht der Heterodoxie ängſtlich fürchtete und\ndaher mit einer ſcharfen Gegenfchrift „Contra pzcudo-evangelicos“ antwortete.\nUeber die Quellen zu ſeiner Biographie val. van dex Aa, Biogr. Woor-\ndenb. und Schulß Facobi in: De Kalender voor Protest. 1862, Bu ver-\ngleichen find weiter De Hoop Schefer, Gezch. van de Heri. in YNederl, IL\nS. 178 ﬀ, 1. Bayle, Dict, hist. et crit, van Slee.\nGeldorp Gorßius, Maler, war na<h van Mander, der ihn Gualdrop\nGorkius nennt, geboren zu Löwen in Brabant im F, 1553, Nach dem Bericht\ndeſſelben Schriftſtellers fam 6G. in ſeinem 17. oder 18, Jahre na< Antwerpen\nin die Malergilde zu Frans Fran>en dem Aelteren, fodann zu dem Porträt=\nmaler Frans Pourbus, der damals eines großen Namens ſi{ erfreute. Auch\nGOG. tam in Ruf, und der Herzog von Terranova nahm ihn in feine Dienſte.\n34\n",
+  "records": [],
+  "latency_s": 6.248533457997837,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0531.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

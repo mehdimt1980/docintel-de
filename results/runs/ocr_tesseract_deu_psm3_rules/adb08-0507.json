@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0507",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "eiger. 307\n\ndejlen Leben, 1343. — R%, Nefrolsg XXI (1848), I, &. 381—890, —\nWeber und Welte, Kicchenleriton IV, 354. — Werner, Gefhichte der kathol.\nTheologie ©. 360, Keujch.\nGriger: Johann Burtard ©, Imift, geb. um 5, Febr. 1748 in\nNürnberg, geit: am 13. Septhr. 1809 in Erlangen, ward, nachdem ex jeinen\nBater, den Waldfchreiber Sohanı &, 1752 verloren, in dem Haufe feines\nmiltterlichen Großpaters Schunter in feiner Vaterjtadt erzogen und befuchte das\ndortige Gymnasium Aegidianum unter Eolaeı. 1759 bezog er die Univerfität\nErlangen um Surizpribenz zu jtubiren und ward jehon am 11. Rovbr. 1762 zum\nDoctor .promadirt, im Becember bejjelden Jahres zum außerordentlichen Profelfer\nernanns und eitt Sahı darauf zum oxdentlichen Profefjor in der jueijtiichen Fa=\nenltät befördert. Die ungemöhnlich trühzeitige Anjtellung, welche er, wieman annahm,\nden Binfluffe feines Schwiegervater, det Hofrat) Seibel, Onäftn der Uni-\nberfität, und der Gunjt des Geheimrath Grafen von Ellxod verdankte, erregte\nwie die Perjonalacten ergeben, großen Untoillen, AudeB gelang e3 ihm durch\ntichtige Führung feines Amtes den Eindrud det etwas anomalen Erwerbs zu\nüberwinden. Er warb Mitglied de& Sprucheollegiums und de& Senats, erhielt\n1770 den Hofrathätitel, mard 1777 von ber phtlofophiichen Bacnltät mit dem\nBoetortitel beehrt, 1778 Scholardh des Erlanger Gymnaliums und rüdte alfmählig\nin Die bejler bejoldeten PBrofejjuren feiner Facultät vor. Das Deranat befleidete er\nzwanzigmal, oft das Amt dei Proeanzlerd und jünfnal das Prorectvrat. Er\nwid und gejhildert al& gewandier und beliebter Lehrer, Hegabt mit dem glüd-\nlien Gedädhtniß, von eifernem Frleiße, der fein Studierzimmmer nur verließ um\nfi; zu feinen Vorlefungen zu begeben, welche ev 3 615 4 Stunden täglich mit\ngrößter Erene hielt, jedod) auszufeßen pflegte, wenn ein Gewitter im Unzuge mar,\nbeiten Ausbruh ihn feit feiner Nindheit mit unüberoinplicher Angjt erfüllte.\nSeine Lehrthätigkeit umfahte die Enchlfopäbdie, den Prozeh, da® Kirchenrecht,\nallgemeitıe Rechtägeihichte nnd Giefchichte bed deutfchen Reiche. Daneben hielt\ner praftifche Uebungen und war in jo ansgebehntem Maße als Necht&confulert\nund Mitglied des Smucheollegiums thätig, daß ihm für umfaflende Likteraviiche\nÜrbeiten feine Zeit blieb. Außer einigen Differtationen und Gutachten Tomwie\neinigen Beiträgen für die Zeitichrift „Die nenejte juriflische Ritterativ” (Erlangen\n1776—84), hat er mit feinem Sihwiegerfohne Chr. Fr. Gl Herausgegeben:\n„Merfwürdige Kechtsfälle mb Wöhandfnngen ana allen heilen der Kechts-\ngelehriamkeit, wit beigefügten Wetheilen und Gutachten der Erlanger Surijten-\nBacuftät”, Erlangen 1792—1806. 3 Theile, Nachdem ihm im $. 1808 ein\nEihlaganfall die finte Seite gelähmt, der Tod ihn jeine Fran nach 46jähriger\nGHe im Februar 1809 entriffen hatte, farb ev von Hummer gebeugt, aber\nthätig bi8 zum lebten Tage feines Neben:, an weldien er noch + Stunden lang\nBorlefungen gehalten hatte. Die Perfonalacrten ergeben, daß jeine Bermögens-\nverhältnifie bei emem Gehalte von 1200 Fl. jehr wiklich getvorden waren, wäh=\nzend er friiher ein austömmlicheg Vermögen von feinem Vater erexbt Hatte,\nNgl. Memoriam J. B, Geigeri — Prorector F. Th. Loschge — com-\nmendat, Erlangen 1809, 4. Stinting.\nGeiger: Sazarıa ©, geb. am 21. Mai 1829 in Frankfinta, M., gejt- am\n29. Yuguft 1870. ©., der Sohn eines jüdiichen Privatgelehrten, erhielt bis\nzum 14, Jahre feine Bildung auf der faiholifchen Selectenfenufe feiner Bater-\nitadt, wurde, gegen feine Neigung von den Eltern zum Kaufmannzjtande be-\nftimmt, Buchhändler, verließ aber diefen Beruf fehr Bald, um fi) auf dem\nSymmafium zu FSranffınt zu einem gelehrten Berufe vorzubereiten, jtudierte in\nBonn, Heidelterg, Wirrzburg namentlich Pörlofophie und Smadhwiffenjihalt.\nDon 1861 bis zu jeinem Tode war er Lehrer der deutfihen Sprache, uathes\n",
+  "records": [
+    {
+      "name": "Sazarıa ©",
+      "birth_date": {
+        "year": 1829,
+        "month": 5,
+        "day": 21,
+        "approximate": false
+      },
+      "birth_place": "Frankfinta",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 21. Mai 1829 in Frankfinta"
+    }
+  ],
+  "latency_s": 4.819973628000298,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0507.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 448"
+  }
+}

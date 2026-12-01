@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0573",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Genzſchedel -- Genßler, 573\n\njeder ehrgeizige Prinz fomtte bei der abſoluten Wahlfreiheit des Volkes den\nGriſſ nach der Krone wagen und , fand er Anhang, den Bürgerkrieg entzünden.\nG, lernte den Seniorat bei den Mauren kennen, mit welchen er in Krieg und\nFriede in ſtetem Werfehre ſtand und wählte gerade dieſes Princip, weil e3 mehr\nals jedes andere die Bernfung eines Wafſenunfähigen auf den Thron und die\nNothwendigkeit einer Regentſchaft ausſ<ließt. G. ſtarb im Janvar 477, Sein\nName war noc< 60 Zahre lang der Glanz und der gefürchtete Schild des von\nihm gegründeten Reiches. '\nDie Likeratur 1]. bei Gelmer; dazu Hermann Schulze, De testamento\nGenseriei, Jena 1859, und hierüber Dahn, in v. Pözl's Münchener Krit.\nVierteljahrs]<rifif 1860. Dahn,\n(vensfchedel: Burchard G,, Verfaſſer einer werihvollen Sammlung von\nSpruchgedihten aus dem erſten Viertel des 17. Jahrhunderts. Ueber ſeine\nSebenzumſtände ijt nichts weiter befannt als das wenige, was er jelbſt auf dem\nTitel feines Buches angtbt: daß ex aus Schweinfurt gebürtig war oder doch\ndaſelbſt als „Eeclesiastes* und „Philolozus“ lebte: die Vorrede jeines Buches\naber ſchrieb ex 1818 in Waymbruna bei Hirſchberg in Shleſien. Seine Schritt\niſt betitelt; „Ethica Übristiaua Rhythmnica, Gin driſtliches ſchönes Reitnbuch „ . .\nNus vielen guten nüßlihßen Büchern zuſammengetragen . . . Durch I, Burz-\nhaetium Gensschedelium Suinphordianmm Ozterofraneum: Ecclosiastem et Phi-\nlologum“. Seipzig 1619. 8. Mie er ſelbſt in der Dedication bemertt, waren\ndie Quellen für ſeine Sprüche und Sprichwörter die Schriften der Reformatoren,\näliere Spruchdihter, ſowie beſonder3 Stammbücher und er hält fie fern von\nallem Anſtößigen , Rohen und Gemeinen, wodurch gerade 79 vieles Volkfsbücher\njeiner Zeit ſim hervorthun zu müſſen glaubten. Ein anderweitiges Werk Gens\njHedel's, deſſen ex in der Zueignung des genannten als bereits heran8gegeben\nErwähnung thut und wozu das Beſprochene den weltlichen Theil bilden kolle,\nfind (Wellex, Annalen 11. S. 190): „Chriſtliche Gebett in Teutſche Reymen ge-\nfaßt . . .“ Freyberg 1619, 8.\nHofſſmann v, Falleröleben, Spenden zur deutſchen Litteraturgeſchichte,\nS. 21--26, woſelbhſt auß 19 der Ethica Christiana abgedrucft find.\nI. Frans,\nGenßler: Zohann Andreas G., Theologe und Hiftoriker, geb. am\n12. Mai 1748 zu Hildburghaufen, +T ant 19. Mai 1831. Den exſten Unter=\nnigt enpfing er in jeinex Baterſtadi und auf dem Gymnaſium zu Coburg,\nworan jich dann das Fachſtudium der Theologie auf der Jenaer Hochſchule\njhloß. 1763 fehrte er nach feinem Geburtsorte zurüd , um hier bis zu ſeinem\nXode in verſchiedenen Stellungen zu wirken; ſo u, a, 1777 als Lehrer de8 Erb-\nprinzen FriedriG von Hildburghaujen. Um Kirche, Schule und Staat hat er\nfich während dieſer Zeit mannigfache Verdienſte erworben, beſonders ſeit ihm\n1796 durch Ernennung zum Hofprediger zugleich der Eintritt in das Coaſiftorium\neröfinet war. 1707 wurde er zum Confiſioxrialrath und Cberhofprediger, 1800\nzum geheimen Kirxhenrath, 1819 zum Generalſuperintendenten befördert. Eifrige\nlitierariſche Thätigkeit auf geſchic<tlichem Gebiet iſt e8 aber vor allem, die G.\neinen dauernden Namen ſichert. Schon von ſeiner früheſten Studienzeit an trieb\ner neben dem 5acſtudium mit Vorliebe Geſchichte und Genealogie, und zahl=\n\" veiche Arbeiten zeigen, daß e8 ihm an Begabung und Gelehrſamkeit in dieſer\nRichtung feine8wegs fehlte. Seine Leiſtungen bewegen ſich beſonders auf dem\nGebiete der oſtfzäufiſ<en Geſchichte, und man dar] ihn da neben jene gleich\nzeitigen Furſver, wie Schultes, Sprenger, Stumpf u. A. ſtellen, die die Ex-\nforſchung ber Geſchichte dieſer Provinz au? ſolider quellenmäßiger Grundlage mit\nExſolg anſtrebten. Sein Hauptwerk iſt die „Geſchichte des fräntifchen Gaues\n",
+  "records": [],
+  "latency_s": 5.776238006998028,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0573.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440"
+  }
+}

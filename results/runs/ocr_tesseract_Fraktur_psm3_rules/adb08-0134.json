@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0134",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "134 Fröhlich,\n\nquentur“. Das kaiferl, Münz- und Antikencabinet bewahri ein in Del gemaltes\n\nBildniß Fröhlich's.\n\nE Pflege der Numismatit in Oeſterreich im 18. Jahrh.\n(Wien 1856). Wurzbach, Biographiſches Lex- Menufel, Lex. d. 1750—1806\nverſtorb, teutſ<hen Schriſtſteller. M ' Werner.\n\nFröhlich: Friedrih Theodor F., geb. zu Brugg im Canton Aargau\nden 25. Febr. 1803, beſuchte feit 1820 das Gymnaſium în Zürich und bezog\n\n1822 die Univerſität Baſel, mn die Rechte zu ſtudiren. Neben dieſen wiſſen-\n\nfchaſtlichen Studien pflegte er ſein ſchon früh erwachtes muſikaliſches Talent als\n\nClavierſpieler und Componiſt. Jm Frühling 1825 ging er na Verlin, 1111\n\ndie Univerſitätsſtudien zu vollenden, erfranfte dort in Folge des entſtehenden\n\nKampfes zwiſchen dem erwählten Berufe und der intimer ſtärker enwachenden\n\nNeigung zur Muſik und mußie im Sommer 1824 na< Brugg zurückkehren, um\n\nfeine Geſundheit wieder herzuſtellen, Nachdem er zwei Jahre dort verweilt und\n\nfich faſt ansſ<ließlih mit Muſik beſchäftigt hatte, ging ex 1826 mit Unterſtühung\nſeiner Regierung wieder na< Berlin, um n< ganz dex Kunſt zu widmen. Sx\nnahm theoretiſchen Unterricht bei Zelter und Vernh. Klein, wurde befreundet\nmit F. Mendelsſohn = Bartholdy und verblieb bis 1830 in Berlin, in welchem\n\nJahre ex als Muſikdirector nah Aarau bernſen wurde. Dori leitete ex einen\n\nGeſangverein, ein Dilettantenconcert, die Geſangsſtundent der Stadtz und Can-\n\ntons\\chule und extheilte eine Menge Privaiſtunden. Als Componiſt entfaltete\n\nF. eine außerordentliche Fruchtbarkeit. Er ſchrieb viele Vocal- und Junſtrumeutal=-\n\nwerfe, darunter ein Weihna<hts- und Paſſions-Oratorium, eine Pſingſtcantate,\n\nein zwöltſtimmiges Alisoerere, den 1. Pjalm für Chor und Orcheſter, 20 Mos\ntetten, 40 Choxlieder, eine große Menge ein= und mehrſtimmige Lieder, zwei\n\nSinfonien, reinige Slreichquartette, 19 Clavierſonaten 4. Eine ſo erſtannliche\n\nThätigkeit erſchöpfie die Lebenskraft Fröhlich's, Zu einem Anfall von Schwer=\n\nmuth extränkte ex ſich am 16. Octbr. 1836 iu dex Aare,\n\nAllgemeine muſikaliſche Zeitung, Leipzig 1897, S. 375 ff.\nFürſtenau.\nFröhlich: Johann F. von Gott, Philolog und Schulmaun, geb. zu\n\nMarkt Biſſingen in Schwaben am 1. März 1780, } am s1. Zan. 1849.\n\nNachdem ex das von Geiſtlichen geleitete Gymnaſium und Lyeeum zu Ellivangen\n\ndurchgemacht hatie, ftudirte ex zuerſt Theologie 1797—99 zu Dillingen, dann\n\nJurisprudenz 1802—4 in Land2hut; da aber auch dieſes Fach ſeinen Neigungen\n\nnicht entſprach, erhielt ex auf die Empfehlung cines Freundes, der ſeine Vorliebe\n\niir ſprahlihe und philoſophiſche Sludien kannte, cine Lehrerſtelle an dem teu\norganiſixten Gymnaſiiun zn Kempten 1804. Wiewol ex für das Lehrfach feine\nbeſondere Vorbereitung mitbrachte und erſt als Lehrer ordentlich zu ſernen an-\nfing, überwand do< die Energie ſeines Willens alle Hinderniſſe und ex ward ein\ntüchtiger Lehrer, 1817 wurde ex an die Oberclaſſe nah München verſeht und\n1823 zum Rector der Anſtalt (des damaligen alten, jetzigen Wilhelms=Gymna-\nſlums) ernannt, welche Stelle er his zu ſeinem Tode bekleidete. Als ein Mann\nvon Charakter, der m<ts ſeiner Witxde vergab, wußte ex unter ſhiwiexigen Ver-\nhäſiniſſen immer ſein Anſehen zu behaupten. Als Lehrer war ex zu troŒen,\num anregend zu wirfen , weil inan aber ſeine Kenutniſſe {höhte und den Ernſt\nſeines Stxebens fühlie, entging ihm nict die allgemeine Achtung feinex Schüler.\n\nImmer an ſi< fortbildend, verwendete er jede freie Stunde — folche Hatte ex\n\nbei flmitnerlicher Beſoldung und zahlreicher Familie fange Zeit nur wenige —\n\nzum Studium der alten Claſſiïer, deren Heilung von itbexlieſecten Schäden ihm\nzu einer wahren Herzensangelegenheit wurde, Seine zahlreichen Berbeſſertings-\nvorſläge zu Catuflus, Phaedrus, Horatius, zur lateiniſGen Anthologie, Tacitus,\n",
+  "records": [],
+  "latency_s": 4.153882654005429,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0134.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 438"
+  }
+}

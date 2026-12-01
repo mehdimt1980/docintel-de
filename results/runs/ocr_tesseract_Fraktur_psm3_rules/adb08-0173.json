@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0173",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Fus. 178\n\nUnmuth empfand ex ts gleich den übrigen Collegen des Geheimenrathes, wie Kolbe,\nſeitdem die Königsfrönung vollzogen, ohne Mitglied jenes Collegiums zu ſein\noder es werden zu wollen, die wichtigſten Staatsgeſchäſte urtabhängig von dem-\nfelben ausführte, und in Ilgen einen diplomatiſchen Gehilfen geſunden hatte,\nder thn FF. entbehrfi<h erſcheinen fie. Als die alten Näthe ſi<h darüber unzu-\nfrieden äußerten, nöthigt ſie ein Befehl des Königs (Mai 1701) ſchriftlich zu\nexflären, vas ſie an dem Günſtling auszuſeßen hätten. Gleich den andern ex=\nniedrigt fi< auh F. dazu, jede Unzuſriedenheit in -Abrede zu ſtellen, Dennoch\nwird ihnen die Strafe nicht erlaſſen; füx eine große Zahl derſelben findet fh\nin dex nächſten Zeit Anlaß fie abzuſeßen odex zur Abdankung zu nöthigen.\nAuch FF. tvird geſtraft, indem das mit der Poſtverwaltung bis dahin verbundene\nſehr einträgliche Amt eines Poſtmeiſters von demſelben getrennt und Kolbe über-\nwieſen wird. Aber F, verläßt darum doch ſeinen Dienſt nicht, „läßt kein Miß=\nvergnügen bli>en, meldet ein Zeitgenoſſe, und affectixt nichts als ſein Vergnügen\nzu ſuchen,” In der That hat ex während feiner leßten Lebensjaßhre den un=\nbedingten Fürſtendiener ni<t verleugnet. Obgleich hinter Flgen ſt{tli< zurüd-=\ngefeßt, huldigt ex, wo ihm politiſche Angelegenheiten aufgetragen werden, der\nneuen Politif des Hofes, Schwerlih iſt es feine Ueberzeugung, wenn er in\nMärz 1709 die Neutralität, zu dex ih der König beim Auëbruch des nordiſchen\nKrieges enlihließt, in cinem Erlaß an die preußiſchen Botſchafter im Auslande\nre<tfertigt. Dieſer Geſitgigkeit verdankt ex es dann, daß ex im Auguſt 1702\nin den Reichs - Freiherrenſtand erhoben und 1703 das Ehrenant eines Kanzlers\nvon Hinterpommern exhtelt.\nRanke, Géneſis d. Px, St. 2. Droyſen, Preuß. Politik 111. 3 und I°. 1.\nF. v. Salpius, Pauk v. Fuchs, 1877. Th. Hir f <,\nFus: Wilh. F., Dr. philos., Berg- und Hüttenmannu, zuleßt Dirigent\ndes Montanweſens in Serbien, geb, 1802 (?) zu Leutſchau im Zipfex Comitate,\ngeſt, 28, Jan. 18583 zu Belgrad, war der Sohn eines Paſtors und Sttpex-\nintendenten, der ihn das Gymnaſium in Lemberg beſuchen ließ. Nach des Vaters\nſrühem Tode mußte F. bei ſehr beengten Vermögensverhältniſſen trachten, ein\nmüglih vaſ< zur Berſorgung führendes Brodſtudium zu ergreifen und wählte\nhierzu die pharmaceutiſche Laufbahn, 1826 machte ex in Wien den vorſ<hriſts=\nmäßigéu pharmacentiſchen Curs dur<h und betrieb in ſeinen Studicy mt Vorx-\nliebe Chemie und Botanik, in der ihn Facquin hilfreich unterſtüßte. Nachdem\ner dur< eine Abhandlung über die Brennberger Pecfohle ſich den Doctorhut\nerworben hatte, übernahm er die Herausgabe eines Herbariums dex Flora von\nSchneeberg, vhue aber Glide damit zu haben. Auf einer Reiſe wurde F, in\nChemniÿ der Art von dem bergmänniſchen Beruf angezogen, daß ex ſi ent-\n{<loß, no<h nachträgli<h die montaniſtiſhen Studien aufzugreifen und bezog\n1832 die Bergakademie daſelbſt, die er gut vorbereitet, wie ex war, int einem\nJahre afoluirte, ſo daß cx ſhon 1834 als Praktifant beim Probieramte zu\nSchmöllniß eine Verwendung fand. Noch in demſelben Fahre kam ex nun weiter\nals Probieradjunít na< Agordo, daun 1836 als Hüttemneiſter naG Szaßka,\n1838 als Hülitenverwalter wieder nah Shmöllniß berufen und endlich kehrte ex im\ngleicher Stellung wieder na< Agordo in die venetianifſchen Alpen zurü>lk, Hier\nſebte er ſeine ſ{<on ſrüher begonnenen geognojſtiſhen Studien fort, ſammelte\nfleißig Verſteinerungen, wel<he das Material zu F. von Hauer's fo wihtiger\npaläontologiſcher Arbeit, übex die Verſteinexungen aus den venettaniſchen Alpen\nlieferten. 1829 hatle ex die Freude, Mohs auf emex wiſſenſchaſtlichen Reiſe\ndur jein Alpengebiet begleiten zu düſen, zugleich aber au< den Schmerz, ſeinen\nLehrer in Agordo ſterben zu ſehen. Mit Haltmayex unv Leydoldt ſete ex dem\ngroßen Mineralogen ein biographiſches Denkmal. 1840 publicirte ex „Darſtel=\n",
+  "records": [],
+  "latency_s": 6.05393442499917,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0173.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 448"
+  }
+}

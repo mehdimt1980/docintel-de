@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0117",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Frißlhans == Friglar, 1087;\n\n1786 Generaltuſpector der preußiſchen Feldlazarethe. Die letztere Stellung ex-\nhielt F. in Folge feiner Schrift „Das Königlich Preußiſche Feldlazareih , nach\njeiner Mevicimnal» und öfonomijgen Verjaſſung der zweiten Armee, im Kriege\nvon 1778 und 1779, und deſſen Mängel aus Documenten erwieſen“, 1789,\njn welcher er mit großer Freimüthngkeit die ſchlimmen Zuſtände des preußiſchen\nFeldlazarethwefens im bayxiſchen Grbfolgekriege nach eigenen Erfahrungen dar-\nlegte. Auf dieſe ShHrift war Friedrich der Große von dem zu ſeiner Behand=\nTung aus Hatutovex furz vor des Königs Tode herbeigernfenen Hofrathe Ritter\nv. Zimmermann aufmertſam gemacht worden; ver Kömg ließ den Verfaſſer zu\nſfiH fommen, um jich die behaupteten Uebelitände noF einmal auseimanderjeken\nzu laſſen und den Hofrath F. mit dev Oberaufſicht über die Lazarethe in Kriegs-\nzeiten zu betrauen. Freilich hatte F. keine Gelegenheit diefes Amt praktiſch im\nFriege zu verwalten, aber das am 16. September 1787 herausgegebene älteſie\npreußtjhe Feldlazavethreglement iſt unter Zugrundelegung der Frige ſchen Bot=\njhläge verfaßt worden. Vgl. Die Kriegschirurgie d. lekten 159 Jahre in\nPreußen, v. CE. Gurlt, 28753. Frölich,\nFrißhans: Johannes F. (Frißs), Mönc< im Francisfaterkloſter zu\nNtagdeburg, ſ<loß fich, darc< den Auguſtiner Dr. theol. Zohann Zslkebins und\ndie Lectine dex Schriiten Luther's für die neue Lehre gewonnen, fehr ixüh den\nveformatoriſchen Beſtrebungen in Magdeburg an. Da ex ſich weigerte, die auf\nder Kanzel befannten Grundjfäße zu widerrufen und man ihm deswegen mit\nEinferferung drohte, entfloß er aus dem Floſtex und wandte ſich nach Witten=\nberg, wo er einen Tractat erſ<Geinen ließ, im dem er Rath und Gemeine zu\nMagdeburg zur Annahme der gereinigten Lehre ermahnte. Bald kehrte er nach\nNinadeburg zuräü> , lebte hier eine Zeit lang als Privokmann, bis ihm (Mai\n1524) beim ſiegreichen Durchbruch der veformatoriſchen Bewegung in der Stadt\ndie Prädicantenſtelle an dex St. Johanniskirhe, wenige Monate ſpäter (28. Juli)\ndas Bfarramt an der Heiligengeiſtfirche übertragen wurde. An der Durchfüh-\nzung der Reformation in der Stadt Magdeburg gebührt ihm ein weſentlicher\nNrtheil; bei aller Energie zeigte er auch die erforderliche Beſonnenheit.\nSanide.\nFritzlar: Herbort v. F., Dichter aus der Stadt Friblax in Heſſen. Gr\nbezeichnet ſich jelbſt als einen „gelarten ichnlere“, und war unzweifelhaft geifilichen\nStandes, worauf auch ſeine elaſſiſ<me Bildung (er kennt Ovid's Dichtungen) Hin\nweiſt, Zm erſten Zahrzehnt des 13. Jahrhunderts (nah W. Grimm, Ueber\nFreidank, 1856, S. 46, noch im 12. Jahrhundert) unternahm er, wol noch als\njutger Mann, eine poetiſ<e Bearbeitung des Trojanerkriegs. Die Anregung\ndazu erhielt er dur; den Landgrafen Hermann von Thüringen, den eifrigen\nFörderer der dentichen Poeſie: dieſer hatte die ſrxanzüfiſche Quelle, der Herboxt\nfolgte, durc<ß einen Grafen von Leiningen erhalten. Herborts „liet von Trote“\niſt die älkeite deutſche Bearbeitung der Trojanerfage, wenigſtens die älteſte uns ex-\nhaltene, denn es gab ſolcher fhon vor ihm (vgl. den Eingang von Heinrichs\nv. Veldefe Eneide und Herbort V, 60. 71. 82). Herbort nahm ſich Heinrich\nv. Veldeke zum Muſter, zu deſſen Eneide ſeine Dichtung eine Art Einleitung\noder Ergänzung bilden Jollte: aber auc< Lamprechts Alexander ift nicht ohne\nEinfluß auf ihn geweſen und in den Shlachtſichildexungen erinnert er mehr an\ndieſen als an jenen. Die Foren ſeines Gedicht2 iſt die der gewöhnlichen Reim-\nPaare zu vier Hebungen, doc< hat er in einem Abſchnitte el? Mal hinter ein»\nander vierfachen Reim angewendet. Die Sprache Herborts iſt niQt vein ober=\ndeutſch, ſondern trägt, der HeimatHh des Dichters entſprechend, entſchieden mittel=\ndeatſchen Charofter. Seiner franzöſichen Quelle, welche wir in dein Roman de\nTroie des normänniſchen Trouvere's Benoit de Sainte Moxe (herausgegeben von\n",
+  "records": [],
+  "latency_s": 4.118229350999172,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0117.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

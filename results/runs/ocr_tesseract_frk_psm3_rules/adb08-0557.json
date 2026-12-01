@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0557",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gemmingen = Gemmingen: Soxnberg. 557\n\ngefertigt. HAusgeführt von feinen Entwürfen iſt nur wenig. (Einiges auf dent\nGute Beynuhuen in Litthauen.) G. ſtarb am 22. Ntärz 1868 zu Königsberg i. Pr.\nR. Bergau,\nGenmningen: Eberhard Friedrich Freiherr von G., von der Bürger\nLinie des alten nach dem Siammſit Gemnungen bei Eppingen in der bodiſchen\nPfalz benannten Geſhleht2, in weldem ſich im 16. Jahrhundert Wolf und\nDietrich als Beſöxderex dex Reſormation, im 17. Jahrhundert Reinhard als\nHiſtoriograph hervorthaten, geb. in Heilbroun aim 5. Nov. 1726, geſt. in Stutt-\ngart am 19. Jan. 1794. Wurde 1748 würtembergiſcher NRegierungzrath, 1738\ntitufirter, 1767 wirtlicher Geheimer Rath, Regierungsrath3-Präſident, Lehenpropſt,\nanch Präfes des Wechfelgericht3 und der Commercial= Deputation. Als reiner,\nunabhängiger Charakter war G. bei ſeinen Landsleuten hochgeahtet, insbeſondere\nweil er ſeinen vertrauten Freund, Regierungzgratbh Huber, dem Haß des Herzogs\nKarl nicht preisgab. Gedichte, welche an ſeinen Göttinger Lehrer Haller erinnern,\nin den Schriften: „Poetiſche Blicke ins Landleben“ (von Bodmer herausgegeben),\n7352. „Brieje nebſt anderen poetiſchen und profaiſchen Schriften“, 1753. (Zum\nVerdxuß des Verfaſſers an€) von Zachaxriä herausgegeben, 1769.) Andeyves in\nden Göttinger Mufenalmanachen von 1771 und 1774. Auch Clavier-Sonaien,\nOffenbach 1786, Viele Briefe Albrecht v. Hallexs an G. auf der königl. öffentl.\nBibliothef in Stuttgart.\nKazner, Materialien zu einem Denkntal des . . . . G. Frantf. 1791, -\n\nDentmal f. EC. F. v. Gemmingen. Von IJ. L. Huber, 1793. =- Pfaff,\nWürt. Plutarch 1, 390 ff. =- Stoker, Chron. d. Fam. v. Getam. 1, 2,\n51 ff. = Vgl. auch Nicolal'3 Reiſe X, 36 ff. I. Hartmann.\n\nGemmingen - Hornberg: Otto Freihery von G., geb. in Heilbroun am\nNov. 1755, ſtudirte Sura, hat auch einige itaatswiſſenſchaftliche Schriften\nMenn 06 Hoffanumerrath in Mannheim war er ein eifriges Mitglied der\nfurpfälziſhen deutlichen Geſellſchaft, val. die Rhein. Beiträge zur Gelehrſamteit.\nMit Dalberg befreundet, felbſt Dichter, intereſſirte ex ſich lebhaft für das Ntann-\nheiter Theater, au<h ſür Schiller's erſte Dramen. Seine Zemiramis wollte\nMozart componiren (nicht erhalten). Später überſiedelte G. nach Wien, wo er\n1798-1805 als badiſcher Gefandter wirfte, lebte dann auf ſeimen Gütern, zu-\nſe3t in Heidelberg ; geſt. am 15. März 1836, Seine ſchriftſtelleriſche Thätigkeit\nbeginnt verhältnißmäßig Ipät und ſchloß früh mit dem während ſeinex Wiener\nZeit hHerausgegebenen „Magazin fix Wiſſenſ<ait und Litteratur“ (1784 1.) und\nden paar „Wiener Ephemeriden“ ab. Schon vorher, 1782 [., hatte er die\nWochenſchrift „Der Weltmann“ veröffentlimt. Seine Dramen, Ueberjehungen\nund [owenali! ſtiſchen Unternehmungen gehen deutlich vom M tannheimer Theater\naus. Auch er hat Noufſeau's „Pygmalion“ 1778 übertragen; die ziemlich will=\nfücliche Proſabearbeitung des Shareſpeare'ichen Richard 11, iſt ohne jedes Verdienſt.\nDas fünfactiges Trauerſpiel „Sidney und Silly“ nennt ex in ſeiner Dramaturgie\neinen moraliſchen Schleifftein, dem außer der Rührung alles fehle, und ſpricht\nvon Freiherrn v. Gugler als Verfaſſer. Den mix wahrſcheinlichen Zuſammnten=\ngang der „Erbſchaft“ (1779) mit „Der junge Geizige ober die Erbjchaft“ (au<\nnur „Die Exbſchaft“ genannt) von Brandes, dex ſein Yianufeript in Mannheim\nhinterlaſſen hatte (Meine Leben8g3efchichte 2, 274), fann ich nicht erörtern. Filr\ndie Theatergeſchichte iſt noh jett recht wichtig die Dalberg gewidnteie „Mann=\nheimer Drvamaturgie fix das Jahr 1779\" (1780). Die einzelnen Stücke führen\nunz warn, mx manchmal zu ſehr aus der „Fülle des Herzens“, die neuen Stücke\nund die Mitglieder der Seyler'ſchen Truppe, beſonder3 Frau Seylex und Borchers\nvor. Die Auffaſſung iſt die eines noblen gebildeten Mannes, der feinen Leſſing\ngelefen hat, aber gern zwiſchen entgegengefehten Standpunkten vermitteln will;\n",
+  "records": [],
+  "latency_s": 6.038652015995467,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0557.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 436\nDetected 451 diacritics"
+  }
+}

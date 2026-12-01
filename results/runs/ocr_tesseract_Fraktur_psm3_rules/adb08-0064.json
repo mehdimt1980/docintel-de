@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0064",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "64 Friedrich.\n\nFricdrih: Andreas F., Bildhauer, geboren den 17, Januar 1798 zu\nNappoltsweiler im Oberelſaß, Sohn eines einheimiſchen Holzbilduers; begibt\nfi im JZ. 1815 na<h Wien, wo ex ſi<h unter dex Leitung des Bildhauers\nFiſcher zu einem angeborenen Berufe vorbereitet. Nach neunmnonatlichem Aufent-\nhalt zieht ex na<h Dresden in die Werkſtatt Pettrich's, hört Bötticher's Vor-\nleſungen über Antifen. — Jm Y. 1819 ſiedelt ex na<h Berlin, erwirbi Scha-\ndow’s Gunſt und liefert die Figur einer auf dem Sounentvagen einher ziehenden\nVictoria. Zn Paris ſet er ſeine Ausbildung unter Boſio fort, Jm FJ. 1824\nbetritt er den claſſiſchen Boden Roms, verfertigt unter Thorwäldfen's Leitung\ndas Bild dex Nymphe Alſa, welches ex der Stadt Straßburg verehrte. — Hier\nihlägt ex von 1826 feinen bleibenden Wohnſiß auf. 1827 fertigt ex ein co-\nlojſale2 Porträtbild von Turenne, beſtimmt als Medaillon einen Obelisfen im\nbadiſchen Dorf Sasbach zu zieren. Um dieſelbe Zeit arbeitet ex an einem Me=\ndaillon in Sandſtein, Erwin und feine zwei Kinder — den Sohn und die\nlegendenhaſie Sabine — vorſtellend. Ein Hanptwerk Friedrichs iſt wol has\nſchöne Standbild des Straßburger Biſchofs Werinhar, des Hauptlgründers des\nromaniſ<hen Münſters; es iſt im Dome, der aſtronomitkhen Uhr gegenüber, auf\ngeſtellt. — Für Gebweiler bearbeitete ex eine mafer dolorosa, für Bobern die\ncoloſſale Figux des Stadtwappens, eines Einhorns, — Auf 1837 läßt fich das\nMedaillon des einheimiſchen Dichters, Ehrenfried Stöber's, zurlführen ; es ziert\nden Kir<hhof S1 Gallen. Dem badiſchen Fle>en Steinbach verehrte ex das\nStandbild Erwins (Erwin y. Steinbach), und erhielt dagegen das Ehrenbürger-\nrecht, einen goldenen Pocal und vom Großherzog vou Baden den Orden des\nZähringer Löwen. Einer hingeſchiedenen Gattin uud einer Tochkler widmete ex\nein Grabdenfmaſ auf dem St. Helenen- Friedhof, Die Gewandung dieſer Ers\ninnerungsbilduiſfe iſt geſchidt behandelt. Auch für mehrere Privatperſonen,\nu. a. für den franzöſiſchen Maler Guérin verfertigte er Grabmonumente. —\nFm 3. 1850 beſchenkte ex den Gotte8aœter Badeu-Badens mit emer ſymboliſchen\nFigur, die wir aber durchanë nicht als gelungen bezeihnen, obglei<h ſie ihm\nPocal und Ehreubiirgerre<ht eintrug. Die Kirche von Bretten beſtht einen von\nF. gemeiſelten Melanchthon, Offenburg die Statue des engliſchen Admirals\nDrake, Achern die von einem Genius befränzte Büſte des Großherzogs Leopold,\nRappoltsweiler, Friedrichs Geburtöftadt, eiue allegoriſche Darſtellung der hexr-\nlichen Localität, Kolmar das Pſeſfeldenkmal, eine der beſten Leiſtungen des\nKünſtlers, nux ift demſelben leider niht die gebührende Stelle 1m Stadipaxk\nangewieſen; es ſteht hinter dem ſtädtiſchen Muſeum. Das Denkinal ſür Stadt-\nmeiſter Zafob Sturm wurde den 17. Juni 1870 im Hofe des proteſtantiſchen\nGymnaſiums zu Straßburg eingeweiht, abex einige Monate nah der Belagertitng\ndurch eine eingeriſſfene Mauer zerſchimetiert. Wix mußten mehrere Arbeiten des\nfruchtbaren Künſtlers unerwähnt laſſen, dürfen auh niht verſchweigen, daß\nmehreren derſelben die Ruhe und das Ebenmaß eines ua< claſſiſhen Muſtern\nGebildeten abgehen. Die CEhrengaben und Diplome, die ihm in jeinex langen\nLaufbahn zu Theil wurden, legte er vor emigen Zahren in die Hände des\nUniverſitätsoberbibliothekars Bara> meder. — Von Altex und anderen Heims\nſuchungen üeſgebengt, verſtarb er den 9. März 1877,\n\nDex elſäßiſche Vildhauer Andreas Friedrich, eine (panegyriſtrende) bio=\ngraphiſche Süizze von Guſtav Mithl, Straßburg 1876 in 12, — Journal\ndl’ Alsace 1. 61, 1877, L Spa.\n\nFriedrih: Cas3var David F., gebocen am 5. September 1774 zu\nGreifswald, geſtorben, als Profeſſor au der Kunſtakademie zu Dresden, am 7.\nMai 1840, zeichnete fi< in der Landſchafſtsnmalerei durch eine eigenthlimliche,\npoetiſ< gefärbte Richtung aus, wel<e diefer am Schluß des 18. Jahrhunderts\n",
+  "records": [],
+  "latency_s": 5.921430299997155,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0064.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

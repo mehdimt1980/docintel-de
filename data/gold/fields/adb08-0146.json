@@ -1,0 +1,23 @@
+{
+  "page_id": "adb08-0146",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Just Friedrich F.",
+      "birth_date": "1745-06-01",
+      "birth_place": "Lübeck",
+      "death_date": "1800-01-26",
+      "death_place": null
+    },
+    {
+      "name": "Franz F.",
+      "birth_date": "~1490",
+      "birth_place": "Nürnberg",
+      "death_date": "1540",
+      "death_place": "Straßburg"
+    }
+  ],
+  "review_hints": [],
+  "notes": ""
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0502",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "502 Beer.\n\nichöpffiche Fundgrube bdeuticher Gelehrjamkeit, dem Gelehrten und dem Rechtes\nlehrer unentbehrlich, für die eujten jtubentiichen Bebiriniffe wertiger geeignet,\nauch (nah dem Plane und Willen jeines Verjaffers) mehr Grundrid als aus-\ngeführtes Lehrbug. Auf die Stinfeechtätheorien geht e8 mit ein, Außerdem\nberdanlen wir ©. die folgenden Schriften. Sein, burd) den Aulentgalt im\nGriechenland hervorgerufenes Erftlingswert war die „Darftellung de8 Rechtszus\njtaudes in Griechenland während der tirkiichen Herufchaft und Bi8 zn Ankunft\nKönig Otto’ 1.”, 1835, eine geiltvolle, Hochintereffante, über ihren Gegenjland\nVehrreich]t aufflärende, Gerb’3 ganze wiflerfchaftliche Art bereits erkennen Lafjende\nSchrift. Sm den Jahıgängen 1836, 37, 38, 39, 40, 45 und 47 des Archivs\ndes Griminalvechts veröffentlichte er im Ganzen jehs3 Abhandlungen, welche\njämmtlich durch die Hexuorgehobenen großen Vorzüge ihres Verfaffers ausgezeichnet\nfind. Sie Handeln namentlich über die Nothwendigteil einer vergleichenden Bes\nriijichtigung der neueren Shrajgejeßbücher bei Darftellung des gemeinen deutichen\nGriminalvedyt3, Über den Einfluß des Srrthums in Bezug auf das Object im\nStrafrecht, über die Grenze amifchen ceiwilrehtlichen und eriminellem Betruge,\nüber die „Behaltung“ im Art. 150 ber Garplina, fowie über andere wichtige\nTragen dee Strafrechts. Gelegentlich des Antritt3 feiner ankerardentlichen Pro-\nfeffur in Züri veröffentlichte ©. ein Progranım: „De confessionis effeetu in\nprocessu eriminali Romanorum observationes aliquot“ (Turiei 1337), welches beveit3\njeine Bertrautheit mit den Alterihümern, feine Belefenheit in deren juriftiihen\nund nichtjuriftiichen Schriftjteflern offenbart. Dirk) die Bemequng des %. 1848\nwurde hervorgerufen: „Die Reform des beutjchen Rechtälebens”, 1848, welche\nSchrift jih über alle Gebiete dr3 Mechts amd ihre Reform verbreitet. Die\nAusführung anderer Titterariicher Pläne, zur denen zum Theil jegr weit angelegte\nVorarbeiten bereitS gemacht waren, it leider durch den zu früh eingetretenen\nTod vereitelt worden; 8 faum deshalb nur nod) auf einige Kleinere Arbeiten im\nNeuen Nelrologe der Deutfden, 12, Jahrg: 1834, in den Kritiihen Sahrbücdhern\nfür bentfche Nechtswiffenfchaft von Nichter und Schneider, 8. Kahrgana 1844\nmd ein Rechtöqutachten in Unterfuhungsjahen gegen Leodegar Dawald, betr.\nBeleidigung, Verleumbung, Betrug, Aufreizung 1850, anfmerffam gemacht\nwerden.\nSuever, Bujtav Geb, Sein Leben nnd Wirken, Leipzig 1864, Engel-\nmann. (Schletter's Fahrhücher der deutfehen Retswilfenichaft, X. 3b, 2. 8.\n©: 171. Dev Gerichtsfanl 16. Jahrg. [1864] ©. 319. Münchener frit.\nRierteljahrsfhrift VL ©. 9231. Deftereiihiige Biertejohfhriit, NV. Bb.\n1.9. Litteratwblatt ©. 5). &ueder.\neier: Florian ©., Hammte aus einem ausgeftorbenen Fränktiichen\nÜdelsgefhleit, das eine Burg in Giebeljtabt bei Wingburg bejaß. Seine\nSngend Liegt im Dunkel. Gr tvar unter-beren, welde Göß non Berlichingen\n1519 zu Mödmühl gefangen nahmen. Bak er ein Genofle ver Sieingen’ichen\nUnternehmung gemejen jei, it nur Bermuthung. Ws der Vanerntrien Franten\nergriff, übernahm er die Führung der Bauern dev Rotenbitrger Yandivehr, bie,\nuntermifcht mit einem Fähnlein angervorbener Landeknechte, unter dem Nanten\ndev „fchwarzen Schnar” durch fxriegerifche Zucht und Rüftsmg ji ausjeichneten.\nDie Ihwarze Schaar, wie diejenige Särlein Rorbacy’s von Böringen, jchlug id\nzu dem „Hellen, Tihten Haufen Odenwalds und Redarthals”, Un deifen Spite\nfand Georg Miehler, ein heruntergefommener Wirth au bem kurmainzifchen\ndlerten Ballenberg, während Wendel Hipler, ehemaliger Kanzler des Grafen\nvon Hohenlohe, ehrgeizig umd gewandt, ald geiltiges Haupt gelten Tonnte, Shın\nfam 23 darauf an, den Adel für Die Berwegung zu gewinnen, indet Florian ©.\n8 allen an GaB genen feine Standesgenoffen zuvorthat und gelegentlich dafür\n",
+  "records": [],
+  "latency_s": 5.111822120998113,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0502.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 459"
+  }
+}

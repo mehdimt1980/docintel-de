@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0170",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "170 Sur.\n\nländii, Tpanifc) 2. Überjeht. — 8. hatte eine weue und erweiterte Ausgabe\ndiefer Schrift horbereitet, fam aber nicht aux Veröffentlichung dexielben, da er\nvor eriolgtem Mbdruile der Holzfchnitie jtarb. Meber den, Verbleib des Manu:\nferiptes if nichts befanut geworben, die in Holz geichnitienen Formen wirden\nzerfivent; ein Theil derjeiben blieb in Tübingen, tvo ev vieleicht noch jegt auj-\nbewahrt wird, ein anderer fol, wie Haller müttheilt, in den Beftt von Geffner,\neinem Freunde von &., gekommen jein. Die Leitungen von %- fanden jehon\nzu feinen Lebzeiten eine Hohe Anerfennung; er ift dev erjte deutliche medickrifche\nGelchrte, der einen Ruf uach dem Aızlande (nad) Prfa) erhalten Hat, dev Staijer\nKarl erhob ihn, ohne daß er jelbjt hierzu ivgend einen Schritt gethan hatte,\nin ben Mdelajlarnd. Bie danfdbare Nachtvelt Hat feinen Ylamen in der Botanik\nin ber Gaktung „Suchite“ vereivigt ımd ihm einen ehrenvollen Pla unter den\n„Vätern der denutjcher Pflanzenfunde” eingeräumt.\n\nWeber jein Lehen dal. Gen. Higler, Oratio de vita et morte D. L.\nFachsii. Tubing. 1566. — Mbam, Yita sermanor, medieor. p, 172. —\nMieerou, Mem. pour seryir ı Yhist, des hommes illustr. ete. T. NYII. p. 214.\n\nSch. Voigt, Briehvcchjel der berühmteften Gelehrten de Yeitalters der\nNeformakion mit Herzog Mlbrecht don Preußen. Königsb. 1541. ©. 260,\n— Leber fette Zeiftungen in der Botanit vgl, Meyer, Gechichte dev Botanik.\n3b. IV. S, 309. Hag&b. 1837. A, Hirid.\n\nSuds: Pant vd. FF, geb. am 15. Dee, 1640 zu Steitin, geft. am 7, Aug.\n\n1704 auf jeinem Gute Dealchom bei Berlin, ein breußifcher Staatsmann. Einer\n\nangejehenen Kamilie Stettin entjprofjen — fein Vater war dort Prediger zu\n\nSt. Zacobi, fein mütterlicher Großpater Banl Friedeborn, Bürgermeifter und\n\nVerfaffer einer Gefchichte der Stadt, je Ohem Paul Friedeborn jtand jeit\n\n1046 im Dienjte der Kurfürftin Lourfe Henriette — erwarb fi auf v. #.\n\nauf dent Gynmaltum zu Stettin und auf den Univerfitäten Greiswaß, Helm:\nitädt, Sena, Peyden und Franefer jowie auf den ziwilchen oder nad) den Studien-\njahren nach England umd Frankreich unternommenen Reifen bvielfeitige Liklerariiche\n\nKenntnifte und praftifche Anjehauungen, welde ex zumädhjt für die Jurprudenz\n\nverivertbiete. Schon in Leyden 21 Sabre alt verfahte er mridijche Tabellen in\nfateinijher Spradhe, welche jpäter 1671 von Ihn mit einer Parapbrafe der\n\nSultinianiichen Iuftitulionen verbunden in ntehreren Nuflagen al& eine Ihjie-\n\nmatische Darjtellung dev Nechtzlchren Verbreitung fanden, BDieje Tittergriiche\n\nThätigfeit und der Ruf feiner Rebnergade unterftüßt durch die Gunft des\n\nOberpräfidenten Otto von Schwerin verichafften ihm, nachdem er eine kurze\n\nZeit in Berlin al$ Adoofat beim Hof- uub Sammergericht thätig geivejen var,\n\n1667 die Stelle eines ordentlichen Vrofeifors an der Univerfität Dirsburg, mo\n\ner drei Jahre neben feinem Amte als hervorragendes Mitglied des dortigen\n\nVresbnteriums deu Sntereffen der Heformirker und ihrer in Frankreich verioigten\n\nSlaubenshrüber, ans deren Mitte ex feine erfte Gemahlin ermählt hatte, bejon-\n\ndere Nujmerkfamfeit zumandte. DBom Kurfürften 1670 ala Gebeimfeeretär nad\n\nBerlin in den höhern Staat3dienft gezogen, nıechte er ft 1672 durch eine unter\n\ndem Namen Singerus Germanus veröffentlichte Ylugichrijt, in meicher er bie\nvom SFurfürften zum Rettung Holfands evariffene Politif vechtjertigte, als Rublieift\nehrenvoll befannt und ftieg bet wachjender Anertennung jener Leiftungen 1679 zum\n\nHolrath und Iehliehlich am 4. Sept. 1582 zum tirlichen Geheimen Rathe, als welcher\n\ner fich bis nahe an fernen Tod (1702) in der dauernden Gunft des großen Anrfüriten\nund jernes Nachfolgers behauptete, Die Mitglieder des brandenburailchen Geheime-\nvathes, bejtiimmt den Kurfieiten in feinen Regierungshandlungen jowohl in ihrer\n\nSejemmtheit als einzefn als Rathgeber und oberite Verwalter der verichie-\n\ndeniten Dienjtzweige zu unterjtäßen, waren nicht wie die fpäteren Mintjler einen\n\n",
+  "records": [],
+  "latency_s": 4.515221786001348,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0170.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 438"
+  }
+}

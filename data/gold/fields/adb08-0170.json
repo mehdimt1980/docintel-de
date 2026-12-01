@@ -1,0 +1,18 @@
+{
+  "page_id": "adb08-0170",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Paul v. F.",
+      "birth_date": "1640-12-15",
+      "birth_place": "Stettin",
+      "death_date": "1704-08-07",
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…ng derselben, da er vor erfolgtem Abdrucke der Holzschnitte starb. Ueber den Verbleib des Manuscriptes ist nichts bekannt gew…"
+  ],
+  "notes": ""
+}

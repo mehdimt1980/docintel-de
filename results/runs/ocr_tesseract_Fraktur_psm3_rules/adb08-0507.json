@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0507",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Geigex. 507\n\ndeſſen Leben, 1843. — N, Nekrolog XXI (18483), 1, S. 381—8390, —\nWeyer und Welte, Kirchenſexikon IV, 354. — Werner, Geſchichte dex kathol.\nTheologie S. 360, Reuſ<.\nGeiger: Johann Burkard G., Juriſt, geb. am 5, Febr. 1748 in\nNürnberg, geſt. am 13, Septbr. 1809 in Exlangen, ward, na<dem er ſeinen\nBatex, den Waldfchreiber Fohann G, 1752 verloren, in dein Hauſe feines\nmütterſichen Großvaters Schunter in ſeiner Vaterſtadt exzogen und beſuchte das\ndortige Gymnasium Aegidianum unter Solger. 1759 bezog er die Univerſität\nExlangen um Jurisprudenz zu ſtudiren und ward ſchon am 11. Novbr. 1762 zum\nDoctox promovirxt, 1m Decembex deſſelben Jahres zum außerordentlichen Profeſſor\nernannt und eîn Fahr darauf zum oxdentlichen Profeſſor in der juriſtiſchen Fa-\ncultät befördert. Die ungewöhnlich frühzeitige Anſtellung, welche ex, wieman annahm,\ndem CGinflufſe feines Schwiegervaters, des Hoſrath Seidel, Quäſtors der Uni=\nverſität, und der Gunſt des Geheimrath Grafen von Cllrod verdankte, erregte\nwie die Perſonalacten exgeben, großen Unwillen, Judeß gelang es ihm dur<\ntüchtige Führung feines Amtes den Eindruck deë etwas anomaten Erwerbs zu\nÜberwinden. Ex ward Mitglied des Spruchcollegium3 nnd des Senats, erhielt\n1779 den Hoſrathstitel, ward 1777 von der philofſophiſ<hen Facultät mit dem\nDoctortitel beehrt, 1778 Scholarch des Erlanger Gymnaſiums und rü>te al{mählig\nin die veſſex beſoldeten Profeſſuren ſeiner Facultät voz. Das Decanat bekleidete ex\nzwanzigmal, oft das Amt des Procanzlers und fünfmal das Prorectorat. Er\nwixd uns geſchildert als gewandier und beliebter Lehrer, begabt mit dem gliüd=\nlidhſien Gedächtniß, von eifezrnem Fleiße, der ſein Studierzinmunex nux verließ um\nfi< zu feinen Vorleſungen zu begeben, welche ex 8 bis 4 Stunden tägli<h mit\ngrößter Treue hielt, jedo<h auszufeßen pflegte, wenn ein Gewiiter im Anzuge max,\ndeſfen Ausbruch ihn ſeit feinex Kindheit mit unübexwindlicher Angſt erfüllte,\nSeine Lehrthätigkeit umfaßte die Encyklopädie, den Prozeß, das Kirchenrecht,\nallgemeine Re<tsgeſhihte und Geſchichte des deutſchen Reichs. Daneben hielt\ner praktiſche Uebungen und war in ſo auêëgebehntem Maße als Rechtsconfulettt\nund Mitglied des Spruchcollegiums thätig, daß ihm ſür umfaſſende kiiterariſche\nArbeiten keine Zeit blieb. Außer einigen Diſſertationen und Gutachten ſowie\neinigen Beiträgen für die Zeitſchrift „Die neueſte juriſtiſche Litteratnux“ (Erlangen\n1776—84), hat ex mit ſeinem Sthwiegerſohne Chr. Fr. Glü>k herau8gegeben :\n„Merkwürdige NRechtsfälle und Abhandlungen aus allen Theilen der Recht8=\ngelehrſamkeit, uit beigefügten Urtheilen und Gutachten der Erlangex Jurijten-\nFacultät“, Erlangen 1792—1806, 8 Theile, Nachdem ihm im FJ. 18098 ein\nSw@hlaganfall die linke Seite gelähmt, dex Tod ihn ſeine Frau nah 46jähriger\nEhe im Februax 1809 entxifſen hatte, farb ex von Kummer gebeugt, aber\nthätig bis zum leßten Tage feines Lebens, an welhem ex no< 4 Stunden lang\nVorleſungen gehalten hatie, Die Perſonakacten ergeben, daß feine Vermögens-\nverhältniſſe bei einem Gehalte von 1200 FL, ſehr mißli<h geworden waren, wähz\nrend er frithex ein austöómmlihes Vermögen von feinem Vater erexbt hatte.\nVal. Memoriam J. B. Geigzeri — Prorector FF. Th. Loschge — conm-\nmendat, Erlangen 1809, 14. Stinhing.\nGeiger: Lazarus G., geb, am 21. Mai 1829 in Frankfurt a. M., geſt. am\n29, Auguſt 1870. G., der Sohn eines jüdiſhen Privatgelehrten, erhielt bis\nzum 14, Jahre feine Bildung auf der falholiſchen Selectenſcule ſeiner Vatex-\nſtadt, wurde, gegen ſeine Neigung von den Eltern zum Kaufmannsſtande be-\nſtimmt, Buchhändler, verließ aber diefen Beruf fehr bald, um ſich auf dem\nGynnaſium zu Frankfuzt zu einem gelehrten Beruſe vorzubereiten, ſtudierte in\nBonn, Heidelberg, Würzburg namentli<h Philoſophie und Sprachwifſenſchaſt.\nVon 1861 bis zu ſeinem Tode war ex Lehrer der dentſ<hen Sprache, mathe-\n",
+  "records": [],
+  "latency_s": 6.125444230005087,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0507.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 448"
+  }
+}

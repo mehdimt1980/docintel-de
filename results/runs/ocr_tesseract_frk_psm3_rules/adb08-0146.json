@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0146",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "146 Froriep == Froſch.\n\nGenezeos codige eontra Bellarminum“), ' außerdem „Dissertationes theologieae\nde Ausgustanae ConfesSionis materia, fundamento et forma“ und „Seutum vca-\ntholicae veritatis pro invenlenda Yera in lis terris zmilitaute ecclesia“.\nVgl. Witte, Diar. biogr. ; Tholuck, Acad. Leben, 2, S. 124,\nHolkumann,\nFroriep: Zuſt Friedrich F., lutheriſcher Theologe und Orientaliſt,\ngeboren am 1. Juni 1745 zu Lübe> , | am 26, Januar 1300. „Er ftubirte,\nnachdem er in Jeinex Vaterſtadt das Gymnaſium befucht, in Leipzig Theologie\nund beſchäftigte ſich auch mit den morgenländiſchen Sprachen. 1767 wunde er\nMagiſter der Philoſophie, 1768 Baccalaurey8 der Theologie und Früh:\nprediger an der Univerſitätäfirche zu Leipzig und 1769 Besperprediger und\naußerordentlicher Projeſſox der Theologie dafelbſt. 1771 folgte er einem Ruſe\nals ordentlicher Profeſſor der Theologie und der morgenländiſchen Sprachen\nnach Erjurt und erhielt dazu noch 1772 das Paſtorat ant der dortigen Kaufmanns-\nfirche, auch erlangte er in demſelben Jahre den Doctorgrad dex Theologie. Zu\nErfurt blicb er bis zum JI. 1781, in welchem ex das Amt eines GConſiſtorial=\nrathe3s , Superintendenten und Scholarchen zu Bückeburg annahm. Dieſe Stel=\nſung mußte er indeſſen 1792 niederlegen, weil ex ſich an Streitigkeiten zwiſchen\nLutheranern und Reformirten in der Graſſhaſt Shanmburg zu lebhaft bethet=\nligt hatte, worüber man ſeine eigene Schrit: „Ueber die Religivnzverwirrung\nzwiſchen den Lutheranern und Reſormirten in der Graſſchaji Schaumburg“, 14.\n(einziger) Bd. (1790) vergleiße. Er privatifirte nach feiner Amtsentſehung eine\nZeit lang in Weßlar, bis ex im IJ. 1796 daſelbſt zum Prediger ernannt wurde,\nIn der Theologie pflegte er hauptſächlich die Eregeſe, unter den morgenlandi-\njhen Sprachen vornehmlich die arabiſche, welche er jedoch mur als Mittel zur\nKenntniß der hebrätſchen Sprache anſah. Zu erwähnen ift ſeine „Arabiſche Bi=\nSliothe?“, 1, feinziger) Bd. (1789), Auch gab er 1768 den Anfang des Koran\nmit Ueberfehung und Annmerfungen heraus. Bon ſeine theologiſchen Werken\nift am bekannteſten die „Bibliothek der theologiſchen Wiſſenſchaften“, 2 Bde.\n(1771--36). Auch veröffentlichte ex maunnichſache Predigten, Gelegenheitöveden\nund Programwe, leßkere zumeiſt über einzeine Bibelftellen. = Ueber Ludwig\nFr. Froriep vgl. Vd. 11 S. 552 fi. v. Bertuch.\nVal. Meuſel, Lex., 117. 552. Döring, Theologen Deutſchlaud8 im\n18. und 19. Jahrhundert, 1. 483. Döring bei Erſch und Gruber.\nRedslob.\nFroſch: Franz F., JInrift, geboren um 14890 in Nürnberg, geſtorben\n1546 in Straßburg , ſtudirte in Ingolſtadt, beſuchte italieniſche Univerſitäten,\nfan dann nach Freiburg, wo ex Zaſtus\" vertrauter Schülexy ward. NKls diefer\nihn 1529 ſür die Abhaltung ſeiner Vorleſungen wegen Kränklichfeit fubſtituirte,\nerhob der Senat Einſprache, weil F. ſich an tuwmultuartſchen Bewegungen in\nver Studentenſchaft betheiligt hatte. F. ging dann nach Nürnberg, an B. Birk=\nheimer, wie es ſcheint, durc<) Zaſius empfohlen. 1522 ſchreibt ihm Zaſtus, um\ndurch ſeine und Pirtheimer's Bermittlung als Confnlent naß Nürnberg gerufen\nzu werden. 1525 iſt er Doctor und Kanzler des Biſchofs von Würzburg; 1530\nBeiſißer des Reichskammergerichts und al3 ſolcher 1531 bei der Redaetion einer\n„Irdnung und Neformation“, welche vom Regensburger Reichstage 1532 mit\ngeringen Aenderungen angenommen wurde, betheiligt: 1533 iſt er Avvocat iu\nStraßburg, ſpäter Syndieus dex Stadt, Als Schriftſteller iſt er bekannt durch\ndie „Ieagoge in juris eivilis stugium“. Er hat fie als eine Inſtruction für\nDr. Feliz Rayter, den Begleiter ſeiner Söhne, die er 1533 zum Studium der\nJuriöprydenz nach Bynmrges ſchiäte, entworfen, Gedruckt iſt ſie bei Winkel,\nYayja opusenla de exereitatione jurisconenltorum, Argeutor, 1553, 8. p-\n",
+  "records": [
+    {
+      "name": "Franz F.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1546,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": "Straßburg",
+      "evidence": "gestorben 1546 in Straßburg"
+    }
+  ],
+  "latency_s": 3.97456232499826,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0146.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 435"
+  }
+}

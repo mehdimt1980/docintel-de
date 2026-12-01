@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0117",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Frikhan? — FFriklar, Ite\n\n1786 Generaltufpeetor der preußifchen Feldlazareihe. Die lehtere Stellung er-\nhielt &. in olge feiner Schrift „Das Königlich Vreupiiche Feldlazgareii, nad)\nfeiner Medicmal- und öfongmijchen Berfajlung der ziveitern Arntee, im Striege\nvon 1778 umd 1779, und beifen Viängel aus Vorumenten evwiejen“, 1780,\nin welder er nit großer Freimäthigkett die Schlinmen Zujtände des preugiichen\nSeldlazarethmelens im bayriicden GErbiolgefriege nad) eigenen Erfahrungen bar:\nlegte. Auf diefe Schrift war Friedrich der Große von dem zu jeiner Behand-\nfung aus Harmover fury vor bes Königd Tode herbeigerufenen Hofrathe Ritter\ndv. Zimmermann aufmerjan gemacht worden; der König ließ den Berfaifer zır\nii) fommen, um jich die behaupteten Webelitände noch einmal auseinanderjeken\nzu lailen und den Hofrat &. mit dev Oberauffiht über die Lazarethe in Kriegs\nzeiten zu betrauen. Freilich Hatte %. feine Gelegenheit diefes Unt praftiich im\nKriege zu verwalten, aber da? am 16. Septeinber 1787 herausgegebene ältejte\npreuhiiche Feldlazavethreglement it unter Zugrundelegung der Arikeihen Bor:\nicjläge verfakt morden. Pol. Die Hriegechteurgie d. Lehten 150 Jahre in\nTrenken, dv. G, Gurlt, 1375. Yrdlid,\nsrihhans: Sohannes %. (Fribe), Mönd im rancisfanerklofter zu\nMagdeburg, Ihloß fih, dar) den Auguftiner Dr. theol, Johann Zalebius und\nbie Seckiive der Sihrilten Luther’s fir die neue *ehre gewonnen, jehr früh den\nzefornratoriichen Beitiebungen in Magdeburg an. Da er fich weigerte, die auf\nber Sanzel befannten Grundjäße zu widerrufen und man ihm deömegen mit\nGinferferung drohte, entfloh er aus dem Slofter und wandte lich nach Witten-\nberg, wo er einen ZTractat erjchetnen lieh, im dem er Kath) und Gemeine zu\nMiagbeburg zur Annahme ber geveinigten Zehre ermahnte Bald fehrte er nad)\nNMogdeburg zurild, lebte Hier eine Zeit lang aß Vrivatmann, bie ihm (Mai\n1524) beim ftegreichen Durchbruch der veformatoriichen Bewegung in der Stadt\ndie Prödicantenjtelle an der St. Kohannigficche, wenige Monate fpäter (23. Zul)\ndas Viarramt an der Heiligengeifificche übertragen wınde An dev Durhrüh-\nzung der Reformation in der Stadt Magdeburg gebüht ihm em wejentlicher\nAntherl; bei aller Energie zeigte ex auch die erjorberliche Bejonnenheit.\nSanide\nörislar: HSerbort dv. 5, Dichter aus der Stadt Friglar in Seifen. Gr\nbezeichnet jich jelbit als einen „gelarten ichttlexe”, und war ungmeirelhaft getftlichen\nStandes, worauf auch jeine claffiihe Bildung (er Ffennt Ovtd’s Dichtungen) Dins\nweit. Im eriten Sahrzehnt des 13. Jahrhunderts (nah WM. Grimm, Ueber\nFreidant, 1850, ©. 46, noch im 12, Jahrhundert) unternahm er, wol nod ala\njunger Mann, eine poetifche Bearbeitung des Trojauerfriegd. Die Anırgung\ndazu erhielt er durch den Landgrafen Hermann hon Thüringen, den eifrigen\nFörderer der bentichen Poejie; diejer hatte die Iranzöfiiıhe Duelle, dev Herbort\nfolgte, burch einen Grafen don Xeiningen erhalten, Herborts „Het von Zxoie“\nift die älteste dentjche Bearbeitung der Trojanerfage, wenigjtens die ältefte uns er-\nhaltene, denn e& gab joldher fchon vor ihm (vgl, den Eingang bon Heinrich?\nv. Deldefe Eneide und Herbort B. 60. 71. 38V). SHerbort nahm fi Heinvid)\n2. Beldefe zum Muiter, zu deiien Eneide feine Sichtung eine Art Einleitung\noder Ergänzung bilden jollte: aber auch Sanprets Megander ift wicht ohne\nEinfluß auf ihn geweien und in den Schlahtlilderungen erinnert er mehr an\ndiejen ala an jenen. Die Foren feines Gedichtz ift die der gewöhnlichen Keim-\npaare zur bier Hebungen, doch Hat er im einem Abjchnitte elf Mal Hinter eins\nander vierfachen Jlerm angewendet. Die Sprache Herbertz ijt nicht rein ober\ndentich, Tondern trägt, der Heimath des Dichters entiprechend, entichteden mittel\ndeutihen Charakter. Seiner Tranzöfitchen Quelle, welche wir in dem Roman de\nTroie des normänniichen Trounere'S Benoit de Sainte More (herausgegeben von\n",
+  "records": [],
+  "latency_s": 4.586158141995838,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0117.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

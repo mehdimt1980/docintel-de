@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0299",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Gadebufch, 399\n\nbereits bis N. Leopold gediehen wax, als fie zum größten Leidwefen thres\nVerfaſſers 1755 in einer Feuersbrunſt unterging. Seine bedeutende Kenntniß\nder hiftorifchen Litteratur Weſteuropa's, wie das ſeine ſpäteren Werke bezeugen,\nift aus dieſen ältern Studien zu erflären. Sein eigentliches Arbeitsfeld wurde\nbald die Geſchichte Livlands. NÜebex den ungünſtigſten Umſtänden hat ex dieſe tu\nAugriff genommen, in einer kleinen armen Stadt, ohne öffentliche Bibliothek,\nna< Quellen, die nur zum kleinſten Theil gedru>t waren, die er ſich vielfach\nerſt abſchrittlih beſchaffen mußte. Um ſo anerkennenöwerther ift, was er gefeiſtet.\nNach einigen Borarbeiten , die ſich bereits dur< Kenntniß und Sorgfalt aus-\nzeichnen — „Abhandlungen von livländiſchen Geſchichtsſ<hreibern“, 1772, „Lvl,\nBibl.” 3 Bde. 1777, „Verſuche in der livländiſhen Geſchichtsfunde“, 2 Bde.\n1779 — erfchien 1780—88 Jein Hauptwerk, „Livländiſche Fahrbücher“, 1761.\n9 Bde. in 4 Thl. Es find, wie dex Titel ſagt, Jahrbücher, die von Jahr zu\nJahr die einzelnen Ercigmtſſe erörtern; keine zuſammenhängende Geſchichte ſollte\ngeliefert werden, ſondern G. exfannie, daß vox allem ein ficheres Gerüſte noth\nthat, daß es galt, auſräumen unter einerm Wuſt, der in den Chroniken dex\nleßten Fahrhunderte aufgeſpeihert war. Was ex lieferte, wax eine Vorarbeit,\naber eine von hohen Werth. Nur auf weniges konnte er ſich ftüßen, nur für\ndte Geſchichte ſeiner Stadt Dorpat, die ex fehr ausführlich behandelt, hat ex das\ntüchtige nah dem vorhandenen Archivmaterial gearbeitete Werk, das ſein Vor-\ngänger, der Bürgermeiſter Sahmen, ein Menfchenaltex frither im „alten Dorpat”\nzuſammengeſtellt hatte, in großem Umfange auëgenußt. Fm übrigen find die\nJahrbücher durchqus ſelbſtändig. Wenn auch durch die cinmal. gewählte Form\ndte Erzählung fortwährend zerriſſen wird, wenn auch, ſobald dex Stoff dem Ver-\nfaſſer reicher zufloß, Excurſe von ſtörender Länge vorkommen, der wiſſenſc<haftlihe\nWerth des Werkes ivird daduxch kaun gemindert. Zum exſten Malk ift Hier der\nVexrfuch gemacht, die Geſchichte Livlands in ihrem ganzen Umfange mit kritiſchem\nUrtheil durchzuarbeiten, und dicſer Verſuch ift, wenn man Zeit und Umſtände\nberichtigt, durhaus gelungen. „Unendlich viel Material iſt ſeitdem Hinzu-\ngekommen, die Methode dex hiſtoriſchen Kritif ijt ſeitdem viel ſtrenger geworden,\nim Eitazelnen hat man ſeitdem Vieles beſer erkannt oder ſchärfer begründet, im\nGroßeu und Ganzen hat Keiner dex Späteren die Jahrbücher exfeßt“.\nWinkelrnaun, Sißungsber. d, gel. eſtmſ{h. Geſ, 1869,\nDausmann.\n\nGadebuſh: Thomas Heinxich G,, geb. am 11. Aug. 1736 zu Stolpe\nin Hinterpommern als Sohn des Lorenz G., defſen früheren Stand und Beruf\nih niht habe ermitteln fönnen, der aber ſpäter (etwa im F. 1727) mit ſeiner\nFamilie na< Stralſund überſiedelte, woſelbſt ihm bei der dortigen Pfandkammerx\ndie Stelle als Wardein übertragen wurde, kam im neunten Fahre in das Stxal-\nfunder Gymngſium , welches ex 1762 verließ. Vis Oſtern 1756 ſtudirte ex în\nGreifswald, fodanun in Göttingen. Als Göttinger Muſenſohn ſendete ex 1757\nzur dritten Söcularfeier der Univerſität Greifswald, ſeiner heimathlichen Hoch-\nhule, als cinen Beweis beſonderer Anhänglichkeit und Hochachtung feinen Glit-=\nwunſch in einer „Munteren Gedächtutßrede\" ein. (Vgl. FJ. &. Dähnert, Geſt.\nder Jubelfetexlichkeiten dex Akademie Greiſswald über thr erreichtes 300jähriges\nAlter, S, 46 #ﬀ, Greifswald 1757, 4%) Nach Beendigung ſeiner akademiſchen\nStudien in Göttingen, fehrte er na<h Grel*2wald zurü>, exlangte dafelbſt 1759\ndie Magiſterwürde, hielt Vorleſungen und bewarb fich um eine Adjunctenſtelle\nin dex philoſophiſchen Facultät, ohne indeß ſeine Wünſche erfüllt zu ſehen.\nDemzufolge verließ ex Gretfêwald wieder, hielt fi< einige Zeit zu Sto&holm\nund Berlin qu} und kehrte fodann abermals na< Greifswald zurü>. Nachdem\ner ſich hier als Privatdocent habilitixt, mit vielem Beifall auïgenommene und\n",
+  "records": [
+    {
+      "name": "Thomas Heinxich G",
+      "birth_date": {
+        "year": 1736,
+        "month": 8,
+        "day": 11,
+        "approximate": false
+      },
+      "birth_place": "Stolpe",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 11. Aug. 1736 zu Stolpe"
+    }
+  ],
+  "latency_s": 6.057345247005287,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0299.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 443"
+  }
+}

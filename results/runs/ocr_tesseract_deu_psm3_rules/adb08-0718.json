@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0718",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "718 Serber,\n\neigener Anihaunng, Tondern ftreng nad) den Wittheilungen der alten Schrift:\njteller, Diefe werben in ihrer Lebereinftinmung mit oder Mbmweichung bon ber\nZeichnung de Soph. aufgezeigt, mit friteichen Bemertungen begletiet, Die\nnicht Selten eigene philofogische Eonjertuxen enthalten oder Die Anderer betrachten.\nUnper den geographischen Benterfungen finden fich auch gejchichtliche Abjchnitte:\nein Enrzer Abrih der griehiichen Geihichte überhanpt, Erörterungen iiber Ent-\njtehung und Ausbildung der griechiichen Sprache, über die Sitten der Griechen.\nBei der Weichreibung eines jeden einzelnen LJandes werden die Autoren anfges\nführt, die darüber gefchrieben Haben, nicht jelten auch jolche eitivt, die nur hand-\nIchriftlid) vorhanden waren, die ©. aber doc) henußt oder von deren Eriftenz er ducd)\nBreumde gehört hat. Bei jener Landihaft unterfcheibet er regiones, montes,\nflumina, urbes, insulae, die er afle einzeln dunchgegt, oft mit großer Musfirhr-\nlichkeit, wenn er fich auch Häufig genug deswegen entihuldigt, daß er kürzer jet\nal die Winde des Gegenjtandes erforder. Endlih muß ©, al8 Herausgeber\neines hiftoriichen Merfchens genannt werden: „Icones imperatorum et breves\nyilae atque rerunm eujusgue gestarum indiestiones: Ausenio, ‚Jacobo Mieylio\nUrsino Yelio authoribus“, Etragbıurg 1544, dem er eine Norrede borangefchiet\nhat. Das Merkchen jelbjt, mit üibermäßtg fchledten Bıldriffen, fügt zu dem\nBilde eines jeden Maiferd (nur felten fehlen die Bilder) je drei Diftichen Hinzn,\nvon denen je eins für alle Kaifer von Uxfinus Belius geliefert ijt, während die\nbeiden übrigen bis zu Mlerander Scvews vom Anfonius, von da an bi8 Fer-\ndinand 1. von Kat. Micyllus Herrühren.\n\nBal. die jehr Teltenen im Porftchenden behandelten Schriiten dee G.;\njevner Meich, Adam, Vitae jurecons. Heid. 1620, &. 133 fi. Röhrid, Gelch.\nder Reform. im Elfoß IT. u. Il. passim. Wdbdah, Geh. der Wiener Unip.\n11. (1878), ©. 316—18. Horamik, Wnalelten 3. Gejch. des Sınnaniämus\nin Echwaben (Mien 1877), ©. 49 fi, 55 ff Zubmwig Geiger.\n\nGerber: Ehriftian G., Intherijiher Pfarrer md Schriftiteller, tunıde 1660\nzu Görnik ummeit Worna bei Keipzig geboven. Nachden er 1674 zu Leipzig\nmd 1684 zu Wittenberg, wo er nud; die Magifterwilrde erwarb, Theologie\njtudirt Hatte, wurde er 1685 Prediger zu Rothichönberg, 1690 zu Lodwil\nit der Droddener Anfpectton und Starb Dajelbit den 25. Mai (nit am\n24. März) 1731. Er if Derfaffer des SKircheliedes: „Wohl dem, ber Bott\nzum Srennde hat“. ME Schrijtiteller Hat er ji) durch mehrere Werke bes\nkannt gemacht, deren injonderheit eines jür die deutjche Sprichwörterfunde, jo=\nwie die Sitiengefchihte des 17, Sahrhunderts bleibenden Werth behält In\ndiejerm, welches den Titel Führt: „Unerfannte Sinden der Welt...” Dreiden\n1690. 8. (dritte Edition: 3 Thle, Drekden 1699. 8. | Weimar. Sahrbb, TV,\n299], vierte Edition ebend. 1701, 8), ergeht fich der Verfaffer (5. 1267 —86)\nüber die „unchriltlichen Sprichwörter”, welches Kapitel er mit den folgenden\nMorten einleiteb: „Nun werden etliche jeher arobe und unflätige Shrüchwörter\nfolgen, da mir grauet, jelbige fürzuftellen, weil fie aber doch fo gemein feyn,\nfan ich uicht Fir über. Die groben Chun, die von der Exrbarleit weder in\nMorten noch Werten nicht vil halten, pflegen zu einem Menjchen, der ihren\nSedanden mach zur Ungeit redet, zu jagen: Tu joljt nicht eher reden, bik bie\nStube niefet, nladenn jolftu jagen: Delfe dir Gott, Liebe Große-Mutter... E85\nfömmel aber noch geöber und ärger. Diele Sprechen aus Ummillen und Ver\nachtung zu dem Neften: Thue mir was anders: Dder recht deutich.... .” (val.\nGpeihe5 Göb, erite Ausg. 1778). Das 24. Kapitel Tpricht von Gtod- und\nSchaldz Narren, dag 26. „bon der Trundenhait” und enolich das 74. „bon\nEntblöffung der Brüfte”. Bol. über ähnliche Behandlungen Jogen. gottlofer\nSprücjtwörter; 8. Spangenberg, Flegantiarum veteris Adami deeades sex,\nEis!. 1562. 8. (Münden: Staatsbibl., bis jet unbefannter erfter Drud); 8.\n",
+  "records": [],
+  "latency_s": 4.5759576889977325,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0718.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

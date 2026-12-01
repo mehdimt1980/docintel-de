@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0453",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Gebhard 1k, — Gebhard III. 453\n\ndung, zux Erholung, wie zur Erbauung inbeſondere heigetragen zu haben. Die\nZahl ſeiner no befannien Compoſitionen ifi eine fehr große; von geiſtlichen\nſind zu neunen; zwei Paſſionsmuſiken, mehrere Weihnachtscantaten, zwei voll=\nſtändige Jahrgänge von Kirchenmujiken und zwar für je einen Sonn= oder Feier-\ntag zwei Stücte, „Erbauliche <riſtliche Lehren“, „Köſtliche Lob- und Dankopfer“,\nCompoſitionen füx Geburtsfeſte fürſiliher Perſonen; — als weltlihe: mehr als\n12 Opereiten, von denen fiinf von der fürftl. Capelle wirtli<h aufgeführt wurden,\nibex 100 „Sinfonien und Partien“ für den Flügel, Concerte für Clavier und\nyerſchiedene andere Jnſtrumente.\nBal. F. W., Marpurg/'s Hiſt.-krit. Beyträge zur Aufnahme der Mujif,\n1, Bd. Gerber's Hiſtor.-biograph. Lexikon der Tonkünſtler, ältere (I. Bd.)\nund neuere (IT. Bd,) Ausgabe: Hillers Lebensbeſchxreibung berühmter Muſfik-\ngelehrten: Döring, in Erſch und Gruber's Encyklopädie, 1. Sect., 55. Bd, ;\nL, F. Heſſe, Verz. ſchwarzburg. Gelehrten aus derm Auskande, 3, St. 1833.\nSchulproar. Anemüllex.\nGebhard 1. Biſchof von Conſtanz, geb. 949, f am 27, Auguſt 995\n(wahrſcheinlicher als 996, 6G, ſtammte aus einem der angeſehenſten Häuſer von\nder öſtlichen und nordöfilihen Seite des Bodenſees, von den Udalrichingern,\nals der jüngſte Sohn des Grafen Ulrich VI., welcher no< urkundlichen Beweifen\ndur< die Erwerbung dex Stellung in Rätien oberhalb, ſpäter auh unterhalb\ndex Landquart ſeine ererbte Gewalt erheblich vermehrt hatte. Dex Petershauſer\nMönch nennt den Vater in ſeiner Stammbaumtegende Uozo von Bregenz, die\nüber dex Geburt des Sohnes verſiorbene Muttex Dietpurg. G. kam unter\nViſchoî Konrad (f. d. Axt.) auf die Conſtanzer Domſchule und erhielt, als Kon=\nrads Nachfolger Gaminolf (976—80) geſtorben war, von Kaifer Otio T1. Ring\nund Siab. Das bedeutendſte, was dex neue Biſchof vollbrachte, war die Slif-\ntung des Kloſters Petershaufen, auf einem dur< ihn vom Kloſter Reichenau\neingetauſhten, Conſtanz gegenüber auf dem re<ten Rheinufer liegenden Grund-\nſtüfe, 983, Zu der reihen Äysſtattung des neuen Gotteshaufes trug G. mit\neinem großen Theile ſeiner Erbgüter bei, vorzüglih im Umfkreife des Boden-\nſees, So wurde niht nux des Gründers Leben hier in ſeiner Stiftung, aller-\ndings erſt im 12. Jahrhundert, beſchrieben; ſondern der gleiche Mönch gab auh\nin ſeiner 1156 begonnenen Kloſter<hronif, in den kulturhiſtorif{ intexeſſanten\nAbſchnitten übex die Anfänge von Petershauſen, eine Geſchichte des Stifters und\nfeines Hauſes. G. fand ſeine Ruheſtätte in dex mit großem Fleiße dur< thn\nerrichteten und verzierten Kirche des hl. Papſtes Gregoxins zu Petershanujen,\nworauf fich 1134 an eine erſte Erhebung der Gebeine die Verehrung des Biſchofs\nals eines Heiligen fnüpfie. Der Name deſſelben, die Exinnerung an ihn und\nfeinen Kultus vecbindet ſi< voran mit dem dur< ſeine Ausſicht berühmten\nGebhardêberge oberhalb Bregenz, wo fi< in den Ruinen der dur< die Schweden\nzerſtörten alten udalrichingiſhen Feſte, der Legende nah der Geburtsftätte des\nBiſchofs, ſeit 1728 die G. geweihte fleine Wallfahrtskirche erhebt.\nDie Vila Gebelardí. ed. Wattenbach. fteht in den Mon, Germ., Seript.\nBd, X. S. 583—94; aber ebenſo wichtig ſind die Nachrichten von LiÞ. [.\nder Casus monast. Petrishus.. Bd. XX. S,. 627—839 (vgl. Neugart, Episcöp.\nConstant., Bd. I. &. 297—306, ſowie über bie Bauthätigkeit in Petershauſen\ndie Abhandlung Zell's im Freiburger Diöceſ.-Arch., Vd. 11. S, 315 }.).\nMeyev von Knonau.\nGebhard II,, Biſchof von Conſtanz, 7 am 12. November 1110. Ein\nSohn Bertolds 1. Bruder Bertolds 11. von Zähringen (vgl. Bd. II. S. 535),\nwar GS, einer dex heftigſten Vorfechier der fir<lichen Partei in Schwaben gegen\nHeinrich 1Y. — Wol vor der Mitte des 11, Jahrhunderts geboren, haïite G.\n",
+  "records": [],
+  "latency_s": 5.794138291996205,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0453.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 447"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0314",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "314 Salama.\n\ndie er mit feinem Bruder Hans wechjelte, wurden aufgefangen md ala ex Gnade\nApril jeine Anhänger zu einer Berfammlung nad Tiogen dejdhied, wurden die\nmeijten berjefben im Muttvage des Gryherzogs Ferdinand gefangen genommen.\nEr jelhit entrann ur mit Noth dem gleichen Zuoje. Aber ©. lieh auch jebt\nno tticht feinen lan fahren. Was von Weiten her nicht gelingen wollte,\nVerjuchte ex im Dften auszuführen. Gr z0g den Salzburger Bauern, die jich\nwider ihren Exrzbiihof erhoben Hatten, mit drei Fähnlen zu Hülfe und jonrde\nbald ihr Anführer. 98 die Salzburger Bauern aufs Haupt gefchlagen wparen,\nführte ır den Keil, bei 1600 Mtaun, über den Raurifer Tauern nah Tixol.\nÜber er fand das Aufgebot ar der Eich Fon in Bereitichait uud mußte, da\nauch Georg dp. Frundsberg gegen ihn Heranzgog, den Boden Tivols wieder bev-\nlaffen. Dbgleih nnausgejest verfolgt, exreichte ©. glüdlich das venetianijche\nGebiet, wo ex mit Jemen Schaaren nit mm eine gute Aufnahme fand, jondern\nauch einen jo veichen Sahrgehalt bekam, daß er fi ber Padua ein Landgut\nfarien und „glänzend wie ein Gardinal” leben konnte, — Bald jollte er auch\nbier eine wichtige Rolle Ipielen. Denn da die Kepublif Venedig ji) dem Bilnd-\nuiffe von Cognac (1526) gegen den Karfer angeichloften hatte, jo Hoffte G., dak\ne& ihn mit Hilfe jener Staaten gelingen werde, über den Nonsberg in Zivof\nein» ud bi5 Salzburg vorzubeingen. Doch ging diefe Gefahr für Tivol ın\nFolge des Friedens von Cambray (1529) vorüber. ©. wandte fh nunmehr\nneuerdings nach der Schweiz, um von hier aus die Ausführung feines einftigen\nPlanes nochmals zu berfuchen. Bet der Erbitterung, die damals nuter dei protes\nftantif gewordenen Kantonen gegen Aerdinond Hevrjchte, weil er den Tiny\nfatholifchen gegen fie Beiltand verjprochen, wirde der unermüdliche Repolutionär\njein Vorhaben endlich Dod; haben auztühren Eäunen, wenn nicht panitche Meuchel=\nmödrder, ducch den Preis, den man auf feinen Kopf gefebt, uttgelodt, im Sahre\n15#0 jeinem 2eben ein Ende gemacht Hätten.\n\nBel. G. Pichmair, Denfwirdigfeiten (Font. r, Austr. 1, 473 fi.) —\nGventer, Die Urfachen und die Entwidlung des Bauernanfitandes im. 1525\nmit vorzüglicher Rüdiiht auf Zivol, Annebr. Gymna).- Progr. 1856, —\nFr. Schmweyger's Chronif der Stadt Hall (hrza, von D. Schönherr, Inne=\ndritd 1867), ©. 87. — Eh. Mlaichofer, Briren und jeine Umgebung in der\nNeformationsperiode, Brixen 1862 (Gymnaj.-Progr), ©. 18 ff — $. Egger,\nGedichte Tiroß, 1. Br, &. SI. — E. Ruf, im Archiv fir Gefchiähte\nmd AltertdJumzfunde Zixols, II. Sahıg., Innabrud 1866, ©. 353 ff.\n\nv. Beißberg.\nGSalama: Sjeery ©, Triefticher Edelmann, geb. 1523 aus einen alten\n‚ Belchlecht, das Tchen ten 12, Jahrhundert genannt wird, und beiten Damaliges\nHaupt Bale Age) G., toie erzählt end, dent Grafen Sloren3 II. von Holland\nfeine Sagden in den friefiihen Mälbern ftreitig machte, während e3 jpäter unter\nden Detkooperd eine einfhehreiche Nolle jpieltee G. war eis eifviger Patriot,\nein Haupt der Oppofition in Weftergoo während der Wirven des 5. 1566 und\nwie fein Bruder Hartman, dev 8 1568 mit feinem Haupte hüßen mußte, Mit-\nglied des Gompromik. Das nächte Jahr aus dem Lande geflüchtet, nah er\nTheil an des Grafen Ludwigs von Nafjau Unternehmen in Gröningen und ent=\nfom aus der SJemgummer Schlacht 1569. Dies hielt ihn jedod) nicht ab, mit\nDueo Martena (j. d.) im 3. 1572 den angeblichen Arfjtand im Friesland zu\nleiten; wiederum entlam ev mit Lebensgefahr nach Emden. 1577 zuridgefehrt,\nhatte er al Grietiman (Haupt einer Örieteny, Verbindung mehrerer Dörfer) und\nMitglied der Deputirten Staaten des Htegierungdanzjchnffes der Etaaten, nament-\nÜüh am Eintritt feiner Probinz in die Itrechter Union Natheil. Bald nachher,\n\n1581, it er geftorben,\nBal. Te Water, Verbond der Edelen, 8b, U. B. 2 Müller.\n",
+  "records": [
+    {
+      "name": "Sjeery ©",
+      "birth_date": {
+        "year": 1523,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. 1523"
+    }
+  ],
+  "latency_s": 4.272786122004618,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0314.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

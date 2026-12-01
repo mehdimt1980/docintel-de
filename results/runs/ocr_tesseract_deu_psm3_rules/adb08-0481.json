@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0481",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Gebhardt. 481\n\njelben auf yommerfhe Gefchichte, u. U. „De Vineta et Arcona“, 1691; „De\nGryphe Pomeranorum‘®, 1692: „Ve veierum Ragianorum religione*, 1693.\nFür die Gefchichte der Nninerfität Greifswald jind von Bedeutung feine Hand-\nschriftlichen Mxbeiten „De origine” ımd „De reformatione academiae, jomie\nein Programm „Mem. mathematicorum Gryph.“, 169%, welches die Biogra-\nphien Fämmtlicher mathematiicher Wrofejjoren Bi3 zum 5. 1658 enthält. Sein\nAuf war jo teil dverbreitet, Daß die Univerittät Halle ihm eine ordentliche\nProfeffur der Mathematit anbot, Uebergroße Anftvergung bereitete ihn uber\neinen fo frühen Tod, daB fein greifer Genoffe Rojenow ihn noch bis 1701 über»\nlebte, worauf Ser. Papfe jein Nachfolger wurde,\n\nDädnert, PBom. Zibl. III, 377. Bücher Siofegarten, Geh, d, Univ.\nI, 269. Dähnert, Cat. der Univ,-Ribl. Byt.\n\nGebhardt: Heinrth Brandannz G., geb. am 6. Nobbr. 1657 in\nBraunschweig, F an 1, Dec. 1729 ala miter Vertreter von Spener'3 Schule\nan der Gretfäwalder Univerfität von Wichtigfeit. Bon feinem Bater, Andreas\nG., Bator dev Martinsfiche, und anderen Theologen, namentlich dem jpäteren\nVaftor an der Petrifirche zu Berlin, & 5. Shering vorgebildet, jtndirte er\nfeit 1676 in Sena bejonders unter Valentin Weltheim und Friedemann Beh:\nmanı Philofophie und Ihenlogie. In der Folge widmete er fich, während ev\ndie Erziehung der Söhne de3 Hanzlas 3. U. von Sielmannzegge in Hamburg\nleitete, ebendajeldjt unter dem berühmter Drientaliiten CE, Gdzardi und jpäter\nin Riel, wu er and Kortholt, Grand wurd Opik Hörte) unter Wasmuth dem\nStudium der prientalifhen Sprachen; ala die Profeffte diefes Faches in Greifg-\ntwald dich Lüferwih” Abgang zur Präpofitur in Lois 1685 erledigt wurde,\nerhielt &. diefe durch Edzardr’3 Empfehlung und trat fie 1637 mit einer Rede\n„De usu et scopo literaturae hebraicae” an. 1699 zum Mlagifter und 1702\nzum Doctor der Theologie promodirt, erhielt er, obwol die drei Brofeffuren\nder Theologie beiegt waren, dennoch durch Verwendung des Generalfuperinten=\ndenten 8. Fr. Dayer, welcher feine Fähigkeiten beionders Hochichäkte, eine\n4. Profejjur und 1705 nad Hennig’® Tode and; da8 Bajlorat an ber\nSt. Jacobifirhe. Schon in Hamburg von den Anfchanungen des älteren Pie-\ntömmB, melcher dag Wejen dev Religion im die röminigkeit des Gemittdes und\nKeinheit dev Sitte Tegt, ergriffen, lernte ex auf einer Neife, melde ex nad) dem\nTode jeiner erjten Gattin tin 3. 1691 zur Anfvichtung feiner Seele unternahm,\nIH. Sac, Spener in Berlin fennen und jehlog mit demielben nicht nur eine\nperfönliche Freundfchaft, jondern unterzog auch, don ihm angewgt, Die Kehren\ndes Pietigmms einer genaueren Prüfung, welche jte ihm nicht nur mit der biö-\nHer in Greifswald unter Range und 9. Fr. Viayer herrichenden Orthoborie\nals gleichberechtigt, Tondern oft auch benfelben überlegen erfcheinen ließen.\nEv lange Mayer ebte, dermied er e8 aus Dankbarkeii gegen feinen Gönner,\nmit feinen gegnertichen Anjehaumgen bervorzutieten, nad) defjen Tode jedoch\nim $. 1712 dedrte er fie offen in Vorlefungen und Schriften und geriet) da=\ndurch in heftigen Streit mit feinem Aıntögenofien Witrjfel. Die während des\nnordiihen Srieges von 1712—21 eingefehte bänifche Negierung beginjtigte\naber den Pietismus in jo Hohen Grade, dar fie G. zum Gmeralfuperintendenten\non Mayer Stelle ernannte Nach der tHeiltwetien Sirdkehr Vorpommern\nunter jehmebtihe Herrfheit im Stodholmer Frieden 1721 murde jedoch bie\nOrthodorie wieder höher geichägt und Nib. Foadh). von Krademit an Gebhardi'z\nStelle berufen. Aubeb diefer führte jein tHeologiiches Lehramt fort und gevieth\naufs neue in Heftigen Streit mit dem Profeffor Ser. Papfe, welcher nod nach\nfeinem Xode im 3. 1729 fortdanerte. Seine zahlreihen don Biederjtedt\n\nAlpen. beuiiie Biographie, VI. 31\n",
+  "records": [],
+  "latency_s": 4.596754316997249,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0481.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

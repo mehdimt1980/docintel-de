@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0173",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Sud)2. 178\n\nUnmut) empfand er 13 gleich den übrigen Eollegen des Geheimenvathes, wie Kolbe,\nleider die Königekrönung vollzogen, ohne Mitglied jene? Collegium zu fein\noder 28 werden zu wollen, bie wichtigiten Staatägejhäfte urabhängign von dem-\njelden ausfthrte, und in Slgen einen diplomatilchen Gehitlien gefunden Hatte,\nder ihn 7. entbehrlich erjcheinen Fird. AUS die alten Käthe fich darüber unzu=\ntrieben äußerten, nöthtgt jie ein Berehl des Köitigs (Mai 1701) jehrritlich zu\nerklären, twas fie an dem Bünftling auszufeßen hätten. Gfeich den anbern er-\nniedrigt fich auch) 5. dazu, jede Unzufriedenhett in -Abrede zu Stellen. Dennod\nwird ihnen die Strafe nicht erlaffen; Für eine große Zahl berfelben findet ih\nin der nächlten Zeit Anlaß fie abzwiegen oder zur Wäbankung zu möthigen.\nALuh 5. wird geftraft, indem bag mit der Bojlverwaltung 613 dahin verbundene\njehr einträgliche Amt eine? Boftmeijters von vemfelben getrennt umd Kolbe über\ntiefen wird. Uber 5, verläßt darum doc feinen Dienft nicht, „läßt kein Mip-\nvergnügen bliden, meldet ein Zeitgenoffe, und affecttıt nichts als jein Vergnügen\nzu fuchen.” Su der That hat ex während feiner lebten Lebensjahre den uns\nbedingten Kürjtendiener nicht verlengnet. Obgleich hinter Algen ftchtlich zurück:\ngefeßt, Auldigt ex, wo ihn politiiche Nngelegenheiten aufgetragen werden, der\nneuen Bolttit des Hofes. Schwerlih ift e8 feine Weberzeugung, wenn er im\nMärz 1700 die Neutralität, zu der fich der König beim Nuabruch des novbilchen\nKrieges entichließt, in einen Exlaß an die preußifchen Botipafter im Wuslande\nvechtfertigt. Dieter Gefügigkeit verdanlt er e& dann, daß er im Nuguft 170%\nin ben Reichs Freiherrnftand erhoben und 1703 das Chrenant eines Sauzlers\nvon Hinterpommern exhtelt.\nKanfe, Genehis d. Br, St. 2. Drogen, Preuß. Bolitit IM. 3 und IV. 1.\n3. v. Salpins, Batl v. Fuchs, 1377. Eh. Sirid,\nAds: Wild. %., Dr. philos., Berg- und Hüttenmann, zufegt Divigent\ndes Montanwejens in Serbien, geb. 1802 (?) zu Zeutfchau im Zipfer Gomitate,\nget. 28, Jan. 1853 zu Belgrad, ivar der Sohn eines Paltor2 und Sıeher-\nintenbenten, der ihn da& Gymnafium in Lemberg bejuchen ließ. Nach dee Daters\njräheın Zode mußte %. bet jehr beengten Vermögensverhältniffen trachten, ein\nmöglich vafch zur DBerjorgung führendes Broditubium zu ergreifen und wählte\nhierzu die pharmacentifche Laufbahn, 1826 machte ex in Wien den vorihrift-\nmäßigen pharmucentiichen Cu durch md betrieb in jeinen Studien mit Wor-\nfiebe Chemie und Botanik, in der ihn Sacguim Hilfreich unterftüßte Nachdem\ner durch eine Abhandlung über die Brennderger Pechkohle jich den Dortorhit\nerworben Hatte, übernahm ex die Herausgabe eines Herbariums der Flora Don\nSchneeberg, ohue aber Gi damit zu Haben. Auf einer Reife wurde %, in\nChemnib dev Art von dem bevgmännifchen Beruf angezogen, daß ex fich ent=\nThloß, neh nadhträglid die montaniftiihen Studien aufzugreifen und bezog\n1332 die Bergalademie dafelbit, Die er gut vorbereitet, wie er war, in einem\nSahre afoluite, jo daß cr Schon 1534 ala Praftifant heim Probieramte zu\nShnölni eine Berwendung fand. Pod) im bemjelben Sabre fam ex mn weiter\nals Mrobieradjunft nach Nagovdo, dann 1836 ala Hüttemmeliter nad) Szafta,\n1838 og Hüttenperwalter wieder nach Schmöfhnit berufen und endlid kehrte ex in\ngleicher Stellung wieder nach Ngordo in die veretianifchen Alpen zurüd. Hier\nlegte er feine jchon feliher begonnenen gevgnojtiihen Studien fort, jammelte\nfleißig DVerjteinerungen, welche da3 Material zu %. von Gauer's jo wichtiger\npaläuntologifcher Arbeit, über die DVerjteinerungen ans den benettanifchen Nipen\nlieferten. 1839 Halle ex die Freude, Mobs anf einer twilfenfchaftlichen Reife\ndurch jein Ülpengebiet begleiten zu dinfen, zugleich aber auch den Schmerz, jeinen\nLehrer in Agordo jterden zur jehen. Mit Haltmayer und Yeydolbt jekte er dem\ngroßen Mineralogen ein biographtiches Denkmal, 1840 pwblicitte er „Barjtel-\n",
+  "records": [],
+  "latency_s": 5.426402365003014,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0173.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 448"
+  }
+}

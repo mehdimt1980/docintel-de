@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0253",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Fuß. 253\n\nSa Haydn erwarb er jich burn emige Compofittonen für den Gefang, bag\nSlavier und Drchejter einen wohlwollenden Sönner. Bon Wien folgte 5. einem\nRuf ald Kapellmeifter nach Prekburg, von wo er nach einer anertennenswerthen\nZhätigfeit nach ten zurüdtehtte, um dort als Lehrer und Gompontit zu wirfen\nbis an fein jrüh erfolgte Ende. Er veröffentlihte dem Genre nach jehr ver-\nichiedene, wirfjame Compofitionen und Ichrieb verschiedene, wegen ihrer jchönen\nEinfachheit und ihres Reichtjums an Gedanken mit großem Berfall aufgenommene\nSperetten, Duo- und Melodramen (Watrvort, Saaf, Judith, Jacob und Rachel,\nDer Rüfig, Pandora: Büchfe u. a.), wie auch eine Ouneriure zu Schillers\nBraut von Melfina. Sofeph Fürihner,\nAus: Foh. Dominiens $., Philelog und Dichter, geb. zu Düren\n1781 (2), * am 31. San, 1860 zu Lüttich, 78 Jahre alt. Rachden er mehrere\nYahre als Gymnafiallegrer zu Cöln geiwirtt und durch die erfte MuSgabe der\nSchrift ded bizyantintiehen Schriftitellers Joh. Lanventiog Yydos über die Magi-\nitrate de3 römilchen Staats (Parisis 1812) ih einen geadhteten Namen afg\nPhilofog erworben hatte, wurde er, als die niederländilche Regierung 1817 bie\nUniverfität Lüttic) errichtete, ala Profefjor der Tateiniichen Litteratur berufen, in\nwelder Stellung er fortan verblieb, bis er aus Mltersfchmäche in Ruheftand trat.\nDa jeiner Ausgabe des Wydos der große Kenner buzantinticher Litteratiir Karl\nBened. Haje eine litterarhiftoriiche Einleitung über Codos und jeine Schrüten\nvorangeifchidt hatte, beklagt jih 5. mit Reit („Goethei Eleriae NXIIL ete,\nlatine redilitae”, Leodii 1824, p. 57), daß man dem herühmteren Gelehrten\nauch bie fehmierige Bearbettung des Zertes und der lateinifchen Neberjekung beilege,\nein Sehler, der noch in Vauly’& Renleneyel. der clafftihen Allexthumsm. IV,\n1281 (1846) aufgewärmt wurde. Schlimmer als diefe Verwechslung ift ber\nUnftand, dab Amm. Belfer bei feiner Bearbeitung des Aydos für die Bonner\nAusgabe der Byzanliner überjad, daB 5. bedeutende Naachträge zur Verheilerung\ndes Zertes und feiner lateinifchen lleberjegung in einer Epistola ad Car, D, Hase\n(Leodii 1820) geliefert Hat. Die Beichäftigung mit Zydos und TJeine Vorträge\nan der Iniverjität führten 5. anch jur Bearbeitung eines Handhuche der römiichen\nAltertbümer in Tateiniicher Sprache, das im drei Hurflagen (zulegt 1836) erichienen\nit. Mer die eigentlich gelehrte Ihätigfeit war 22 mit, die feinen Namen in\nweiteren Kreifen befannt gemadt Hat, jonbern femme Berfuche auf dem Gebiete\nder lateiniichen Dichtkunft. Kem Neuerer war für dieje gelehrte Tändeler jo\nbegeiftert wie $.; über den vermeintlichen Werth diejer geiitigen Ihätigfeit Ipricht\ner fir) wiederholt aus, am ausführlishiten ın der „Dissertatio de linguae Jatinae\ncum universo ad seribendum, tum ad poesin usu, deque pocsi et poetis neola-\ntinis“. bie den „Carmina Jatina“ (Coloniae 18322) vorangejchiet if. DaR jeine\nNeberfegungen aus deutihen umd Tranzäfiichen Dichtern, befonders aus Goethe\n(Elegien ıc.), Hölty, Klopftod, Rüdert, Schiller (Glode u. a.), U. WB. Sälegel\n(„Rom“ und „Sie Kunjt der Griechen”), Whlaud, Zamartine u. a. eine feltene\nGewandtheit im Tateinifchen Versban verraten (bei Balladen verfuchte er e8 mit\ngroßem Gefhid auch mit Reimen), ift unverlenndar. Schon im hoben Greijen-\nalter veranitaltete er noch eine Gefammtausgabe jeiner „Poemata latina“, die zu\nSüttich 1855 und 56 in zwei ftarken Bänden erjhienen fit. Sie zweite enthält\nSup eigene Gedichte, barıımler auch beuffche, die aber großentheilt Nüdüber-\nfeßungen aus urtprüngli lateiniichen find. Ueber diefe Erzeugnifie einer ge-\nmachten Hefleyionspoefie fann ein nod jo nadjfichtiges Nrtheil nicht mehr ob\nanziprechen A3 jenes, das der Verfaffer feldjt für ji) anipridht (Praef. p. VIEH\nat Bb. II): In meis earminibus latinitatis potius laudem quam poetae speetayi,\nZu bemerken ijt no, daß neben diefer Gefammtausgabe die jelten gewordenen\neinzelnen Srude („Roma, elegia Schlegelii“, 1817. „Carmina latina*, 1822.\n",
+  "records": [],
+  "latency_s": 4.706310535999364,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0253.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

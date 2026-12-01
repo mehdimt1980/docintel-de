@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0173",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Fuchs. 173\n\nUnmuth empfand ex es gleich den übrigen Collegen des Geheimenrathes, wie Kolbe,\nſeitdem die Köntgsfrönung vollzogen , ohne Mitglied jene32 Collegiums zu ſein\noder es Werden zu wollen, die wichtigſten Staatsgeſchäſte unabhängig von dem-\njelben ausführte , und in Ilgen einen diplomatiſhen Gehilfen gefunden hatte,\nver ihn F. entbehrlich erſcheinen fieß. Als die alten Näthe ſich darüber unzu-\nfrieden äußerten, nöthiat ſie ein Befehl des Königs (Mai 1761) ſchriftlich zu\nerfläven, ivas ſie an dem Günſtling auszuſeßhen hätten. Gleich den andern ex=\nniedrigt fic auch F. dazu, jede Unzuſriedenhett in -Abrede zu ſtellen. Dennoch\nwird ihnen die Strafe nicht erlaſſen ; für eine große Zahl derſelben findet ſich\nin der nächſten Zeit Anlaß ſie abzuſeßzen oder zur Abdankung zu nöthigen.\nAuch F. wird geſtraft, indem das mit der Poſtverwaltung bis dahin verbundene\nſehr einträgliche Amt eine38 Poſtmeiſter3 von dvemfelben getrennt und Kolbe über=\nwieſen wird. Aber F, verläßt darum doch ſeinen Dienſt nicht, „läßt kein Miß=\nvergnügen bliden, meldet ein Zeitgenoſſe, und aſſectixt nichts als ſein Vergnügen\nzu ſuchen.\" In der That hat ex während feiner leßten Lebenö3jahre den un=\nbedingten Fürſtendiener nicht verleugnet. Obgleich hinter Ilgen ſichtlich zurück-\ngefe3t, Huldigt er, wo ihm politiiche Angelegenheiten aufgetragen werden, der\nneuen Politik des Hofes, Schwerlich iſt es feine Ueberzeugung, wenn er im\nNtärz 1799 die Neutrakität, zu der ſich der König beim Ausbruch des nordiſchen\nKrieges entichließt, in cinem Grlaß an die preußifchen Botſchafter im Auslande\nrehtfertigt. Diefer Geſügigfeit verdanft er es dann, daß er im Anguſt 1702\nin den Reichs = Freiherrnſtand erhoben und 1703 das Chrenamt eine8 Kanzlers\nvon Hinterpommern erhielt.\nRanke, Genehs d. Pr, St. 2. Droyſen, Preuß. Politik 10. 3 und Iv. 1.\nF. v- Salpius, Pak v. Fuchs, 1877. Th. Hirſ<.\nFtlhs : Wilh. F., Dr. philos., Verg und Hüttenmayn, zuleßt Dirigent\ndes Montanwejens in Serbien, geb. 1802 (?) zu Leutſchau inn Zipfer Comitate,\ngeſt, 28, Jan. 18353 zu Belgrad, war der Sohn eines Paſtor3 und Supex-\nintendenten, dex ihn das Gymnaſium in Lemberg beſuchen ließ. Nach des Vaters\nfrühem Tode mußte F. bet ſehr beengten Vermögenäverhältniſſen trachten, ein\nmüglich vaſch zur Berſorgung führendes Brodſtudium zu ergreifen und wählte\nhierzu die pharmacentiſche Laufbahn, 1826 machte ex it Wien den vorſ<hriſft3-\nmäßigen pharmacentiſchen Gurs durch und betrieb in jeinen Studien mit Vor-\n(iebe Chemie und Botanik, in der ihn Jacquin hilfreich unterſtüßte. Nachdem\ner dur< eine Abhandlung über die Brennberger Pechtohle jich den Docetorhut\nerworben batte, übernahm er die Herausgabe eines Herbarinm8 der Flora von\nSchneeberg, vhue aber Glü> damit zu haben. Auf einer Reiſe wurde F. in\nChemnitz der Art von dem bergmänniſchen Beruf angezogen, daß ex ſich ent=\nf<loß, noc< nachträglich die montaniſtiſ<en Studien aufzugreifen und bezog\n1832 die Bergakademie daſelbſt, die er gut vorbeveitet, wie ex war, in einem\nJahre afplvirte, jo daß er ſchon 1834 als Praktikant beim Probieramtc zu\nShmöllnik eine Verwendung fand. Noch in demſelben Jahre kam ex mn weiter\nals Probieradjunft nach Ngorvo, dann 1836 als Hüttenmeiſter nach Szaßka,\n1838 als Hüitenverwalter wieder nach Shmölſlmt berufen und endlich kehrte er jn\ngleicher Stellung wieder nach Agoxdo in die venetianiſchen Alpen zurück. Hiex\nJeßte er feine ſchon früher begonnenen geognoſtiſ<en Studien fort, ſammelte\nfleißig Berſteinexungen, welche das Material zu F. von Hauer's fo wichtiger\npalävntologiſcher Arbeit, über die Verſteinerungen aus den venetianiſchen Alpen\nfeferten. 1839 hatle ex die Freude, Mohs aui einex wiſſenſhaftlichen Reiſe\ndurch ſein Alpengebiet begleiten zu dürfen, zugleich aber auch den Schmerz, jeinen\nSehrer in Agordo ſterben zu fehen. Mit Haltmayer und Leydoldt ſeizte er dem\ngroßen Mineralogen ein biographiſc<es Denkmal. 1840 publicirte er „Darſtel-\n",
+  "records": [],
+  "latency_s": 4.208761367000989,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0173.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 448"
+  }
+}

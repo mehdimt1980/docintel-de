@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0191",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Fuiſting — Füiſting- 191\nVexfaſſers ſtärker als in dem gedru>ten Werk ſich ausſpyricht, befinden ſi< auf\nder Göttinger Vibliothef.\nNeuer Nefrolog der Deutſchen, 1838, Wagenmann.\nFuiſting: Georg F., geb, zu Münſter um 1610, geſt. zu Lesborn am\n6. Septbr, 1668, trat am lebtgenannten Orte 1629 in den Benedictinerorden,\nlegie ein Jahr ſpäter die Gelübde ab und empſing 1635 die Priefterweißhe, Er\nhatte na<weisli< nux daë Amt eines Kellers, dann ungefähr ein Jahr\nlang das Confeſſariat in dem Benedictineſfentloſtex auf dem Gerirudenberge bei\nOsnabrüct bekleidet, als ex na< dem Lode ſeines Abtes Herman zur Geiſt atu\n29, März 1651 die Würde des Abts erfangte, in welche ec zu Münſter durch den\nBiſchof Chriſtoph Bernard v. Galen eingeweiht wurde. F. hat mit löblicher Gewandt-\nheit das Steuer des Kloſters als Religioje wie als Qetonom geführt und fich vox\nanderen Würdenträgern narmentli< dadur< außgezeihnet, daß ex die Geſchichte\nLiesborns und einiger ihm untergeordneter Frauenklöſter beſchrieb — ein hiſto-\nriſes Streben, wozu ihm in Münſtex viellcicht die Arbeiten des Dombechanten\nvou Mallinckrodt und das welthiſtoriſche Treiben dex Geſandten, welche zu\nMünſter und Osnabrüe den weſt}?äliſchen Frieden vorbereiteten, näheren Anlaß\ngab. Die bis 1522 reichende Kloſterchronit Lieëborns hat ex in den „Memora-\nbilia Liesbornenzia” (BIs.) Jelbſtändig bi2 zu ſeinem PegiernngSantriite ſort-\ngeſeßt, die ſrüheren Zeiten zwar au dem Faden dex älteren Chronifen behandelt,\njedoch mit ſo vielen neuen Zuſäbßen aus Urtunden und Handſchriften, daß auh\nder diesſeitige Theil einen gewiſſen originalen Werth beanfpru<t, Ohne Frage\nſtammen von ſeiner Hand auch die <rouifalen Beſchreibungen dex Venedietineſſens\nflöſter Ueberwajſer und Aegidi zu Münſter, Vinnenberg bei Waxendor? und\nWietmarſchen im Bentheirmt'fchen, welhe um 1732 Þ. Wolfgang Zurmüßlen,\nein Anverwandter des gelehrten Scholaſters Nünning, faſt wörtlich in die\n„Duseriptiones Abbatiarum Liesborn, Sfarienteldi, Üeberwasser. Saner-Ilien,\nVinnenberg et Wittmarschen . . .“* (Xs) übernahm, Während er für Binneus-\nberg über eine <ronologiſ<e Au'zählung der Aebtiſſinnen, bei Wietmarſchen übex\ndie Stiftung und Stiftungzurfunde ticht hinauzfömmt, hat ex bei allen übrigen\nKlöſtern den Stoff nah den Regierungsjahren der Aerbte und Aebtiſſinnen ah-\ngetheilt und mit Auëſcheidung dex politiſchen Elemente namentlich die Cultux,\nben géiſtliheu und fäcularen Zuſtand berückſichtigt, re<torts Urkunden, glaub=-\nhafte Randbemerfungen zu den älteren Chronifen und vorgeſundene Hiſtoriſche\nAufzeichnungen in ſeine Darſtellung auſgenommen, ſo in die Memorabilia eine\n„Belatio de reliquiis Liesbornae venerandis“ und zumin Lebern ſeines Borgängers\nHermann deſſen geſchichtliche Notata über die Kloſtermühlen, Außerdem tragen\ndie Bitchex und diplomatiſchen Schriften deë Kloſters ſo treffende (Exläuterungen\nud Bemerkungen von feiner Hand, daß man ihn unbedingt zu den gründlichſien\nHiſtoxiographen deſſelben zählen muß,\nBgl, meine Chroniften des Kloſters Licsborn 1866, S. 68 ﬀ., 76 ﬀ.\nNordhoff!\nFülſting: Wilhelm F., Botaniker, geb. am 18. Zuli 1339 zu Münſter\nin Weſtfalen, geſt. ebendaſelbſt am 17. Novbr. 1870, Sohn deë Juſtizrathes\nEdmund F, Nach Abſolvirung des Gymnaſiums ſeinex Vaterſtadt bezog er die\nUniverſität Bonn, um Nechtswiffenſchaft zu ſtudiren, wandte ſich abex bald ganz\nder ſrüher mit Vorliebe nebenher getriebenen Botanif zu. Seine weitere wiſſeu=\nſchaftlihe Ausbildung fand ex an der Afademie zu Münſtex und beſonders an\nden Univerfitäten München und Berlin. An leßterer erwarb ex ſi<h am 9, Aug.\n1865 mit ber werthvolfen Abhandlung „De nounullis äpotlecii lichemum evol-\nvendi rationibus“ ben philoſophiſchen Doctorgrad. Jn den Jahren 1867 und\n1868 verôſfentlihte ex in dex botaniſchen Zeitung zwei Abhandlungen: „Zur\n",
+  "records": [],
+  "latency_s": 5.903723914998409,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0191.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

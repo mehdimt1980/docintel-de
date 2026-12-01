@@ -1,0 +1,19 @@
+{
+  "page_id": "adb08-0134",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Johann F. von Gott",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1849-01-31",
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…Fröhlich: Friedrich Theodor F., geb. zu Brugg im Canton Aargau den 25. Febr. 1803, besuchte seit…",
+    "…Fröhlich: Johann F. von Gott, Philolog und Schulmann, geb. zu Markt Bissingen in Schwaben am 1. März 1780, † am 31. Ja…"
+  ],
+  "notes": ""
+}

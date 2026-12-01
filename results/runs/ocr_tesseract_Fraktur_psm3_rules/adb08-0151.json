@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0151",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Frowein. 151\n\nausgebreitete Kenniniß der claſſiſchen Litteratur beſaß. Er ſchrieb niht nux\nBücher ab, wie er denn auch im Beſih einer koſtbaren Sammlung geweſen zu\nJein ſcheint, ſondern wax ſelbjt poetiſh ſchaffend thätig, befang die Tugenden\nder baiwariſGen Herzöge und ihre Thaten und verfaßte eine ſtattliche Anzahl\nvon lateiniſchen Gedichten, au eine „Historia monasterii Tegernecensis“ hatte\ner begonnen. Sein Hauptwerk iſt ein im zierlichſten Latein in der Zeil ua\n990 veriaßies epiſches Gedicht, welches ſpäter, im 16. Jahrhundert, durch die\nScheere cines Buchbinders zerſchnitten und zu Einbänden verwendet wurde, bis\nerſt Docen und na ihm Andreas Schmeller darauf auſmertſam wurden, die auf\nder Münchener Hof- und Staatsbiblioihek gefundenen Reſte ablöſten und ſammelten.\nLekterer gab das föſtliche, die Zeit ſeines Entſtehens mit photographiſcher Wahr=\nheit fcildernde Gedicht, welches dehalb eine wahxe Fundquelle für cultux-\ngeſchichtliche Studien bildet, heraus und benannte daſſelbe „FRuodließ“ na< dem\nHaupthelden dieſer leider große Lücen enthaltenden Fragmente. Vgl. F. Grimm\n1. Schmeſller, Latein. Gedichte des 10, u. 11. Jahrhunderts, Göttingen 1838,\nS. 127—240, und Nachträge von Schmeller in Haupt's Zeitſchrift TL, 401—28.\nDas Beſte daraus verarbeitete K. Simro> mit poetiſcher Freiheit in den dritten\nTheil ſeines Amelungenlicdes (im fe<sten Band des Heldeubuches). Eine pro-\nfaifche Inhaltsangabe mit weiteren Erläuterungen iſt in meiner Geſchichie der\naltdeutſchen Dichtkunſt in Baiern, Regenëburg 1862, S. 51—77 verſucht, Ein\nTheil der von F. in Verſen und Profa geführten Correſpondenz mii Abt Gozbert\n(7 1001), mit dem Magiſter Meginhalm, Ruotfex, Pabo und anderen Zeit=\ngenoſſen zu Tegernſee hat Pez im 6. Bd. |. Theſaurus in ungenügender Weiſe\nHerauëgegeben. Jm F. 1017 nahm unſer Dichter doh no< die Weihe des\nPrieſteramies auf ſein Haupt und trat in das genannte damals ſo blühende\nKloſter, woſelbſt kurz vorher und vielleicht gleichzeitig mit dem „Ruodlieb“ die\nBroncethore und die Glasfenſter für den Augëzbuxger Dom (vgl. Hexbergez's\nAbhandk. darüber Augsb. 1860) angefertigt und vielleicht auch ſchon ein bota-\nniſcher Garten angelegi worden war. Froumund's Geburts- und Todesjahr\n1ſt unbefanni. Hyac. Holland,\nFrowcin: Fabrifantenfamilie in Elberfeld ſeit dem 17, Jahrhundert, Das\nWupperthal, in welchem ſich Heute die beiden Städte Eſberjeld und Varmen\nzwei Stunden lang in ununterbrochener Häuſerreihe von Weſt na< Oſt erſtreŒen,\nfann ſich einer faſt 400jährigen Induſtrie rühmen, Schon im 15. Jahrhundert\nfertigte e für den Verfauj Pelz- und Lederwaaren (namentli<h Beutel, Säe\nund Ranzen), und no< lange nachdem dieſe Erwerbsquelle vor einer andern\nzurü>getreten ivax, gaben die vielen Familien „Teſchenmacher\" (aus einer von\nihnen ſtammte der bekannte Annaliſt Wernex Teſchenmachex) dur< ihren Namen\nZeugniß von der Beſchäftigung dex Vorfahren. Gegen Ende des 15, Jahr-\nhunderts muß das Bleichen von Garn und das Verarbeiten deſſelben zu Band\n(Lint) allgemeine Verbreitung im Thal gefunden haben, und das lehtere war\nallerdings dur das weiche und flare Waſſer der Wupper und dex zahlreichen\nin dieſelbe fließenden Bäche, ſowie dur<h den f<önen, überall in die kleinen\nSeitenthäler fi hineinziehenden Graëwuchs für dieſen Zwe> beſonders geeignet.\nDabei waren die beiden Orte damals no< nicht zuſammengebaute Stüdte mit\nengen Straßen, ſondern ſie beſtanden aus einer größeren Anzahl von bäuerlichen\nHufen (mansïî) und Kotten, welche einerſeits von dem bexgiſchen Hofe in Elber-\nfeld, andererſeité von dem bergiſchen Hofe in den Dörnen zu Barmen oder dem\nMärkiſchen in Wichlinghauſen (jekt gleichjalls zu Baxmen gehörig) abhingen.\nDie Einwohnex betrieben ſelbſt au< den Handel mit den Garnen und den daraus\ngewebten Bändern; fie beſuchien perſönlich die Meſſen und Märkte in Ober-\ndeutſ<land (wie Frankfurt a. M.) und in den Niederlanden (Antwerpen, Lork=\n",
+  "records": [],
+  "latency_s": 5.937616101997264,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0151.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 460"
+  }
+}

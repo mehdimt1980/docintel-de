@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0481",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Gebhardi. 481\n\nſelben auf pommexf<e Geſchichte, 1, A, „De Vineta et Arcona“, 1691; „De\nGryphe Pomeranorum“, 1692: „Ve veteram Rugiatiorum religione“, 1693.\nFür die Geſchichte der Univerſität Greiſswald ſind von Bedeutung ſeine hand-\ni<hriftſichen Arbeiten „De origine“ und „De reformatione academiac‘, jowie\nein Programm „Mem. mathematicorum Gryph.“, 1693, welches die Biogxa-\nphien fämmtlicher mathematiſcher Profeſſoren bis zum JZ. 1658 enthält, Sein\nNuf wax fo toeit verbreiiet, daß die Univerſität Halle ihm eine ordeniliche\nProfeſſur dex Mathematik anboi. Uerbergroße Anſtrengung bereiteie ihm aber\neinen ſo ſrühen Tod, daß fein greifer Genoſſe Roſenow ihn no< bis 1701 über-\nlebte, woranf Ser. Papke fein Nachfolger wurde.\n\nDähnert, Pom. Vibl. 117, 377. FJöchex. Koſegazten, Geſch, d, Univ.\nI, 269. Dähnert, Cat. der Univ.-Bibl. Py.\n\n(Gebhardi: Heinri<h Bxrandanus G., geb. am 6. Novbr. 1657 in\nBraunſchweig, f am 1, Dec. 1729 als exſtex Vertreter yon Spenex's Schule\nan dex Greiſswalder Univerſität von Wichtigkeii. Von ſeinem Bater, Andreas\nG., Paſtor dex Martinskirche, und anderen Theologen, namentlich dem foätexen\nPaſtor an der Petrifirhe zu Bexlin, L. H. Fhering vorgebildet, ſtudirte er\nſeit 1676 in Jena beſonders unter Valentin Weltheim und Friedemann Bethz\nmanit Philofophie und Theologie. Ju der Folge widmete er ſich, während ex\ndie Erziehung der Söhne des Kanzlers J. A. von Kielmatnsegge in Hamburg\nleitete, ebendaſelbſt urtter dem berühmte Orientaliſten E. Edzardi und ſpäter\nin Kel, wv ex au< FKortholt, Fran> und Opih hörte) unter Wasmuth dem\nStudium dex orientaliſchen Sprachen; als die Profeſſur dieſes Faches in Grei]s=\nwald dur< Lüfertoiß? Abgang zux Präpoſitur in Loiß 1685 exledigt wurde,\nerhielt G. dieſe dur< Edzardi's Ernpfehlung und irat ſie 1687 mii einer Rede\n„De usu et scopo literaturae hebraicae“ an. 1699 zum Magiſter und 1702\nzum Doctor der Theologie promovirt, erhielt ex, obwol die drei Profeſſuren\ndex Theologie beſcht waxen, denno<h dux< Verwendung des Generalfuperintenz\ndenten JF. Fr. Mayer, welchex ſeine Fähigkeiten beſondexs hohſ<äßte, eine\n4, Profeſſur und 1705 na< Hennigs Tode an< das Paſtorat an der\nSt. Jacobikirche. Schon in Hantbuxg von den Anſchauungen des älteren Pie=\ntiamus, welcher das Weſen dex Religion in die Frömmigkeit des Gemüthcs und\nReinheit dex Sitte legt, ergriffen, lernte ex auf einer Reife, welche ex na< dem\nFode ſeiner erſten Gattin im ZJ. 1691 zur Auſrichtung ſeiner Seele unternahm,\nPh. Jac, Spenex in Berlin kennen und ſ<loß mit demſelben ni<hiï nur eine\nperſönliche Freundſchaft jondern unterzog auh, von ihm angeregt, die Lehren\ndes Pietismus einer genaueren Prüfung, welche ſie ihm niht nux mit dex bis=\nher in Greifswald unter Rango und FJ. Fr. Mayer herrſ<henden Orthodoxie\nals gleihberehtigt, fonden oft au< denfelben überlegen erſcheinen ließen.\nSo lange Mayer lebte, vermied ex es aus Dankbarkeit gegen feinen Gönner,\nmit ſeinen gegneriſchen Anſchauungen hervorzutreten, nah deſſen Tode jedo<\nim J. 1712 lehrte ex ſie offen in Vorleſungen und Schriften und gerieth da=\ndux< in heftigen Streit mit feinem Amts8genoſſen Würſſel. Die während des\nnordiſchen Krieges von 1712—21 eingefezte dämſche Negierung begltnſtigte\naber den Pietismus in ſo hohem Grade, daß ſie G. zum (eneralfuperintendeunten.\nan Mayer's Stelle ernannte. Nach der theiltoeiſen Rückkehr Vorpommexus\nunter ſc<hwediſhe Herrſchaft im Stoholtner Frieden 1721 wurde jevo< die\nOrthodoxie wiedex höher geſchäßt und Alb. Foach. von Kra>ewiyß an Gebhardi's\nStelle berufen. Judet dieſex fithrte ſein theologiſches Lehramt fort und gerieth\naufs neue ín heftigen Streit mit dem Profeſſor Jer. Papke, welcher noh nach\nſeinem Tode im FF. 1729 foxtdanerte. Seine zahlreichen von Biederſtedt\n\nAllgem. beutſ<e Viographte, VII. $1\n",
+  "records": [],
+  "latency_s": 5.897021122997103,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0481.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

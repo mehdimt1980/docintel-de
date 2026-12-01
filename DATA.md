@@ -72,9 +72,11 @@ Changes made in this project, all recorded in the manifest:
 - **Running headers.** Wikisource leaves out the header line (page number and
   catchword, e.g. `528 Geißler – Geist.`), but OCR reads it. Each header is
   transcribed by hand from the scan, using the conventions above.
-- **Signature lines.** The first page of each 16-page sheet carries a printer's
-  signature at its foot (`Allgem. deutsche Biographie. VIII. 14`). Wikisource
-  leaves it out too; it is transcribed as the page's `footer`.
+- **Signature marks.** The first page of each 16-page sheet carries a printer's
+  signature line at its foot (`Allgem. deutsche Biographie. VIII. 14`), and the
+  third page a short mark (`6*`). Wikisource leaves both out; they are
+  transcribed as the page's `footer`. In the current set: pages 83, 209, 481
+  and 531.
 - **Corrections.** Where the Wikisource text differs from the scan, a correction
   with a note is applied on top of the pinned revision. Each must match exactly
   once, or the build fails.
@@ -85,18 +87,38 @@ its hyphen at the end of one page, the rest at the start of the next. Only the
 scan shows where this happens, so **checking both page boundaries is part of
 proofreading every page.**
 
-| Page | Wikisource | Scan | Kind | Revision |
+| Page | Wikisource | Ground truth (as printed) | Kind | Revision |
 |---|---|---|---|---|
-| 209 | … wesentlich mitwirkte. | … wesentlich mit= | word split across pages | [4747038](https://de.wikisource.org/w/index.php?oldid=4747038) |
+| 134 | Das kaiserl. Münz- und Antikencabinet | quentur“. Das kaiserl. Münz- und Antikencabinet | word split across pages | [4748357](https://de.wikisource.org/w/index.php?oldid=4748357) |
+| 148 | Duodez, in allen möglichen | Duodez, in allen mög- | word split across pages | [4743667](https://de.wikisource.org/w/index.php?oldid=4743667) |
+| 151 | (Antwerpen, Dortrecht, | (Antwerpen, Dort- | word split across pages | [4433910](https://de.wikisource.org/w/index.php?oldid=4433910) |
+| 170 | spanisch etc. übersetzt. | ländisch, spanisch etc. übersetzt. | word split across pages | [4746109](https://de.wikisource.org/w/index.php?oldid=4746109) |
+| 173 | publicirte er „Darstellung | publicirte er „Darstel- | word split across pages | [4489595](https://de.wikisource.org/w/index.php?oldid=4489595) |
+| 209 | zu dessen Erlaß F. wesentlich mitwirkte. | zu dessen Erlaß F. wesentlich mit- | word split across pages | [4747038](https://de.wikisource.org/w/index.php?oldid=4747038) |
+| 372 | die Gattin Potiphar’s, | die Gattin Poti- | word split across pages | [4704248](https://de.wikisource.org/w/index.php?oldid=4704248) |
+| 418 | ohne jedoch zu einer Vermittelung | tabilitätslehre, ohne jedoch zu einer Vermittelung | word split across pages | [4750365](https://de.wikisource.org/w/index.php?oldid=4750365) |
+| 453 | zur Erholung, wie zur Erbauung | dung, zur Erholung, wie zur Erbauung | word split across pages | [4759862](https://de.wikisource.org/w/index.php?oldid=4759862) |
+| 481 | auf pommersche Geschichte | selben auf pommersche Geschichte | word split across pages | [4757274](https://de.wikisource.org/w/index.php?oldid=4757274) |
+| 502 | Fundgrube deutscher Gelehrsamkeit | schöpfliche Fundgrube deutscher Gelehrsamkeit | word split across pages | [4746167](https://de.wikisource.org/w/index.php?oldid=4746167) |
+| 507 | deutschen Sprache, mathematischen | deutschen Sprache, mathe- | word split across pages | [4749124](https://de.wikisource.org/w/index.php?oldid=4749124) |
 | 528 | durchzog G. daß Rhöngebirge | durchzog G. das Rhöngebirge | transcription error | [4762011](https://de.wikisource.org/w/index.php?oldid=4762011) |
-| 566 | auffaßt und ihm … | selbe auffaßt und ihm … | word split across pages | [4743565](https://de.wikisource.org/w/index.php?oldid=4743565) |
+| 531 | sei dem apostolischen Glauben | fassung sei dem apostolischen Glauben | word split across pages | [4746272](https://de.wikisource.org/w/index.php?oldid=4746272) |
+| 566 | auffaßt und ihm echt künstlerisch | selbe auffaßt und ihm echt künstlerisch | word split across pages | [4743565](https://de.wikisource.org/w/index.php?oldid=4743565) |
+| 600 | Das Ansinnen auf Kriegshülfe | Das Ansinnen auf Kriegs- | word split across pages | [4743406](https://de.wikisource.org/w/index.php?oldid=4743406) |
+| 671 | geschaffenen Würde | schaffenen Würde | word split across pages | [4711530](https://de.wikisource.org/w/index.php?oldid=4711530) |
+| 718 | unbekannter erster Druck); | unbekannter erster Druck); J. | word split across pages | [4757846](https://de.wikisource.org/w/index.php?oldid=4757846) |
 
 ## Review status
 
 | Pages | Text checked against the scan | Fields annotated |
 |---|---|---|
 | 528 | Yes, in full (one correction) | Drafted by rules, not reviewed |
-| 209, 298, 538, 566 | Header, footer and both page boundaries only | Drafted by rules, not reviewed |
+| The other 39 | Page number, header, footer and both page boundaries | Drafted by rules, not reviewed |
+
+The data set has 40 pages. The rules that pre-fill the field drafts were written
+from the first 5 pages (209, 298, 528, 538, 566) and not tuned on the other 35,
+so those 35 measure how the rules carry over to unseen pages. On the 35 they
+find 20 records; the review hints list every other birth or death phrase.
 
 Field annotation follows [docs/ANNOTATION_GUIDE.md](docs/ANNOTATION_GUIDE.md).
 Drafts are in `data/gold/fields/`; a page's records are used in the evaluation

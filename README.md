@@ -99,7 +99,8 @@ local inference is free.
 cover the subject of each biography. They are transparent and cost nothing, and
 their limits are known: they skip biographies continued from the previous page
 and other people's births and deaths. An LLM field step on OCR text is a possible
-third variant.
+third variant. The patterns were written from the first 5 pages only and are not
+tuned on the other 35, which therefore show how rules carry over to unseen pages.
 
 **Field ground truth is drafted by those same rules, so only reviewed pages
 count.** `docintel data draft-fields` pre-fills each page and lists every birth or

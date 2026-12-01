@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0213",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Furft und Aupferberg. 213\n\nFritfche). BMeit feiner perfönlichen Heberzenaung auf einem entichieden freifinnigen\nxeligiöfen Standpunkte jtehend, verjtaitete er gern auf) mehr conjervativen Stimmen,\nji) im feinen Blatte vernehmen zu lajfen. Es war aber zu bedanern, daß fich\nanch unlautere Cfemente it demielben geltend zu machen jußhten. In willen-\nihaftliger Hinfiht wirkte die Zeitichrift jehr anregend durd; ıhr „Xilteratiir-\nblatt“, das einen Iebendigen Verkehr unter Gelehrten des briveffenden Yadj8 ber-\nınittelte. E83 enthält eine große Zahl von Abhandlungen, Unterjuchungen, Ito-\ntizen :c., die theilmetfe einen dauernden Werth behaupten. — Ein nüßliches,\naber nicht burhang zunerläjfiges bibliographiihes Wert it Fürft'$ „Bibliotheea\njadaiea” (1849-63), Au zur Geihicdhie des Judentums und zur Einlei-\ntung in die Bibel hat 5. Beiträge geliefert, die zwar mangelhaft, aber immer\nHin braschbar find. Er benubte zumeilen jeine Vorgänger ohne grüupdliche felb-\nftändige Forcdung, wußte aber das Material geihidt aufanmenzuftelen md\nTaplich darzulegen. Wir nennen von feinen zahlreihen Echrtiten (baruuter aud)\nNeberjegungen und äfnliche Arbeiten) nur noch) folgende: „Gultur- und Tilte-\nvoturgeichichte der Zuden in Mien” (1849); °„Geiichte des Kardertgums“\n(1882 —69; 7. folgte dabei ber betreffenden hebräiichen Schrift Binsfer's, ohne\ndie erforderliche Kritit anzuwenden); „Der Kanon des Alten Teftament? wach\nden Neberfieferungen in Zalmud und Midrafh”\" (1868); „Beidichte der bibli-\nichen Litteratur und des fübifh-helleniichen Schrilttyums” (1867 — 70).\nSatob Nuerbad.\n\nur ud Supferberg: Carl Iojeph Marimilian Kreiherr von $.\nund S., an einem alten in Schlefien und Böhmen begüterten Gefhlecht, warb\n1717 in Scähleften geboren und erhielt dort feine exfte Musbildung. Turd) jeins\nnatürliche Begabung and jeine guten Verbindungen Friedrich IL,, der ihn während\nfeined evjten Feldzug don 1740 fernen Iernte, empfohlen, wırrde er vom Süönige\nim frühen Alter von 23 ohren am 29. December 1740 zum Geheimen Jultig-\nund Oberappellations-Gerichtöratt nady Berlin beunten. Hier war er, abgejehen\nvon feiner Theilnahme an der Goccejifchen Cammiffion zur Nbthuung der um=\nerfedigten Nroceife in Pommern 1748, ohre Unterbrecgung bis 1752 thätig.\nSeine Beziehungen zum Wiener 607 ließen ihn als befonders gesignet evichetren,\nbei diefent die Regelung des vermidelten fhlefiichen Schuld » und Commercien-\nweiens herbeizuführen. Drei Fahre, 1752—55, hielt ihn Dieje Angelegendeit,\ndie er zur vollen Yufrienenheit beider Iheile Löjte, zu Wien auf, mo er bie\nStellung eines ankerordentlihen Gelandten und Bepollmächtigten jeines Königs\neinnahm. Ueber die engere Frage feiner mipränglichen Beitimmung hinaus\ntwanden auch Gutachten allgemeiner politiicher Natur don ihm gefordert und ein\nned) erhaltenes techebändiger Geichäftsiournel, dag neben den Tagesereigniffen\neine eben ja gründliche mie flave und objective Schilderung des Wiener Hofe\nand der Etaateverwaltung enthält, legt von bein Umfang, der Schärfe und\nFeinheit jener Beobachtungen ein glänzendes Zengniß ab, Als Kohn Tür Jene\nBemlihungen wurde er bei feiner MRüdtehr nah Berlin, Herbft 1755, zum\nPräfidenten des zweiten Senats des Kammergerihte ernannt. Ya dieler Stellung\nerfreute er ji} des vollen Vertrauens feines Hönige, der ihn, Arühltug 1763,\ndurch die Ernenuung zum erften Präftventen bes Rammergerit® und gleichzeitig\nair Geheimen Etata- und Jujtizminifter auszeichnete. Noch im October defjelben\nSahres aber mirrde er zum Jräfibenten des Tribunals, zum Obercurator fämnt-\nlicher Untberjitäten, zum Lehnsdirestor und Leiter dei Auftizwejenz in einer Ilıı=\nzahl von Provinzen gemadt, ME folcher nahm er eine Stellung wie Heute\nehwa ber Unteritantsjecretär neben dem Reffortminifter ein. An volliter Harmonie\nwar er bier mit bem Großfanzler von Sarriges thätig, 58 ihn beifen Tod,\nNovember 1770, auf ben eıftern Pla in der Zuitiz berief. Am 14. Nov. d.%.\n",
+  "records": [],
+  "latency_s": 4.458656538001378,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0213.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

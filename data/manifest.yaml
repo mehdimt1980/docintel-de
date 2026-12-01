@@ -12,6 +12,184 @@ text:
   licence: Creative Commons Attribution-Share Alike 4.0
   licence_url: https://creativecommons.org/licenses/by-sa/4.0/
 pages:
+- id: adb08-0053
+  printed_page: 53
+  pdf_page: 61
+  running_header: Friedrich Eugen, H. v. Würtemberg. 53
+  footer: null
+  image_sha256: 401155707964c05a366b6486306400d51da7cdd36df0083fb13cd9a93000f2a4
+  articles:
+  - title: ADB:Friedrich Ludwig (Herzog von Württemberg)
+    revid: 4751888
+  - title: ADB:Friedrich Eugen
+    revid: 4743763
+  corrections: []
+- id: adb08-0064
+  printed_page: 64
+  pdf_page: 72
+  running_header: 64 Friedrich.
+  footer: null
+  image_sha256: 117b8d0cdfc0a8117d1ccd03c4f63732837e5c5ed8b37fff56c97084cd0acf0f
+  articles:
+  - title: ADB:Friedrich, Andreas
+    revid: 4759204
+  - title: ADB:Friedrich, Caspar David
+    revid: 4745846
+  corrections: []
+- id: adb08-0083
+  printed_page: 83
+  pdf_page: 91
+  running_header: Fries. 83
+  footer: 6*
+  image_sha256: ba4fe7c0d9e16c405d78dfe3e36b316b58cb3d5a8ada7a4317aae686de05abaf
+  articles:
+  - title: ADB:Fries, Lorenz (Chronist)
+    revid: 4764371
+  corrections: []
+- id: adb08-0117
+  printed_page: 117
+  pdf_page: 125
+  running_header: Fritzhans – Fritzlar. 117
+  footer: null
+  image_sha256: 5a4d7696b0d3986ea57d6f03a2f3a2cdfcd2fd1167a45fcd97e28a4d0a222fcc
+  articles:
+  - title: ADB:Fritze, Gottlieb
+    revid: 4490334
+  - title: ADB:Fritzhans, Johannes
+    revid: 4753790
+  - title: ADB:Herbort von Fritzlar
+    revid: 4751309
+  corrections: []
+- id: adb08-0134
+  printed_page: 134
+  pdf_page: 142
+  running_header: 134 Fröhlich.
+  footer: null
+  image_sha256: f8038410bedd4ade40dc934ba8198dbd76083bde3850bf9bbe3c3357ca7792e3
+  articles:
+  - title: ADB:Fröhlich, Erasmus
+    revid: 4748357
+  - title: ADB:Fröhlich, Theodor
+    revid: 4757537
+  - title: ADB:Fröhlich, Johann
+    revid: 4750528
+  corrections:
+  - find: '
+
+      Das kaiserl. Münz- und Antikencabinet'
+    replace: '
+
+      quentur“. Das kaiserl. Münz- und Antikencabinet'
+    note: Page starts with 'quentur“.', the end of a word hyphenated across from page 133; Wikisource
+      (revision 4748357) places the whole word on page 133.
+- id: adb08-0140
+  printed_page: 140
+  pdf_page: 148
+  running_header: 140 Frommann.
+  footer: null
+  image_sha256: 4241fe8f7a2724580d22c42f04275ae503af0801d0984ead8cc171620f097b19
+  articles:
+  - title: ADB:Frommann, Erhard Andreas
+    revid: 4752293
+  - title: ADB:Frommann, Friedrich
+    revid: 4744571
+  corrections: []
+- id: adb08-0146
+  printed_page: 146
+  pdf_page: 154
+  running_header: 146 Froriep – Frosch.
+  footer: null
+  image_sha256: e981111ee5a665811ae4bd41374c12cbf5338da928bf36d48cfea721aa862971
+  articles:
+  - title: ADB:Fröreisen, Isaak
+    revid: 4715220
+  - title: ADB:Froriep, Justus Friedrich von
+    revid: 4754840
+  - title: ADB:Frosch, Franz
+    revid: 4720127
+  corrections: []
+- id: adb08-0148
+  printed_page: 148
+  pdf_page: 156
+  running_header: 148 Froschauer.
+  footer: null
+  image_sha256: e116c688e5c060176f2953373a5a41d02b93799175747c7d0931f4c743ffb6e9
+  articles:
+  - title: ADB:Frosch, Johann
+    revid: 4749199
+  - title: ADB:Froschauer, Christoph der Ältere
+    revid: 4743667
+  corrections:
+  - find: Duodez, in allen möglichen
+    replace: Duodez, in allen mög-
+    note: Page ends with the hyphenated fragment 'mög='; Wikisource (revision 4743667) keeps the whole
+      word before the page marker, but the rest is printed on page 149.
+- id: adb08-0151
+  printed_page: 151
+  pdf_page: 159
+  running_header: Frowein. 151
+  footer: null
+  image_sha256: 1b4013e9de3092ca4d29f300838e42041dbd9f000475dec986b98b22e942903b
+  articles:
+  - title: ADB:Froumund von Tegernsee
+    revid: 4758751
+  - title: ADB:Frowein
+    revid: 4433910
+  corrections:
+  - find: (Antwerpen, Dortrecht,
+    replace: (Antwerpen, Dort-
+    note: Page ends with the hyphenated fragment 'Dort='; Wikisource (revision 4433910) keeps the whole
+      word before the page marker, but the rest is printed on page 152.
+- id: adb08-0170
+  printed_page: 170
+  pdf_page: 178
+  running_header: 170 Fuchs.
+  footer: null
+  image_sha256: 380a9bd1f79324807949f00ed265922939c4c455a120789b53d753103d8b2033
+  articles:
+  - title: ADB:Fuchs, Leonhart
+    revid: 4746109
+  - title: ADB:Fuchs, Paul Freiherr von
+    revid: 4747065
+  corrections:
+  - find: '
+
+      spanisch etc. übersetzt.'
+    replace: '
+
+      ländisch, spanisch etc. übersetzt.'
+    note: Page starts with 'ländisch,', the end of a word hyphenated across from page 169; Wikisource
+      (revision 4746109) places the whole word on page 169.
+- id: adb08-0173
+  printed_page: 173
+  pdf_page: 181
+  running_header: Fuchs. 173
+  footer: null
+  image_sha256: d9c245185ade4f20ab54e32db0d15337ea7c0cc6aa95085fe6fe98bd1d6b03e3
+  articles:
+  - title: ADB:Fuchs, Paul Freiherr von
+    revid: 4747065
+  - title: ADB:Fuchs, Wilhelm
+    revid: 4489595
+  corrections:
+  - find: publicirte er „Darstellung
+    replace: publicirte er „Darstel-
+    note: Page ends with the hyphenated fragment '„Darstel='; Wikisource (revision 4489595) keeps the
+      whole word before the page marker, but the rest is printed on page 174.
+- id: adb08-0191
+  printed_page: 191
+  pdf_page: 199
+  running_header: Fuisting – Füisting. 191
+  footer: null
+  image_sha256: b7d757a3ca7a61dfc25f616b67bc332dc36cfdbb22d38e07736cfec4947bd8ed
+  articles:
+  - title: ADB:Fuhrmann, Wilhelm David
+    revid: 4747900
+  - title: ADB:Fuisting, Georg
+    revid: 4756125
+  - title: ADB:Füisting, Wilhelm
+    revid: 4712040
+  corrections: []
 - id: adb08-0209
   printed_page: 209
   pdf_page: 217
@@ -26,6 +204,30 @@ pages:
     replace: zu dessen Erlaß F. wesentlich mit-
     note: Page ends with the hyphenated fragment 'mit='; Wikisource (revision 4747038) keeps the whole
       word 'mitwirkte.' before the page marker, but 'wirkte.' is printed on page 210.
+- id: adb08-0213
+  printed_page: 213
+  pdf_page: 221
+  running_header: Fürst und Kupferberg. 213
+  footer: null
+  image_sha256: 9a3b789b21518537423749e0917c405835d53cb7bd2d2ba3d774139621674382
+  articles:
+  - title: ADB:Fürst, Julius (Orientalist)
+    revid: 4744958
+  - title: ADB:Fürst und Kupferberg, Carl von
+    revid: 4746658
+  corrections: []
+- id: adb08-0253
+  printed_page: 253
+  pdf_page: 261
+  running_header: Fuß. 253
+  footer: null
+  image_sha256: 949b73cf7b858af50773bec79657e57ff3b373093e064ee5e4070d27286bb14f
+  articles:
+  - title: ADB:Fuß, Johann
+    revid: 4752768
+  - title: ADB:Fuß, Johann Dominicus
+    revid: 4715884
+  corrections: []
 - id: adb08-0298
   printed_page: 298
   pdf_page: 306
@@ -38,6 +240,214 @@ pages:
   - title: ADB:Gadebusch, Friedrich Konrad
     revid: 4744034
   corrections: []
+- id: adb08-0299
+  printed_page: 299
+  pdf_page: 307
+  running_header: Gadebusch. 299
+  footer: null
+  image_sha256: 7dacda4b9a1bbbc1a9c4f4e106bdeb0e144df7d31b9c570629707b6257162daa
+  articles:
+  - title: ADB:Gadebusch, Friedrich Konrad
+    revid: 4744034
+  - title: ADB:Gadebusch, Thomas Heinrich
+    revid: 4750267
+  corrections: []
+- id: adb08-0311
+  printed_page: 311
+  pdf_page: 319
+  running_header: Gailingen. 311
+  footer: null
+  image_sha256: 49864700c6013381b523ccd3e5c0d48dffcb720a6991cbbeea36108473d6bbec
+  articles:
+  - title: ADB:Gail, Andreas von
+    revid: 4752632
+  - title: ADB:Gailingen, Eppelein
+    revid: 4765961
+  corrections: []
+- id: adb08-0314
+  printed_page: 314
+  pdf_page: 322
+  running_header: 314 Galama.
+  footer: null
+  image_sha256: 005437d77a071af12c5dfb3d9ee39e0b0bdfa6dca6e516156e4f4b441bc428f8
+  articles:
+  - title: ADB:Gaismair, Michael
+    revid: 4762060
+  - title: ADB:Galama, Sjeerp
+    revid: 4721001
+  corrections: []
+- id: adb08-0372
+  printed_page: 372
+  pdf_page: 380
+  running_header: 372 Garibald II. – Gart.
+  footer: null
+  image_sha256: fcb977c38723e7edd6e7576b37dd6b54fe848d4a68cd759ce25006ad040577d2
+  articles:
+  - title: ADB:Garibald I.
+    revid: 4748961
+  - title: ADB:Garibald II.
+    revid: 4490425
+  - title: ADB:Garthe, Balthasar
+    revid: 4707352
+  - title: ADB:Gart, Thiebolt
+    revid: 4704248
+  corrections:
+  - find: die Gattin Potiphar’s,
+    replace: die Gattin Poti-
+    note: Page ends with the hyphenated fragment 'Poti='; Wikisource (revision 4704248) keeps the whole
+      word before the page marker, but the rest is printed on page 373.
+- id: adb08-0405
+  printed_page: 405
+  pdf_page: 413
+  running_header: Gaßmann. 405
+  footer: null
+  image_sha256: fee3e1f4cce6b449051747e8aa074fe77c5b99450e213d8a66858d78a02a4b90
+  articles:
+  - title: ADB:Gaßmann, Florian Leopold
+    revid: 4745434
+  - title: ADB:Gaßmann, Polychromius
+    revid: 4709677
+  corrections: []
+- id: adb08-0416
+  printed_page: 416
+  pdf_page: 424
+  running_header: 416 Gaub.
+  footer: null
+  image_sha256: ce91dafb4781b6779c2d3123fcc5fb88dbaf1f359e2f933ec3c11d81f8ba0a9e
+  articles:
+  - title: ADB:Gau, Franz Christian
+    revid: 4757887
+  - title: ADB:Gaub, Hieronymus David
+    revid: 4750365
+  corrections: []
+- id: adb08-0418
+  printed_page: 418
+  pdf_page: 426
+  running_header: 418 Gaubisch.
+  footer: null
+  image_sha256: 279c8a26c8da850d69727df9e6690e3ea58023e39985b9c3471a0a7d1babfb2d
+  articles:
+  - title: ADB:Gaub, Hieronymus David
+    revid: 4750365
+  - title: ADB:Gaubisch, Urban
+    revid: 4752742
+  corrections:
+  - find: '
+
+      ohne jedoch zu einer Vermittelung'
+    replace: '
+
+      tabilitätslehre, ohne jedoch zu einer Vermittelung'
+    note: Page starts with 'tabilitätslehre,', the end of a word hyphenated across from page 417; Wikisource
+      (revision 4750365) places the whole word on page 417.
+- id: adb08-0453
+  printed_page: 453
+  pdf_page: 461
+  running_header: Gebhard II. – Gebhard III. 453
+  footer: null
+  image_sha256: aa1654df80c6094202fa4bfbdf5f3ffc32c741767fa7eeaf29709af8037b897a
+  articles:
+  - title: ADB:Gebel, Georg der Jüngere
+    revid: 4759862
+  - title: ADB:Gebhard II.
+    revid: 4759190
+  - title: ADB:Gebhard III. (Bischof von Konstanz)
+    revid: 4746533
+  corrections:
+  - find: '
+
+      zur Erholung, wie zur Erbauung'
+    replace: '
+
+      dung, zur Erholung, wie zur Erbauung'
+    note: Page starts with 'dung,', the end of a word hyphenated across from page 452; Wikisource (revision
+      4759862) places the whole word on page 452.
+- id: adb08-0457
+  printed_page: 457
+  pdf_page: 465
+  running_header: Gebhard. 457
+  footer: null
+  image_sha256: 3b97c6a1f1f0dd7c73073ff0b11be5e69037c85a90d01c40a87fbb4fad939d70
+  articles:
+  - title: ADB:Gebhard III. (Bischof von Konstanz)
+    revid: 4746533
+  - title: ADB:Gebhard (Verweisung)
+    revid: 4756914
+  - title: ADB:Gebhard (Kurfürst und Erzbischof von Köln)
+    revid: 4742799
+  corrections: []
+- id: adb08-0481
+  printed_page: 481
+  pdf_page: 489
+  running_header: Gebhardi. 481
+  footer: Allgem. deutsche Biographie. VIII. 31
+  image_sha256: 9e4750b71e30cc129307296ab437c7379028b36d6ba52f900a3da4b20ab3ad81
+  articles:
+  - title: ADB:Gebhardi, Georg Christoph
+    revid: 4757274
+  - title: ADB:Gebhardi, Heinrich Brandanus
+    revid: 4748349
+  corrections:
+  - find: '
+
+      auf pommersche Geschichte'
+    replace: '
+
+      selben auf pommersche Geschichte'
+    note: Page starts with 'selben', the end of a word hyphenated across from page 480; Wikisource (revision
+      4757274) places the whole word on page 480.
+- id: adb08-0502
+  printed_page: 502
+  pdf_page: 510
+  running_header: 502 Geier.
+  footer: null
+  image_sha256: ea38134bc8286ab3b9c0b0c7dfab3c3afb6887c49cd6d8bda7bbfd243b1069eb
+  articles:
+  - title: ADB:Geib, Gustav
+    revid: 4746167
+  - title: ADB:Geier, Florian
+    revid: 4745584
+  corrections:
+  - find: '
+
+      Fundgrube deutscher Gelehrsamkeit'
+    replace: '
+
+      schöpfliche Fundgrube deutscher Gelehrsamkeit'
+    note: Page starts with 'schöpfliche', the end of a word hyphenated across from page 501; Wikisource
+      (revision 4746167) places the whole word on page 501.
+- id: adb08-0506
+  printed_page: 506
+  pdf_page: 514
+  running_header: 506 Geiger.
+  footer: null
+  image_sha256: 8a4e583aebf9af23eb4685e21aa818a05dd95b247c0938947d7c62f130da127c
+  articles:
+  - title: ADB:Geiger
+    revid: 3440917
+  - title: ADB:Geiger, Franz Xaver
+    revid: 4757252
+  - title: ADB:Geiger, Franz
+    revid: 4751127
+  corrections: []
+- id: adb08-0507
+  printed_page: 507
+  pdf_page: 515
+  running_header: Geiger. 507
+  footer: null
+  image_sha256: f1e7433217fe01fe7f896e859ef6b4a8e125a23e6e1d7600e366b3f8b0441de4
+  articles:
+  - title: ADB:Geiger, Franz
+    revid: 4751127
+  - title: ADB:Geiger, Johann Burkard
+    revid: 4753235
+  - title: ADB:Geiger, Lazarus
+    revid: 4749124
+  corrections:
+  - find: deutschen Sprache, mathematischen
+    replace: deutschen Sprache, mathe-
+    note: Page ends with the hyphenated fragment 'mathe='; Wikisource (revision 4749124) keeps the whole
+      word before the page marker, but the rest is printed on page 508.
 - id: adb08-0528
   printed_page: 528
   pdf_page: 536
@@ -58,6 +468,26 @@ pages:
     replace: durchzog G. das Rhöngebirge
     note: Wikisource revision 4762011 (ADB:Geist, August) has 'daß'; the scan prints 'das' (round s, no
       ß ligature).
+- id: adb08-0531
+  printed_page: 531
+  pdf_page: 539
+  running_header: Geldorp. 531
+  footer: 34*
+  image_sha256: 05fc0fb76c818c74500baa188fb7bb4bf6a777ce5ae775f93b956eba7e733303
+  articles:
+  - title: ADB:Geldenhauer, Gerhard
+    revid: 4746272
+  - title: ADB:Geldorp, Gortzius
+    revid: 4746736
+  corrections:
+  - find: '
+
+      sei dem apostolischen Glauben'
+    replace: '
+
+      fassung sei dem apostolischen Glauben'
+    note: Page starts with 'fassung', the end of a word hyphenated across from page 530; Wikisource (revision
+      4746272) places the whole word on page 530.
 - id: adb08-0538
   printed_page: 538
   pdf_page: 546
@@ -69,6 +499,32 @@ pages:
     revid: 4757631
   - title: ADB:Gelen, Victor
     revid: 4719391
+  corrections: []
+- id: adb08-0551
+  printed_page: 551
+  pdf_page: 559
+  running_header: Gelpke. 551
+  footer: null
+  image_sha256: 0bd5cd227f8ab9bf21e74f19fe256198b078b744f29613deea760e814e08c966
+  articles:
+  - title: ADB:Gellius, Snecanus
+    revid: 4709684
+  - title: ADB:Gelpke, August Heinrich Christian
+    revid: 4759640
+  corrections: []
+- id: adb08-0557
+  printed_page: 557
+  pdf_page: 565
+  running_header: Gemmingen – Gemmingen-Hornberg. 557
+  footer: null
+  image_sha256: 1141d40126e6259c0ec7d63d6a78a6fb85858e5f21fad7a21e014f54a62d5095
+  articles:
+  - title: ADB:Gemmel, Hermann
+    revid: 4761745
+  - title: ADB:Gemmingen-Presteneck, Eberhard Friedrich Freiherr von
+    revid: 4749998
+  - title: ADB:Gemmingen-Hornberg, Otto Heinrich Freiherr von
+    revid: 4765982
   corrections: []
 - id: adb08-0566
   printed_page: 566
@@ -94,3 +550,83 @@ pages:
       selbe auffaßt und ihm echt künstlerisch'
     note: Page starts with 'selbe', the end of a word hyphenated across from page 565; Wikisource (revision
       4743565) places the whole word on page 565.
+- id: adb08-0573
+  printed_page: 573
+  pdf_page: 581
+  running_header: Gensschedel – Genßler. 573
+  footer: null
+  image_sha256: d742c3b8e13ff6cb23c71dc39dbcb82177352852b053ce4e0daae6b45441ed4d
+  articles:
+  - title: ADB:Genserich
+    revid: 4745000
+  - title: ADB:Gensschedel, Burchard
+    revid: 4720266
+  - title: ADB:Genßler, Johann Andreas
+    revid: 4759209
+  corrections: []
+- id: adb08-0600
+  printed_page: 600
+  pdf_page: 608
+  running_header: 600 Georg, H. v. Baiern-Landshut.
+  footer: null
+  image_sha256: 9d7125005cba015cd36f5ba60da8e6c1263cb30d36e2d095e7786ee4a7866beb
+  articles:
+  - title: ADB:Georg Friedrich (Markgraf von Baden-Durlach)
+    revid: 4743486
+  - title: ADB:Georg der Reiche
+    revid: 4743406
+  corrections:
+  - find: Das Ansinnen auf Kriegshülfe
+    replace: Das Ansinnen auf Kriegs-
+    note: Page ends with the hyphenated fragment 'Kriegs='; Wikisource (revision 4743406) keeps the whole
+      word before the page marker, but the rest is printed on page 601.
+- id: adb08-0671
+  printed_page: 671
+  pdf_page: 679
+  running_header: Georg Ernst, Grf. v. Henneberg-Schleusingen. 671
+  footer: null
+  image_sha256: b530f563026d46a761fcf96e000bba74699abb6532d0bc6220e4cd16859d9a98
+  articles:
+  - title: ADB:Georg I. (Graf von Henneberg-Römhild)
+    revid: 4711530
+  - title: ADB:Georg Ernst
+    revid: 4702578
+  corrections:
+  - find: '
+
+      geschaffenen Würde'
+    replace: '
+
+      schaffenen Würde'
+    note: Page starts with 'schaffenen', the end of 'geschaffenen' hyphenated across from page 670; Wikisource
+      (revision 4711530) places the whole word here.
+- id: adb08-0718
+  printed_page: 718
+  pdf_page: 726
+  running_header: 718 Gerber.
+  footer: null
+  image_sha256: 2bf9ce4975a518f54f3a42e98eae3792410889498325e7cbb73a925629dd57fe
+  articles:
+  - title: ADB:Gerbellius, Nikolaus
+    revid: 4745070
+  - title: ADB:Gerber, Christian
+    revid: 4757846
+  corrections:
+  - find: unbekannter erster Druck);
+    replace: unbekannter erster Druck); J.
+    note: The last line ends with the initial 'J.', which Wikisource (revision 4757846) places after the
+      page marker, on page 719.
+- id: adb08-0731
+  printed_page: 731
+  pdf_page: 739
+  running_header: Gerdes. 731
+  footer: null
+  image_sha256: 4056c515b90356565b07084c7ba896a5a62c2b9deeb75f608ea9d8104681ddf5
+  articles:
+  - title: ADB:Gerdes, Daniel
+    revid: 4752898
+  - title: ADB:Gerdes, Georg Gustav
+    revid: 4749605
+  - title: ADB:Gerdes, Philipp Balthasar
+    revid: 4747392
+  corrections: []

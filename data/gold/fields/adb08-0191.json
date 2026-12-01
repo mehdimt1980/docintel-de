@@ -1,0 +1,20 @@
+{
+  "page_id": "adb08-0191",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Wilhelm F.",
+      "birth_date": "1839-07-18",
+      "birth_place": "Münster",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…Fuisting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am 6. Septbr. 1668, t…",
+    "…Fuisting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am 6. Septbr. 1668, trat am letztgenannten Orte…",
+    "…, Botaniker, geb. am 18. Juli 1839 zu Münster in Westfalen, gest. ebendaselbst am 17. Novbr. 1870, Sohn des Justizrathes Edmu…"
+  ],
+  "notes": ""
+}

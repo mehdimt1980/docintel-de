@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0314",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "S14 Galama.\n\ndie ex mit ſcinem Bruder Hanus we<hſelte, wurden aufgefangen und als ex Ende\nApril ſeine Anhänger zu einer Verſammlung uach Trogen beſchied, wurden die\nmeiſten derſelben im Auftrage des Erzherzogs Ferdinand gefangen genomnien.\nEx felbſt entrann nur mit Noth dem gleichen Looſe. Abex 8. ließ au jekt\nno< niht feinen Plan fahren. Was von Weſten her nichl gelingen wollte,\nverſuchie cx im Oſten auszuſühren, Ex zog den Salzburger Bauern, die \\<\nwidex ihren Erzbiſchof erhoben Hatten, mit drei Fähnlein zu Hülſe 1nd wurde\nbald ihr Anführer. Als die Salzburger Bauern aufs Haupt geſchlagen waren,\nführte cr den Reſt, bei 1600 Maun, über den Rauxrifer Tauern nah Tirol.\nAber ex ſaud das Aufgebot an der Etſch f{hou in Bereitſchaft und mußte, da\nauch Georg v. Frundsberg gegen ihn hexanzog, den Voden Tivols wieder ber\nlaſſen. Obgleih nuausgeſeßt verfolgt, erreichte G, glüdlih das venettaniſche\nGebiet, wo ex mit ſeinen Schaaxren niht nux eine gute Auſnahme fand, ſondern\nau< cinen ſo reichen Jahrgehalt beîam, daß ex fi<h bei Padua ein Landgut\nfauten 1nd „glänzend wie ein Cardinal“ [leben fonnte, — Bald ſollte ex auh\nhier eine wi<tige Rolle ſpielen. Denn da die Republif Venedig ſi<h dem Biindz-\nniſſe von Cognac (1526) gegen den Kaiſer augeſchlofſen hatte, ſo hoffte G., daß\nes hin miti Hüſſe jener Staaten gelingen werde, über den INonsbexg in Tixol\nein- nud bis Salzburg vorzubringen. Doch ging dieſe Gefahr für Tirol in\nFolge de# Friedens von Cambray (1529) vorüber. G. wandte ſ< nunmehr\nneuerdings nah dex Schweiz, um von hiex aus die Ausführung feines einſtigen\nPlanes nochmals zu verſuchen. Bei dex Erbitterung, die damals nuter deu prote=\nſtantif< gewordenen Kantonen gegen Ferdinand heurſchte, weil er den fünf\ntatholiſchen gegen ſie Beiſtand verſprochen, würde dex unermüdliche Revolutionär\nſein Vorhaben endli< do< haben auëſlihren können, wenn uicht ſpaniſche Meuchel=\nmörder, dur< den Preis, den man auf ſeinen Kopf gefeßt, atitgelo>i, im Jahre\n1550 ſeinem Leben ein Ende gemacht hätten.\n\nVgl. G. HKix<hmaix, Denkwürdigkeiten (Fout. x. Austr. 1, 475 .). —\nGreuter, Die Urſachen und die Entwicklung des Bauernaufſtandes im FJ. 1525\nmit vorzüglicher Rückſicht auf Tirol, Funëbr. Gymnaſ. = Progx. 1856, —\nFr. Schweygexr's Chronik der Stadt Hall (hr2g, von D, Schönherr, Junns-\nvru> 1867), S. 87. — Th. Mairhofer, Brixen und ſeine Umgebung in dex\nNeformationsperiode, Brixen 1862 (Gymnaſ.-Progx.), S. 18 }ﬀ. — Y. Egger,\nGeſchichte Tirols, 11. Bd.,, S. 89 }ﬀ. — S., Ruf, im Axchiv für Geſchichte\nund Alterthumsfkunde Tirols, IT. Jaßhrg., Innsbru> 1866, S. $53 fſ.\n\nVv, Zeißberg.\nGalama: Sjeerp G,, ſrieſifchex Edelmann, geb. 1528 aus einem alten\n, Beſchlecht, das ſchon im 12, Jahrhundert genannt wird, und deſſen damaliges\nHaupt Gale Jagesz G., wie erzählt wird, dent Grafen Florens IL. von Holland\nſeine Jagden in den frieſiſchen Wäldern ſtreitig machte, während es ſpäter unter\nden Vetkoopers eine einflußreiche Rolle ſpielte, G. war ein eifriger Patriot,\nein Haupt der Oppoſition in Weſtergoo während der Wirren des J. 1566 und\nwie ſein Bruder Hartman, der es 1568 mit feinem Haupte büßen mußte, Mit-\nglied des Compxromiß. Das nächſte Jahr aus dem Lande geflüchtet, nahm ex\nTheil an des Grafen Ludwigs yon Naſſau Unternehmen in Vröningen und ent-\nfam aus der Jemgumimner Schlacht 1568. Dies hielt ihn jedo< niht ab, mit\nDueo Martena (\\. d.) im FJ. 1572 den angeblichen Auſſtand in Friesland zu\nleiten: wiederum enifam ex uit Leben8gefahz na< Emden. 1577 zurü>gefehrt,\nhatix ex als Grietman (Haupt einex Grieteny, Verbindung mehrerer Döxfex) und\nMitglied der Deputirten Staaten des ÎRegierungsausſ<huſſes der Staaten, nament-\nli am Eintritt ſeiner Provinz in die Utrechter Union Antheil. Bald nachher,\n\n1581, iſt ex geſtorben.\nVal. Te Water, Verbond der Fdelen, Bb, II. P. L. Müller.\n",
+  "records": [
+    {
+      "name": "Sjeerp G",
+      "birth_date": {
+        "year": 1528,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. 1528"
+    }
+  ],
+  "latency_s": 6.023294419006561,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0314.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

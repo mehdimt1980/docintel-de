@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0117",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Friblhans — Fritlar, IR\n\n1786 Generalinſpector der preußiſhen Feldlazarethe. Die leßtere Stellung er-\nhielt F. in Folge feiner Schrift „Das Königlich Preußiſche Feldlazareth nah\nfeiner Medicinal- und öfontomij<hen Vexjaſſung dex zweiten Axmee, im Kriege\nvon 1778 und 1779, und deſſen Mängeï aus Vocumenten erwiejen“, 1780,\nin welcher er nut großer Freimüthigfeit die ſchlimmen Zuſtände des preußiſchen\nFeldlazarethweſens im bayriſchen Erbſolgefriege nah eigenen Erfahrungen dar:\nlegte. Auf dieſe S<hhrift war Friedrich der Große von dem zu ſeiner Behand-=\nlung aus Hannover furz vor des Königs Tode herbeigerufenen Hofrathe Ritter\nv. Zinttnermann aufmeriſani gerna<t worden; der Köônig ließ den Berſaſſer zu\nſih fommen, um ſich die behaupteten Uebeljtände no< einmal ausetinanderſeßen\nzu laſſen und dea Hofrath F. mit der Oberxaufſicht über die Lazarethe in Friegs-\nzeiten zu betrauen. Freilich hatte F. feine Gelegenheit diefes Amt praftiſ< im\nFriege zu verwalten, aber daë am 16, Septeinber 1787 heraußgegebene älteſie\npreußiſche Feldlazarethreglement iſt unter Zugrundelegung der Friße'ſchen Vor-\ni<läge verfaßt worden. Vgl. Die Kriegschirurgie d. lehten 150 Fahre in\nPreußen, v. E. Gurlt, 1875. Fröli<h,\nFrißhans: Fohannes F. (Friße), Mön im Franciéfanerkloſter zu\nMagdeburg, ſ{loß ſi<, dur< den Auguſtiner Dr. theol. Zohann Zslebius und\ndie Lectinxe dex Schriſten Luther's für die neue Lehre gewonnen, fehr icüh den\nreformatoriſchen Beſtrebungen in Magdeburg an, Da ex ih weigerte, diet auf\nder Kanzel befannten Grundſäße zu widerrufen und man ihm deswegen mit\nEinkerkferung drohte, entfloh er aus dem Kloſter und wandte ih na< Witten=-\nberg, wo er einen Tractat erſcheinen ließ, im dem er Rath und Gemeine zu\nMagdeburg zur Annahme der gereinigten Lehre ermahnte. Bald tehrte ex nach\nMagdeburg zurü>, lebie Hier eine Zeit lang als Privatmann, bis ihm (Mai\n152.1) beim ſiegreichen Durchbruch der reformatoriſchen Bewegung in der Stadt\ndie Prödicantenſtelle an der St. Johanniëkirche, wenige Monate ſpäter (28. Juli)\ndas Pfarramt an der Heiligengeiſtftirhe übertragen wurde. An der Durchſüh-\nzung der Reformation in der Stadt Magdeburg gebührt ihm ein weſentlicher\nAntheil ; bei aller Energie zeigte ec au< die erforderliche Beſonnenheit.\nJSanide.\nFriblax: Herbort v. F., Dichter aus der Stadt Friblax in Heſſen. {&r\nbezeichnet ſi ſelbſt als einen „gelarten ihulere“, und war unzweifelhaft getifilichen\nStandes, worauf auch ſeine claſſiſhe Bildung (er kennt Ovid's Dichtungen) Hins\nweiſt, Im erſten Zahrzehnt des 13. Zahrhunderis (nah W. Grimm, Ueber\nFreidank, 1850, S. 46, no< im 12, Jahrhundert) unternahm er, wol no< als\njunger Mann, eine poetiſche Bearbeitung des Trojanerkriegs, Die Anregung\ndazu erhielt er dur< den Landgrafen Hermann von Thüringen, den eifzigen\nFörderer dex deutſchen Poeſie: dieſer hatte die ſranzöfiſche Quelle, der Herbort\nfolgte, dur< cinen Grafen von Leiningen erhalten, Herborts „Tiet von Troie“\nift die älteſte deutſche Bearbeitung der Trojanerfage, wenigſtens die älteſte uns er-\nhaltene, denn es gab ſoler ſhon vor ihm (vgl. den Eingang von Heinrichs\nv. Veldefe Eneide und Herbori V, 60. 71. 81). Herbort nahm ſih Heinrich\npy. Veldeke zum Muſter, zu deſſen Eneide ſeine Dichtung eine Art Einleitung\noder Ergänzung bilden ſollte: aber auh Lanmpre<tis Alexander iſt niht ohne\nEinfluß auf 1hn geweſen und in den S<hlachiſchildezrungen erinnert er mehr an\ndieſen als an jenen, Die Form ſeines Gedichts ift die der gewöhnlichen Reims\npaare zu vier Hebungen, doch hat ex in einem Abſchnitte elf Mal hinter einz\nander vierfachen Reim angewendet. Die Sprache Hérborts iſt niht rein obér-\ndeutſch, fondern trägt, der Heimath des Dichters entſprechend, entſchieden mittel\ndeutſchen Charakter. Seiner franzöſiſchen Quelle, welche wir in dem Roman de\nTroie des normänniſchen Trouvère's Benoit de Sainte More (herau2gegeben von\n",
+  "records": [],
+  "latency_s": 5.780950252003095,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0117.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

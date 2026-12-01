@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0671",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Georg Erſt, Grf. v. Henneberg-Schleuſingen. 671\n\nſhaffenen Würde eines würzburgiſ<hen Stiftöshauptmanns bekleidet: 1442\nf<li<tete ex den Erbſolgeſtreit zwiſchen Heinnih XI. von Henneberg-Schleu-\nſingen und deſſen Bettern; 1449 wurde er zum ſtändigen Schiedsrichter zwiſchen\nWürzburg und Sachſen ernannt, 1450 vergli<h er ben Erzbiſchof Dietrich von\nMainz mit den Reichsſtädten Rotenburg a, T. und Halle a. K. u. a. m, G,\n7 20, Juli 1465 auf dem Schloſſe Hartenberg und wurde in der Kirche des von\nihm gegründeten und reich ausgeſtaiteten Chorherrenſtifts zu Nömhild begraben,\nBon feinen Söhnen feßte nux ſein Nachfolger Friedrich T1. den Stamm fort,\ndie anderen ſtarben unverheirxathet, davon einer, Philipp, als Viſhoi von Bam-\nberg; der jüngſte der Söhne war der berühmte Erzbiſchof Bertold von Mainz\n(Bd, Il. S. 524).\nSchultes, Diplom. Geſ<. d. gräfl. Haufes Henneberg, Th. 1. Hildburg-\nhaufen 1786, S. 356 }. Gerland.\nGeorg Erxuſt, der leßte Graf von Henneberg-Schleufingen, wurde\nam 27, Mai 1511 zu Schleuſingen geboren. Seine Eltern waren Wilhelm FI.\nvon Henneberg -S<hleufingen und Anaſtaſia von Brandenburg. Eine ſeiner\nS<weſtern war die bekanute Katharina von Schwarzburg, die auf ihrem Schloſſe\nRudolſtadt ſogar einen Alva zittern machte, Ex genoß zu Schleuſingen nach\nden Begriffen damaliger Zeit den beſten Unterricht, ſowie eine vortreffliche und\nſtreng religiöſe Erziehung. Als Jüngling beſuchte ex die Hôfe von Jülich und\nKönigsberg, bereiſte Nußland, Polen, Schweden, Dänemark und die Nieberlande\nnnd fam 1530 an den Hof des Landgrafen Philipp des Großmüthigen von\nHeſſen, dex ſeit 1521 mit Henneberg exbverbrüdert war. Philipp fand Gefallen\nan G. E., weihte ihn in alle ſeine Pläne ein und nahm ihn alsbald mit auï\nven Reichstag zu Augsburg, wo G. E., während ſeine gleichfalls anweſenden\nBritder nuobeln Paſſionen huldigten, die Bekanntſchaften vieler bedeutender Per-\nſonen machte und namentlich der proteſtantiſ&en Lehre näher trai, 1534 fot\nex als Rittmeiſter im Heere Philippz des Großmüthigen, welches Ulrich vou\nWürtemberg wieder in ſein Land einfeßte, dann machte ex in faiſerl. Dienſten\n1536 den erfolgloſen Krieg Karls Y. na< Südſranfreich mit uud focht 1542\nals Oberſter der fränkiſchen Kreistruppen gegen die Türfen, Jn dieſem Feld-\nzuge zeihnete ex fih al3 Nerter und Kriegëmann aus und rettete dem ſpäteren\nKurfürſten Moriß von Sachfen, welchen die Türken bereits vom Pferde geriſfen\nhatten, das Leben. Zum Dank erwirkte Moriß nach ſiegreicher Beendigung des\nichmalftaldiſ<hen Krieges, daß Kar! V. ſeine Abſicht, die Stadt Schmaltalden zu\nzerſtören, aufgab und daz hennebergiſhe Gebiet von Durchmärſchen beſxeite.\nNach feiner Rückkehr aus Ungarn verheirathete fich G. E. dem Wunſche ſeines\nVaters zufolge 1522 mit Eliſabeth, Tochter des Herzogs Eri von Braunſchweig\nund Wilhelm VT. trat ihm dafür 1543 die Regierung in der Graffchaft Henneberg-\nSchleuſingen ab, wel<he Herrfſchaſt 1549 durch Ansſterben der Linie Henneberg-\nRömhild ſich über die geſammten Hhennebergiſhen Lande ausdehnte und G. E.\nden Rang eines Fürſten gab. Als Regent widmete G. E. feine Thätigkeit vor\nzugëtveiſe drei Zweden; der Einführung der Reformation in ſeinem Lande, der\nVerbeſferung des Schulweſens und, da er feine Hoffnung auf Nachfommenſchart\nhatte, alſo mit ihm das Haus Henneberg ausfſtarb, dex Ordnung der Berhältnifſe\nfeines Landes nach ſeinem Tode, Durch ſeine vielen Verbindutigen mit hexvor-\nragenden proteſtantiſhen Fürſterhäuſern ſ<on lange für den Proteſtantiëmus\ngewonnen, befaunte ex ſi alsbald, nachdem ex an die Negierung gelangi war,\noffen zur augsburgiſchen Confeſſion. Sein Vater war damals no< ſtreng fatho-\nliſch geſinnt und wurde erſt merfwiirdigerweiſe dux< den Sieg des Katholicis-\nmus im ſ<malfaldiſ<hen Fiege für die Reformation gewonnen, der ex abex nun\num ſo feſter anhing. 6G, E. konte deshalb bei der Einführung der Reformation\n",
+  "records": [],
+  "latency_s": 7.233289023999532,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0671.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0148",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "148 Froſchauer.\n\nau< ſchon. Er wixd ſchwerlich 50, wahrſcheinlich uicht viel über 40 Zahre alt\ngeworden fein. Von ihn iſt eine evangeliſche Umbildung dex katholiſ<hen Bez\ngrüßung der Maria, des Salve regina, die er im D 1524 zu Augsbuxg ver-\nfertigt haben foll, mehrfa< gedru>t, unter andern in Kapp's Nachlefe, 1727,\n1. S. 622, Er hat auh Kirchenlieder gedichtet, unter deuen eine Vearbeitung\ndes 46, Pfalmes, die im JF. 1529 zu Straßburg gedru>t iſt und mit den\nWorten „Gott ſelbſt iſt vufer Guy vud macht“ begint, am befannteſten ift;\nLuthers „Ein? feſte Burg“, das gleichzeitig über denſelben Pfalm gedichtete\nLied, hat das Froſch fe freili<h verdrängt. — 2b ein zu Straßburg im ZJ.\n41535 erſchienenes muſikaliſches Werk, das von Zeitgenoſſen gelobt wird, und\neinen Johannes Froſch zum Verfaſſer hat, von unſereur odex einem anderen F.\nverſaßt iſt, vermochte der Unterzeichuete niht ſeſtzuftellen.\n\nVal. Will, Rürnbergiſches Gelehrtenlerifon, 1, u, 5. Theil. Foch, Ge-\nſchichte des Kircheulieds, 3. Aufl, 1, u. 2. Bd. Förſtemann, Liber decanso-\nrum facultatis theol, acad. Viteb, Adelung. Bertheau-\n\nFroſhaner: Chriſtoph F., dex erſte Buchdructer der Stadt Zürich, war\nzu Neubuxg bei Oetting in Baiern geboxen, doh kann das Jahr nicht ſeſtge-\nſtellt werden. Ex taucht zuerſt im ZJ. 1519 in Zürich auf, wo das alte Bürger=\nbuch den Eintrag hat: „Chriſtof F. von Oetting, dex Buchdruckex iſt zu Bürger\nauſgenommen und ihm das (Bürgerrecht) geſchenkt von ſinex Kunſt wegen.\nAktum Mitw. vox Martini 1619,“ Man hat angenonmnen, daß der Buch-\ndru&er Johannes F., tuetcher von 1494 1507 zun Augsburg druckte, ſein Vater\ngeweſen ſei, allein es läßt ſich dieſe Vermuthung niht feſtſtellen, Db er gleich\nbei ſeiner Niederlaſſung in Zürich ſelbſtändig Werke dru>te, läßt ſi<h m<ht mit\nBeſtimmtheit fagen, da ſich Druckwerke mit dex Jahrzahl 1519 nicht nachweiſen\nlaſſen. Seiue erſten Bücher tragen die Zahrzahl 1521; „Hie endet ſich das\nBüchlin der Flag des Frydens, gemacht dur<h den hochgelerten Erasmum von\nNoterdam, getütſ{<t durch Meiſter Leo Jud Lütprieſter des goßhus Einſydeln, ge=\ntru>t zu Zürich durch Chriſtophoxum Froſc<houer, Jn dem Jax als man zelt\nna< der Seburt Chriſti Zl. D, XXL.“ 4, — „Fine nußyliche vnderwyſtitng eines\nShriſtenſlichen Fürſten wol zu regieren, gemacht dur<h Erasmun von Roterdam\ndem alterdurhlanchtigſten Fürſten und Herrn Carlo exwelten Nömiſchen König\nnußlih und fruhtbax allen Funigen, Fürſten, Grafen 2c.“ Auf dex Schluß=\nſeite: „In tütſ<h zum erſten Gedru>t in der loblichen ſtat Zürich dux< Chri-\nſtophorum Froſchouex in jax als man zelt nah dex Geburt Chriſti unſers lyeben\nHerrn 1521 Jar,” 4. F, muß ein ſehr tüchtiger nnd geſchi>ter Buchdructer\ngeweſen fein, der fein Geſchäft vollkommen verſtand und demgemäß au< immer\nmehr auêsdehnte. Denn nicht allein, daß er viele Schriften von Ulrich Zwingli\ndructe, fondern er nahm bald au< die Schriſten von anderen berühmlen\nTheologen und Gelehrten in ſeinen Verlag auf, wie zum Beifpiel die Werke\neines Bullinger, Leo Jud, Rudolph Gualther, BVibliander, Pellifau, Peter\nMartyr 2c. Ebenſo ſiuden ſich unter ſeinen Dru&-= und Vertag3werken ſolche\nvou Couvrad Geßner, Fohannes Stumpf, Johannes Fries 2. Aber au< römiſche\nund griechiſche Claſſiker, ſowie eine große Anzahl kleinerer nnd größerer Schriften\nin deutſcher Sprache über die verſchiedenſten Wiſſenſchaften wurden bet ihn: gez\ndrudt, wie die von Conrad Geßner verfertigten gedru>ten Verzeichniſſe ſeiner\nlateiniſchen und ſonſtigen Verlagswerke answeiſen, welche in den Z. 1548, 1562\nzuitd 1581 unter dem Titel: „Undex tibrorum, quos Clristopliorus Froschoverus\nTiguri hactenus snis typis excudit“ exſdienen ſind. Aber das Hauptvexrdienft\nerwarb ſih F. dur ſeine Vibeldru>e, welche durch Schönheit und Correctheit\nſich ayzzeichneten und von ihm, von groß Folio bis zu Duodez, in allen môg-\n",
+  "records": [],
+  "latency_s": 5.013812629003951,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0148.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}

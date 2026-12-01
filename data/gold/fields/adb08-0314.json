@@ -1,0 +1,18 @@
+{
+  "page_id": "adb08-0314",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Sjeerp G.",
+      "birth_date": "1528",
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "… in die Utrechter Union Antheil. Bald nachher, 1581, ist er gestorben.…"
+  ],
+  "notes": ""
+}

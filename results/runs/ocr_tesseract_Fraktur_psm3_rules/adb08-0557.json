@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0557",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Gemmingen — Gemmingen-Hoxnberg. 557\n\ngefertigt. Ausgeſührt von feinen Entwürfen iſt nur wenig. (Einiges auſ den\nGute Beyuuhuen in Litthauen.) G. ſtarb am 22. März 1868 zu Königsberg i. Pr.\nR. Vergau,\nGennningen: Eberhard Friedrich Freiherr von G., von der Bürger\nLinie des alter nah dem Stammſiß Getaunzingen bei Eppingen in der badiſchen\nPfalz benannten Geſchlechts, in wel<em ſich im 16. Jahrhundert Wolf und\nDietrich als Beförderer dex Reſormation, 1m 17. Fahrhundert Neinhard als\nHiſtoriograph hervorthaten, geb. in Heilbronn au 5. Nov. 1726, gejt. in Stutt-\ngart ant 19. Jan. 1791. Wurde 1748 würtembergiſcher Negierungsrath, 1758\ntitukirter, 1767 wirflicher Geheimer Rath, Regierungsraths=Präſident, Lehenpropſt,\nau<h Präfes des Wechfelgerichis und der Commercial = Deputation. Als reiner,\nunabhängiger Charaftex war SG. hei ſeinen Landsleuten Hhochgeachtet, inbeſondere\nweil ex ſeinen vextrauten Freund, Regierungzrath Huber, dem Haß des Herzogs\nÑarl nicht preiêgab, Gedichte, wel<he an ſeinen Göttinger Lehrer Haller erinnern,\nin den Schriſten: „Poetiſche Blite ms Landleben“ (von Bodmer herausgegeben),\n752. „Brieſe nebſt anderen poetiſchen und proſaiſchen Schriften“, 1753. (Zum\nVerdruß des Verfaſſers an< vou Zacharxiä herausgegeben, 1769.) Anderes in\nden Göttinger Mufenalmanachen von 1771 und 1774. Auch Clavier-Sonaien,\nOffenbach 1786, Viele Buiefe Albrecht v. Hallexs an G. auf dex fönigl. öffentl,\nBibliothef in Stuttgart.\nKazner, Materialien zu einem Dentntal des .….. GV, Frantf, 1791, —\n\nDentmal f#. E. F. v. Gemmingen. Von F. L. Huber, 1793. — Pfaff,\nWürt. Plutarch 1, 90 ff. — Stoex, Chron. Dd, Fam. v. Gemnm. 11, 2,\n51 ﬀ, — Val. auh Nicolais Reife XY, 36 I. Hartmann.\n\nGemutiugen - Hornberg : Otto Freihew von G., geb. in Heilbronn am\nNov. 1755, ſtudirte Juxa, hat auh einige ſtaatswiffenſchaftliche Schriften\nSS Als Hoffaminerrath in Mannheim war ex ein eifriges Mitglied der\nturpfälziſhen deutſ<en Geſellſhaſt, val. die Rhein. Beiträge zux Gelehrſamkeit.\nMit Lalberg befreundet, felbſt Dichter, intereſſirte ex ſich lebhaft für das Mann-\nheimer Theater, auh für Schillers erſte Dramen. Seine Semiramis wollte\nMozart componiren (nicht erhalten). Später überſiedelte G. na< Wien, wo er\n1798—1805 als badiſcher Geſandter wirfte, lebte dann auf ſeinen Gütern, zu=-\nlebt in Heidelberg; geſt. am 15. März 1836, Seine ſchriſtſtelleriſche Thätigkeit\nbeginnt verhältnißmäßig ſpäi und ſ{loß früh mit dem während ſeiner Wiener\nBeit Herausgegebenen „Magazin fix Wiſſenſhaîſt und Litteratur“ (1784 1.) uud\nden paar „Wiener Ephemeriden“ ab. Schon vorher, 1782 },, hatte ex die\nWochenſchrift „Der Weltmann“ veröffentlicht. Seine Dramen, Ueberjebungen\nund ¡renali fiſchen Unternehmungen gehen deutlih vom WM tannheimer Theatéèr\naus. Auch er hat Noufſeau's „Pygmalion“ 21778 übertragen; die ziemlich will-=\nfürliche Proſabearbeitung des Shakeſpeare\" ichen Richard 11, iſt ohne jedes Verdienſt.\nDas ſünfactige Trauerſpiel „Sidney und Silly“ nennt ex in ſeiner Dramaturgie\neinen moraliſchen Schleifftein, dem außex dex Rührung ales fehle, und ſpricht\nvon Freiherrn v. Gugler als Verfaſſer. Den mix wahxſcheinlihen Zufanmmen=\nhang dex „Erbſchaft“ (1779) mit „Dex junge Geizige ober die Erbſchaft“ (au<\nnur „D1e Erbſchaft“ genannt) von Brandes, dex ſein Yianufeript in Mannÿeim\nhinterlaſſen hatte (Meine Lebensgeſhichte 2, 270), fann ih niht erörtern, Fix\ndie Theatergeſchichte iſt no< jeht recht wichtig Die Dalberg gewidmete „Mann=\nheimer Dramaturgie für das Jahr 1779\" (1780). Die einzelnen Stücte führen\nuns waznm, mx man<mal zu ſehr aus dex „Fülle des Herzens“, die neuen Stücke\nund die Mitglieder der Seyler'ſchen Truppe, beſonders Frau Seylex und Borchers\nvor. Die Auffaſſung iſt die eines noblen gebildeten Mannes, der feinen Leſſing\ngelefen hat, aber gern zwiſchen entgegengefehten Standpuntten vermitteln will;\n",
+  "records": [],
+  "latency_s": 7.4695508669974515,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0557.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 436\nDetected 451 diacritics"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0506",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "506 Geiger.\n\nein Freund deg Dihter® Balde, weichem ev 1647 im heftiger Sranfheit das\nReben veitete (Wejteunayer 1868. ©. 85). Waladhias ©. Ichrieb „Borfiitsmap-\nregeln gegen die Wert“, eine Schrüt über Gemüthöfraufbeiten, außerdem eine\n„Pontigraphia oder Brunnen-Bejchreibung des Heilbronueng bey Benedich-\nbeuren“, Münden 1636 md „Margaritologia sive dissertatio in qua demon-\nstratur, margaritas Bavarieas in usu medieinali aequivalere orientalibus et oe-\neidentalibus“, Monachii 1637.\nBol. Dent-Lep-Würdigfeiten zuv Fortführung des jog. Barrajfi Bojei, 1737.\nII. mit den drei in Kupfer gejtuchenen Porträtmedaillen de Daniel, Tobias\nund Malacjias Geiger, ». D. £. von Heiner: Chronif von Nojenheim, 1860.\n&. 176, wo das Borträt des Zobins G. uud dejjen Wappen in Holzfhnitt.\nShbac Holland.\nGeiger; Franz ad. G., Yiltorifcher und Voltsjchriftfteller, geb. am\n7. Decbr. 1749 zu Murnau, ftudirte zu Ettal und Innsbrud, 1773 Srieiter,\nReligionzlehrer und Gefchichtäprofellor amt Gndettencorps zu Mitnchen, dann\narver, F am 14. Detbr. 1841. Unter feinen Schriften jei erwähnt: „Baftorals\nlebe”, 1789; „Untersiht in der Baumgärtnerei”, 1795, „Lebensgejchichte des\nguten und vernünftigen Banersmannes Wendelin’, 1791 (in 3 Auflagen);\n„Soldene Legende der Meltgeihichte”, 1792; „Nenejtes Sitten- und Erempel-\nbuch”, in vier Aufl.\nDal. ©. Baumann, Murnau 1555. ©. 195, Synac. Holland.\neiner: Frang ©., fathoftfcher Theologe, geb. am 16. Mai 1755 zu\nHarting bei Regenäburg, gel. am 8. Mai 1843 zu Luzern. Sein Taufıame\nwar Sodann Vlepomuf, fein Ordensname Franz Zibnities,; im jeinen Schriften\nnennt ex ji Franz, G. machte feine Studien zuerft bei den Sefuiten, dann im\nSeminar der Benebietiner zu Regensburg, 1772 wurde er zu Luzern Irancig-\ncaner (1805 trat er mit päpftluher Erlaubt auß dem Orden au). Nachdem er\n1773 die Gelübde abgelegt hatte, jebte er zu Negenäburg und Würzburg jeie\nStudien fort. 1779 zum Briejter geweiht, war er einige Zeit Xehrer der hebräi-\nihen Sprache zu Regensburg, dann vier Zahre Brofeitor der Boetit und Rhetorik ar\ndem Gynmafiınn feines Ordens in Offenburg (vo er einige Schau- und Singipiele\nbiedtete md Teßtere auch in Mufik feßte), dan Lertor dev Philofophie in Freie\nburg in ber Schweiz. 1788 murde er Sector ber Theologie im stlojter und\nStiftäprediger zu Splothfun, mo av fih nad dem Außbrucdhe dev ranzöfiichen\nKevolution in ein Complolt zur Wiederherjtellung des Königthums durch die\nSchwweizer-Negimenter einließ., 1792 wurde ©. als PBrojeffor der Dogmalit\nund Kirchengefchichte nach Zuzern berufen, 1808 and zum Shocherın an dem\nSt. Lendegar:Stift im Hof ernannt. (Sein Butder Emmeram war Profejlor\nder Philojophie in Zuzen, geit. am 2. San. 1803.) 1819 wurde ©. jeiner\nVrofefjur enthoben. Im Luzern war ©. Theologe der Nunciatur und ein ein-\nHnßreicher Ratbgeber ber Siuneien. Er vermittelte auch vielfach den Berkehr\ndentjcher Bilchöfe und Geiftlichen mit Rom nnd erhielt wiederhoft wichtige Anf-\nträge von der päpitlichen Burie, Die den „Schweizer Theologen” von Rom\naus angebotenen Kirchlichen Nuszeichnungen (Leo XII. fol ihm fogar den Gar-\ndinaldhut angeboten Haben) lehnte er ad. Nu uls Schriftiteller war G. uner-\nmüdet fiir die fatholifche Sade in jtreng Krhlicden Sinne thätie. Er bat kein\ngrößeres Hheologifches Werk veröffentlicht, aber eine große Anzahl von Heineren,\nmeist apologetilchen oder polenuijchen Schriften über dogmatifche, Firchengefhicht-\nliche, Eirchenrechtliche und politifche Gegenjtände,\nFr. Geiger'3 jämmtliche Echriften (bevamdgegeben von Sojeph Wibmer),\n8 Bände, 182339 (der 4. Rand enthält Ueberjekungen, meijt aus bem\nStanzöfitchen). — G. Wiomer, Der tel, Chorhar Fr. Geiger, Laute aus\n",
+  "records": [],
+  "latency_s": 4.636851942996145,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0506.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 445"
+  }
+}

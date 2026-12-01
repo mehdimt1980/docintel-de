@@ -1,0 +1,16 @@
+{
+  "page_id": "adb08-0173",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Wilh. F.",
+      "birth_date": "1802",
+      "birth_place": null,
+      "death_date": "1853-01-28",
+      "death_place": "Belgrad"
+    }
+  ],
+  "review_hints": [],
+  "notes": ""
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0573",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Burchard G.",
+      "birth_date": null,
+      "birth_place": "Schweinfurt",
+      "death_date": null,
+      "death_place": null
+    },
+    {
+      "name": "Johann Andreas G.",
+      "birth_date": "1748-05-12",
+      "birth_place": "Hildburghausen",
+      "death_date": "1831-05-19",
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…n und die Nothwendigkeit einer Regentschaft ausschließt. G. starb im Januar 477. Sein Name war noch 60 Jahre lang der Glanz u…"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0453",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Gebhard IE — Gebhard III. 453\n\ndung, zur Erholung, wie zur Erbauung inZbejondere beigetragen zu haben. Die\nZahl leiner nad; befannien Gompofitionen if eine jehr große; vom geijtlichen\niind zu nennen; zwei Paflionsmujiten, mehrere Weihnuacjtscantaten, zwei voll-\ntändtge Jahrgänge von Kirhenmmejiten und zwar für je einen Sons oder Yeier-\ntag zwei Stüde, „Grbaulide chrijtliche Lehren”, „KRöftliche Lob und Danfopfer”,\nCompofitionen für Geburtisiefte fürftlicher Berfonen; — ala weltlihe: mehr als\n12 Opereiten, bon denen fünf von ber fürftl. Capelle wirtlih aufgeführt wurden,\nüber 100 „Sinfonien und Partien” für den Flügel, Goncerte für Elavier und\nverfhiedene andere Snitrumente.\n\nBal. F. WM. Marpıng’2 Hijl.-frit, Beyträge zur Yumahme der Muiik,\nji. Bd; Gaber’s Hiftor-Viograph. Zerifon der Tonkimitler, ältere (I. Bd.)\nund neuere (IT. Bd.) Ausgabe; Hiller’3 Lebenzbeichreidung berühmter Mufif-\ngelehrten; Döring, in Erf und Bruders Enchklopädie, 1. Sect,, 55. Bb,;\n% 8. Helle, Verz. [hwarjburg. Gelehrten aus dem Anzlande, 3, St. 1833.\nSchulprogr. Anemüller.\n\nGebhard I., Bihet von Gonftanz, geb. 949, F am 27. Auguit 995\n(wahrihetulicher als 996,. G, Hammte ats einem der angejehenjten Hänfer von\nder öftlihen und norböflliden Seite des Bodenferr, van den Ndalrihingern,\nals der jüngite Eohn des Grafen Illvich VI., tweler nad uelundlichen Beweifen\nduch die Erwerbung dev Stellung in Rätien oberhalb, jpäter auch unterhalb\nder Sandauart Seine erexhte Gewalt erheblich vermehrt hatte. Der Peter&hanfer\nMönch nennt den Dater in feiner Stammbaumfegende Nozo von Bregenz, die\nüber der Weburt de3 Sohnes verfiorbene Mutter Dietpurg. ©. famı unter\nBiihot Komad (G. d. Ark.) auf die Conftanger Domfchule und erhielt, al& Kon-\nrads Nachfolger Gaminoli (976—80) geflorben war, von Kaifev Otiv II. Ring\nund Einb. Das bedeutendfte, tvas der neue Bifchof volfbrachte, war die Stil\ntung des Kloiter3 Petorshaufen, auf einem dur) ihn vom Klofter Reichenau\neingetaujchten, Gonitanz gegenüber auf dem rechten Rheinufer Liegenden Grund»\njtüdfe, 983, Bu der reichen Austattung des neuen Gotteshaufes trug G. mit\neinem großen Theile jener Exbgitter bei, vorzüglich im Umiveife des Boden-\nje, Co wurde nicht nur des Gründer: Leben hier in jeiner Stiitimg, aller:\ndings ext im 12. Jahrhundert, befhrichen; jondern der gleiche Mönd) gab ad)\nin jeiner 1156 begonnenen Kloftercxonit, in den Eultwrhitoriic interefjanten\nAblhnitten über die Anfänge von Petershaufen, eine Geigichte des Stifter und\nfeines Haufes. &. Tan jeine Rubeftätte in dev mit großen Wleiße duch ihn\nerrichteten umd verzierten Hirche des Hl. Bapiteg Gregorins zu Petershanfen,\nworauf Fi 1134 am eine erjte Erhebung der Gebeine die Verehrung des Bilchofz\nal3 eines Heiligen nüpfte. Der Name deijelden, die Crinnerung an ihn und\nfeinen Kultus verbindet fh voran mitt dem buch feine Musiicht berühmten\nGehhardäberge oberhalb Bregenz, wo fih in den Nuinen der durch die Schweden\nzerjtörten alten uwbalrihingichen Seite, der Legende nach ber Gebmetäftätte des\nBilchofs, Jeit 1723 die ©, geweihte fleine Wallfahrtstivche exheht.\n\nDie Vita Gebehardi, ed. Wattenbach, fteht in den Mon, Germ., Seript.\nBd, X. ©. 5385— 94; aber ebenfo wiätig find die Nachrichten von Lib. I.\nder Casus monast. Petrishus.. Bd. IX. S, 627—39 (ngl. Neugart, Episcop.\nConstant, Bd. I. &. 2987—306, fowie iiber die Bauthätigfeit in Peterähanjen\ndie Abhandlung Zel’s im Freiburger Didcef.-Arch., Bd. II. ©. 345 ff.)-\n\nMeyer von Kuonau,\n\nGebhard IM., Biihof von Conjtanz, 7 am 12. November 1110. Ein\nSohn Bertolds 1, Bruder Bertold& II. von Zähringen (vgl. Od. II. ©. 555),\nwar G, einer der heftigiten Nortechler der kirchlichen Partei in Schwaben gegen\nHeineidhh IV. — Wolf vor der Mitte des 11. Zahrhunderts gehoren, halte 6.\n",
+  "records": [],
+  "latency_s": 4.445198487999733,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0453.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 447"
+  }
+}

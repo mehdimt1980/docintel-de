@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0140",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "140 Frommann.\n\nandern coburgifchen Dorfe, nach Garuftödt, verfest. Herbjt 1756 Wwinde ev als\n2ohrer der geiechtfchen und der orientaliihen Sprachen an das Gymmafiun an\nGoburg berufen, Ende 1761 zum Director diefer Anfralt ernanıt. Da e8 her\nfümmlih war, dab der Dixertor Dr. theologiae jei, erwarb ih F. im Jahre\n1762 dieje Wiicte an dev Univerjität Mltor). 1771 folgte ex einem Rufe als\nKbt an das mit einer berühmten Schulanfialt verbundene (proteltantifche) Stift\nlofterbergen bei Magdeburg, wo er 1. Detbe, 1774 ftard. Beine zahlreichen\nSchrilten — durchgängig Dieputarionen und Programme — verzeichnet TH. Chr,\nHarles, De vyitis philelogorum nostra aetate elarissimorum Yol. IL, p. 73 =s.\nBurllaı,\n\nroman: 8. % € &., tft am 14. Eepfomber 1765 zu Zillichan ge-\nboven, wo fein Großvater jeit 1726, fein Vater jeit 1757 die Buchdandlung\nde8 1719 vom Nadlermeifter Sammel Steiubart gegründeien Waifenhanjes ge:\nführt, der lebtere fie 1785 cigenthümlich erworben halte, Seme Schulbildung\nverbanfte er dem Privatunterricht de3 reforintrten Bredigers ellin, eines\nKantianers, von 1780 Mi8 1782 dem Symmnafium in Nemruppin, an weldem\nSiupe und Lieberfühn die begabteiten Yehrer waren, und jich ueben der geijtigen\nund jittlichen Nusbildung ihrer Schüler auch deren leibliche Stärtimg md Nb-\nhärtung angelegen em ließen, Sm Detober 1782 kam er auß Prima nad\nBerlin als Lehrling in die Bırchhandhung des allgemein geachteten Miylınz, bei\ndem Männer wie Sedife, Biejter, Zeller, Spalding, Zölleer, Engel, Dohm,\nKuhnt mit feinen beiden Zöglingen, deu Brüdern v. Humboldt, 1. X. haufig\nverfcehrien, denen der gut borgedildete und aufgeivedte Süungling gefallen moßte.\nKanıentlid, war ihm Engel gewogen, wohl wegen ihrer gemeinschaftlicdyen Vor-\nliebe fir die Schanfpieltunjt, die damals in der Döbdelin’fchen Truppe mil\nlet md ander ihre erjien Bliiihen tried. NE älterer Eollege arbeitete neben\ndm, jet Miylius’ Tode (December 1784) alS Führer der Buhbaudiung, Friede,\nDieweg. Sie Ichloifen eine Areundihaft Hirs Yeben und dvererbien jte auf ihre\nSöhne. Nacd Berndigumng der Yehrgeit un Herhit 1785 blieb 5. ala Gehüffe\nim Gefchälte in der frohen Hoffnung, im Nrübjahre mit feinen Vater die Leip-\niger Meffe zu befuchen nnd ihm dan fortan zur Eeite zu ftehen. Da jtarh\ndiefer plöslih am 5. März 1736 mit Hinterlaffıng feiner Wittme, noch eines\njüngeren Sohnes und einer Tochter, deren Itterhalt vom Wortbeitehen des Be-\nthäjtes abding. Die Aufgabe, diefes durch feinen Eintritt in die ihn völlig\nrenden Berhältnifie deffelben zu führen, lag fchmer auf dem noch nicht volle\n21 Jahre zählenden Sünglinge und es bedurfte de3 ernten Zuredenz des väter-\nli) gefinnten Sriedr, Nicolai, ihn dazu zu enmınthigen. Ginmtal entichloffen und\nzu Mintter und Schwefter zurüdgefehrt — der Bruder hatte die landieixthichaft-\nGehe Lafbahn ergriffen — arbeitete er, gefindert dind; die Freunde der Familie,\ndie nächften acht Jahre umter Aufgebot aller Kräite mit folchen Eifer ımd jo\ngutem Grfvige, daß er 1794 die Handlumg fanuımt Haus uud Weinberg feinen\nMiterhen abkaufen konnte, Nun erjt halte er freie Hand zur grökeren Der=\nlageunternehmungen, aut die fein Simum gerichtet war, ımd fand auch) ben dazu\nnöthigen Gredit in dem Vertvanen auf jeine Türhtigfeit, Sein Gedanke war e,\ndas erjte geiegijch-deutfche Mörtrdunch zu verlegen und er gewann daflır den\nBrofefor in Sranffınt a, DO. Schueider Saxo. — Wie eben fein offener Gin\nund daB eigene Bediirinig ihn fchen in dev Snabenzeit den Frennpjchaitsbund\nmit dem Nachbarsfohn Chel, Tpäter mit mehreren Mitfhülern hatte fchließen\nLajfen, jo brachte ihm much das Gejchäftsleden und das gemeinfchaftliche höhere\nSireben zahlveiche Verbindungen mit Sleichgefinnten, von denen hier der Gym:\nnalialdixector Fifcher und der dramatiiche Dichter Contelfa in Hirfhberg genannt\nwerden mögen, mit denen ex auch in den auf Hebtug der Antelligenz und Moral\n",
+  "records": [],
+  "latency_s": 4.383624225003587,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0140.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 429"
+  }
+}

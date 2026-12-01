@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0531",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Seldorp. 801\n\nfaffung fei dem apoftoltjchen Glauben dirrhaus gemäß”. Seht kehrte er aber\nwicht nah Middelburg zurüd, fonderm erwarb fich von feinem Sreumde, Steven\nvan Zuylen von Nyevelt, Commenthur des deutfchen Haufeg zu Uirecht, bie\nPBajtorjtelle dev Martinilirche \"zw Ziel in Gelderland. Seine reformatorische\nBirkfamfeit machte ihn Bald der Heterodorie verdächtig; der Bilof bon Utreht\nunterfagte ihn nach wider ihn erhobener Anklage die freie Predigt, und al auch\nHerzog Karl von Geldern fi zur Bekämpfung der Heberet aufmachte, entzog fich\n&. 1526 der drohenden Gefahr. Zm folgenden Jahre hielt er jich zu Wormg\nauf, wo ev fich verbeirathete, und zu Straßburg, wo er jtch mühlem durch\nPrivatunterricht ernähren mußte, Das Nectorat an der Et, Anufchufe zu\nAugsburg, weldes ev 1551 erhielt, brachte feinen Lebenstumftänden nur geringe\nDBefferung. Az er aber vom Landgrafen Philipp don Hefien an der Maxbınger\nUniverfität 1532 zum Profeffor der Geihichte und 1554 der Theologie ernannt\nwar, fing eine bejjere Zeit fiir ifn am. — Großen Antheil Hatte er von jett\nan an den Meligtonsangelegenheiten Deutjchlande. 1537 mohnte er der In:\njammenfunjt in Echmalfalden umd 1540 dem evangelifcgen Gonbent zu Sagenau\nbet, mar auch unter den Unterzeichnern der hejjifchen Kicchenordnung vun 1539.\nSsrrig ift die Erzählung, fein Top fer Die Folge der Mißhandlungen geweien,\nweiche er auf einer Rete in der Nähe von Braunfchtveig von Näubern zu er»\nleiden halle; denn dielev Vorfall ift unftreitig fehen in das 5. 1525 zu jehen,\nals er nus Wittenberg nach Holland Heimkchrte. Vielmehr vafjte die Peit ihn\n1542 zu Marburg hin, wo jich feine Nuheftätte in der Et, Elifaheihfirche be-\nfindet. ©. zeichnete Äh im mander Hinfieht durch große Gelehriamfeit aus.\nDejonderg aber hai er Berbienfte als Hiflortler. Seriveriug hat uns in jeiner\nDatavia illustrata mehrere Kleinere Schriften Geldenhauer'd aufbewahrt, wie die\n„Historia episc, Ultrajeetinensiun”, „Historia Bataviea*, „De situ Zeclaniae*,\n„Fompa exequiarum Catholici regis Hispaniorum Ferdinandi“ und ander\nWichtiger it fein „Itinerarium“, von Rift und Nohaarbg (Archief DI. IX.\nbl. 509 7) abgedruct, welches feine Reife nad Wiltenberg erzäßlt Seine\nHanptardeit fit jedoch Die „Vita Philippi a Burgundia epise, Ultraject.* zır\nStraßburg herausgegeben, auch von Freherus und Etrnbius, Rer. Germ. Serip-\ntores und Maitharıs, Analecta I, ivteder ahgedruft, Wiewol jeine Bes\nurthetlung Diefex ihm fo nahe befreundeten PBrälaten nicht ganz unpartheiiieh\ntft, zeichnet fich diefe Arbeit doch durch Iebendige Darftellung, wichtigen Inhalt\nund große Sachlichfeit aus, — Auch als Apoluget verdient ©. Beachtung, in-\ndem jein Urbertritt zur Reformation nicht nur einen Bruch mit feinem Freunde\nErasnınz, fonderu auch einen Gederkvieg mit diefem hervomief. As G. nemlic\nin jeinen „Epistolae Erasmi“ umb „Annotationes Erasmi”, weldhe 1529 zu\nStraßburg erfchienen, einige Stellen aus Gragmms’ Schriften anführte, welche\nden Kebermord fadelten, erwedte er dadund deu Heitigen Unmwillen des Rotter-\ndamer's, welcher bekanntlich den Werdacht der Heterodorie ängitlich fürdjiete und\ndaher mit eimer jharfen Gegenfchrift „Contra pseudo-erangelicos“ antwortete,\nUeber die Quellen zu feiner Biographie vgl. van ber Na, Biogr. Woor-\ndenb. und Schul Sacobi im: De Kalender voor Protest. 1862, Zu ber\ngleichen find tpeiter De Hovp Scheller, Gesch. van de Herr. in Nederl, IL,\n©. 178 fi u. Bayle, Dict, hist, et erit. van Siee\nGeldorp Sorking, Maler, war nad von Mander, der ihn Gunldrop\nSorhins nennt, geboren zur Löwen in Brabani im 3. 1559, Nach dem Bericht\ndeffelben Schritfichers fan ©, in feinen 17. oder 18. Jahre nach Antiverpen\nin die Dialergilde zu Frans Franden dem Melteren, jodanıı zu dem Porträt\nmuler Frans Ponrbus, der damals eines großen Namens ftch erfreute. Wird)\n©. kam in Auf, und der Herzog von Terranoda nahm ihn in feine Dienite.\n3,*\n",
+  "records": [],
+  "latency_s": 4.859494549993542,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0531.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

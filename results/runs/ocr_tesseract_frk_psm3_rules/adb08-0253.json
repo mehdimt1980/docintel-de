@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0253",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Fuß. 233\n\nZu Haydn erwarb er fich durch einige Compoſitionen für den Gefang, das\nGlavier und Orcheſter einen wohlwollenden Gönner. Von Wien folgte F. einem\nRu? als Kapellmeiſter nach Preßburg, von wo er nach einer anerkennenswerthen\nThätigkeit nach Wien zurückkehrte, um dort als Lehrer und Componiit zu wirken\nbis an fein jrüh evfolgtes Ende. Er veröffentlichte dem Genre nach Jehr ver-\nichiedene, wirfſaime Compoſitionen und ſchrieb verſchiedene, wegen ihrer |<3nen\nGCinfac<hbeit und ihres Reichthums an Gedanken mit großem Beifall aufgenommene\nOperetten, Duv- und Melodramen (Watwort, Iſaak, Judith, Jacob und Rachel,\nDer Küfig, Pandora s Büchſe u. a.), wie auch eine Ouverture zu Sthillex's\nBraut von Meſſina. Jofeph Kürſchner,\nFUß: Joh. Dominicus F., Philolog und Dichter, geb. zu Düren\n1781 (2), Ff am 31, Zan, 1860 zu Lüttich, 78 Jahre alt. Nachdem ex mehrere\nJahre als Gymnaſiallehrer zu Cöln gewirkt und durch die erfte Aus8gabe der\nSchrift des byzantiniſchen Schriftſtelley5 Joh. Lanrentios Lydos über die Yiagi-\nſtrate des römiſcheit Staats (Paris 1812) ſich einen geac<ßteten Namen als\nPhilolog erworben hatte, wurde er, als die niederländiſche Regierung 1817 die\nUniverſität Lüttich errichtete, als Profeſſor der lateiniſchen Litteratur bezufen, in\nwelcher Stellung er fortan verblieb, bis er aus Nlterzſchwäche in Ruheſtand trat.\nDa ſeiner Ausgabe des Lydos der große Kenner byzantinticher Litteratur Karl\nBerted. Haſe eine litterarhiſtoriſce Einleitung über Lydos und ſeine Schrüten\nvorangeſchuft hatte, beflagt fich F. mit Recht [.„Goethei Elegige XXIII ete,\nlatine redditae“, Leodii 1824, p. 57), daß man dent berühmteren Gelehrten\nauch die f<wierige Bearbeitung des Textes und der lateiniſchen Ueberſeßung beilege,\nein Fehler, der nog in Pauly's Realeneycl. der claſſiſchen Allerthumz3w. IV,\n1281 (1846) aufgewärmt wurde. Schlimmer als diefe Verwechslung iſt der\nUmſtand, daß Imm. Bekter bei feiner Bearbeitung des Lydos für die Bonner\nAuzgabe dex Byzantiner überjah, daß F. bedeutende Nachträge zur Verbeſſerung\ndes Zextes und ſeiner lateiniſchen Neberjſezung in einer Epistola ad Car, B. Hase\n(Leodii 1820) geliefert hat. Sie Beſchäftigung mit Lydos und ſeine Vorträge\nan der Univerſität führten F. anch zur Bearbeitung eines Handbuch2 der römiſchen\nAlterthümer in lateiniſcher Sprache, das in drei Auflagen (zuleßt 1836) erſchienen\niſt. Aber die eigentlich gelehrte Thätigfeit war e3 m<t, die ſeinen Namen in\nweiteren Kreiſen bekannt gemacht hat, joudern feine BVerfuche auf dem Gebiete\nder fateiniſchen Dichtkunſt. Kein Neuerer war für dieſe gelehrte Tändelei fo\nbegeiſtert wie F. ; über den vermeintlichen Werth dieſer geiſtigen Thätigkeit ſpricht\ner fich wiederholt aus, am ausführlichſten in der „Piszertatio de linguae latinae\ncum universo ad seribendum, tum ad poesin uzu. deque pocal et poetis 1neola-\ntinis“. die den „Carmina latina“ (Coloniae 1822) vorangeſchidt iſt. Daß ſeine\nHeberfegungen aus deutſchen und franzöfiſchen Dichtern, befonders aus Goeihe\n(Elegien 2c.), Hökty, Klopſto>, Rückert, Schiller (Glo>e u. a.), A. W. Schlegel\n(„Nom“ und „Die Kunſt der Griechen“), Uhland, Lamartine u. a. eine feltene\nWewandtheit im lateiniſchen Veröban verrathen (bei Balladen verſuchte er es mit\ngroßem Gef<hid auch mit Reimen), iſt unverkennbar. Son im hohen Greiſen=\nalfer veranſtaltete er no€ eine Gefammtausgabe feiner „Poemata latina“, die zu\nLüttich 1855 und 56 in zwei ſtarken Bänden erſchienen iſt. Die zweite enthält\nFuß eigene Gedichte, darunter auch deutſche, die aber großentheilz Rücüber=\njeßungen aus urfprünglic<h lateiniſ<en find. Ueber diefe Grzeugniſſe einer ge-\nmachten Reflexionspoeſie fann ein nog jo nachſichtiges Urtheil nicht mehr Lob\nansſprechen dls jettes, das der Verfaſſer ſelbſt für ſich anſpricht (Praet. p. YI\nzu Bd. I]: In meis earminihus latinitatis potius laudem quam Ppoetae Speetayi,\nZu beinerfen iſt no, daß neben diefer Geſammtausgabe die ſelten geworbenen\neinzelnen Drucke (Roma, elegia Schlegelit“, 1817. „Carmina latina“, 1822.\n",
+  "records": [],
+  "latency_s": 4.202577065996593,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0253.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

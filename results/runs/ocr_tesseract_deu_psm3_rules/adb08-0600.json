@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0600",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "600 Georg, 9. dv, Baiern:Landahut.\n\nden halben Kopf hinweg, Der König änkerte in jenem Echmerze: „Sc habe\n3000 Prinzen in diefem einzigen verloren.” So nage dem Markgrafen diejer\nTod qing, fo äußerte er doc), er fei zufrieden, teil der König unverleht geblieben\njet. Die Peinzeffin Sibylle Magdalena wurde die Gemahlin des Grafen So-\nbanı von Naffaus-Fdjtein. Die erite Gemahlin hatte ihn überhaupt I> Kinder\ngeboren. Als fie im April 1614 gejtorben war, trat ev uoch im Spätherbite\ndefelben Jahres in ben Ghejtaud mit der Sräfin Ngatha von Ciba. Sie\ngebar ihren Gemahle drei Prinzefiinnen, von denen zwei, Aına und Elijabeth,\nfich durch ihre veiche Begabung und Hinterlaffene litteraviiche Arbeiten hevvorthaten,\n3 ihm auch diefe Gemahlin ine Sahr 1621 durd; den Tod von der Seite\ngenommen ipurde, berhetrathete er fich zum dritten Niale mit Elitabeth Stolz,\nder Tochter eines Antınanns von Staunfenberg, Ein Zöchterlein aus vieler\nEhe itarb in frithejter Jugend. Eie pflegte ihm tremlich in jeinem Aller und\nüberlebte ihn m I4 Jahre. Noch immer fehlt eine ausführlihe, auf ardıi-\nvalifche Quellen geftäkte Biographie diefes Vortrefflichen Fürlten.\n2ednderhofe,\nGeorg der Heiche, Herzog von Baiern=Landshut, geb. in Laudshut\nam 15, Ang. 1455, ward bis zum 13. Lebensjahre umter Auffiht der Wlutter,\nAmalie von Sachen, in Burghaufen erzogen. Seitbem er VWtartini 1468 jeinen\nEinzug in Landsgut gehalten, ward er vom Water, Herzog Ludwig dem Reichen,\nbexeit3 zu den Kegierungsgefchäften, befonders zur Berathung der neuen Landes\nerbnung, zugezogen. Seite Verlobung mit Zudmilla, Tochter des Böhmenkönigs\nGeorg Rodiehrad, wurde aus politifchen Gründen rüdgängig und eine Verbindung\nmit Sailer Friedrichd Tochter vergebens angefirebt; am 14. Novbr. 1475 ber\nmähfte ev fie mit Hedwig, Tochter des Königs Kaftıniv IV. von Bolen. Halt\nalle Füriten des jüdlichen und mittleren Beutfehlaud wohnten der Hochzeit bei,\nwo der Sandahnter Hof, dur Keihtgum und Wrunfliebe berühmt, einen alles\nüberbietenden, oft geijilperten Nufwand entjaltete, ln 18. Januar 1479 folgte\n&, dem Vater in der Regierung des Yandshuter und de& damit vereinigten\nSngolftädter Antheils dev bawilchen Yande, Giner jeiner exiten Exrlajje verbot\nallen Amtlenten umd Pflegern Gejchenfe anzunehmen; andere richtete fich gegen\nWalduenvüftung, hohen Zinsfuh, Sleiverprmk; 1501 wurden feine fammtliden\nzahlreichen Nerordunngen in der jogenannten großen Zandreordning Herzog\nGeorgs verbunden. Im Deren mit femem Better Mibredht von Batern-Müncden\nließ G. duch eine Commiffion das Sandreht Katjer Kudwigs umarbeiten, bod)\nIcheiterte die beabfichtigte Neioum damals noch an dem Winerjtreben der Yand-\nfände, die mit Wirbuerguügen bemerkten, weldy’ breiter Strom vömischen Rechtes\nin den aenen Geieken ihve altgemohnten Anfchauungen zu durchbrechen Divhte\nNicht minder nah e& die Ritterfchaft dem SHerzoge übel, daß er dei den Gi:\nnennungen feiner Pfleger und Richter weniger bie Zugehörigkeit zum einheimtfchen\nAdel ala Henning Des vörnijchen Nechtes berücdjichtigte. Wie in Recht uud\nBeamternvejen macht die Regierung bes Herzogs auch in militärtjcher Kirdting\neinen entfehiedenen Schritt auß mittelalterlichen gegen moderne Zuftänbe hin-\nDie Gefahr, die vom Ihwäbiihen Bunde drohte, veranlaßte ihr 1483 ein Hehenpes\nHeer zu werben, für Deiien Unterhalt von den Untertbanen eine Priegsiteuer ge=\nfordert ward. Doc fam e8 nach diefer Seite zu feinem Zufammenjtoge und\nüberhaupt unter Georgs Regierung zu feinen bedeutenden friegerifchen Creignifjen.\nls er 14830 über ein Bierteljafe m Mien verweilte, wo er vom Saifer die\nZehen empfing, hatte ex zwar ein wohlgerülteles Heer bei ), das er gegen die\nZinfen zu führen gedachte, Lich jedoch auf den Rath des Haifers jeine friegerifchen\nMäne jallen, Bergedens bemühte ev fi damal3 eine Ansjöhnung zeichen\nSrtedrih und Mathis von Ungarn herbeizuführen. Zus Anfinnen auf Kriegs:\n",
+  "records": [],
+  "latency_s": 4.559856024003238,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0600.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

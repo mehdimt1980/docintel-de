@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0134",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "134 Fröhlich.\n\nquentur*. Das faiferl. Mänz- und Antikencabinet bewahrt em in Del gemaltes\nBildniß Fröhlich's.\nuy Pflege der Numismatik in Oeſterreich im 18. Jahrh,\n(Wien 1856). Wurzbach, Biographiſches Lex. Menfel, Lex. d. 1750--1800\nverſtorb, teutichen Schriftſteller. € | Werner.\nFröhlich: Friedri< Theodor F., geb. zu Brugg im Canton Aargau\nden 25. Febr. 1803, beſuchte feit 1820 das Gymnaſium in Zürich und bezog\n1822 die Univerſität Baſel, um die Rechte zu ſtudiren. „Neben dieſen wiſſen\nfchaftlichen Studien pflegte er ſein ſchon früh erwachtes muſikaliſches Talent als\nGlavierſpielex und Componiſt. Im Frühling 1825 ging er nad Berlin, 117\ndie Univerſitätsſtudien zu vollenven, erkrankte dort in Folge des entſtehenden\nKampfes zwiſchen dem erwählten Beruſe und der immer ſtärker enwachenden\nNeigung zur Muſik und mußie im Sommer 1824 nach Brugg zurückkehren, um\nfeine Geſundheit wieder herzuſtellen, Nachdem er zwei Jahre dort verweilt und\nſich faſt ansſ<licßlich mit Muſik beſchäftigt hatte, ging er 1826 mit Unterſtüßung\nſeiner Regierung wieder nach Berlin, um ſich ganz dex Kunſt zu widmen. &r\nnahm theoretiſchen Unterricht bei Zelter und Bernh, Klein, wurde befreundet\nmit F. Mendelsſohn = Bartholdy und verblieb bis 18390 in Berlin, in welchem\nJahre er als Muſtkdirector nag Aarau berufen wurde. Dort leitete er einen\nGeſangverein, ein Dilettantenconeert, die Geſangsſtundein der Stadt= und LCan-\ntonsſchule und ertheilte eine Menge Privatſtunden. Als Componiſt entfaltete\nF. eine außerordentliche Fruchtbarkeit. Er ſchriveb viele Bocal= und Inſtxumeutal=\nwerke, darunter ein Weihnachts- und Paſtion3-Oratorium, eine Pfingſtcantate,\nein zwöltfſtimmiges Iliserere, den 1. Pjalm für Chor und Orcheſter, 20 Mo-\ntetten, 40 Choxlieder, eine große Menge ein= und mehrſtimmige Lieder, zwei\nSinfonien, einige Streichquartette, 19 Clavierſonaten 2. Cine ſo erſtannliche\nThätigkeit erſchöpfie die Lebenskraſt Fröhlich's, Zu einem Anfall von Schwer=\nmuth ertränkte er fich am 16. Octhr. 3836 in der Aare,\nAllgemeine muſikaliſche Zeitung, Leipzig 1837, S. 375 ff.\nFürſtenau.\nFröhlich: Johann F. von Gott, Philolog und Schulmaun, geb. zu\nMarkt Biſſingen in Shwaben am 1. März 1780, | am 31. Jan. 1845.\nJachdem er das von Geiſtlichen gefeitete Gymnaſium und Lyceum zu Ellwangen\ndur<hgemacht hatte, ftudirte er zuerſt Theologie 1797--99 zu Dillingen, dann\nIurisprndenz 1802--4 in Land3hut; da aber auch dieſes Fach ſeinen Neigungen\nnicht entfprach, erhielt ex auf die Empfehlung eines Freundes, der ſeine Vorliebe\niur ſprachliche und philoſophiſche Studien kannte, eine Lehrerſtelle an dem tieu\nvrganiſirten Gymuaſinut zu Kempten 1304. MWMWiewol ey ſür das Lehrfach leine\nbejondere Borbereitung mitbrachte und exft als Lehrer ordentlich zu lernen an=\nfing, überwand doch die Energie ſeines Willens alle Hinderniſſe und ex ward ein\ntüchtiger Lehrer. 1817 wurde ex an die Oberclaſſe nach München verſekht und\n1823 zum Recior der Anftalt (des damaligen alten, jezigen Wilhelms-Gymna-\nſium3) ernannt, welche Stelle er his zu ſeinem Tode bekleidete. Als ein Mann\nvon Charakter, der nichts Jeiner Wixde vergab, wußte ex unter ſchwierigen Ver-\nhältniſſen immer ſein Anſehen zu behaupten. Als Lehrer war ex zu troen,\num anregend zu wirfen, weil ittan aber ſeine Kenntniſſe ſhäßte und den Ernſt\nſeines Strebens fühlie, entging ihm nicht die allgemeine Achtung feiner Schüler.\nImmer an ſich fortbildend, verwendete er jede freie Stunde =- ſolche hatte ex\nbei fümmerlicher Beſoldung und zahlreicher Familie lange Zeit nur wenige --\nzum Studium der alteit Claſſiter, dexen Heilung von itbexlieſerten Schäden ihm\nzu einer wahren Herzensangelegenheit wurde, Seine zahlreichen Verbeſſerung3-\nvorſchläge zu Catatlus, Phaedrus, Horatius, zur lateiniſchen Anthologie, Tacitus,\n",
+  "records": [],
+  "latency_s": 3.9423424389970023,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0134.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 438"
+  }
+}

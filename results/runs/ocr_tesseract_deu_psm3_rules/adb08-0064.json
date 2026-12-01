@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0064",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "64 Friedrich.\n\nSriedrih: Andreas $., Bildhauer, geboren den 17. Janıar 1798 zu\nHappoltsweiler im Obereljoß, Sohn eines einheinmtichen Hoßbildnerw; begtht\nfi im &. 1815 nach Wien, wo er fich unter der Zeitung des Bilbdauers\nFilcher zu einem angeborenen Berufe vorbereitet, Nach nenmmonatlichenm Antent-\nHalt zieht er nad) Dresden int die Werkftatt Pettrich’s, hört Bötticher’s Vor\n(efiingen über Antifen. — Im 3. 1819 fiedelt er nach Berlin, erwirbt Sıha-\ndow’s Gunlt und liefert die Figur einer auf dem Sonnenwagen einher ziehendeit\nPictoria. In Parts jegt er jeine Ausbildung unter Bofio fort, Sm SS. 1824\nbetritt er ben claffifchen Boden Roms, verfertigt unter Thorwälnfen’s Leitung\ndas Bild der Nymphe Alja, welches er der Stadt Straßburg verehrte. — Hier\nihfägt er von 1826 feinen bleibenden Wohniig auf. 1827 fertigt er ein to=\nIoftalea Porträtbild von Iurenne, beftimmt als Medaillon einen Obeliäten im\nbadiichen Dori Sasbad) zu zieren. Um biejelbe Zeit arbeitet er an einem Mte-\ndaillon in Sanditein, Erwin umb feine ziver Kinder — den Sohn und bie\nlegendenhafte Sabine — vorjtellend. Ein Hanpiwert Arievrich’3 ijt wol das\nihöne Standbild des Straßburger Biichoj® Werinhar, des Hauptgränders des\nromanijchen Münfters; e3 ft im Dome, der aftronomitchen Uhr gegenüber, anj-\ngeftellt. — Für Gebweiler bearbeitele ex eine mater dolorosa, für Babern bie\ncolofiale Figur des Stadtwappen, eines Einhorns, — Auf 1837 Takt fi dag\nMedaillon des einheimifchen Dichters, Ehrenfried Stöbers, zurlidführen, e& ziert\nden Kirchhof St. Gallen. Den badiichen Fleden Steinbach verehrte er das\nStandbild Emvins (Erwin d. Steinbadh), und erhielt dagegen das Ehrenbürger\nrecht, einen goldenen Focal und dom Großherzog don Baden den Orden des\nAüfriuger Löten. Giner Hingeichiedenen Gattin und einer Tochter midniete er\nein Grabdentinal anf den St. Helenen-Sriebhof, Die Gewandung diejer Er-\ninnerungsbildaiffe ift geichidt behandelt. Huch für mehrere Preivatperionen,\nvw. a. für ben franzdjtichen Maler Gnerin derfertigte er Grabmonumente. —\nSm 3.1850 bejchenite er den Gottesader Baden-Baden mit einer Yymbolifchen\nFigur, die wir aber birrchans nicht als gelungen bezeichnen, obgleich fie ihm\nBoral und Ehreubürgerreht eintrug.- Die Kirche don Bretten befibt eiien bon\n3. gemeilelten Welandhthon, Offenburg die Statue ded enaliichen Nomirals\nDrake, Achern die von einem Genius befränzte Büfte des Großherzogs Leopold,\nRappoltsweiler, Ariedriche Geburtäftadt, eine allegozriiche Darfteflung der hert-\nfichen Localität, Holmar das Piejfeldentmal, eine der Dejten Lerftungen des\nKünftlers, nur ift demjelben leider nicht die gedührende Stefle in Stadiparf\nangeiviefen; es fteht hinter dem fjtädtifchen Mujenm. Das Denkmal für Stadi-\nmeiiter Safob Sturn wınde den 17. Sum 1870 im Hofe des proteftantifchen\nGymnafiums zu Straßburg eingeweiht, aber einige Monate nad) der Belagerting\ndurch eine eingeriffene Maxer zerichinettert. Bir mußten mehrere Arbeiten des\nfruchtbaren Künjtlers unerwähnt lajfen, ditifen aud) mit Verichiweigen, daß\nmehreren derielben die Rufe und das Ebenmad eines nad) clajfiichen Miujtern\nGebildeten abgehen. Die Ehvengaben und Diplome, die ihm im feiner langen\nLaufdahır zu Theil wurden, legte er vor einigen Jahren in die Hände des\nUniverjitätsoberbibliothelars Barak nieder. — Von Alter und anderen Heims-\njuchungen Yeigebengt, verftard ex den 9. März 1977,\n\nDer elfähiiche Bildhauer Andreas Friedrich, eine (paneghriftrende) bio»\ngraphiihe Stizze von Guflan Mühl, Straßburg 1876 in 12, — Jonmal\nd’Alsace n. 61, 1877, 8. Shad).\n\nSrledri: Caspar David %., geboren am 5. September 1774 zu\nGreifswald, gejtorben, ala Profejior an der Kunftalademie zu Dresden, am 7.\nMai 1340, zeichnete ih in der Landichaftsnsalerei durch eine eigenthüimfiche,\npoetifch gejärhte Richtung aus, welche diefer am Schluß des 18. Jahrhunderts\n",
+  "records": [
+    {
+      "name": "Caspar David %.",
+      "birth_date": {
+        "year": 1774,
+        "month": 9,
+        "day": 5,
+        "approximate": false
+      },
+      "birth_place": "Greifswald",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geboren am 5. September 1774 zu Greifswald"
+    }
+  ],
+  "latency_s": 4.650831027000095,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0064.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

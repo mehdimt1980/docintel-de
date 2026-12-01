@@ -1,0 +1,52 @@
+{
+  "page_id": "adb08-0064",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "64 Friedrich.\n\nFriedrich: Andreas F., Bildhauer, geboren den 17. Januar 1798 zu\nRappolt3weiler im Oberelſaß, Sohn eines einheimiſchen Holzbilduers; begibt\nfich im Z. 1815 nach Wien, wo ex ſich unter der Leitung des Bildhauers\nJiſchex zu einem angeborenen Berufe vorbereitet. Nach nemmnonatlichem Aufent-\nhalt zieht ex nach Dreöden in die Werkſtatt Pettrich's, hört Bötticher's Vor=\nleſungert über Antifen. = Im IJ. 1819 ſiedelt er nach Berlin, erwirbt Scha-\nbow's Gunſt und liefert die Figur einer auf dem Sonnenwagen einher ziehenden\nVictoria. Zn Paris ſett er ſeine Ausbildung unker Boſiv fort. Im IJ. 1824\nbetritt er ven claſſiſchen Boden Roms, verfertigt unter Thorwäldfen's Leitung\ndas Bild dex Nymphe Alſa, welches ex der Stadt Straßburg verehrte. =- Hier\nſchlägt er von 1826 feinen bleibenden Wohnſik auf. 1827 fertigt er ein tov=\nloffale2 Porträtbild von Iurenne, beſtimmt als Medaillon einen Obelisfen im\nbadii<en Dorf Sasbach zu zieren. Um dieſelbe Zeit arbeitet ex an einem Vie=\ndaillon in Sandſtein, Exwin und feine zwei Kinder = den Sohn und die\n(egendenhafte Sabine =- vorſtellend. Ein Hauptwerk Friedrich's iſt wol das\njhöne Standbild des Straßburger Biſchofs Werinhar, des Hauptgründers des\nromaniſchen Münſters; es iſt im Dome, der aſtronomiſchen Uhr gegenüber, auſ-\ngeſtellt. = Für Gebweiler bearbeitete ex eine mater dolorosa, für Zabern die\ncoloſſale Figur des Stadtwappens, eines Cinhorns, =- Auf 1837 läßt fich das\nMedaillon des einheimiſchen Dichters, Chrenfried Stöber's, zurücführen ; es ziert\nden Kirchhof St. Gallen. Dem badiſchen Fle>en Steinbach verehrte ex das\nStandbild Erwins (Erwin v. Steinbach), und erhielt dagegen das Ehrenbürger-\nvecht, einen goldenen Pocal wid vom Großherzog von Baden den Orden des\nZähringer Löwen. Ciner hingeſchiedenen Gattin und einer Tochter widmete ex\nein Grabdenfaral auf dem St. Heleien-Friedhof, Die Gewandung dieſer Ers\ninnerung3bildniſſe iſt geſchi&t behandelt. Auch für mehrere Privatperfonen,\n1. a. für den franzöſiſchen Maler Guerin verfertigte er Grabmonumente. =\n&m 3. 1850 beſchenfte ex den GotteZarker Baden-Badens mit eimer ſymboliſchen\nFigur, die wir aber durc<ans nicht als gelungen bezeichnen, obaleich ſie ihm\nPocal und Chrenbürgerrecht eintrug. Die Kirche von Bretten beſihbt einen von\nF. gemeiſelten Melanchthon, Offenburg die Status des engliſchen Admirals\nDrake, Achern die von einem Genius befränzte Büſte des Großherzogs Leopold,\nRavppoltsweiler , Friedrichs Geburtsfiadt, eine allegoriſche Darſtellung der hert=\nlichen Localität, Kolmar das Pfeſſeldenkmal , eine der beſten Leiftungen des\nKünſtlers , nur iſt demſelben leider micht die gebüßrende Stelle im Stadipaxk\nangewieſen; es ſteht hinter vem ſtädtiſchen Muſeum. Das Denkmal ſür Stadt\nmeiſter Zakob Sturm wurde den 17. Jum 1870 im Hofe des proteſtantiſchen\nGymnaſiums zu Straßburg eingeweiht, abex einige Monate naß der Belagertng\ndurc eine eingeriffene Maier zerfc<mettert. Wix müßten mehrere Arbeiten des\nfzuchtbaren Künſtlers unerwähnt laſſen, dürfen auch nicht verſchweigen, daß\nmehreren derjefben die Ruhe und das Ebenmaß eines wach claſſiſchen Muſtern\nGebildeten abgehen. Die EChrengaben und Diplome, die ihm in ſeiner langen\nLaufbahn zu Theil wurden, legte er vor einigen Jahren in die Hände des\nUniverſitätzoberbibliothefars Bara nieder. =- Von Altex und anderen Heims\nſuchungen Heſgebengt, verſtarb er den 9. März 1877,\n\nDer elſäßijche Bildhauer Andreas Friedrich, eine (panegyriſtirende) bio=\ngraphiſche Stizze von Guſtav Michl, Straßburg 1876 in 12, = Journal\nd'Algsace 11. 61, 1877, 2. Spach.\n\nFriedrich: Ca3par David F., geboren am 5. September 1774 zu\nGreifswald, geſtorben, al3 Profeſior an der Kunſtakademie zu Dresden, am 7.\nMai 18409, zeichnete fich in der Landſchaftömalerei durch eine eigenthümliche,\npoetiſch gefärbte Richtung aus, welche diefex am Schluß des 18. Jahrhunderts\n",
+  "records": [
+    {
+      "name": "Andreas F.",
+      "birth_date": {
+        "year": 1798,
+        "month": 1,
+        "day": 17,
+        "approximate": false
+      },
+      "birth_place": "Rappolt3weiler",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geboren den 17. Januar 1798 zu Rappolt3weiler"
+    },
+    {
+      "name": "Ca3par David F.",
+      "birth_date": {
+        "year": 1774,
+        "month": 9,
+        "day": 5,
+        "approximate": false
+      },
+      "birth_place": "Greifswald",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geboren am 5. September 1774 zu Greifswald"
+    }
+  ],
+  "latency_s": 4.077948035002919,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0064.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

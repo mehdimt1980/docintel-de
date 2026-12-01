@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0191",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Fuüſting = Füiſting. 191\nVerfaſſers ſtärker als in dem gedruckten Werk ſich ausſpricht, befinden ſich auf\nder Göttinger Biblioihek.\nNeuer Nefrolog der Deutſehen, 1838, Waßgenmannn\nFiiſting: Georg F., geb. zu Münſter um 1610, geſt. zu Liezboxn am\n6. Septbr. 1668, trat am leßtgenannten Orie 1629 in den Benedickinerorden,\nlegte ein Jahr jpäter bie Gelübde ab und empfing 1635 die Priefterweihe, Ex\nhatte nachweizlich nur daz Amt eines Kellners, dantt ungefähr ein Zahr\nlang das Conifeſſariat in dem Benedietineſſenktloſter auf dem Gerirudenberge bei\nOsnabrü& befleidet, als ex nach dem Tove ſeines Abtes Herman zur Geiſt atu\n29. März 1651 die Würde des Abts erlangte, in welche ex zu Münſter dur< den\nBiſcho3 Chriſtoph Bernard v. Galen eingeweiht wurde. F. hat mit löblicher Gewandt-\nheit da3 Steuer des Kloſters als Religioje wie als Oetonom geführt und fich vor\nanberen Würdenträgern namentlich dadur< ausgezeichnet , daß ex die Geſchichte\nSieSborns und einiger ihm untergeorbneter Frauenklöſter beſchrieb -- ein Hiſto=\nriſches Streben, wozu ihm in Münſter vielleicht die Arbeiten ves Dombvechanten\nvon Mallin>rodt und das welthiſtoriſche Treiben dex Geſandten, welche zu\nMünſter und OsSnabrücf den wejttäliſchen Frieden vorbereiteten , näheren Unloß\ngab. Sie bis 1522 veichende Kloſterchronit Liezborns hat er in den „Memora-\nbilia Liesborvpepszia\" (Ms.) jelbjtäundig biz zu Jeinem Negierungsantritie fort\ngefeßt, die früheren Zeiteit zwar an dem Faden der älteren Chroniken behandelt,\njedoch mit ſo vielen neuen Zuſäßen aus Urfunden und Handſchriften, daß auch\nder dieSſeitige Theil einen gewiſſen originalen Werth beanfprußt. Ohne Frage\nſtamuen von ſeiner Hand auch die Hronitalen Beichveibungen dex Benedietineſſen=\nflöſter Veberwajſer und Aegidi zu Münſter, Vinnenberg bei Waxendorf und\nWietmarſi<en im Bentheim'fchen, welche um 1732 P. Woljgang Zurmüßlen,\nein Anverwandter des gelehrten Scholaſter3 Rünmng, fait wörtlich in die\n„Deseriptiones Abbatiarum Liesborn, Marieafeldt, UeberwasSer. Sanet-Tlien,\nVinnenberg et Wittmarschen . . .“ (Ms.) übernahm. AMWährend er für Binneu=\nberg über eine Hronologiſche Auizählung der Aebtiſſinnen, bei Wietmarſchen über\ndie Stiftung und Stiftungsurfunde wicht hinausfömmt, hat ex bei allen übrigen\nKlöſtern den Stoff nach den Regierungsjahren der Arbte und Nebtiſſinnen ab=\ngetheilt und mit Ausfcheibung der politiſchen Clemente namentlich die Cultur,\nven geiſtlichen und fäeularen Zuſtand berüdſichtigt, vehtorts Urfunden, glaub=\nhafte Raudbemerfungen zu den älteren Chronifen und vorgeſundene Hiſtoriſche\nAufzeiHnungen in ſeine Darſtellung auſgenommen, ſv in die Jemorabilia eine\n„Relativ de religqniis Liesbornae venerandis“ und zum Leben Jeines Borgängers\nHermann deſjen geſchichtliche Notata über die Kloſternmühlen, Außerdem tvagen\ndie Bitcber und diplomatijchen Schriften de3 Kloſters ſo treffende Erläuterungen\nund Vemerfungen vorn feinex Hand, daß man ihn unbedingt zu den gründlichſien\nHiſtoxiographen deſſelben zählen muß,\nVgl, meine Chroniſten des Kloſters Lieaborn 1866, S. 68 ff., 76 |f.\nNoLvdhHoff.\nFülſting: Wilhelm F., Botaniker, geb. am 18. Juli 1339 zu Münſtex\nin Weſtfalen , geſt. ebendaſelbſt am 17. Novpbr. 1870, Sohn des Juſtizrathes\nEdmund 5. Nach Abſolyirung dez Gymnaſiutys ſeinex Vaterſtadt bezog ex die\nUniverſität Vonn, um Rechtzwiffen]<ait zu ſtudiren, wandte ſich aber bald ganz\nder jrüher mit Vorliebe nebenher getziebenen Botanif zu. Seine weitere wiſſen=\njhaftliHe Ausbildung fand er an der Akademie zu Münſtex und beſonders an\nven Uniwerfitäten Münden und Verlin. An leßterer erwarb er ſich am 9. Aug.\n1865 mit der werthvoſlen Abhandlung .„De noummilis apothecii lchemm evgl-\nyendi rationibus“ den philsfophiſchen Docetorgrad. In den Jahren 1867 umd\n1868 veröffentlichte ex in der botaniſchen Zeitung zwei Abhandlungen: „Zur\n",
+  "records": [
+    {
+      "name": "Wilhelm F.",
+      "birth_date": {
+        "year": 1339,
+        "month": 7,
+        "day": 18,
+        "approximate": false
+      },
+      "birth_place": "Münstex",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 18. Juli 1339 zu Münstex"
+    }
+  ],
+  "latency_s": 4.059921538995695,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0191.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

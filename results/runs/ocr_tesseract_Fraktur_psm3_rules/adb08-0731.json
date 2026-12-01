@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0731",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Gerdes. 731\n\nCin umfaugreicheres Urkundenbuch hauptfächli<h für die Zeit der Reſormation\naab G. von 1748 an bis 1763 unter dem Tiiel: „Serinium antiquariunm sive\nmiscellanea Groniugana uova“ in $ Bänden heraus, worin eine große Menge\nwichtiger Urfunden, Lebensbeſchreibungen 1c. mitgetheilt wixd, G. hat für ſeine Zeit\nfür die Reſormationsgeſchichte Au2gezeichnetes geleiſtet, was um fo mehr anzuerfennen\nift, da er fich die Tocumente nux mit Mühe verſchaffen tounte. Nach feinem Tode\nerfien auch ein Werf liber die Neformation in Ftalien unter dem Titel : „Spe-\neimen Italiae reformatae, herauëgegeben von Hollebed“, Leiden 1765, 4, Die\numfangreichen hiſtoriſchen Aufzeichnungen des Wefeler Paſtors Anton van Dorth,\nwelche jeht im Staatëarchiv zu Düſſeldorf aufbewahrt werden, ſind dent au2ge-\nzeichneten Manne troß ſeiner Bemühungen leider niht zu Geſicht gekommen.\nDie Verdienſte von G, wurden übrigens ſchon zu ſeinen Lebzeiten vielfach aner=\nfannt, ſo ward ex z. B. Mitglied der Akademie der Wiſſenſchaften zu Berlin.\nNeber fein Leben |. eine autobiographiſhe Skizze în den Miseell.\nDuisburg. T, 126 ff. und eine Erweiterung derſelben in den I3liseell. Gro-\nningana I. 178—184. 6G. Nrai.\nGerdes; Geoxg Guſtav G., geb, am 8. Jan. 1709 zu Wismar, geſt.\n1758 zu Stettin, Sohn des 1725 geſtorbenen Secretärs beim ſ{<wediſhen Tri-\nbunal zu Wismar, Joachim Henning G. Er ſtudixte nicht, wie ſi< angegeben\nfindet, zu Roſto>, wool aber zu Helmſtädt, wofelbſt er auf Grund der ..Disse1-\nratio inanenr. prasmatica de debitis ex feudiz praecipue Pommeranîae eol-\nvendis* Ilclmetadii 1732 Doctor der Rechte wurde. Noh in demjelben Jahre -\nxat ex die Advocatux und Procuxatuxr bei dem Tribunal ſeiner Vaterſtadt an,\nwurde 1743 Senator und ging das Jahr darauf als fönigl. preußiſcher Juſtrzz\nrath und Stadtſyndicus na<h Stettin, Zn den Jahren 1756—44 gab ex zu\nWiêmax Hexau2 „Nüßliche Sammlung verſchiedener guten Theils ungedvru>ier\nSchriften und Uxkfunden, welche die Me>lenb. Landesrechte, Geſchichte und Ver-\nfaſſung erläutern fönnen.“ Als Mitglied der zu Greifswald unter dem Namen\nCollectorum bistoriae et iuris patriï gebildeten Geſellſchaft nahm er regſten Ans\niheil an der Bearbeitung der in zwei „Ausfertigungen“ 1747 und 1756 ex=\nſchienenen „Auserlefenen Sammlung verſchiedener Nachrichten zur Kenntniß bes\nHerzogthums Vor- und Hinterpommern, wie au der Jnſel Rügen.“ Die zweite\nAusfertigung iſt ſein alleiniges Verdienſt. Noch ſeien zwei Lrudſchriſten aus\nden Anfängen feiner littexariſchen Thätigteit erwähnt: „Dies. Je eo. quod ju-\n¿tum cet in casu dubige ac litigioszac sncressionis principnm“, Hamburg 1759\nund „Diss, cpist. ad Ang, Balthazarem de iurisdictione criminali acadénmtis\nspeciatun Gryphicac competente“, Vismariae 1734.\nBgl. Adelung und Jöcher Tl, 1414. Bernh, Krey, Beiträge zur Meckl.\nFirchen- und Gelehßhrtengeſchichte T, 307, Schirrmacher.\nGerdes: Philipp Balthaſar G. — aus einer alten me>lenburgiſhen\nna< Pommex1n übergeſiedelten Familie, welche cine Lilie zwiſchen Blumenzweigen\nim Wappen führt und aus dex zahlreiche Paſtoren, Gerichts- und Rathésmitglieber,\nunter ihnen auch dex Tribunalsvräſident David Georg von G. (1726—29)\nhervorgingen — geb. zu Greifêwald 1680 7 November 1736, wax dex\nSohn des Profeſſors und Hofgerichtädirectors Friedrich G., geb. 1634, geſt.\n1696, ane namhaften Zuriſten, deſſen Schriîſten Auguſtin Balthaſar\n(fd. 1729 in 2 Vänden heraugab. Nachdem er die Gymnaſien zu (reift\nwald und Stralſund beſucht hatte, ſtudirte ex ſeit 1698 in Greifêwald und Halle\ndie philoſophiſchen und Rechiêwiſſenſchaften und begab fich dann na< Ro-\nſtoë zu ſeinem Schwager, dem herzogl. me>tenburgiſchen Regierungzrathe\nAarob Valihafax, um ſi für die juriſtiſthe Praxis auszubilden. Nach Greifs-\nwald zurlüi>getehrt, begann er dieſe Lauſbahn und ward zugleich 1708 Kcentiat\n",
+  "records": [],
+  "latency_s": 6.576386605993321,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0731.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 427"
+  }
+}

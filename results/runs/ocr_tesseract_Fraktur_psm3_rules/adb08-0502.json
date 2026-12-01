@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0502",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "502 Geier.\n\nſch öpſliche Fundgrube deutſcher Gelehrſamkeit, dem Gelehrten und dem Nechts=\nlehrez unentbehrlih, für die erſten ſtudentiſhen Bedürfniſſe weniger geeiguet,\nauh (na< dem Plane und Willen feines Vexrſaſſexs) mehr Grundriß als aus=\ngeführtes Lehrbuch. Auf die Strgfrechtstheorien geht es m<t ein. Außerdem\nverdanken wix G, die folgenden Schriften. Sein, dur<h den Aufenthalt in\nGriechenland hervorgeruſenes Erſtlingswert war die „Darſtellung des Rechtszu=\nſtaudes in Griechenland während der tlirkiſchen Herrſchaft und bis zur Ankunft\nKönig Otto's 1.*, 1835, eine geiſtvolle, hochintereſſante, über ihren Gegenſtand\nlehrreihſt au}klärende, Geib's ganze wiſſenfchaſtliche Art bereits exkenneu laſſende\nSchrift, Jn den Jahrgängen 1836, 37, 38, 39, 40, 45 und 47 des Archivs\ndes Criminalre<ts veröffentlichte ex im Ganzen ſe<s8 Abhandkungen, welche\nſämmtlih durch die hervorgehobenen großen Vorzüge ihres Verfaſſers ausgezeichnet\nſind. Sie haudeln namentlich über die Nothwendigkfeit einer vergleichenden Be-\nrüdjihtigung dex neueren Stra]geſeßbücher bei Darftellung des gemeinen deutſchen\nCriminalre<his, über den Einfluß des Zrethums in BVezug auf das Object im\nStrafrecht, über die Grenze zwiſchen civilre<tli<em und eximinellem Betruge,\nüber die „Behaltung“ im Art. 159 dex Carolina, ſowie über andere wichtige\nFragen des Strafrechts. Gelegentlich des Antritts jener außerordentlihen Pro-\nfeſſux in Züri veröffentlichte G. ein Programm: „De confessionis eﬀectu in\nprocessu criminali Romanorum obsecryationes aliqguat* (‘Turici 1837), welches bereits\nſeine Vertrautheit mit den Alterthümern, ſeine Belefenheit in deren juriſtiſhen\nund nichtjuriſtiſchen Schriftſtellern offenbart. Durch die Bewegung des F. 1848\nwurde hervorgerufen: „Die Reform des deutſchen Rechtslebens“, 1848, welche\nSchrift ſich über alle Gebiete des Rechts und ihre Reform verbreitet. Die\nAusführung anderer litterariſher Pläne, zu denen zum Theil ſehr weit angelegte\nVoxarbeiten bereits gemacht waren, iſt leider dur den zu ſcüh eingetretenen\nTod vereitelt worden ; es kaun deëhalb nux no< auf einige kleinere Arbeiten int\nNeuen Nekrologe der Deutſchen, 12. Jahrg. 1834, in den Kritiſhen Jahrbüchern\nfür deutſche Rechtswiffenſchaft von Richter und Schneider, 8. Jahrgang 1844\nund ein Rechtsgutachten in Unterſuchungsſachen gegen Leodegar Oëswald, betr.\nBeleidigung, Verleumdung, Betrug, Auſreizung 1850, aufmerkſam gemacht\nwerden,\nLuedex, Guſtav Geib, Sein Leben und Wirken, Leipzig 1864, Engel=\nmanu. (S<hletter's Fahrbicher ver deutſchen Rechtswiſſenſchaſt, X. Bd, 2. H.\nS: 171. Dex Gerichtsfaal 16. Jahrg. [1864] S. 319, Münchener krit.\nVierteljahrsſ{<rift V1. S. 321. ODeſterreichiſhe Bierteljaßhrſchriſt, XY, Bd.\n1, H. Litteraturblatt S. 5). Luedex.\nBeier: Florian G., flammte aus einem ausgeſtorbenen fränkiſchen\nAdelsgeſchlecht, das eine Burg in Giebelſtadt bei Würzburg beſaß. Seine\nJugend liegt im Dunkel, Ex war unter-denen, wel<he Gö von Berlichingen\n1519 zu Möcfmühßl gefangen nahmen. Daß ex ein Genoſſe ver Si>kingen*ſchen\nUnternehmung geweſen ſei, iſt nux Vermuthung. Als dex Bauernkrieg Franken\nergriff, übernahm er die Führung der Bauern der Notenbitrger Landwehr , die,\nuntermiſ<t mit einem Fähnlein angeworbener Landsknecßte, untex dem Namen\nder „ſchwarzen Schaar“ durch friegeriſ<he Zucht und Rüſtung ſich auszeihneten.\nDie ſchwarze Schaar, wie diejenige Jä&lein Rorbach's von Böckingen, ſchlug ſth\nzu dem „Hellen, lichten Haufen Odenwalds und Refarthals“, An deſſen Spitze\nſtand Georg Meßbler, ein Heruntergekommener Wirth aus dem kurmainzifchen\nFle>ten Ballenberg, wöhrend Wendel Hipler, ehemaliger Kanzler des Grafen\nvon Hohenlohe, ehrgeizig und gewandt, als geiſtiges Haupt gelten konnte, Ihm\nfam es darauf an, den Adel für die Bewegung zu gewinnen, indeß Florian G.\nes allen an Haß gegen ſeine Siandesgenoſſen zuvorthat und gelegeuntli<h dafür\n",
+  "records": [],
+  "latency_s": 6.033006618999934,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0502.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 459"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "page_id": "adb08-0064",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Andreas F.",
+      "birth_date": "1798-01-17",
+      "birth_place": "Rappoltsweiler",
+      "death_date": null,
+      "death_place": null
+    },
+    {
+      "name": "Caspar David F.",
+      "birth_date": "1774-09-05",
+      "birth_place": "Greifswald",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…er sich unter der Leitung des Bildhauers Fischer zu einem angeborenen Berufe vorbereitet. Nach neunmonatlichem Aufenthalt zieht…",
+    "…eder. – Von Alter und anderen Heimsuchungen tiefgebeugt, verstarb er den 9. März 1877.…",
+    "…aspar David F., geboren am 5. September 1774 zu Greifswald, gestorben, als Professor an der Kunstakademie zu Dresden, am 7. Mai 1…"
+  ],
+  "notes": ""
+}

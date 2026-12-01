@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0146",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "146 Froriep — Froid.\n\nGeneseos eodiee contra Bellarminum“), \"außerdem „Dissertationes theologieae\nıle Augustanae Confessionis materia, fundamento et forma” und „Scutun ca-\ntholieae veritatis pro invenienda vera in his terris mibtante eeclesia‘,\nBol. Witte, Diar. biogr.; Iholud, Acad. Lehen, 2, ©. 124,\nHolkmann,\nSeoriep: Juft Friedrich 5, Iniberijper Theologe und Orientalift,\ngeboren am 1. Juni 1745 zu Lübel, 7 am 26, yanuar 1300. ‚& Hubinte,\nnachdem ex in jeiner Bateritadt das Gymnafium befucht , in Yeipzig Theologie\nund befehäftigte ji anch mit den niorgenländiichen Sprachen, 1767 wınde ev\nHaogifter der Philofophie, 1768 Baccalaureus der Theologie und Yrilh:\nprediger an dev Univerfitätslicche zu Leipzig umd 1769 Besperbrediger und\naußerordentliche Profejfor der Theologie dafelbft. 1771 folgte er einem Rufe\nals vrbentlicher Profeffor der Theologie und der ıinorgenländiigen Spraden\nnach Eviurt und erhielt dazu noch 1772 das Paftorat an der dortigen Kaufmanns-\nticche, auch erlangte er in denmjelden Sahre den Dorkorgrad der Theologie. Yu\nErfurt blicd er bis zum $. 1781, in welhen er das Amt eines Gonftftortal-\nrates, Superintendenten und Scholarchen zu Bürdcburg annahın. Diefe Stel-\nfung mubte ex inbeilen 1792 niederlegen, weıl er ftch an Streitigkeiten zwilchen\nLutheranern und Reformirten in der Srafigait Schaumburg zu lebhaft bethet-\nligt hatte, worüber man feine eigene Echrijl: „Weber die Keligionzpeviwirrung\nzwücden den Sutheraner umd Nejormirten in der Grafichaft Ehaumburg”, 1.\n(einziger) Bd. (1790) vergleiche. Gr privatifirte nad feiner Amtsentjegung eine\nZeit lang in Weblar, Hi8 ev im 3. 1706 dajelbit zum Prediger ernannt murde,\nSn der Theologie pflegte er hanptjählih die Eregeje, unter den morgenländi-\nichen Sprachen vornehmlich die arabifche, welche er jedoch num als Mittel zur\nHenntnit der Hebrätjegen Sprache anjah. Zu erwähnen ft feine „Arabifce Bi-\nHliothet”, 1, (einziger) Bd. (1769). Auch gab er 1763 den Anfang des Koran\nit Webevfegung und Anmerkungen heraus. Don jenen theologiichen Werken\nit amt belanntelten die „Bibliothek der Iheologiicyen Wilfenjchaften”, 2 be,\n(1771-36). Huch verdffentlichte ex mannichlache Prediaten, Gelegenhettöveden\nund Srogranmme, lchtere jumeilt über einzeine Bibelftellen. — Neber LZubwig\nSr Froriep dal. ®b. IT E. 552 1. v. Bırlud),\nDal. Meujel, Zer., III. 552. Döring, Thenfogen Deutjchlauds im\n18. und 19. Sahrhundert, I. 463. Döring bet Eri) und Gruber.\nKedsloh.\nBroich: Svanz %, Smift, geboren um 1480 in Nürnberg, geitorben\n1540 in Straßburg , jtudirte in Ingoljtedt, befuchte italienifche Univerfitäten,\nTamm dam nah Freiburg, mo er Hafına? vertvanter Schuler ward. ld diefer\nihn 1520 fiir die Abhaltung feiner Vorlefüungen wegen Sränklichfeit Tubjkikuiete,\nerhob der Senat Giniprache, wel %. jih an timnultuarifhen Bewegungen in\nder Stubentenihaft detheiligt Hatte. %. ning dann nah Nürnberg, an B. Birts\nHeimen, wie e3 jcheint, Dinch Zajınz empfohlen. 1522 fchreibt ihm Zajtus, um\ndureh jeine und PBirkheimer’s Vermittlung al3 Confulent nad) NRinnberg gerufen\nzu werden. 1525 tjt cr Doctor und Sanzler des Bichofs von Mürgbura; 1530\nBeiliber des Neichstannmergerichts und ala Tolder 1531 bei der Redaction einer\n„Drdnung und Nteformation”, welche vom Regensburger Keichetage 1532 mit\ngeringen Xenderungen angenommen wurde, betheiligt; 1533 it er Adoocat in\nStraßburg, Ipäter Syndteus der Stadt. Al Schriftitefler ift er befannt burd)\ndie „Isagoge in juris eivilis studium“. Gr Hat fie als eine Snjtruchon Für\nDr. Yeliy Nayter, den Begleiter feiner Söhne, die er 1533 zum Studium der\nSurtöprudenz nach Bonrges fhidte, entworfen, Gedruckt ift fie bei Windel,\nYayja opuseula de exereitatione jurisconsultorum, Argeutor. 1553, 8. p.\n",
+  "records": [
+    {
+      "name": "Svanz %",
+      "birth_date": {
+        "year": 1480,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Nürnberg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geboren um 1480 in Nürnberg"
+    }
+  ],
+  "latency_s": 4.4327959309957805,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0146.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 435"
+  }
+}

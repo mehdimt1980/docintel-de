@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0481",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gebhardi. 481\n\nJelben auf pommerſche Gefehichte, 1. A. „De Vineta et Arcona“, 1691; „De\nGrypbe Pomeranorum“, 1692: „Ve veterum Ragianorun religione“, 1693,\nFür die Geſchichte der Univerſität Greiſswald ſind von Bedeutung ſeine hand-\njhriftlichen Arbeiten „De origine“ und „De rejormatione academiae“, Jowie\nein Programm „Mem. mathematieorum Gryph.“, 1693, welches die Biogra-\nphien fämmtlichex mathematiſcher Proſeſſoxen biz zum I. 1658 enthält. Sein\nJuf war jo weit verbreitet, daß die Univerſität Halſe ihm eine ordentliche\nProfeſſur dex Mathematik anbot, Uebergroße Anſtrengung bereiteie ihm aber\neinen ſo jrithen Tod, daß fein greifexr Genoſſe Roſenow ihn noc bis 1701 über\nlebte, woranf Ser. Papte fein Rachfolger wurde.\n\nDähnert, Pom. Bibl. I11, 377. Jöcher. Koſegarten , Geſch, d, Univ.\nI, 269. Dähnert, Cat. der Univ,-Bibl. Pyl.\n\nGebhardi: Heinrich Brandanu38 G., geb. am 6. Noybr. 1657 in\nBrannſ<weig, F am 1, Dec. 1729 als oxſtex Vortreter yon Spener's Säule\nan dex Greiſ3walder Univerfität von Wichtigkeit. Von ſeitteim Vater, Andreas\nG., Paſtor der Martinskirche, und anderen Theologen, namentlich dem ſpäteren\nPaſtor an der Vetrifirhe zu Berlin, L. H. Jhrring vorgebildet, jtudirte er\nfeit 1676 in Jena beſonders unter Valentin Weltheim und Friedemann Wech=\nmanit Philofophie und Theologie. Zu der Folge widmete er fich, während ex\ndie Erziehung der Söhne des Kanzlers 3. A. von Kielmattinzegge in Hamburg\nleitete, ebenbafelbſt miter dem berühmten Orientaliſten €. Cdzardi und ſpäter\nin Kiel, wo er auch Kortholt, Fran> vitd Opiß hörte) unter Wasmuth dem\nStudium der orientaliſchen Sprachen; als die Profeſſur dieſes Faches in Greiſ3=\nwald durch Lätertpik* Abgang zur Präpofitur in Loiz 1685 exledigt wurde,\nerhielt G. dieſe durc< &dzardt's Empfehlung und trat ſie 1687 mii einer Rede\n„De vsu et scopo literaturae hebraicae“ an. 1699 zum Magiſter und 1702\nzun Doctor der Theologie promovirt, erhielt er, obwol die drei Profeſſuren\ndex Theologie beſezt waxen , dennoD durch Verwendung des Generalfuperinten=\ndenten I. Fr. Mayer, welcher ſeine Fähigkeiten beſonders hochſ<häkte , eine\n4. Projeſſuxr und 1705 nach Hennig's Tode aunc< da3 Pajiorat an der\nSt. Jacobikirche. Schon in Hanburg von den Anſchauungen des älteren Pie-\ntiamus, welcher das Weſen der Religion in die Frömmigkeit des Gemüthes und\nReinheit der Sitte legt, ergriffen, lexnie er auf einer Reiſe, welche ex nach dem\nTode ſeiner erſten Gattin im ZJ. 1691 zur Aufrichtung ſeiner Seele unternahm,\nPh. Jac. Spenex in Berlin kennen und ſc<loß mit demſelben nicht nur eine\nperſönliche Freundſchaft, jondern unterzog auch, von ihm angeregt, die Lehren\ndes Pietiamus einer genaueren Prüfung , welche ſie ihm nicht nur mit der bis-\nher in Greifzwald unter Rango und I. Zr. Mayer herr|henden Orthodoxie\nals gleichberechtigt, fondern oft auch benfelben überlegen erſcheinen ließen.\nSv lange Mayer lebte, vermied er es aus Dankbarkeit gegen feinen Gönner,\nmit ſeinen gegnertſhen Anſchauungen hervorzutreten, nach defjen Tode jedoch\nim I. 1712 lehrte er fie offen in Vorleſungen und Schriften und gerieth da=\ndurc< in heftigen Streit mit feinem Amt3genoſſen Würſſel. Die während des\nnordiſchen Krieges von 1712-21 eingeſehte dämſche Negierung vegitnſtigte\naber den Pietimus in ſo hohem Grade, daß ſie G. zum Generalſuperintendenten\nan Mayer's Stelle ernannte. Nach der theilweiſen Rückkehr Worpommerus\nunter ſchwediſche Herrfhaft im Sto&>holmer Frieden 1721 wurde jevoch die\nOrthodoxie wieder höher gefhäut und Nb. Joah. von Krackewiß an Gebhard?'s\nStelle berufen. Indeß dieſex führte ſein iheologiſche3 Lehramt fort und gerieth\naufs neue in heftigen Streit mit dem Profeffor Jer. Papke, welcher noch nach\nſeinem Tode im 3. 1729 fortdanerte. Seine zahlreichen von Biederſtedt\n\nUllgem. beutſche Biographie, LI. 531\n",
+  "records": [],
+  "latency_s": 5.866800490999594,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0481.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

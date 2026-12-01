@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0506",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Franz Xav. G.",
+      "birth_date": "1749-12-07",
+      "birth_place": "Murnau",
+      "death_date": "1841-10-14",
+      "death_place": null
+    },
+    {
+      "name": "Franz G.",
+      "birth_date": "1755-05-16",
+      "birth_place": "Harting",
+      "death_date": "1843-05-08",
+      "death_place": "Luzern"
+    }
+  ],
+  "review_hints": [
+    "…ein Bruder Emmeram war Professor der Philosophie in Luzern, gest. am 2. Jan. 1805.) 1819 wurde G. seiner Professur enthoben. …"
+  ],
+  "notes": ""
+}

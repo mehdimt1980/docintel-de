@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0146",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "146 Froriep — Froſch.\n\nGenczeos codice contra Bellarmimm“), außerdem „„Dissértationes theologicae\nile Augustanae Confessionis mátcria, fundameuto et forma und „Scutum ca-\ntholicae veritatis pro inveuieuda vera, in lis terris mibtaute ecclesia“*,\nBgl. Witte, Diar. biogr. ; Tholucé, Acad. Leben, 2, S. 124,\nHolbmaun,\nFroriep: Juſt Friedrich F., lutheriſcher Theologe und Orieutaliſt,\ngeboren am 1. Juni 1745 zu Lübe>, f am 26, Januar 1800. Er ftudirte,\nnachdem ex in jeinex Vaterſtadt das Gymnaſium beſuchi in Leipzig Theologie\nund beſchäftigte ſich au< mit den morgenländiſchen Sprachen. 1767 wurde er\nMagiſter der Philoſophie, 1768 Baccalaureus der Theologie und Früh:\nprediger an der Univerfitütsfirhe zu Leipzig und 1769 Vesperprediger und\naußerordentlicher Profeſſor der Theologie daſelbſt. 1771 folgte er einem Ruje\nals ordentlicher Profeſſor der Theologie und der inorgenländiſchen Sprachen\nna Ejurt und exhielt dazu no< 1772 das Paſtorat an der dortigen Kaufmanus=\nlirche, au< exlangte er in demſelben Jahre den Doctorgrad der Theologie. Zu\nErfurt blicb ex bis zum J. 1781, in welchem ex das Amt eines Conſiſtortalz\nrathes, Superintendenten und Schotaxchen zu Bü>cburg annahm. Dieſe Stel=\nſung mußte ex indeſſen 1792 niederkegen, weil ex ſih an Streitigkeiten zwiſchen\nLutheranern und Reformixten in der Graſſchaſt Schaumburg zu lebhaft bethet-\nligt hatte, worüber man ſeine eigene Schrijſl: „Ueber die Religionêverwirrung\nzwiſchen den Lutheranern und Reſormirten in der Graſſchaſt Schauntburg“, 1.\n(einziger) Bd. (17909) vergleiche. Ex privatifirte nah feiner Amisentſezung eine\nBeit ſlang in Weylax, vis ex im J. 1796 daſelbſt zum Prediger ernannt wurde,\nIn der Theologie pflegte ex hauptſähli<h die Exegeſe, unter den morgenländi-\nſchen Sprachen vornehmlich die arabiſche, welche er jedoh nux als Mittel zur\nKenntniß der hebräiſchen Sprache anſah. Zu erwähnen ift ſeine „Arabiſche Biz\nSliothet“, 1, einziger} Bd. (1789), Auch gab er 1768 den Anfang des Koran\nmit Ueberſeznng und Anmerkungen Heraus. Von ſeinett theologiſchen Werken\nift am bekannteſten die „Vibliothek dex theologiſchen Wiſſenſchalten“, 2 Bde.\n(1771—86). Auch veröffentlichte ex mannichſache Predigten, Gelegenheitsreden\nund Programute , lchkere zumeiſt über einzeine Bibelſtellen, — Ueber Ludwig\nFx. Froriep vgl. Bd. 11 S. 552 f, vw. Bertuch.\nVal, Meuſel, Lex. 17. 552. Döring, Theologen Deutſchlauds im\n18, und 19. Jahrhundert, 1. 463. Döring bei Erſ<h und Grubex.\nRevsöslob.\nFroſch: Franz F., Juriſt, geboren um 1490 in Nürnberg, geſtorben\n15406 în Straßburg, ſtudirte în Fugolſtadt, beſuchte italieniſbe Univerfitäten,\nain daun na< Freiburg, wo er Zaſtus? vertrauter Shülex ward. Als diefer\nihn 1529 ſür die Abhaltung ſeiner Vorleſungen wegen Kränklichfeit ſubſtituirte,\nerhob der Senat Einſprache, weil F. ſh an tmnultuariſ<hen Bewegungen in\nder Studentenſthaft betheiligt hatte. F. ging dann na< Nürnberg, an B. Bink=\nheimex, wie es ſcheint, dur Zaſius empfohlen. 1522 fſ<reibt ihm Zajſius, um\ndurch ſeine und Pixfheimer's Vermittlung als Confulent na< Nünnberg gerufen\nzu werden. 1525 iſt er Doctor und Kanzler des Biſchofs von Würzburg; 1530\nBeiſiher des Reichskaummergerihts und als ſoler 1531 bei der Redaction einer\n„Drdunung und Neformation“, welche vom Regensburger Reichstage 1532 mit\ngeringen Aenderungen angenommen wurde, betheiligt; 1583 iſt ex Advocat iu\nStraßburg, ſpäter Syndieus dex Stadt, Als Schriſtſtellex iſt ex bekannt dur<\ndie „Izagoge in juris civilis studiunm“. Er hat fie als eîne Znſtruction füx\nDr. Felix Rayter, den Begleiter ſeiner Söhne, die er 1533 zum Studium dex\nZurisprudenz nach Vourges f{hi>te, entworfen, Gedru>kt iſt ſie bei Wintel,\nVavia opuscula de excreitatione jurisconeultoram, Axgeutor. 15583, S8. ph.\n",
+  "records": [
+    {
+      "name": "Franz F.",
+      "birth_date": {
+        "year": 1490,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Nürnberg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geboren um 1490 in Nürnberg"
+    }
+  ],
+  "latency_s": 4.438822253003309,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0146.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 435"
+  }
+}

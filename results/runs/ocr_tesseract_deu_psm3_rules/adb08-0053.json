@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0053",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Ariedrich Eugen, 9. v. Würternberg. 53\n\nBald darauf aber trat er alg Seneralfeldmarjchallteutenant in kailerliche Dienite\nund erhielt 1732 die Aufgabe, bie Anjel Corfica, welche fi gegeu Genna’s\nDherherrihaft aufgelehnt hatte, wieder zu unterwerfen. Ber der glücklichen\nHuzführung Diefes Auftrags zeigte Jich dev Serzog ebenjo flug al& tahfer,\n1754 commandirte er gegen die Franzolen in Obrmitalien, wo er in ber blu=\ntigen Schlacht bet Guaftalla am 19. September 1734 feinen Tob fand,\nPititer.\nSriedri) Gugen, Herzog vor Würtemberg, geboren zu Stuttgart den\n21. Zannav 1732, geftorden zu Hohenheim den 23. December 1797. Als\nvierter (bon den älter gewordenen Kindern dritter) Sohn des hor feinem Res\ngierungsantritt im Öfferreichiichen Kriegsdienjt zur Eatholifchen Contejlion über\ngetxeteren Herzogs Karl Alerander von Würteniberg (geft. 1737) und der Marie\nAugujte, Brinzeffin von Thum und Tarıö, wurde er nach dem frühen Tode\nfeines Vaters mit jemen beiden älleren Brüdern Karl Eugen und Zudteig Eugen\num %, 1741 zur Muzbildung an den Hof Friedrichs des Stoßen nad Berlin\ngeihift und dort wohfmollend aufgenommen, Bis im 5, 1744 der ältejte ber\nBrüder bie Regierung antrat, wos auch die Aurlifberufung der jüngeren zur\nBolge Hatte. Yuerft für den geiftlifen Stand beftimmt fam er bald in den\nBefis einiger Ganonicate (Salzburg, Conjtary) und erhielt vom König Friedrid)\ndie Goadjutorzjtelle bei dem Hochjtiit Breslau angeboten, zog aber den Niilitär-\ndienst der geiftlicden Laufbahn vor und wurde im %. 1749 von getanmten\nKönige zum Dberften dev Neiterer und Chef eines Dragonerregiments ernannt.\nAud vermählte er jih am 23, November 1753, tote fein ällejter Bruder, mit\neirter Nichte de3 Fönigs, nämlich mit Friederike Dorothee Sophie, Tochter de3\nMarkgrafen Friedrih Wilhelm zu Brandendurg- Schwedt und der Sophie Vp-\nrothee Marie, der vierten Echtwelter Zriedriche. Sm Chebertrag wurde auf ber\nlegteven Wath jeitgejeßt, daß die Nuchlommenjchatt aus diefer Ehe im ebange-\nlichen Glauben, der Landezeonfeflion, erjogen werden folle, woriber erfreut Die\nStände dem Prinzen und feinen männlichen Erben neben der Jonjtigen Apanage\neine bejondere jährliche Unteritügungsiumme von 25000 fl. anmiefen. In S.\n1756 veifte der Prinz, um den Belagerungäfrieg Tenmen zu lernen, nach der\nSnjel Minoren, wo jein Bruder Ludteig Eugen ala franzöfiicher General der\nBelagerung bes Forts St. Whilipp beimohnte, hatte aber alsbald Gelegenheit,\nim preiuhifchen Dienjte während des noch im gleichen Sahre ausgebrochenen\nebenjährigen Srieges in einer Neihe von Schlachten fich Lorbeeren zu erwerben.\nNachden er Ah in Sachjen erprobt, minde ex den 17. October Diefes Sahres\nzum Generalmajor ernannt. Sn folgenden Kahre zeichnete er Ti defonders ın\ndem Gefecht bei Meichenderg nach de Königs eigenem Zengnik- durch jeine\nimundervofle Tapferkeit aus und war in der Cchlacht het Prag nahe daran von\nSernden umvingt fein Leben zu verlieren, ala ein Draggner feines Regiments\nden ihn bedrängenden Reiter von hinten den Kopf jpaltete. Unmittelbar nor\nder Schlacht von Lenthen wurde er, 25 Sabre alt, zum Generallteutenant der\nKeiterei ernanıt und erhielt in der Folgezeit wiederholt ein eigenes Corps über-\ngeben. In der für Preußen unglüdlihen Schlacht bei Aunersdort befam ex\neinen Streifihuß im den Rüden und als noch jhwerere Berwunduug einen\nSduk in den unteren Iheil des rechten Fupes; ze Erholung bei feinen Ber-\nwandten in Echwebt weilend twırrde er durch ein ruffifches Streifeurps aufgehoben\nund konnte jeine reilaffung ni durch einen Nebers erfanfen, daB er fi, jo=\nbald feine Sejundheit e3 gejtatte, zur Srtegsgefangenichait tele, allein diejer\nRevers fiel janmımt Demjenigen, der ihn an den rujlilchen commandirenden\nGeneral übergeben follte, in die Hände eines nachgejandten preuhiihen Corp.\nSo Eonnte ev im 5. 1760 wieder am Kriege iheilnehmen. 3 war ihm jmar\n",
+  "records": [],
+  "latency_s": 4.4764914980041794,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0053.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440\nDetected 241 diacritics"
+  }
+}

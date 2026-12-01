@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0551",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gelpfe. 551\n\nſich jeht dort aufhielt, läßt ficß nicht nachtweifen. 1583 treffen wir ihn\naſ8 Deputirten der Claſſi3 von Bolsward au] der Franeker Synode, ivs ex um\nJeine Entlaſſung vom Pyredigtamt bat, um fich durch ſchriftſtelleriſche Arbeit\nganz dem Dienſte dex Kirche zu weihen, Die Synode bewilligte dieſe Bitte\nund die Staaten Frieslands ertheilten ihm eine ausreichende Penſion. Wiewol\nex dem Geiſte Zwingli's ganz zugethan war, gelang es doh dem calviniſtiſ<\ngefinnten Beza nicht, ihm die Hochachtung ſeiner Mitbürger zu entziehen, deren\ner ſich vielmehr bis an feinen gegen das Ende des 16. Jahrhunderts exfolgien\nTod in hohem Maße erfreute, mit den vornehmſten Geſchlechtern Frieslands\nin Freundſchaft verbunden. Seine lateiniſchen Dichtungen, mehr aber noh\neinige jeht Jehr ſelten gewordene Schriften verhürgen ihm unter den Thego-\nlogen ſeiner Zeit eine ehrenvolle Stelle. Die vorzüglichſten dieſer Arbeiten ſud\ndie „Methodica deseriptiv de gratuito foedere Dei, sacramentalibus Signis et\nbaptismo“, 1584, auch in holländiſcher Ueberſehung 1588, „Methodica deseriptio\nde Chrisliana eofyeetione et excommunicatione“, 1584; „Commentarins brevis\nin quo demonslratur: non minus in geelesia Christi unuc zub N, Test. esse\np053e ac debere magistratum quam olim Sub vetere“, 1584; „T.egitima ratio\ninterpretandi et ad ecclesige aedificationem proponendi: 5. Seripiuram“, 1588;\n„Commentarins de artificio dial. et rhetor, ad Scripturam recte accommöodan-\ndun“, 1388; und „Jsagoge in Caput IX epist, Panli ad Romanos“.\n\nWeiteres über ihn findet ſich bei Gloſius, Godgel. Xeder]. und m den\ndoi genannten OQnellen. van Slee.\n\nGelpfe: Auguſt Heinrich Chriſtian G., geb. zu Braunſchweig am\n21. Jan. 1769, geſt. ebendaſelbſt am 20, April 1842, war der Sohn eines\nLehrers in Braunſchweig und wurde naß abgelegtem Examen 1794 zuerſt Lehrex\nan der Waiſenhausfchule, dann Subconreeiox des Martineums (Gymnaſium),\ndem aum 18. Februar 1802 Borleſungen am Karofimum über populäre Ajtro=\nnomie und Glasſchleifen übertragen wurden, 1811 Profeſſor an der Militärſchule,\n1814 Lehrer der Aſtronomie und des Glasſchleiſens am Karolinum und 1821\nauch Profeſſor der Naturgeſchißte und Mathematik. Er exhielt 1829 den\nCharafter eines Shulraths und ward auf ſein Anſuchen am 1. October 1835\nmit vollem Gehalte in den Ruheſtand verfeßt. Seine Vorleſungen waren popu=-\nfärer Art und benubte ex bei denſelben nen erfunden« Planetarien und Lunarien\nund andere Veranfhaulichungsapparate. Seine Werke beziehen fich auf Flementar-\nmathematif und populäre Aſtronomie. Im 3. 1805 veröffentlichte er eine\n„Allgemein faßliche Betrachtung über das große Weltgebände\" (5. Aufi. 1825),\n1811 eine „Allgemeine Darſtellung der Oberflächen der Weliförper unferes\nSonnengebiet8\", und der Komet vom I. 1811 veranlaßte ihn eine „Neue Anficht\nüber ven merfwäürdigen Naturbau der Kometen, befonders des von 1811\" heraus\nzugeben, welchez Buch bis 1829 dvei Auflagen erlebt hat. Er betrachtet darin\ndie Kometen theils als noch füſſige, theils als feſte Körper mt Atmoſphäre umgeben,\nan welche fich der Schweif, als aus dem im Weltraum überall verbreiteten Licht-\nſtoff beſtehend, anſhließt. Die Hauptveränderungen auf der Erde ſchreibt er dem\nAufſfürzen großer Maſſen aus dem Weltraume zu. Im I. 1809 erſchien eine\nfurze Darſtellung des Weltgebäundes, 1815 ein Lehrbuch einer populären Himmels=\nfunde, 1817 eine Anleitung zur populären Hünmels= unb Grdfunde, 1825\nwieder eine „Darſtellung des großen Weltgebäudes“. Au mathematiſchen Werken\nerſchien 1809-12 in 2 Bänden „Gemeinnübige Anleitung zu gründlichem\nRechnen“, eine „Gründliche Anweiſung zum Rechnen“, 1821, 2. Auſlage, 1818\nein „Lehrbuch der ECbenen= und Körper-Geometrie\" und 1824 ein „Lehrbuch der\nebenen Trigonometrie\", Bücher, welche er bei feinem Unterricht anwandte.\n",
+  "records": [],
+  "latency_s": 5.858223483999609,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0551.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 432"
+  }
+}

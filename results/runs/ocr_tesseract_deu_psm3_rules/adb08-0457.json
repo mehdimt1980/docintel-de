@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0457",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Bebhard. 437\n\nLegat, auf den Gone zu Troyes im Mai 1107 richt ein, fü daß Pafchalia\nauch ültere Dinge herborfugjte, die Magdeburger und die Mindener Angelegenheit,\num ©. mit jtarlen Verweilen zu beitrafen: ni die Erinnerung an feine frühern\nBerbienfte und die Fitxbitte dev verfammelten Mäter — verlicherte der Bapt —\nhätten ihn abgehalten, &. vom Mmte zu jugpenbiren. G. Scheint bon da on\nvollends ji ganz ruhig einzig feinem Sprengel gewidmet zu haben, bi8 er im\nJahre vor Bertold II. jtarb. — G. ift, wie einer der hervorvagenditen Bertreter\nder gregorianiichen PBolitif unter den deutjchen Biihöfen, fo auch mit der pro=\npincialen Kirchengefhichte EC chwabenz, beionders mit ber Entjtehung oder Ent:\nteidlung einer Reihe von lüften (10 war er außer bei den genannten no)\n3 ©, bei Ochienhanjen 1093, bei AUlpiısbad) 1095 mitrathend und meihend)\nvielfach auf das engite verbunden. Die hervorragende Begabung, bejonderz die\nbolitiihe Zürhtigfeit dev Zähringer trat in &. auf dem Kirchlichen Felde glän-\ngend hervor.\n\nEine im Codex Hirsangiensis rühmend erwähnte Vita Gebehardi ift leider\nverloren, jedoch nach Giefebrecht'a Vernuuthung möglicher Weite in den Casus\nmonast, Petrishus., Lib. IIT., Benngt. Sin nahen perjönlichen Beziehungen zu\n©. Hand außerdem, wie wir mehriad jaheu, der Chronift Bernofd, fo da&\nauch deijen Annalen 1084-1100, fotwie die bei Ullermann: German. Saerae\nProdromus, Bd. II, gejammelten Stueitichriften mandes bieten. Die all-\ngemeinen Reichsgeichichten, ebenfo Tperiell die Continuatio casunm S. Galli. fo-\nivie für zähringifche Dinge der Rotulus Sanpetrinus (bei Zeihklen: Die Zäh-\ntinger, ©. 60-51), für Hirihanijcher und St. Bleftanifches der Codex\nHirsaugiensis (Bibl. d. fitterar. Wereinz in Stuttgart, Bd. T) und das Chron,\nBürgelense (ed. W, Heer: Anonyımus Murensis denudatus, ©, 365— 84), für\nSt. Georgen die Notitiae fundationis a, Georgi (ed. Bader: Mones Ztjr.\nj- Sefch. d. Oberzbeins, Bh. IN. ©. 194— 225) u. a, m, fommen außerdem\n\nin Betradt. — Zufommenhängenbe Schilderungen geben Neugari: Episcop.\nConstant., Bd. I. ©. 467—502, und Karl su, im Freiburger Didce).-Archiv\n2. 1 © 305-404), Meyer von Anınau.\n\nGebhard: 8. von Eihjtädt: j. Victor IL, PBopft.\n\nGebhard: Txuchteh von WBaldburg, Erzbilher und Kurfürtt von Köln\n1574—83, hat jeine erften und bisher für alle Nachfolger maßgebenden Bio-\ngranhen im Lager feines fiegreichen Gegnera geiunden, Daher wird ein endgültiges\nUrtheil über Charakter und Ihaten des Mannes erft abgegeben terden fönnen\nnad Beendigung der von berfchiedenen Eeiten in Angriff genommenen ardhiva-\ntifhen Forihungen über die Gejchichte des Fölnifchen Krieges. ©. tantmte aus\nber älteren, Sacobinifchen oder Zrauburgiichen Linie des zur Ichwäbilchen\nSrafenbant gehörigen Treiherrlichen Geichlechtes dev. Erhtindjeffen von Mal:\nburg. Geboren am 10. (oder 11.9) November 1547 ale äiweiter Sohn des in\nölterreigifchen und £aiferlichen Dienften mehrfach verwendeten Herm Wilhelm\nZuunchjeß und der Gräfin Johanna von Birfienberg wurde &. in jungen Jahren\nzum geijtlichen Stande beftinmt. sm 3. 1558 übernahm, aus Anlaß ber\nAusführung nach längeren Erbjtreitigfeiten, jeineg Waters berühmter Bruder\nOtto, Gardinal yon Augsburg, die Berpflihtung, den Knaben „zur Geifilichkeit\nund dem Stmdiven” zu erziehen und zu geiftlichen Benefieien und Würden zu\nbefördern. Dirfes Veriprechen erfüllte Cardinal Dtto, G. wurde, nad der\nEitte der Zeit, auf verichiedene deutjche umd am&wärtige Univerfitäten gefidt\n(Dilingen, Angolitadt und Sömen werden genannt), und erwarb fich tüchtige\nKenntniffe. Sm 5. 1567 begab er jid; nad Italien, wo er namentlich die\nUniperftität Perngia eine Zeitlang befuchte, — vielleiht auch Bologna. Dagegen\n",
+  "records": [],
+  "latency_s": 4.462301548999676,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0457.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 443"
+  }
+}

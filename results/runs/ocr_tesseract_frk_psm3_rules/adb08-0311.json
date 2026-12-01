@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0311",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gailingen. 311\n\nObſervationen ſind, wie der Name ſagt, „Beobachtungen“ der fammergerichtlichen\nPraxis, Nechtsfragen, welche dent Kammergericht vorgelegen haben, werden\nerörtert, ihre Entſ<eidung mitgetheilt und begründet, Von den Mynſinger'ichen\nObſervationen, welche ſchon 14 Jahre frithex und ſeitvem in mehreren Kuſlagen\netſhienen waren, unterſcheiden fich die Gail'ſchen theils durch die Anordnutta\nnag Materien (lib. 1 Proceß, lib. 2 Contracte und leßtwiltige Verfügungen),\ntheils burch die breitere Behandlung, weiche fich der herföinmlichen Wethode der\nItaliener mehr anſc<ließt. Als Mynfinger im I. 1584 ſeine Obſervationen mit\neiner fechten Centurie vermehrt net herausgab , erfannte er Gal's Berdienſte,\nnamentlich die befſexe Ordnung und den „Stilus pinguior“ bezeitwillig an, er be=\nſ<werte jich jedo<ß nicht ohne Grund darüber, daß G. das Wert ſeines Voyr-\ngängers, das er ntehrfach benußt habe, gänzlich mit Stillſchweigen übergehe; das\nſei gegen die gute litterariſche Sitie. G. exwiderte darauf in der Rusgabe von\n1586, daß ex Mynſinger nicht benußt, fondern nur aus gemeinſamer Quelle\ngeſchöpft habe: Mynfinger dagegen habe jür die ſechste Ceninrvie ihn ausgebentet\nund nur, um e3 zu verſtecken, ſich auf ältere fammergerichtliche Urtheile berwien.\nAbgeſehen von dieſer gehäfſigen Infinuation, welche Mynſinger dem G. wohl mit\ngrößerem Recht hätte zurü&geben können, iſt die Polemif in durchaus würdigem\nTone gehalten; die beiden Gegner überlebten ſie nur kurze Zeit. Was ſich\nzwiſchen fie geſtellt und G. bewogen haben mochte Mynſinger's Werk zu ignoriven,\nwar wol niht perſönliche Rivalität, noch eine tiefere wiſſenſchaftliche Diſſerenz,\nſondern die fir<liche Gegnerſchaft und die damit in Verbindung ftehende Ver=\njehiedenheit ihrer Beziehungen zum Reichsfammergericht. Nachdem Vivynſinger 1563\nſeine Obſervationen publicixt hatte, wollte vas Kammergericht ihn als braun-\nſ<weigiſc<en Deputirten zur Viſitation nicht zulaſſen, weil er gegen den Eid,\nden er ſeiner Zeit als Beiſihex gefchwoven, die „Heimlichkeit“ des Gerichts dur<\nſein Werk gebrochen habe. Zwar hatten die Protefſtationen keinen Erfolg; allein\ndie Verſtimmung des in ſeinex Majorität katholiſch geſinnten Gerichtöhoſes gegen\nMynſinger, den proteſtantiſchen Kanzler des Herzoakhums Braunſchweig-Wolfen-\nbüttel, wird geblieben jein. Als dagegen G. im I. 1578 mit einem gleichen\nWerte in die Oeffentlichkeit trat, war von jenem Borwurfe nicht die Rede, viel»\nmehr beeilten fich die Mitglieder des Kammergericts in eittem viritim unter=\nzeichneten Schreiben ihm, dem ſtreng. katholiſchen einſlußreichen Manne am Hofe\nRudolf 11., Danf und Anerfennung auszuſprechen. Es iſt den ſpäteren Aus-\ngaben der Obſervationen vorgedruckt. In der Geſchichte dex Wiſſenſchaft und\nPraxis ſtehen die Werke Veiver gleichwerthig nebeneinander und haben leßiere\nzwei Jahrhunderte lang weſentlich mit beſtimmt. =- Wir beſrhen von G. noch drei\numfängliche Abhandlungen (Tractatus), 1. „De pace publica libri I1*; 2, „De pigno-\nrationibus“, 3. „De mauum injectionibus , impedinenltis Siye arrestis Imperii“,\nDiv beiden erſten erſchienen al8 Anhänge zu den Obſervationen ſchon mit der erſten\nMugabe 1578; der dritte Tractat iſt der vierten Ausgabe 1586 beigefügt.\nAndere Schriften von G, find nicht bekannt und die „Opera praestantiora“,\nColon. 1771 Sol. enthalten außer den Obſervationen und den dazu gehörigen\nSchriften von Fabricius und Thyllins nur noch diefe drei Iractatus.\nStinting.\nGailingen: Eppelein v. G., ein mit ver Geſchichte dex Stadt Nürnberg\nverfnüpfter und durch Lied und Sage vielfach gefeierter Nitter und Wegelagerer\ndes 14. Sahrhundert8. Geboren um 1310, beſaß er außer feinem Stamnm=\njhloſſe Gailing in dex Nähe Nothenburg3 an der Tauber, noch mehrexe andere\nBurgen, wie Trameyſel (Dramaus) im Bambergiſchen und Wald unweit\nGunzenhauſen. Nach der Sitte, dex damaligen Zeit nährte ſich auch G., deſſen\nVorname auc< als „Apel“ (Apolloniu3), „Eppela*, „Aeplein“, „Ekfkelein“ und\n",
+  "records": [],
+  "latency_s": 6.1918115180014865,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0311.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

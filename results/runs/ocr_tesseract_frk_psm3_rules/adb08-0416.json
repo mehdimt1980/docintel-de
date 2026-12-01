@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0416",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "410 Gaub.\n\nit die erſte der Art, welche ein Deutſcher ausgeführt hat, und die Ehre Teutich=\nlands iſt, wie die des ausgezeichneten Künſtlers dabei intevefſict, daß ihre Re\nJuſtate baſv öffentlich erfheinen mögen. Tie fehr ac<tungswürdigen Männer zu\nCöln, deven edelmäthiger Unterſffüßung Herr Gau die früheren Gelegenheiten\nzu feiner Ausbildung verdantt, werden ſich durch den Anblick deſen, was er\ngeleiſtet, würdig beſohnt finden.“ Rach vielen Bemühungen gelang e3, Cotta in\nStuttgart für die Uebernahme des Verlags ſeines großen Reiſewerkes zu gewinnen.\n. Zas Werk erſchien von 1821 bis 1827 in franzöſiſcher und deutſcher Sprache\nin 13 Lieferungen mit 69 Nböilſdungen. Es führte den Titel „Antiquites de\nj& Nuhie, 00 Mounumens inedits des bords de Sil ete, dessinds et mesures eu\n1819,“ - ZIm X. 1822 erſchien bei Cotta: „New entde>te Denkmäler von\nNubien an den Ufern des Nils, von der erſten bis zur zweiten Katarakte, ge-\nzeichnet und vermeſſen im Jahre 1819 und als Fortſeßung des großen franzö=\nUden Werfes über Regypten herausgegeben von F, 6. Gau.“ Als Anhang\nwar dieſer Fortſehung beigegeben: „Inſchriſten in Nubien und Aegypten, ab-\ngezeichnet pon F. C, Gan, kritiſch bearbeitet von B. G. Niebahr“. Am Schluß\nwar beigefügt: „Inſchriften, reijtituirt und überſeßt von Hexrn Letronne“. Nach\ndem Zode Mazois' gab G, die lekte Hälfte des dritten Bandes von deſſen\nPrachtwerf „Les ruines de Pompeji“ heraus. In dieſet Werte hob er beſon-\nders den fortlaufenden Zuſammenhang zwifßen den Epochen der Architeftur\nund den Stadien der Cultur bei den alten Völtern hervor. Lange trug ſich\nG. mit der Hoffnung auf das Stadtbaumeiſteramt wm ſeiner Vaterſtadt; die\nZutrigaen aber, durch welche diefer Plan vereitelt wurde, beſtimmten ihn, feinen\nbleibenden Wohnſik in Paris zu nehmen. Er ließ ſich naturaliſiren und trat\n1521 in fönigliche Dienſte. Unter feiner Leitung wurde die Kirche St. Zulien\nle Rauvre reſtqurirt: das BPrezbyterium der Kirche St. Severin wurde von ihm\nerbant. Im J. 1831 übernahm er die Errichtung eines neuen Geſangenenhauſes\nbei der Barriere d'Enfer. Da3 Werk, melches feinem Namen nach Jahrhunderten\nno< Chre machen wird, iſt die prachtvolle gothiſche Kirche St. Clothilde, im\nFanbourg St. Germain, Gs iſt dies ſein dedeutendſtes, aber auF ſein leßtes\nWerk. Noch nicht ganz wax dieſe Kirche vollendet, als der Meiſter ſelbſt, am\n21. Dezbr. 1853, in die Ewigkeit abberufen wurde,\n\nWallraf, Nachrichten über Gau in den Beibläitern der Köln, Zeitung,\n\n1329, Ir. 17, =- Weiden, Des Kölner5 Fr. Chriſtian Gau Reifen, in der\nKöln. Zeitung, 1856, Nr. 314 ff. = Ennen, Zeitbilder. =- Merlo, Rach-\nrichten von dem Leben Kölniſcher Fünitlex, Ennen,\n\nGanb: Hieron. David G.,, Arzt, den 24. Februar 1705 in Heidelberg\ngeboren, genoß den erſten Unterricht im einer Jeſuitenſchule, in welcher ſich jeine\nnatürlichen Anlagen in glänzender Weiſe entwicelten; allein die Beforgniß, daß\ner, dey einer proteftantiſchen Familie angehörte unb in dem Glauben derſJelben\nerzogen war, fich unter dem Ginfluſſe feiner Lehrer vem Katholicizmus zuwenden\nfönne, veranlaßte ſeinen Vater, ihn dieſem Coflegium zu entziehen und behufs\nweiterer Ausbiſldung der Leitung des berithmten Pietiſten und Pädagogen France\nin Halle zu übergebeit, =- Die ſtrenge Zucht in dem Francs\"fchezt Hauſe, über\nwelche ſich G. lebhaft beflagte, und das ungünſtige Urtheil, welches der rigoröſe\nZehrer über bie geiſtigen Fäßhigfeiten jſrines Schülers fällte, ließen e3 ſeinem\nVater gerathen erſcheinen, ihn zurüczurufen und ſeinem Bruder, einem renoms=\nmixten Arzte in Amſterdam, zur Erziehung zu übergeben. Die ärztliche Thätig-\nſeit des Onfels erweckte in dem jungen G. die Neigung, ſich dem Studium der“\nMedicin zuzuwenden; mit Bewilligung ſeines Vaters ging er zunächſt nach\nHarderwyt und em Jahr fpäter nach Leyden, wo ex bei Boerhaave die ſreund=\nlichſte Aufnahme und die vollſte Anerkennung ſeiner geiſtigen Fähigfeiten fand.\n",
+  "records": [],
+  "latency_s": 5.853302866999002,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0416.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 429"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0416",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "6 Gaub.\n\nit die erſte der Art, welche ein Deutfchec auzgefüßrt hat, und die Ehre Deutfch-\nſands iſt, wie die des au#égezeihneten Künſtlers dabei intereſſict, daß ihre Res\nſuſtate baſo öffentlich erfheinen mögen. Die ſehr a<htungzwürdigen Männer zu\nCöln, deren edelmüthiger Unterſfüßung Herr Gau die früheren Gelegenheiten\nzu feiner Ausbildung verdanft, werden ſi< dur< den Anbli> deſſen, was ex\ngeleiſtet, würdig belohnt finden.“ Nach vielen Bemühungen gelang es, Cotta in\nStuttgart für die Uebernahme des Verlags ſeines großen Reiſewerteë zu gewinnen,\n. Das Wert erſchien von 1821 bis 1827 in ſranzöſiſchèr und deutſcher Sprache\nin 13 Lieferungen mit 69 Abbildungen, Es führte den Titel „Antiquités de\n1a Nubie, ou monumens inédits des bords de N) ete. dessinés et niesurcs cu\n1819, — Im J. 1822 erſchien bei Cotta: „Neu entde>te TLenftmäler von\nNubien an den Ufern des Nils, von der erſten bis zur zweiten Katarafte, ge=\nzeichnet und vermeſſen im Jahre 1819 und als Fortſeßung dez großen franzô=\nſiſchen Werkes über Negypten herausgegeben von F, C. Gau.“ Als Anhang\nwar dieſer Fortſehung beigegeben: „Jnſchriſten in Nubien und Aegypten, ab-\ngezei<net von F. E, Gan, fritiſ<h bearbeitet von B. G. Niebuhr“. Am Schluß\nwar beigefügt: „Zuſchriften, reſtituixt und übexſeßt von Hexen Letronne“. Nach\ndem Tode Mazois* gab 6G, die leßte Hälfte des dritten Bandes vou deſſen\nPrachtwerk „Les ruines de Pompeji“ heraus. In dieſem Werte hob er beſon-\nders ben fortlaufenden Zuſammenhang zwifchen den Epochen der Architeltur\nund den Stadien der Cultur bei den alten Völtern hervor. Lange trug ſ<\nG6. mit der Hoffnung auf das Stadtbhaumeiſterami in ſeiner Vaterſtadt; die\nZntriguen aber, durch welche diefer Plan vereitelt wurde, beſtimmten ihn, feinen\nbleibenden Wohnſiß in Paris zu nehmen. Er ließ ſih natuxaliſiren und trat\n1821 in fönigliche Dienſte. Unter feiner Leitung wurde die Kirche St. Julien\nle Pauvre reſtaurirt: das Prezbyterium der Kirche St, Severin wurde von ihm\nerbaut. Im F. 1831 übernahm er die Errichtung eines neuen Gefangenenhauſes\nbei der Barrière d'Enfer. Das Werk, melches ſeinem Namen nah Jahrhunderten\nnoh Ehre machen wird, iſt die prachtvolle gothiſhe Kirche St. Clothilde, im\nFaubourg St. Germain, Es iſt dies ſein bedeutendſtes, aber au<h ſein leßtes\nWerk, Noch nicht ganz war dieſe Kirche vollendet, als der Meiſier felbſt, am\n2L, Dezór. 1853, in die Ewigfeit abberufen wurde,\n\nWallraf, Nachrichten über Gan in den Beibläitern der Köln, Zeitung,\n\n1829, Nr. 17, — Weiden, Des Kölners Fr. Chriſtian Gau Reifen, in der\nKöln. Zeitung, 1856, Nx. 314 ff. — Ennen, Zeitbilder. — Merlo, Nach-\nrihten von dem Leben Köſniſcher Künſtler, Ennen,\n\nGanb: Hieron, David G,, Anzt, den 24. Februar 1705 in Heidelberg\ngeboren, genoß den erſten Unterricht in eimnex Jeſuitenſhule, in welcher ſi< feine\nnatürlihen Anlagen in glänzender Weiſe entwicelten; allein die Beforgniß, daß\ner, der einer proteſtantiſchen Familie angehörte und in dein Glauben derſelben\nerzogen war, ſich unter dem Einfluſſe ſeiner Lehrer dem Katholicièmus zuwenden\nfönne, veranlaßte ſeinen Vatec, ihn dieſem Coflegium zu entziehen und béhufs\nweiterer Ausbiſdung der Leitung des berithmten Pietiſten und Pädagogen Frane\nin Halle zu übergebent, — Die ſtrenge Zucht in den Francte'ſchen Hauſe, über\nwelche ſi< G. lebhaft befſagte, und das ungünſtige Uxtheil, welches der rigoröje\nLehrer über die geiſtigen Fähigfeiten ſeines Schitlers fällte, ließen es ſeinem\nVater gerathen erſcheinen, ihn zurü>zurufen und ſeinem Bruder, einem renom=-\nurten Arzte in Amſterdam, zur Erziehung zu übergeben. Die ärztliche Thüätig-\nfeit des Onfeſs erwete in dem jungen G. die Neigung, ſich dem Siudium der“\nMedicin zuzuwenden; mit Bewilligung ſeines Vaters ging er zunächſt nach\nHarderwyk und em Jahr ſpäter nah Leyden, wo ex bei Boerhaave die freurd-\nlichſte Aufnahme und die vollſte Anerkennung ſeiner geiſtigen Fähigkeiten fand.\n",
+  "records": [],
+  "latency_s": 5.806941173002997,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0416.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 429"
+  }
+}

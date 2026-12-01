@@ -1,0 +1,18 @@
+{
+  "page_id": "adb08-0253",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Joh. Dominicus F.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1860-01-31",
+      "death_place": "Lüttich"
+    }
+  ],
+  "review_hints": [
+    "…Fuß: Joh. Dominicus F., Philolog und Dichter, geb. zu Düren 1781 (?), † am 31. Jan. 1860 zu Lüttich, 78 Jahre …"
+  ],
+  "notes": ""
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0600",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "600 Georg, H, v, Baiteru-Laund2hut,\n\nden halben Kopf hinweg. Der König äußerte in ſeinem Schmerze: „Zh habe\n3000 Prinzen in dieſem einzigen verloren.“ So nahe dem Markgrafen dteſer\nTod ging, fo äußerte ex doch, er ſei zufrieden, weil dex König unverleht geblieben\nfei. Die Prinzeſſin Sibylla Magdalena wurde die Gemahlin des Grafen Jo-\nhana von Naſſau-Jdſtein. Die exſte Gemahlin hatte ihm überhaupt 15 Kinder\ngeboren. Als fe im April 1614 geſtorben war, trat er uo< im Spätherbfte\ndeſſelben Jahres in den Cheſtand mit dex Gräfin Agatha vou Erba<h. Sio\ngebar ihrem Gemahle drei Prinzeſſinnen, von denen zwei, Anna und Eliſabeth,\nfich durch ihre reihe Begabung und hinterlafſette litterariſche Arbeiten hervoxthaten,\nAls ihm auch dieſe Gemahlin in Jahr 1621 dur< den Tod von der Seite\ngenommen wurde, verheirathete er fih zum dritten Male mit Eliſabeth Stolz,\ndex Tochtex eines Amtmanns von Staufertberg, Ein Töchterlein aus dieſer\nEhe ſtarb in früheſter Jugend. Sie pflegte ihit treulich in ſeinem Alter und\nüberlebte ihn um 14 Jahre. No< ünmer fehlt eine ausführliche, auf ar<t-\nvaliſe Quellen geſtühte Biographie diefes vortrefflichen Fürſten,\n\n| Leddexrhofe.\n\nGeorg dex Reiche, Herzog von Baiern=-Landshut, geb. in Laudshut\nam 15, Aug. 1455, ward bis zum 13. Lebenzjahre unter Aufſicht der Mutter,\nAmalie von Sachſen, in Burghaufen erzogen. Seitdem êr Martini 1468 ſeinen\nEinzug in Landshut gehalien, ward ex vom Vater, Herzog Ludwig dem Reichen,\nbereits zu den Regierungsgeſchüften, befonders zux Bexathung der neuen Landes-\nerdnung, zugezogen. Seine Verlobung mit Ludmilla, Tochter des Böhmenkönigs\nGeorg Podiebrad, wurde aus politiſchen Gründen rüfgängig und eine Berbindung\nmit Kaiſer Friedrichs Tochter vergebens angeſtrebt; am 14. Novbr. 1475 verx-\nmüähfte er fich mit Hedwig, Tochter des Königs Kaſimir IF. von Polen. Faſt\nalle Flixſten des ſüdlichen und mittleren Deutſchland wohnten der Hochzeit bei,\nwo dex Landshuter Hof, dur Neichthum und Prunkliebe bexühmt, einen alles\nüberbietenden, oft geſchilderten Nufwand entfaltete. Am 18. Fanuax 1479 folgte\nG, dem Vater in der Regierung des Landshuter und des damit veretitigten\nIngolſtädter Antheils dex bairiſ<en Lande, Einex ſeiner exften Erlaſſe verbot\nalten Amtleuten und Pflegern Geſchenke anzunehmen; andere rihteten ſich gegen\nWaldverwüſtung, hohen Zinsfuß, Kleiderprunk; 1501 wurden feine ſämmtlichen\nzahlreichen WBevrordunngen in dex ſogenannten großen Landesordnitng Herzog\nGeorgs verbunden. Im Verein mit fernem Better Albrecht von Barern-München\nließ G. dur< eine Commiſſion das Landrecht Kaiſer Lubwigs umarbeiten doch\nſcheiterte die beabſichtigte Reform damals no<h an dein Widerſtreben der Land-\nfände, die mit Mißverguügen bemerften, wel<? breiter Strom römiſchen Rechtes\nin den neuen Gefeßen ihre altgewohnten Anſchauungen zu dur<hbrecheu bvroßte,\nRicht minder nahm es die Ritterſchaft dem Herzoge übel, daß ex bei den Ere\nneunungen feiner Pfleger umd Richter weniger dic Zugehörigkeit zum einheimiſchen\nAdel als Kenntutß des römiſchen Rechtes berücfſihtigte. Wie in Recht und\nBeamtenweſen macht die Regtrexrung des Herzogs auch in militäriſcher Ruhtung\ncinen erttſchiedenen Schritt aus mittelaſterlichen gegen moderne Zuſtände hin.\nDie Gefahx, die voin ſ<hwäbiſ<hen Bunde drohte, veranlaßte ih 1488 ein ſtehendes\nHeex zu werben, für deſſeit Unterhalt von den Unterthanen eine Friegsſteuer ge-\nfordert iward. Doch fam es nach diefer Seite zu feinem Zufammenſtoße und\nüberhaupt unter Georgs Regierung zu feinen bedeuteaden friegerzſchen Ereigniſſen.\nAls ex 1480 über ein Vierteljahx in Wien verweilte, wo ex vom Kaifer die\nLehen empfing, hatte ex zwar ein wohlgerüſtetes Heer bei fi, das er gegen die\nTürken zu führen gedachte, lich jedo<h auf den Rath des Katfers ſeine friegeriſen\nPläne jallen, Vergebens bemühte er fih damals eine Anusſöhnung zwiſchen\nFriedrih und Mathias von Ungarn hexbeizuſühren. Das Anfinnen auf Kriegs=\n",
+  "records": [],
+  "latency_s": 6.963053163002769,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0600.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

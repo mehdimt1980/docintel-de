@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0731",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "berdes, 31\n\nEin umfaugreicheres Urfundendudh hauptfählih Tür die Zeit der Nejormation\naab ©. von 1748 an Bid 1763 unter dem Titel: „Serinium Antiquarium sive\nmiscellanea Groningana nova“ in 8 Bänden heraus, worin eine große Menge\nwichtiger Urfunden, Zebenshejchreibungen ıc. miigetheilt wird. ©. bat Tür feine Zeit\nfür die Rejprmationsgefchichte Nnsgezeichuetes geleiltet, was um Jo mehr anzuerfennen\nit, da er ich die Eocumente nım mit Mühe verfchaifen founte. Nach feinem Tode\nertihten auch ein Wert fiber die Keformation in Ytalien unter dem Titel: „Spe-\neimen Italiae reformatae, Herausgegeben von Hollebet“, Leiden 1765. 4. Die\numfangreichen hiftortichen Aukzeichnungen des Wefeler Pajtors Anton van Dorth,\nwelche jet im Staatiarchio zu Dirfeldorf aufbewahrt werden, find dem nu&ge-\nzeichneten Monne kunt jeiner Bemühungen leider nit zu Geficht gelommen.\nDie Berdienfte von &, wurden übrigens jchon zu feinen Lebzeiten vielfach aner-\nfannt, jo ward er 3. B. Mitglied der Mladenie der Willenichaften zu Berlin.\nUeber fein Neben j. eine autobiographiiche Skizze in dem Miscell.\nDuisburg. I, 126 #. md eine Erweiterung derjelben in den Miseell. Gro-\nningana I, 178—184. G. Kraft.\nGerdes: Georg Bullan G., geb. am S. San. 170% zu Wismar, geit.\n1758 zu Stettin, Sohn des 1725 geltorbenen Secretärs bemn |dmediichen Tris\nbunal zu MWiamar, Joadim Henning ®. Er jtubirte nicht, wie id) angegeben\nfindet, zu Rojtod, wol aber zu Helmftäbt, mofeibit ev auf Grund der .„Disser-\ntatio jnangnr. pragmatica de (debitis ex feudis praecipue Pommeramae sol-\nvendis”, Ilelmstadii 1732 Doctor der Nechte wurde. Noch in bemjelben Sabre »\ntrat er die Ndvocatur und Procuratim bei dem Tribunal feiner Baterftadt an,\ntourde 1743 Ecnator wid ging das Jahr daranf al könial. preußticher Sujtiz-\nrath und Etadtiyndieug nad Stettin. In den Jahren 1756—44 gab er zu\nNizmar Hevanz „Nüsliche Sammlung verjhiedener guten Theils ungedrudter\nSchritten und Urfunden, melde die Merklenb. Landesrechte, Gejchiehte und Der-\niafjung erläutern fünnen.” Ms Mitglied der zu Gveifswald unter deut Namen\nColleetornm historiae et jnris yatrii gebildeten Gelellicjajt nahm er vegftien Aus\niheil an der Bearbeitung der in zwei „Nusferfigungen” 1747 und 1756 eı=\nithienenen „Außerlefenen Sammlımg verihiedener Nachrichten zur Keıninig bes\nHerzogthums DVor- und Hinterpommern, wie auc) der Iniel Rügen.” Die zweite\nAusfertigung it jein alleiniges Werdienft. Noch feien zweit Trudichriiten aus\ndeu Mufängen feiner fitterarifchen Ihätigfeit erwähnt: „Dies, de eo, quod ju-\nstum est in easu dubise ae litigiosae smeressionis prineipnm“, Sambura 1739\nund „Diss, egist. ad Aug. Balthasarem de inrisdictione eriminali academbs\nspecjatun Gryphicae competente“, Vismariae 1734.\nBat. Adelung und Köcher II, 1414. Bernd, Krey, Beträge zur Wedl.\nKirchen: und Gelehrtengefchichte I, 307. Shirrmaber.\nBierdeg: Philipp Balthajar © — aus einer alten merflenburgiichen\nnach Bommern übergefiedelten Kamilie, melche eine Lifie zwifchen Blumenzmeigen\nim Wappen führt und aus ber zahlreiche Paftoren, Gericht= und Nathsmitglieber,\nunter ihnen auch der Zribunalapräfident David Georg von ©. (1726 —29)\nherborgingen — geb. zu Greifewmald 16850, F November 1736, war ber\nSohn des Profejlors und Hotgerichttdiredor Friedrig ©., geb. 1834, geil.\n1696 , eines namhatten JZuriiten, dejjen Schriiten Nuguitin Balthafar\n(#, di 1729 in 2 Bänden Hevanzgab. Rachdem er die Öymnafien zu reife:\nmald und Stralfund bejudht Hatte, Tudirte er jeit 1698 in Greifswald und Helle\ndie philofophiichen und NRectewiflenichaften und begab fih dann nach Ro-\njtof 30 feinem Schwager, bem herzogl. meeklenburgijchen KRegierungsrathe\nJacob Balihafar, um fie) für die juriffiiide Prari? auszubilden. Rad Greife-\nwald zurdietgetehrt, begann er dieje Laufbahn und ward zugleich 1708 Sirentint\n",
+  "records": [
+    {
+      "name": "und Gelehrtengefchichte I",
+      "birth_date": {
+        "year": 1834,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. 1834"
+    }
+  ],
+  "latency_s": 4.396035407000454,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0731.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 427"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0416",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "416 Saub.\n\nit die erite der Art, welche ein Dentfcher ausgeführt hat, und die Ehre Deutfch-\nfonds ift, wie die des ausgezeichneten Hünftlers dabei intereffirt, daß ihre !Re-\njuftate dafd öffentlich erfcheinen mögen. Die jehr achfungewürdigen Männer zu\nGöln, deren edelmäthiger Unterffüßung Herr Gau die früheren Gelegenheiten\nzu Seiner Ausbildung verdankt, werden fich durch den Anbiik beiten, mas er\ngeleijtet, würdig belohnt finden.“ Nad) vielen Bemühungen gelang e2, Cotta in\nStuttgart für bie NMebernahme des Verlags jeines großen Reifemerkeg zu gewinnen,\n. 2as Werk eriihten von 1821 5is 1827 in Tranzöfifcher und beutjcher Epradhe\nin 13 Sieferungen mit 60 Abbildungen. Es führte den Titel „Antigquites de\niz Nubie, ou monumens inedits des bords de Ni) etc, dessines et nıesurds eu\n18519,* — Im 3%. 1822 erichien bei Cotta: „Neu entdedte Denfmäler von\nNubien an den Ufern des Nils, von der erjten bis zur zweiten Statarafte, ge\nzeichnet und vermeilen im Jahre 1819 und als Fortiekung dez großen franzo-\nfüchen Werkes über Hegypten hevanzgegeben von 5, 6. Gau.\" MB Anhang\nwar biejev ortjebung beigegeben: „Inichriiten in Nubien und Wegupten, ab»\ngezeichnet von F. GE, Can, fritiich bearbeitet vom B. ©. Riebuhr“. Am Chauk\nwor beigefügt: „Anichriften, rejtituirt nud überjeht von Heren Letronne”. Nach)\ndem Zode Magoie' gab ©. die lekte Hälfte des dritten Bandes von befien\nPracitierrt „Les ruines de Pompeji\" heraus. In dieiem Werfe hob er belon-\nder3 den jortlaufenden Zulammenhang zwifchen den Epochen der Architeltur\nund den Stadien der Gultur bei ben alten Völkern hertor. Lange trug jid)\nG. mit der Hoffnung auf das Stadtbaumetiteramt in jeiner Bateritabt; bie\nSntriguen aber, durch welche diefer Plan vereitelt wurde, bejtimmten ihn, feinen\nbleibenden Wohnfik in Paris zu nehmen. Er lieb fich natwrafifiten und trat\n1821 in füntgliche Sienjte. Unter feiner Leitung wurde die Siche ©t. Aulien\nle Raubre rejtaurirt; das PVresbytertum der Hirde St. Severin wurde bon ihm\nerbant, Sm 3.1831 übernahm er die Errichtung eines nenen Sefangenenhaufes\nhei der Barricre d’Enter. Das Wert, melches feinem Namen nah Jahrhunderten\nnoch Ehre machen twoird, tjt die vrachtvolfe gothtiche Kine Et. Clothilde, in\nFaubsurg St. Germain, 65 ilt dies fein bedeuterdites, aber auch jein Lehtes\nWerd, Noch nicht ganz war diele Kirche vollendet, al8 der Dieilter felbit, am\n31, Vezbr. 1853, in die Emigfeit abberuien wurde,\n\nWalraf, Nachrichten über Gau im den Beiblättern der Köln, Zeitung,\n\n1520, Mr 17, — Weiden, Des Kölner: Fr. Chriftten Gau Reifen, in der\nKöln. Zeitung, 1856, Nr. 314 ff. — Emmen, Zeitbilder. — Merlo, Nad)-\nsichten von dem Leben Sehlniicher Künjtler, Ennen,\n\nSand: Hieron. David G,, Arıt, den 24. Februar 1705 in Heibefberg\ngeboren, genoß den eriten Unterricht m einer Zeluitenjchule, ın welcher jich feine\nnatürlichen Anlagen in glänzender Weife enimwidelten; allein die Veforgniß, dag\ner, dev einer proteftantiichen antilie angehörte und ım dem Glauben derjelben\nerzogen mar, ich unter dem Ginflujle jeiner Lehrer dem Hatholiciömns zuwenden\nfünne, veranlahte jeinen Vater, ihn dielem Goflegium zu entziehen und behufs\nweiterer Ausbildung der Ceitung des berühmten Bietiften und Pädagogen Frande\nin Dalle zu übergeben. — Die jtvenge Zucht in der Frandeiher Haufe, über\nwelche fi) &. lebhnit beklagte, und das ungünjtige Urtheil, welches der rigoröje\nZehrer über bie geiftigen Fähigkeiten Trines Schitlers tällte, ließen e8 feinen\nBater gerathen erjiheinen, ihn zurichzurufen und feinem Bruder, einem venoms-\nmieten Arzte in Amijterbam, zur Erziehung zu übergeben. Die ärztliche Thätig-\nfeit de Dnfels erwedte in dem jungen ©, die Neigung, ji dem Giudium der‘\nMebicin zuzumwenden; mit Bewilligung jeines Vaters atug er zunächit nach\nHardenipyl und em Jahr fpäter nach Seyden, two er bei Boerhaave die Treund-\nlichjte Aufnafme und die vollfte Anerkennung feiner geiftigen Fähigfeiten fand.\n",
+  "records": [],
+  "latency_s": 4.5254302410030505,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0416.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 429"
+  }
+}

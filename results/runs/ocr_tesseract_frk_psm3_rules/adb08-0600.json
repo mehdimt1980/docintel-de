@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0600",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "600 Georg, H. v, Baiern-Land3hut,\n\nden halben Kopf hinweg. Der König äußerte in ſeinem Schmerze: „I< habe\n3000 Prinzen in dieſem einzigen verloren.\" So nahe dent Markgrafen diefer\nTod ging, fo äußerte ex doch, er ſei zufrieden, weil der König unverletzt geblieben\nfe. Die Krinzeſſin Sibylla Magdatkena wurde die Gemahlin des Grafen Jo-\nhann von Naſſau-Idſtein. Die exſte Gemahlin hatte ihm überhaupt 15 Kinder\ngeboren. Als ſie im April 1614 geſtorben war, trat er uoch int Spätherbſte\ndeſſelben Zahre3 in den GCheſtand mit der Gräfin Agatha von Erbac<. Sie\ngebar ihrem Gemahle drei Prinzeſſinnen, von denen zwei, Anna und Eliſabeth,\nfich dur< ihre veiche Begabung und hinterlafſete litterarifche Arbeiten hervorihaten,\nAl3 ihm auch dieſe Gemahlit int Jahr 1621 durch den Tod von der Seite\ngenommen wurde, verheirathete er fiiß zum dritten Niale mit Eliſabeth Stolz,\nder Tochter eines Amtmanns von Staufertberg, Ein Töchterlein aus dieſer\nEhe ſtarb iz fritheſtex Jugend. Sie pflegte ihw treulich in ſeinem Alter und\nüberlebte ihn um 14 Jahre. Noch immer fehlt eine ausführliche, auf archt-\nvalifche Quellen geſtühte Biographie diefes vortrefflichen Fürſten.\n\n| Zedbdexrhofe,\n\nGeorg der Reiche, Herzog von Baiern-Landshut, geb. in Laudshut\nam 15, Aug. 1455, ward bis zum 13. Lebenzjahre unter Aufſicht der Mutter,\nAmalie von Sachſen, in Burghaufen e1zogen. Seitdem ex Martini 1468 ſeinen\nEinzug in Landöhut gehalten, ward er vom Vater, Herzog Ludwig dem Neichen,\nbereit3z zu den Regierungsgefchuften, befonders zux Berathung der neuen Landes-\nordnung, zugezogen. Seine Berlobung mit Ludmilla, Tochter des Böhmentönigs\nGeorg Podiebrad, wurde aus politiſc<en Gründen rürkgängig und eine Berbindung\nmit Kaſer Friedrichs Tochter vergebens angeſtrebt; am 14. Novbr. 1475 ver-\nmähtſte er fich mit Hedwig , Tochter des Königs Kaſimir 1Y. von Polen, Faſt\nalle Fürſten des ſüdlichen und mittleren Deutſchland wohnten der Hochzeit bei,\nwv ver Landähnter Hof, durch Neichthum und Prunkliebe berühmt, einen alles\nüberbietenden, pft geſ<ilderten Aufwand entfaltete. Am 18. Januar 1479 folgte\nGG, dem Bater in der Regierung des Landshuter und des damit verettigten\nIngolſtädter Antheils der bairiſ<cm Lande, Ciner ſeiner erſten Erlaſſe verbot\nalfen Amtlenten und Pflegern Geſchente anzunehmen; andere richteten fich gegen\nWaldverwüſtung, hohen Zinsfuß, Kleiderprunk ; 1501 wurden feine fämmilichen\nzahlreichen Verordunngen im der ſogenannten großen Landesvordmtung Herzog\nGeorgs verbunden. In Verein mit fernem Veiter Albrecht von Batern-München\nließ GS. durc< eine Commiſſion das Landrecht Kaiſer Ludwigs umarbeiten : voch\nſcheiterte die beabſichtigte Reform damals nog an dem Widerſtreben der Land-\nſNände, die mit Yiißverguügen bemertten, wel\" breiter Strom vömijichen Rechtes\nin den neuen Gefeßen ihre altgewohnten Anſchauungen zu durchbrechen vroßhte,\nRicht minder nahm es die Ritterſchaft dem Herzoge übel, daß er bei den Ex=\nneunungen feiner Pfleger und Richter weniger die Zugehörigfeit zum einheimiſchen\nAdel als Kenntniß des römiſchen Rechtes berüfichtigte. Wie in Recht und\nBeamtenweſen macht die Regterung des Herzogs auch in militärtſcher Richtung\neinen ettſchiedenen Schritt aus mittolalterlichen gegen moderne Zuftände hin.\nDie Gefahr, die votn ſ<wäbiſc<hen Bunde drohte, veranlaßte ihn 1488 ein ſtehendes\nDeex zu werben, für deſſeit Unterhalt von den Unterthanen eine Friegsſteter ge\njordert ward. Doch fam es nach diefer Seite zu feinem Zuſammenſtoße und\nüberhaupt unter Georgs Regierung zu keinen bedeutenden friegeräichen Ereigniſſen.\nAls er 1439 über ein Vierteljahr im Wien verweilte, wo er vom Kaifer die\nZehen empfing, hatte ex zwar ein wohlgerüſtetes Heer bei fich, das er gegen die\nTürken zu führen gedachte, ließ jedoch auf den Rath des KFaifers feine kriegeriſchen\nKläne fallen, Vergebens bemühte er fic) damals eine Ansſöhnung zwiſchen\nFriedrih und Mathias von Ungarn herbeizyſühren. Das Anfinnen auf Kriegs\"\n",
+  "records": [],
+  "latency_s": 5.9394432219996816,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0600.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

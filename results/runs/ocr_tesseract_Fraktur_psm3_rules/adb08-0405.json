@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0405",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Gaßmann. 403\n\n(Ftalien 1759) — „Jssipile“ (Ztalien 1760) — „Ezio®* (Stalien 1761) —\n„Catone in Vtica* (Ftafien 1761) — „L’Olimpiade* (Wien 1764) — „Il\nmondo della luna“ (Venedig 1765) — „Il trionfo d’amore“ (Schónbrunn, zur\nVermählung Joſephs 11., 1767 in Venedig) — „Amor € Psyche\"r (Wien 1767)\n— pGli Gecellatori* (Venedig 1768) — „II filosofo inamorato“ (Venedig 1768,\nWien 1771) — „La notie critica“ (Wien 1768, deutſ<h: „Die unruhige Nacht“\n1788) — „I viaggiatori ridicoli“ (Wien 1769) — „Un pazzo ne fà cento“\n(Venedig 1769) — „La contessina“ (Mähriſh-Neuſtadt 17709, Wien 1771;\ndeutf< von Hiller: „Die junge Gräfin“) —- „L'amor artigiano“ (Rom, Wien\n1770; deutſ< von Neeſe: „Die Liebe unter der Handwerkëleuten“, Wien 1779)\n— „Le PVescatrici“ (Wien 1771) — „l Rovinati* (Wien 1772) — „L'amore\ne venere“ (Wien 1772) — „La casa di Campagna“ (Wien 1773). Jm Mu-\nſeum der Geſellſchaft der Muſikfreunde zu Wien befindet fi<h Gaßmann's Gyps-\nbiſte, ein ausdru>svoller ſchöner Kopf und fein in Oel gemaltes Bild. Dex\nHaydn-Verein beſißt fein na< einer Zeihnung von Antonius Hicel in Kupfer\ngeſtochenes Porträt von FJ. Balzer, G, hatte ſich im September 1768 mit Bar-\nbara Damm, dex Tochter eines gebildeien, aus adeſichem Geſchte<t entſproſſenen\nGewerbsmannes vermählt. Dieſer Ehe entſproſſen ein Sohn und zwei Töchter.\nDex Sohn ſtarb im erſten Lebensjahre; die zweite Tochter fam erſt nah des\nVaters Tode zur Welt. Für lehtere erbot ſi die Kaiſerin ſelbſt als Tauſpathe\n_ und ſorgte überhaupt für die Familie mit kaiſerlicher Großmuth. Die Töchter\nwurden zuerſt von Karl Friberth, Capellmeiſter am Jeſuiten-Collegium im Geſang\nunterrihtet ſpäter aber von Joſeph II. Salieri zur höheren Ausbildung zu=\ngewieſen, Salieri, Gaßmann's würdigſter Schüler, wurde ſomit Gelegenheit\ngeboten, die Liebe feines Lehrer2, der ihm in Jtalien Hülfreiche Hand geleiſtet\nund für ſein tünſtleriſWes Wirken väterlich geſorgt hatte, auf die ſhönſte Weiſe\nan deſſen Töhtern zu entgelten. Beide wurden im Herbſt 1790 am Hoftheater\nſüx fleinere Singparthien angeſtellt; die ältere Maria Anna, blieb hier bis\n1807 in einer mehr untergeordneten Stellung, verehelichte ſich mit dem Violi-\nniſten, Hofmuſikus Peter Fux und ſtarb am 29. Aug. 1852 im 81, Lebensjaßre.\nThereſe, die jüngere und begabtere, fang gleichzeitig in der itaſlieniſhen und\ndeutſchen Oper, erlangte einige Bedeutung abex erſt bei der erſten Aufſſlihrung\nder Zauberflöte in der inneren Stadt (Kärnthnerthor-LTheater) am 24. Februar\n1801. Sie ſang damals mit Erjolg die „Königin der Nacht“ und trat daun\nin noh mehreren großen Rollen auf, als „Gräfin“ (Figaro's Hochzeit), „Elvira“\n(Don Juan, Opſerfeſt), „Maria“ (Maria von Montalban), „Bitellia“ (Titus,\nſang an< in Schuppanzigh's Augarten-Concerten und wurde von der hohen\nAriſtotratie und der Kaiſerin vielſah ausgezeichnet, Daß Haydn fie niht in\nſeinen beiden großen Oratorien ſingen ließ, ſondern ihre Nebenbuhlerin, Mlle,\nSaal, und bei den ſürſtlichen Privatauſführungen Mlle. Gherardi vorzog, konnte\nſie nicht verſchmerzen. Jhr Stern glänzte nux furze Zeit; ſie ſang bis 1808\nin der Oper, dann aber no< ab und zu in Concerten. Sie hatte ſi< am\n11, Juni 1890 mit Joſ. Roſenbaum, Eszterhazy'ſhen Beamten, vermählt.\nNach dem faſt gleichzeitigen Tod der beiden Gatten zogen ſih die Schweſtern\ngänzlih ins Privatleben zurü>k und pflegten die Kunſt mit gleichgeſtimmten\nBerehrern. Thereſe ſtarb am 6. Oct, 1837 im 63. Lebensjahre. Die Wittwe\nG. üdverſebte ihren Mann volle 39 Jahre und genoß dur dieſe lange Zeit als\neine der erſten die Segnungen des von ihrem Manne gegründeten Unterſtüßungs-\nvereins. C. F. Pohfk,\nGaßmamt: Poly<romins G., Theolog, geb, zu Mainz am 21, Auguſt\n1740, f nah 1822, Legte am 39. April 1758 zu Andernach das Ordensgelübde\nbei den Franciscanern ab, Bbefleidete verſhiedene Aemter in feinem Orden, wax\n",
+  "records": [],
+  "latency_s": 6.0333505169983255,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0405.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

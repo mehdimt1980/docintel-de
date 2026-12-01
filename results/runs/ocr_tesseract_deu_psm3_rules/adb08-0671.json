@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0671",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Beorg Ernit, Brf. v. HennebergSchleufingen. 671\n\nichaffenen Würde eines wirzburgiicen Stitshauptmanne Hekleidet; 1442\nihlichtete ex den Grbiofgejtreit zwiihen Heinrih XL von Henneberg-Schleu-\nfingen und deflen Bettern; 1449 wınde er zum jtändigen Schiedärichter ziiichen\nWürzburg und Sadhjen emannt, 1450 verglich er den Eizbiichor Dietrich von\nMainz mit den Keichsjtänten Rotenburg a. T. und Halle a. R.u.a.m ©,\n+ 25. Juli 1465 auf dem Schloffe Hartenberg und wurde im dev Hirche des bon\nihm gegründeten und reich ausgeftatteten Chorherrenitifts zu Römpild begraben,\nBon feinen Söhnen fehte mar fein Rachfolger Kriedrih I. den Stamm Text,\ndie anderen jtarben underheirathet, davon einer, Bhrlipp, als Bildot von Banı=\nberg; der jüngfte der Söhne war der berühmte Erabifhof Bertold von Nainz\n(38. II. ©. 524).\nEdultes, Diplom. Gef. d. gräfl. Haufes Henneherg, ZH. I. Hilddurg-\nHaufen 1786, ©. 356 Fi. Gerland.\nGeorg Ernft, der lebte Graf von Henneberg-Schlenfingen, murbe\nam 27, Mai 1511 zu Schleufingen geboren. Seine Eltern waren Wilhelm VI.\nvon Henneberg - Schleufingen nnd Araftajia von Brandenburg. ine jeiner\nEchmeitern war die befannte Katharina von Schwarzhurg, die auf ihrem Schlofie\nRudolitadt Togar einen Alda zittern maßdte. Gr genok zu Schleufingen nach\nden Begriffen damaliger Zeit den beiten Unterricht, jomwie eine bortreffliche umd\nitreng religiöfe Erziehung. A2 Züngling beiuchte er die Höfe von Jülich) und\nKöntggberg, bereifte Rupfland, Polen, Ehiweben, Dänemark und bie Nieberlande\nund fam 1550 an den Sof des Sandarafen BHilipp des Gvoßmüthigen von\nSeflen, der jett 1521 mit Henneberg erbverbrübert war. Philipp fand Gefallen\nan 6. &, mweihte ihn in alle jeine Pläne ein und nahm ihn alsbald mit auf\nden Keihstag zu Nugsburg, wo ©. €,, während jeine gleichfalls anmelenden\nBritder nobeln Paifionen huldigten, die Belauntichaiten vieler bedeutender Per-\nonen machte und namentlid) der protejtantifchen Lehre näder trat. 1534 tot\ner als Kittmeifter im SHeere Philipps dei Großmüthigen, weldes Neid von\nWürtenberg mieder im jein Zand einjekte, Dann machte er in failerl, Dienjten\n1536 den erjolglojen Krieg Karls V. nach Sübftanfreih mit uud focht 1542\nals Dberjter der Fränliihen Hreistruppen gegen die Zürfen. Sn dielem Weld-\nzuge zeichnete er fich als Herter und Krlegemann aus und rettete dem ipäteren\nRurfürften Morit von Sachfen, welchen die Türken bereits vom Mferde gerilfen\nhatten, das Leben. Sum Sant wirkte Biorik nach fiegreicher Beendigung des\nIchmaltalpifchen Arieges, dab Karl V. feine Ablicht, die Stadt Schmalfalden zu\nsexftören, aufgab und dag Hennebergiiche Gebiet yon Durchimärichen befveite.\nNach jeiner Rüdkehr aus Ungarn verbeirathete fih ©. E. dem Wunfche feines\nBaters zuiolge 1542 mit Clifabeth, Tochter des Herzogs Ei non Braunichiveig\nund Wilhelm VT. trat ihm dafür 1543 die Regierung in der Graffchaft Henneberg-\nSchleufingen ab, weldhe Henjhait 1549 durch Anzfterben der Linie Hennederg-\nRömbild jih über die gefammmten Hennebergijgen Yande ausdehnte und G. E.\nden Rang eines Fürjten gab. WE Regent wibmete ©. E. feine Thätigfeit vor-\nzugäweile drei Ziwerfen; ber Ginführung der Reformation in feinem Sande, der\nVerhefterung des Schulwesen und, da er feine Hoffnung auf Nahfommenidart\nhatte, aljo mit ihm das Haus Henneberg auzftarh, der Ovdnung der Verhältniffe\nfeines Sandes nad) jeinem Tode, Durd) feine vielen Verbindungen mit herbors\nvogenden protejtantiihen Yirrfterhänfern Ion lange für den Protejtanttsmus\ngeivorinen, befannte er lic) alsbald, nachdem er an die Regierung gelangt war,\noffen zur augsbuvgifchen Confejfion. Sein Bater war damals noch jtreng fatho-\nlijch gefinnt und wurde erjt merkwärdigerweife durch den Sieg des Katholicte-\nmus im jchmalkaldiichen Sfriege Tür die Hefornatton gewonnen, der er aber mum\num jo Tejter anhing. ©. &. fomnte deshalb bet der Einführung der Neiormakion\n",
+  "records": [],
+  "latency_s": 4.576381778999348,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0671.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "page_id": "adb08-0299",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Thomas Heinrich G.",
+      "birth_date": "1736-08-11",
+      "birth_place": "Stolpe",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
+  "review_hints": [],
+  "notes": ""
+}

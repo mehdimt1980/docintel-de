@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0170",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "170 Zus.\n\nländiſch , ſpaniſch 2c. überſcßt. = F- hatte eine neue und erweiterte Ausgabe\ndieſex Schrift vorbereitet, fam abex nicht zur Veröffentlichung dexſelben, da ex\nvox erfolgtem Abdrucke der Holzſchnitie ſtarb. Ueber den, Verbleib des Manu=\njexiptes ift nichts bekannt geworden, die in Holz geſchnittenen Formen wurden\nzerſtreut ; ein Theil derſelben blieb in Tübingen, wo er vielleicht noch jeht auſ-\nbewahrt wird, ein anderer ſoll, wie Haller mitiheilt, im den Beſih von Geſſner,\neinem Freunde von F., gekommen ſein. Die Leiſtungen von F. fanden ſchon\nzu feinen Lebzeiten eine hohe Anerkennung; er iſt dex exſte deutſche medieiniſche\nGelehrie, dex einen Ruf tach dem Anslande (nach Ptfa) erhalten hat, der Kaiſer\nKarl erhob ihn, ohne daß er ſelbſt hierzu ixgend einen Schritt gethan hatte,\nin den Adelsſland. Die dankbare Nachwelt hat ſeinen Namen in der Botanik\nin der Gattung „Fuchſia“ verewigt und ihm einen ehrenvollen Plaß unter den\n„Vätern der deutſchen Pflanzenfunde“ eingeräumt.\n\nUeber ſein Seben val. Geo. Hizlex, Qratio Je vita et morte D. 1.\nFnchsii. Tobing. 15686. -- Adam, Yita germanor, medicor. 1. 172. =\nNiceron, Mem. pour seryir a Vhist, des hommes Ülusw. ete. T. XYDI, p. 214.\n\nZoh. Boigt, Briefwechſel dex berühmteſten Gelehrten des Zeitalters dey\nReformation mit Herzog Albrecht von Preußen. Königsb. 1841, S. 266,\n=- Ueber feine Leiſtungen in der Botanik vgl. Meyer, Geſchichte der Botanik.\nBd. IV. S. 309. Kg838. 1337. A. Hirſch.\n\nFuchs: Paul v. F., geb. am 15. Dec, 1640 zu Stettin, geft. am 7, Aug.\n\n1704 auf feinem Gute Malchow bei Berlin, ein preußifher Staatzmann. Einer\n\nangeſehenen Familie Stettins entſproſſen == ſein Vatex war dort Prediger zu\n\nSt. Jacobi, fein mütterlicher Großvater Panl 'Friedeboxn, Bürgermeitter und\n\nVerfaſſer einex Geſchichte der Stadt, ſein Oheim Paul Friedeborn ſtand ſeit\n\n1546 im Dieuſte der Kurfürſtin Lomſe Henrielte =- erwarb ſich Pant v. F,\n\nauf dent Gyntnaſium zu Stettin und auf den Univerſitäten Greiſswald, Helm=\nſtädt, Jena, Leyden und Fyraneker ſowie auf den zwiſchen oder nach den Studien=\njahren naß England und Frankreich unternommenen Reiſen vielſeitige literariſche\n\nKenntniſſe und praktiſche Anſchauungen, welche ex zunächſt für die Zurisprudenz\n\nvertwerthete, Schon in Leyden 21 Jahre alt verfaßte er jundiſche Tabellen in\nlateiniſcher Sprache, welche ſpäter 1671 vont ihm mit einer Paraphrafe der\n\nZuſtinianiſchen Inſtitutionen verbunden in nehreren Auflagen als eine ſyſte=\n\nwatiſc<e Daxſtelung der Rechts3lehren Berbreitung fanden. Dieſe litterariſche\n\nThätigkeit und dex Ruf feiner Rednergabe unterſtüßt durch die Gunſt des\n\nOberpräſidenten Otto von Schwerin verſchafften ihm, nachdem er eine kurze\n\nZeit in Berlin als Adyokat beim Hoſ=- und Kammergericht thätig geweſen war,\n\n1667 die Steſle eines ordentlichen Proſeſſox3 an der Univerſität Duburg , wo\n\ner dret Jahre neben ſeinem Amte als hervorragende3 Mitglied des dortigen\n\nPreöbyteriums deu Intereſſen dex Reſormirten und ihrer in Frankreich verfolgten\n\nGSlanbensbrüder, aus deren Mitte ex ſeine exſte Gemahlin erwählt hatte, beſon-\n\ndere Auſmerkfamfeit zuwandte. Vom Kurfürſten 1670 als Geheinſeeretär nach\n\nBerlin in den höhern Staat3dienſt gezogen, machte ex ſich 1872 dur<h eine unter\n\ndem Namen öSingerus Germanus veröffentlichte Flugſchrift, in welchex er die\nvom Kurfürſten zur Reitung Hollands ergriffene Politik vechtfextigie, als Publieift\nehrenvoll befannt und ſtieg bei wachſender Anexkennung ſeinex Leiſtungen 1679 zum\n\nHofrath und ſchließlich am 4, Sept. 1882 zum wirklichen Geheimen Rathe, als welcher\n\nex ſich his nahe an feinen Tod (1702) in der dauernden Gunſt des großen Kurfürſten\nund ſeines Nachfolgers behauptete, Die Mitglieder des brandenburaiſchen Geheime-\nrathes, beſtimmt den Kurfürſten in feinen Regiexung3handlungen jowohl in ihrer\n\nGeſammtheit als einzeln als Rathgeber und oberſte Verwalter der verſchie\n\ndenſten Dienſtzweige zu unterſtüßen, waren nicht wie die ſpäteren Miniſter einem\n\n",
+  "records": [],
+  "latency_s": 4.065285413998936,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0170.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 438"
+  }
+}

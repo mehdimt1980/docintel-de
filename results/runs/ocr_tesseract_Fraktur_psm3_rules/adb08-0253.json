@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0253",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "FUß. 253\n\nJn Haydn erwarb er ſi< dur< einige Compoſitionen für den Gefang, das\nClavier 1nd Orcheſter einen wohlwollenden Gönner. Von Wien folgte F. einem\nRuf als Kapellmeiſter nah Preßburg, von wo er nah einer anertennenswerthen\nZhätigfeit na<h Wien zurückkehrte, um dort als Lehrer und Componiit zu wirfen\nbis an fein ſrüh erxfolgtes Ende. Ex veröſfeatlichte dem Genre nah ſehr ver-\nicedene, wirfſame Compoſitionen und ſchuieb verſchiedene, wegen ihrer [<önen\nEinfachheit und ihres Reichthums an Gedanken mit großem Beifall aufgenommene\nOpevetten, Duo- und Melodramen (Watwort, Fſaaf, Judith, Jacob und Rachel,\nDer Küuſig, Pandora s Bichſe u. a.), wie auh eine Ouverture zu Schillex's\nBraut von Meſſina. Joſeph Kürſchner,\nFuß: Joh. Dominicus F., Philolog und Dichter, geb. zu Düren\n1781 (?), f am 31. Zan, 1860 zu Attich, 78 Jahre alt. Nachdem ex mehrere\nJahre als Gymnaßiallehrer zu Cöln gewirfi und dur< die erſte Ausgabe der\nSchrift des byzantiniſchen Schriftſtellers Foh. Lanurentios Lydos über die Magi-\nſtrate des röômiſhen Staats (Farisiis 1812) fi einen geahteten Namen aſs\nPhilolog erworben hatte, wurde ex, als die niederländiſche Regierung 1817 die\nUniverſität Lüttich errichtete, als Profeſſor dex lateiniſchen Litteratur bexufen, in\nwel<er Stellung ex fortan verblicb, bis er aus Altersſ<wähe in Ruheſtand trat.\nDa ſeiner Auëgabe des LWdos der große Fenner byzantiniſcher Litteratur Karl\nBened. Haſe eme litterarhiſtoriſ<he Einleitirng über Lydos und feine Schriîten\nvorangeſchi>t hatte, befſagt fich F. mit Recht („Goethci Elegiae XXIII ete,\nlatine redditae*, Leodii 1824, p. 57), daß man dem berühmteren Gelehrten\nau< die fhwierige Bearbeitung des Textes und der lateiniſchen Ueberſehung beilege,\nein Fehler, der noh in Pauly® Realencyck. der claſſiſ<hen Allerthumsw. [1F,\n1281 (1846) aufgewärmt wurde. Schlimmer als diefe Verwechslung iſt dex\nUmſtand, daß Jmm. Bekter bei feiner Bearbeitung des Lydos für dte Bonner\nAuzgabe dex Byzantiner überjah, daß F. bedeutende Nachträge zur Verbeſſerung\ndeë Zertes und ſeiner lateiniſchen Ueberſeßung in einer Epistola ad Car, B, Tase\n(Leodii 1820) geliefert hat. Die Beſchäſtigung mit Lydos und ſeine Vorträge\nan dex lniverſität führten F. auh zur Bearbeitung eines Handbuchs der römiſchen\nAlterthümer în kateiniſcher Sprache, das in drei Auflagen (zuleßt 1836) erſchienen\niſi, Aber die eigentlich gelehrte Thätigkeit war e# m<t, die ſeinen Namen in\nweiteren Kreiſen betannt gema<ht hat, ſoudern femme Verfuche auf dem Gebiete\nder faieiniſchen Dichtkunſt. Fein Neuerer war für dieſe gelehrte Tändeklei fo\nbegeiſtert wie F.; über den vermeintſlihen Werth dieſer geiſtigen Thätigkeit ſpricht\ner ſich wiederholt aus, am auêführlichſten in der „PDiszertatio de linguae latinac\ncum univers0 ad secribendum, tum ad poesín un. deque pocsì et poetis neola-\ntinis“. die ben „Carmina latina“ (Coloniac 1822) voranaeſcid>t iſt. Daß ſeine\nlleberſeynungen aus deutſchen und franzöſiſchen Dichtern, befondexs aus Goethe\n(Elegien 2c.), Hölty, Klopſto>, Rückert, Schiller (Glote u. a.), A. W. Shlegel\n(„Nom“ und „Die Kunſt der Griechen“), Uhland, Lamartine u. a. eine feltene\nGewandtheit im lateiniſchen Versban verrathen (bei Balladen verſuchte er es mit\ngroßem Gefchi> auh mit Reimen), iſt unverkennbar. Schon im hohen Greiſen-\nalíer veranſtaltete er no< eine Gefammtausgabe ſeiner „Paemata latina“, die zu\nLüttich 1855 und 56 in zwei ſtarken Bänden erſchienen iſt. Die zweite enthält\nFuß eigene Gedichte, barunter auh deniſe, die aber großentheils Nüüber=\nfezungen aus urſprüngli lateiniſchen ſind. Ueber diefe Erzeugniſſe einer ge=\nmachten Reflexionspoeſie fann ein no< ſo na<ſihiiges Urtheil niht mehr Lob\nausjprehen dis jenes, das der Verfaſſer ſelbſt für ſich anſpricht (Praef, p. YI\nzu Bd, II): Tn meis earminibus latinitatis potius laudem quam poetae spedclayi,\nZu bemerten iſt no<, daß neben diefer Geſammtausgabe die ſelten geworbenen\neinzelnen Lrude (Roma, elegia Schlegelii*, 1817. „Carmina latina“, 1822.\n",
+  "records": [],
+  "latency_s": 6.056761407999147,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0253.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

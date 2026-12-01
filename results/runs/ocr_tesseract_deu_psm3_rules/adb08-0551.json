@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0551",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Selpfe. 551\n\nfich jest dort aujhielt, Täkt fi nit narhtweifen. 1583 treffen wir ihn\nal3 Deputirten der Elaffis von Bolawarb anf der Franefer Synode, ine er um\nieine Entloffung von Predigtamt bat, um fi) durch Jchriftftellerijche Arbeit\nganz dem Dienfle der Kirche au weihen, Sie Synode bewilligte dieje Bitte\nund die Staaten Frisglands erkheilten ihm eine ausreichende Penfion. Wiewol\ner dem Geifte Aminalt’3 ganz zugethan war, gelang 8 doch dem calvinijtiie)\ngelinnten Beza nieht, ihm die Hochachtung jeiner Mitbürger zu entziehen, deren\nex jich vielmehr Bi8 an feinen gegen das Ende bes 16. Jahrhunderts erfolgen\nTod in hohem Make erirente, mit den bornehwmiten Gejchlechtern Friesland\nin Srenndjchait verbunden. Seine Tateinifihen Dichtungen, mehr aber no\neinige jeht Tehr Telten gewordene Schriften verhirgen ihm unter den Ihen-\n(ogen feiner Zeit eine ehrenvolle Stelle. Die vorziiglichiten diefer Mibeiten find\ndie „Methodiea deseriptio de gratuito focdere Dei, sacramentalibus signis et\nbaptismo“, 1583, au in bolländijcher NMeberjegung 1558, „Methodica descriptio\nde christiana correetione et excommmunieatione*, 1584; „Commentarius brevis\nin quo Jemonstratur: non minus in ecelesia Christi nnnc sub N, Test. esse\nposse ac debere magistratum guam olim sub vetere“, 1584; „Legitima ratio\ninterpretandi et ad ecelesiae aedificationem propanenldi 8. Seripturam”, 1588;\n„Commentarins de artificıg dial, et rhetor, ad scripturam recte accommadan-\ndumm‘, 1583; und „Isagoge in Caput IX epist, Pauli ad Romanos“,\n\nTeitereg Eher ihn findet fi) bei Sfalins, Godgel. Nederl. und in ben\ndort genannten Onellen. van Siee.\n\nGelnfe: Auguft Heinti Chriftian ©,, geb. zu Braunfdweig am\n21. San, 1769, gejt. ebendafjeldft am 20, April 1842, war der Sohn eines\nFehrers in Braumfchiveig und wınde nad) abgelegtem Examen 1794 zuerjt Lehrer\nan dev Waijenhausfchule, dann Tubeonreetor de3 Martineums (Gymnaftum),\ndern am 13. Februar 1802 Borlefungen am Karoftum über populäre Altro-\nnone and Glasichleifen übertragen wurden, I1S11 Profeffor an der Militäyichule,\n1814 Lehrer der Ajtvonene und des Slastchleifens am Korolinum und 1821\nauch Profelfor der Naturgeihihte und Mathematif. Er erhielt 1829 den\nSharafter eines Echulraihe und mard auf jein Anfuchen am 1. Dciober 1855\nmit vollem Gehalte in den Ruheitand verfegt. Seine Vorlelungen waren popu=\nfäver Art und benubte ex bei denjelben nen erfundene Planetarien und Sunarien\nund ander Beranichaulichungsapparate. Serie Werke beziehen fih anf Elementar-\nmathematil und populäre Witionomie. Im 9. 1805 veröffentlichte er eine\n„Allgemein faplicye Betrachtung über das große Weltgebände” (3. Aufl. 1825),\n1811 eine „Allgemeine Darjtelung der Cherflächen dev Weltfürper unferes\nSonnengebtet3”, und der ffomet vom $. 18311 veranlagte ihn eine „Rene Anficht\nüber ben merftwiirdigen Naturbau ber Kometen, befouderd des von 1811” herange\nzugeben, welches Buch 5i5 1329 drer Miuflagen erlebt Hat. Er betrachtet darin\ndie Kometen theilg ala noch Hüffige, theils als fejte Förper mit Atmo)phäre umgeben,\nan welche ih der Schweit, al3 aus dem im Weltraum überall verbreiteten Licht-\nitoff beftehend, anfchließt. Die Hauptveränderungen auf der Erde jehreibt er dem\nAufitinzen großer Mafjen aus dem Weltraume zu. Im %, 1809 evfchien eine\nfurze Daxitellung des Weltgebäudes, 1815 ein Lehrbuch einer populäven Hinmels-\nfinde, 1817 eine Anleitung zur populären Hunmels=- und Gibfunde, 1825\nwieder eine „Darftellung des großen Weltgebäudes“, Mn mathematiichen ABerten\nerichien 1809-12 in 2 Bänden „Gemeinmübige Anleitung zu gründlichen\nRechnen“, eine „Sründliche Antveifung zum Nechnen”, 1821, 2. Unflage, 1818\nein „Lehrbuch der Ehenen- und Körher-Geometrie“ und 1824 ein „Lehrbud) der\nebenen Irigonontetrie”, Bücher, welche er bei feinem Unterricht anmanbte.\n",
+  "records": [],
+  "latency_s": 4.489671005998389,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0551.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 432"
+  }
+}

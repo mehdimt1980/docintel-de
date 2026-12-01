@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0299",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gndebufdh. 399\n\nbeveits bis &. Leopold gediehen war, als fie zum größten Leidwefen ihres\nVerfaſſers 1755 in einer Feuersbrunft unterging. Seine bedentende Kenntniß\nder hiſtoriſchen Litteratur Wejteuropa's, wie das ſeine ſpäteren Werke bezeugen,\nBt aus dieſen ältern Studien zu erklären. Sein eigentliches Arbeitäfeld wurde\nbald die Geſchichte Livland3. Ueber den ungünſtigſten Umſtänden hat ex dieſe in\nAngriff genommen, in einer kleinen armen Stadt, ohne öffentliche Bibliothek,\nnah Quellen, die nur zum kleinſten Theil gedruckt waren, die er ſich vielfach\nerſt abſchrittlich beichaffen mußte. Um ſo anerfennenöwerther ift, was er gefeiſtet.\nNach einigen Boravbeiten , die ſich bereits durch Kenntniß und Sorgfalt aus-\nzeichnen -- „Abhandlungen von Üvpländiſchen Geſchichtsſ<reibern“*, 1772, „Sil.\n3161.\", 3 Bde. 1777, „Verſuche in der livländiſchen Geſchichtsfunde\"“, 2 Bde.\n1779 - erfchien 1780--83 jein Hauptwert, „Lipländiſche Jahrbücher“, 1761.\n9 Bde. in 4 Thl. E3 find, wie dex Titel ſagt, Jahrbücher, die von Jahr zu\nJahr die einzelnen Ereigniſſe erörtern: feine zufammenhängende Geſchichte ſollte\ngeliefert werden, jondern G. erkannte, daß vor allem ein ficheres Gerüſte noth\nthat, daß es galt, aufräumen unter einem Wuſt, der in den Chroniken der\nleßkten Jahrhunderte aufgeſpeichert war. Was ex lieſerte, war eine Borarbeit,\naber eine von hohem Werth. Nur auf weniges konnte er ſich ffüßen, nur für\ndie Geſchichte ſeinex Stadt Dorpat, die ex jehr ausführlich behandelt, hat ex das\ntüchtige nac dem vorhandenen Archivmaterial gearbeitete Wert, das ſein Wox=\ngänger, der Bürgermeiſter Sahnen, ein Menſ<henalter frither im „alien Dorpat“\nzuſammengeſtellt hatte, in großem Umfange ausgenußt. Im übrigen find die\nSahrbücher durchaus ſelbſtändig. Wenn quc< durch die einmal gewählte Form\ndie Grzäühlung fortwährend zeriiffen wird, wenn auch, ſobald der Stoff dem Ber-\nfaſſer reicher zufloß, Excurfy von ſtörender Länge vorkommen, der wiſſenſ<aftliche\nWerth des Wertes wird dadurch faum gemindert. Zum exſten Mal ift hier der\nVerfuch gemacht, die Geſchichte Liplands in ihrem ganzen Umfange mit kritiſchem\nUrtheil durchzuarbeiten, und dieſer Berſuch ift, wenn man Zeit und Umjtände\nverüffichtigt, dur<ans gelungen. „Unendlich viel Material iſt ſeitdem Hinzu=\ngefommen, die Methode der hiſtoriſchen Kritif iſt feitdem viel ſtrenger geworden,\nin Einzelnen hat man ſeitdem Vieles beſſer erkannt oder ſchärfer begründet, im\nGroßen und Ganzen hat Keiner dex Späteren die Jahrbücher erfeßt“.\nWinkelmann, Sitkung3ber. d. gel. eſtmſ<. Geſ, 1869,\nDalaman\n\nGadebuſch: Thomas Heinxich G., geb. am 11. Aug. 1736 zu Stolpe\nin Hinterpommern als Sohn des Lorenz G., deſſert früheren Stand und Beruf\niM nicht habe ermitteln fönnen, dev aber ſpäter (etwa im I. 1727) mit ſeiner\nFamilie naß Stralſund überſiedelte, woſelbſt ihm bei der dortigen Pfandlammer\ndie Stelle al3 Wardein übertragen wurde, kam im neunten Jahre in das Stral-\njunder Gymnaſium , welches er 1752 verließ. Bis Oſtern 1756 ſtudirte er in\nGreifäwald , fodann in Göttingen. Als Göttinger Maſenſohn ſendete ex 1757\nzur dritten Säcularietex dex Univerſität Greifswald, feiner heimathlichen Hoch-\njhute, als einen Beweis beſonderer Anhänglichkeit und Hochachtung feinen Glü=\nwunſch in einer „Munteren Gedächtmißrede\" ein. (Vgl. 3. 6. Dähnert, Geſch.\nder Zubelfeiexlichfeiten dex Akademie Greiſswald über ihr erreichtes 300jähriges\nAlter, S. 46 ff. Greifswald 1757. 4.) Nach Beendigung ſeiner akademiſchen\nStudien in Göttingen, kehrte er nach Grei*8wald zurück, exlangte dafelbſt 1759\ndie Magiſterwürde, hielt Vorleſungen und bewarb fiH um eine Adjunctenſtelle\nin der philoſophiſchen Facultät, ohne indeß ſeine Wünſche erfüllt zu ſehen.\nDemzufolge verließ er Gretiäwald wieder, hielt fich einige Zeit zu Stotholm\nynd Berlin auf und kehrte fobann abermals nach Greifswald zurü&t. Rachdem\ner fh hier als Brivatbocent habilitirt, mit vielem Betfall aufgenommene und\n",
+  "records": [],
+  "latency_s": 5.39318513499893,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0299.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 443"
+  }
+}

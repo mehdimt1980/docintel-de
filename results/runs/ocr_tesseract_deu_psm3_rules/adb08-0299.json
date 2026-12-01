@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0299",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Gndebufd). 299\n\nbereits bi3 SH. Yeopold gebiehen war, al& fte zum größten Zeibivefen ihres\nVerfajjer® 1755 in einer Feneräbrunit unterging. Seine bedeutende Senntnik\nder Hiftorifchen Litteratur Welteuropa’3, pie das jeine fpäteren Xerfe bezeugen,\nit aus Diejen ältern Studien zu erllären. Sein eigentliches Arbeitäfeld wurde\nbald die Gefchichte Livlanda. Leber deu ungünjtigiten Umftänden bat ex dieje tu\nAngriff genommen, in einer kleinen armen Stadt, ohne öffentliche Bibliothek,\nnad Quellen, Die nur zum Eleinjten Theil gedrudt waren, die er füch vielfad)\next abjchrirtlicdh beichaffen mußte. Um jo anertennenäwerther tft, was er gefeiftet.\nRah einigen Üorarbeiten, die fich Hereit3 duch Kennt und Eorgfalt aus-\nzeichnen — „Abhandlungen von linländifhen Geichrehtsichreibern“, 1772, „Einl.\nBıblL”, 3 Bde, 1777, „Berfuche in ber livländiichen Gefchichtsfunde”, 2 Bde,\n1779 — erfihien 1780—83 jein Hatpimert, „Lirländifche Sahrbücher”, 1761.\n9 Bde, in + Thl 3 find, wie der Zitel jagt, Sahrbitcher, die von Jahr zu\nSahı die einzelnen Exreigniffe erörtern; feine zufammenhängende Gefrhichte jollte\ngeliefert werben, jonderm ©. erkannte, daß vor allem ein fihheres Geritite noth\nthat, daß «8 galt, amfräumen unter euer Wuft, der in den Chroniken ber\nlebten Sahrhumderte aufgeipeihert war. Was cr lieferte, war eine Borarbeit,\naber eine von hohen Merth. Nur anf weniges fonnte er jich Hüßen, min für\ndie Geihichle jener Stadt Dorpat, die er jehr ausführlich behandelt, Hat er das\nkichtige nad; dem vorhandenen Archivmaterial gearbeitete Merl, das jein Dar:\ngänger, der Bürgermeilter Sahıen, ein Menfchenalter früher im „alten Dorpat”\nawjammengejtellt Hatte, in großem Umfonge ausgenutt. Am übrigen find die\nSahrbücher durchaus jeldjtändig. Wenn auch durd) die einmal gewählte Form\ndie Erzählung fortwährend zerviffen wird, imern auch, Jobald der Stoff dem Ber-\nfafler veicher zufloß, Ercurfe bon ftörender Länge vorkommen, der wiffenfhajtlühe\nKerth des Werkes toixd dadurch Faunı gemindert. Zum erjten Mal ift Dier der\nDertuch gemacht, die Gefchichte Yivlands in ihrem ganzen Uinfange mit Frittichemn\nUrtheil duvkhzuarbeiten, und diefer Derfuch ift, mern man Zeit und Imjtände\nberinflichtigt, durchana gelungen. „Unendlich viel Material 1jt jettnern Hinzu-\ngekommen, die Methode der hiltorijchen Kritik it fetdem viel ftrenger geworben,\nim Ginzefnen hat man jeitdem Diele beifer erfannt oder jchärier begründet, im\nGroken und Ganzen hat Keiner dev Späteren die Kahrbücer erfekt”.\nWinkelmann, Sikungsber. d. gel. eftnifh. Bel, 18689,\nHausmann.\n\nGodebuid: Thomas Seinvih ©, geb. am 11. Aug. 1736 zu Stolpe\nin Sinterpommern al Sohn des Lorenz ©., defien früheren Staud und Beruf\nih nicht babe ermitteln fünnen, dev aber jpäter (etwa im %. 1727) mit feiner\nSamtlie nad Stralfiind überjiedelte, wejelbft ihm bei der dortigen Pfanbfammer\ndie Stelle al MWardein übertragen wurde, kam im neunten $ahre in das Stral-\njunder Gymneftun, welches er 1752 verlieh, BiR Stern 1756 ftudirte er in\nGreifawald, Todann in Bötlingen. Ala Göttinger Mufenfohn jendete er 1757\nzur dritten Säclarfeier der Univerfität Greifswald, jener heimathlichen Hoc-\nichule, als einen Beweis bejpnderer Anhänglichkeit und Hodhachtung feinen Sliid-\nwunfeh in einer „Munteren Gedächtnißrede” ein. (Dal. 3. G. Dähnert, Gef.\nder YJubelfeterlichkeiten ber Mademie Greifswald über ihr erreichtes 300jähriges\nAlter, ©. 45 ff. Greifswald 1757. 4°) Nach Beendigung feiner alabemijchen\nStubien in Göttingen, fehtte er nad) Greifswald zuritd, erlangte dafelbjt 1759\ndie Magifterwiärde, hielt Vorlejungen und bewarb fi um eine Nojunetenjtelle\nin der philojophifchen Farultät, ohne indeR jeine MWünfche erfüllt zu fehen.\nDemzufolge verließ er Grertämald wicher, hielt fich einige Zeit zu Stodholm\nund Berlin auf und fehrte fodann abermals nad) Greifswald zurid. Nachdem\ner Rh Hier ala Brivatdocent habilitirt, mit vielen Reifall aufgenommene und\n",
+  "records": [
+    {
+      "name": "Thomas Seinvih ©",
+      "birth_date": {
+        "year": 1736,
+        "month": 8,
+        "day": 11,
+        "approximate": false
+      },
+      "birth_place": "Stolpe",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 11. Aug. 1736 zu Stolpe"
+    }
+  ],
+  "latency_s": 4.395916974994179,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0299.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 443"
+  }
+}

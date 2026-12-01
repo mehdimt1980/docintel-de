@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0151",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Groiwein. 151\n\nausgebreitete Senninit der claffiihen Litteratur bejaß, Cr jchrieb nicht mr\nBücher ab, wie er denn au) im Befik einer fojtbaren Sanuınfung gewejen zu\nfein Scheint, jondern war jelbjt postifch jchuffend tHätig, befang Die Tugenden\nder baiwarifien Herzöge und ihre Ihaten und verfaßte eine jtattliche Anzahl\nvon lateinifchen Gedichten, auch eine „Historia monasteriü Tegernseensis“ hakte\ner begonnen. Sein Sauptwerf ift eim im zierlichften Latein in der Zeil nad)\n990 beriafteg epiches Gedicht, welches jpäter, ım 16. Jahrhundert, durch bie\nScheere eines Buchbinders zerfchnitten und zu Cinbünden verwendet wurde, Bis\nerft Docen und nad ihm Andreas Schmeller darauf aufmerfjam wurden, die auf\nder Münchener HoF und Staatebibfioihel gefundenen Hefte ablöjten und jammelten.\nLebterer gab da2 föftliche, die Zeit jeines Entjtchen2 mit dhotographiicher Wahr-\nbeit fchildernde Gedicht, welches beöhalb eine wahre wundquelle für cultur-\ngeihichtliche Studien bildet, Heraus und benannte Dafjelbe „Ruodlieb“ nach dem\nHauptHelden diefer Leider große Lüden enthaltenden Fragmente, Dal. 3. Orimm\nu. Schmeller, Zateir. Gedichte des 10. u. 11. Jahrhunderts, Götlingen 1838,\nS. 127—240, und Nadkräge von Echmeller in Hanpt'® Zeitichrift I, 401 — 28,\nDas Befte daraus verarheitete K. Sinrod mit poetijcher Freiheit in den dritten\nTheil feines Nınelungenliedes (tum fechäten Band des Heldenbucdes). Eine pro\nfaifche Inhaltsangabe mit weiteren Erläuterungen ift in meiner Gejchichte der\naltventichen Dichtkunft in Baiern, Regensburg 1862, S. 51—77 verfudt. Em\nTheil der von &. in Berfen und Pıvja geführten Eorrefponden; mit Abt Guzbert\n(r 1001), mit dem Magifter Meginhalm, Ruotfer, Pabo und anderen Aeit-\ngenoffen zu Tegernfee hat Bez im 6. Bd. }. Thefanrus in ungenügender Weile\nherausgegeben. Sm 3. 1017 nahm unfer Dichter doch noch die Weihe deg\nPBriejteramtes auf jen Saupt und trat in daß genannte damalz jo blühende\nKlofter, mojeldjt kurz vorher und vielleicht gleichzeitig mit dem „Ruodlieb* die\nBroncethore und die Gladfenfter fiir den Augsburger Dom (vgl. Hexberger's\nAphandl. darüber Nugsb. 1860) angefertigt und vielleicht auch jihon ein bota-\nnöicher Garten angelegt worden war. Froumund’® Geburts- und Todesjaht\nijt undelanni, Hyac. Holland,\nFrowein: Fabrilantenfamilie in Elberfeld Feit dem 17. Jahrhundert. Das\nWupperthal, in welchen fih Heute die beiden Stähle Elherield und Barmen\nzwei Stunden lang in ununterbrochener Häuferreihe von Weit nad, Oft eritreien,\nkann fich einer Tat 400jährigen Induitrie rühmen. Schon im 15. Jahrhundert\nfertigte &3 für den Berfauf Pelz- und Federivaaren (namentlich Beutel, Süfe\nund Ranzen), und no lange nachdem diefe Exwerbsguelle vor einer andern\nzurüdgetreten war, gaben die vielen Familien „Zeidienmacher” (aus einer von\nihnen ftamınte der befannte Annalift Werner Tefhenmacher) durch ihren Namen\nBengniß don der Beihäftigung der Vorfahren. Gegen Ende de 15, Jahr\nHunderts muB das Bleichen von Garn und da& Verarbeiten bejjelden zu Band\n(int) allgemeine Verbreitung im Thal gefunden haben, und das lehtere war\nallerdings durch das weiche und Klare Wafjer der Wupper und ber zahlveichen\nin bielelbe fliehenden Bäche, iotnie durd) den jchönen, überall in die Kleinen\nSettentHäler ich Hineinziehenden Graswuchs für diefen Zwed bejonders geeignet.\nDabei waren die beiden Orte damals nod) wicht aufommengebaute Stübte mit\nengen Straßen, jondern fie beitanden aus einer qrößeren Anzahl von bäuerlichen\nHufen (mansi) und Kotten, welche einexieit® von dem bergijchen Hofe in Elber-\nFeld, anbererfeitt von dem bevgiichen Hofe in den Ddrnen zu Barıen oder dem\nPärkiichen in Wichlinghaufen Gebt gleichfalls zu Barmen gehörig) abHingen,\nDie Einwohner betrieben jelbjt auch den Handel mit den Garen umd den daraus\ngemebten Bändern; fie befuchten perfönlich die Meilen und Märkte in Ober-\ndentichland (mie Franfiurt a. ML.) und in den Niederlanden (Antwerpen, Tori\n",
+  "records": [],
+  "latency_s": 4.576737235998735,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0151.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 460"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0418",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "418 Gaubifch.\n\ntabtfitätsiehre, ohne jebod zu einer DVenmittelung aller diefer Grmmdjähe zu\ngelangen; mit fernen Exlänterungen und Grllärungen bewegte er jich zumeift auf\nder Oberfläche, jo dab die inneren Unklarheiten und Atderjprüde verbedt blieben,\nund font wußte er dem Ganzen den Schem einer Ubrundung ımd Vollendung\nzu geben, der um jo beitechender auf die Plaffe wirkte, als der Berfafjer allen\nSchulen und Nichtungen Rechnung getragen hatte. So erfreute fid) Dieje Arbeit\ngroßen Beifallz und it für Jahrzehnte das gejchäbtefte Wert über allgemeine\nPathologie geblieben. — Bon jenen übrigen Mrbeiteu (ein vollttändiges DBer-\nzeichiiß derjelben findet fich in Biographie medicale IV. p 358) find eine Heute\nAbhandlung über den Einfluß Eörperlicher Leiden anf die Geele („De regimine\nmentis quod medieorum est.“ Sermo I. Il. Lerd. 1747. 1764), deanıld)-\npharmacologifche Unterfudjungen über Mteerivafler mud einige andere Heilinittel\n(in Adversar. yarii argumenti liber, Leyd. 1771. Beulih Jena 1772) und\neine Tateintfche Weberfegung der Bibel der Natur von Ewanımerdam (Lugb. 1737\nin 2 Voll.) erwähnenswert.\nllcher jein Leben val. Jan Bleuland, Oratio qua memoria II. D, Gauhii .. -\ncommendatur, Harderoviei 1792, Peutjd Stendal 1794.\nMY. Bird.\nGanbiih (Gubifiug): Urban G,, winde zu Orhamd in Sadhjen, im\nFreife der Stadt Meiten 1502 geboren. Sein Vater bie Uleriu& &.; feine\nEltern hielten ihn zu Neifigen Schulbeftch an, da aber der Vater frühe Htarb,\ntab fich die Wintter bald gendthigt ihren Sohn in das Nuguftmerflofter zu\nHatn zu thun, wo er bi& 1539 blieb, m Diefe Zeit fing die Neformation zu\nMeißen an und ©. floh mit einem anderen Orbensbruder aus dem Klojter. Da\nfügte e3 fh, daß Lulher thu kennen lernte und ihn mit nach Feipzig nahm. Sier\ntrat ©, auf Luthers Beranlafjung in die Drurderei von Jacob Berwald (1. Bd. II\n©. 554) ein, um bie Buchdruderkmjt bennen zu lernen. Gr beariff Dieje Stunt\nehr bald mad ging, nachdem er fie vollftändig ausitben gelernt hatte, auf Reifen,\nUm die Zeit der Magdebingifchen Belagerung, alfo im %. 1551, verfügte ©,\nfie) wieder nach Leipzig, wo er von 1551 —55 diudte, und feine Lehrherren\nJacob Berwald’3 Echwägerin, Margarethe Niederfteter, ehelichte Bald darauf\nerhielt er einen Ruf vom Grafen und Herren von Mansield, fih nah Eisleben\nzu degeben and dort eine Buchdruderei zu errichten. Ynterdeifen par feine exjte\nSrar gejtorben und er heirathete im $. 1566 eine Tochter de Simon Gakmenn,\neines Rathes der Stadt Ortrand, jeiner Gebuntöftadt. Aus Ddiejen beiden Chen\nbatte er 9 Söhne und 4 Töchter. Hier in Eisleben blühte jeine Buchdrneerei\ngang befonderd, Er drudte ter Anderem die beiden eviten Theile ber Gejammt-\nausgabe von Luthers Schriften (1564. 1565), jowie 1566 die exfte Musgabe\nvon Luthers Tiüchrrden. Schon bei Lebzeiten übergab er jeine VBuchdruderei an\nfeinen Gofn Jacob. Auch zu Halle o,/S. Hatte ex um das A. 1578 eine\nBilinldruderei errichtet, doch fcheinen ans derfelben feine bedeutenden Werke\nhervorgegangen zu jein, auch hat fie nicht Yange beftanden, Nach dem Hugs-\nburger Mehlatolog, Herbituerzeichnig 1578 tt aufgeführt: „Deß heyligen Gate\nhismi oder Layen Bibel, nu und Hoheit, Auß den Geiftreichen Büchern D.\nMartini Qutheri deR Vlanes Gottes, in Frage vnd Nuttort neriaffet durch DE.\nGonradum Porta, Prercheren zu Gikleben, 8. zu Hall in Sachen bey Urban\nBaubijch. 1578.” Gr farb im 20. Sabre jeines Alters im S. 1592 Hoch\ngeachtet md geehrt:\nDBgl, Gebrter, Bucddradferfunft I, ©. 97. 98. Falfenftein, Geitchte\nder Buchdruferfunft, ©. 182. Schjleupner, Leichenpredigt c. Schwetichke,\nBuchörudergeichichte von Halle, &, 50, 51.\n",
+  "records": [],
+  "latency_s": 4.25028950900014,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0418.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 444"
+  }
+}

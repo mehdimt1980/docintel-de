@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0718",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "718 Gerber,\n\ncigenex Anſchauung, ſondern ſtreng na< den Mittheilungen dex alten Schriſt-\nſteller, Dieſe werden in ihrer Uebereinſtimmung mit oder Abweichung von der\nZeichnung des Soph. aufgezeigt, mii fritiſ<hen Bemerkungen begleitet, die\nniht ſelten eigene philologiſche Eonjectuxen enthalten odex die Andexer betrachien.\nAußer den geographiſchen Benmerfungen finden fich au< geſchichtliche Abſchnitte :\nein kurzer Abriß dex griechiſchen Geſchichte überhaupt, Erörterungen über Ent-\nſtehung und Ausbildung der griechiſchen Sprache, über die Sitten dex Griechen.\nBei der Beſchreibung eines jedeu einzelnen Landes werden die Autoren aufge-\nfuhrt, die darüber geſchrieben haben, niht ſelten auh ſole eitixt, die nur hand-\nſchriftlich vorhanden waren, die G. aber doch benußt oder von dexen Exiſtenz er durch\nFreunde gehört hat. Bei jeder Landſchaft ‘unterſcheidet er regiones, montes,\nflumina. urbes, insulae, die cx ale einzeln durchgeht, oft mit großer Ausfühx-\nlichkeit, wenn ex ſich auh häufig genug deswegen entſhuldigt, daß ex kürzer ſet\nals die Würde des Gegenſtandes erfordere. Endlih muß G. als Herausgebex\ncines hiſtoriſ<en Werfens genannt werden: „Icones imperatorum et breves\nvitae ûtque rerum cujusgue gestaram indicationes: Ausonio, Tacobo Micyllo\nUvrsiuo Velio authoribus“. Straßburg 1544, dem er eine Vorrede borangefchi>i\nhai. Das Werkchen ſelbſt, mit übermäßig ſ<{<le<ten Bildniſſen, fügt zu dem\nBilde cines jeden Kaiſers (nur ſelten fehlen die Bilder) je drei Diſtichen hinzu,\nvon denen ¡e eins für alle Kaiſer von Uxſinus Belius geliefert iſt, während die\nbeiden übrigen bis zu Alexander Severus vom Anufonius, von da an bis Fer-\ndinand 1. von Jak. Micyllus herrühren.\n\nBal. dic ſehr ſeltenen im Vorſtehendeu behandelten Schriften des G. ;\njexnex Melch, Adam, Vitae jurecouns, Heid. 1620, S. 133 ﬀ}. Röhrich, Geſch.\nder Reform, 1m Elſaß 7. u. 11. passim. Aſchbach, Geſch. der Wienex Univ.\nII, (1878), S. 316—18. Horawiß, Analekten z, Geſch. des Humanisntusz\nin Schwaben (Wien 1877), S. 49 f., 55 ff. Ludwig Geiger.\n\nGerber: Chriſtian G., lutheriſcher Pfarrer und Schriftſteller, wurde 1660\nzu Görniß unweit Borna bei Leipzig geboren. Nachdem ex 1679 zu Leipzig\nund 1684 zu Wittenberg, wo ex au< die Magiſterwürde erwarb, Theologie\nſtudirt hatte, wurde cr 1685 Prediger zu Rothſchönberg, 1690 zu Lo>wiß\nin der Dresdener Inſpection und ſtarb daſelbſt dea 25. Mai (niht am\n24. März) 1781. Ex iſt Vexſaſſex des Kirchenliedes: „Wohl dem, dex Gott\nzum Freunde hat“. Als Schriftſteller hat ex ſich dur< mehrere Werke be-\nfannt gema<t, dere inſonderheit eines für die deutſche Sprichwörterfunde, |o=\nwie die Sitlengeſchihte des 17, Zahrhunderts bleibenden Werth behält, Zun\ndieſem, welches den Titel führt: „Unerkannte Sünden der Welt...\" Dreßden\n1690. 8. (dritte Edition: 3 Thle. Dreßden 1699, 8, | Weimax. Jahrbb. IF,\n299]; vierte Edition ebend. 1701, 8), exgeht ſi dex Verfaſfex (S. 1267—86)\nüber die „unchriſtlihen Sprüchwörter“, welches Kapitel er mit den folgenden\nWorten euleitet: „Nun werden etliche ſehr grobe und unflätige Sprüchwöxter\nfolgen, da mir grauet, ſelbige fürzufſtellen, weil fie aber do< fo gemein feyn,\nfan ih niht fx über. Die groben Säun, die von dex Erbarkeit weder 1nu\nWorten noh Werken m<t vil halten, pflegen zu einem Menſchen, der ihren\nGedan>en na< zur Unzeit redet, zu ſagen: Du ſolſt nicht eher reden, biß die\nKuhe nieſet, alsdenn ſfolſtu fagen: Helfe dir Gott, liche Große-Muttex .. . (ES\nfömmet abex no< gröber und ärger. Viele ſprechen aus Unwillen und Ver=\nachtung zu dem Ne<ſten: Thue mir was anders: Oder recht veutſ< .… .“ (val.\nGoethe's Gdb, exjte Ausg. 1773). Das 24. Kapitel ſpricht von Stock- und\nSchalls-Narren, das 26. „von dex Lrun>enhait“ und endlich das 74. „von\nEntblöſffung der Brüſte“. Vgl. über ähnliche Behandlungen ſogen. gottloſer\nSprüchwsörter C. Spangenberg, Elegantiarum veteris Adami decades s@x,\nEisl. 1562, 8. (München: Staatsbibl., bis jeht unbekannter erſter Dru>); 5,\n",
+  "records": [],
+  "latency_s": 7.053295279998565,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0718.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

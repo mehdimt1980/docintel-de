@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0083",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Frites, 883\n\nFries: Lorenz F,, geb. zu Mergentheim im JY. 1491, wendete ſi\nund mit Erfolg ſrüh den humaniſtiſ<hen Studien zu und beſuchte die Howhſchulen\nvon Leipzig, Wien und in der kritiſchen Zeit des Jahres 1518 Wittenberg; in\nLeipzig hat ex ſich, glaubwüxdiger Ueberlieferung genäß, die Würde eines Mas\ngiſtexs der freieu Kiinſte erworben. Zn ſeine Heimath zurückgekehrt, trat ex um\n1520 als Geheimſhreibex in die Dienſte des Würzburger Fürſtbiſchoſs Fourad II,\nvon Thüngen, dex ihn bereits im I. 1524 dur< die Verleihung eines\nfleinen Lehengutes und das Jahr darauf durch die Ernennung zum Rathe ausê=\nzeihnete, Nah Allen hat F. im vollen Maße das Vertrauen feines Herrn in\nhohem Grade genoſſen. Vernmöge ſeines Amies ſtand ex niht nux au der Spibe\ndes ſürſtbiſhöffihen Archivs und der Cauzlei , fondern ſeine Stellung war zu-\nglei eine hohpolitiſche, d, h. er wax als Geheimſchreiber auh an dex Leitung der\nStaatsgeſchäſte und der Führung der politiſchen Correſpondenz betheiligt. Als\ndex Fürſtbiſchof im Mai 1525 in Folge des Bauexrnfrieges < gezwungen ſah,\nſeine Reſidenz zu verlaſſen und bei dem Pfalzgrafen Ludwig in Heidelberg eine\nZuſlnchtëäſtätte und Hiilſe zu fuchen, hat ihn F. begleitet und iſt ca, 4 Wochen\nſpäter mit den ſieghaſten Fürſten wieder ua<h Würzburg zurü>getehrt. Auch\nauf dex blutigen Rundreiſe, die der Fürſtbiſcho} nah Niederwerfung des Auf-\nſtandes in Begleitung des Nachrichters dur< jein Hochftiſi unternahm, hat ſ<\nF, an ſeiner Seile beſunden. Jm ZJ, 1530 treffen wir F. auf dem Reichstage\nzu Augsburg, weiterhin în einer diplomatiſchen Miſſion in Prag und Wien,\nendlich in einer Miſſion bei Kaiſer Karl Y. in Worms, wo ex mündlich den\nStandpunkt ſeines Hexra gegenüber der Vildung ciner Liga gegen dic ſ<mal-\ntaldiſchen Bundesverwandten zu vertreten hatte (f, Archiv des hiſt. Vereins für\nUnterſrankea Bd. VV. Heſt 3. S. 73), Dieſe Vertrauenéſtellung Frieſe's hat\nih în weſentlichen unter den beiden na<h?olgenden Fürſtbiſchöfen, Konrad IV,\nvon Bibra und Melchior v. Zobel, bis zu ſeinem am 5. Decbr. 1550 erfolgten\nTode fortgeſeßt. Seine Grabſchriſt rührt von ſeinem jüngeren Zeitgenoſſen,\nJoah. Camerarius, her, mit dem ex wahrſcheinlih in der Epoche ſeiner Uni-=\nverſitätsſiudien irgendwie in nähere Berührung gefommen war. Die Bedeutung\nFuieje's lieat neben feiner ſtaatêmänniſchen Thätigkeit in ſeinen Leiſtitngen als\nArchivar und Geſchichtfchreiber, die Zengniſſe ſeines archivaliſ<hen Wirkens und\nArbeitens haben ſi< bi2 auſ den heutigen Tag erhalten und erſüllen mit ſtets\nneuer Bewunderung (vgl, Dr. L. Roinger, Al, L, Fries zum fränfiſ<h=würzh.\nRechtê- und Gerichtäweſen, München 1871, und Dx, Aug. Schäffler, Die hohe\nRegiſtratux des IL. L. Fries, Archiv des hiſt. Ver. für Unterfranken, Bd. XXI,\nHeſt 1, S. 1—=189), ſie haben, wie die Aufzeichnungen, die in dos Gebiet des\nſränfiſ{<-würzburgiſ<hen Gerichts- und des Münzweſens fallen, einen unkeugbax\nwiſenfchaſtlichen Werth. Von den geſchichtlichen Werken Frieſe's haben wir an\ndicſer Stelle zwei Hervorzuheben, nämli< ſeine Geſchichte dex Biſchöfe und des\nHochſtifts Würzburg, und ſeine Geſchichte des Bauernkrieges in Oſtfranken bez.\nim Hochſliſte Würzburg. Das erſtere umfangreiche Werk hat dex Kanzler Lud-\nwig in den „Geſchichtſhreiber von dem Biſchofſthum Würzburg“, im JF, 1713 in\neinem freiliG möglichſt incorrecten Texte veröffentlicht: der „Bauernkrieg“ wax\nbis in die jüngfie Zeit in nux unvollſtändigen Auszügen befannt, do< hat ber\nhiſtoriſche Verein zu Würzburg jet eine vollſtändige correcte Ausgabe deſſelben\nbeſchloſſen und find die exften Lieferungen derſelben bereits erſhienen. Die „Chronik“\nverräth unverfennbax die hohe humaniſtiſhe Bildung des Verfaſſers, dic ſchon\nangedeutet wurde; unter ſeine Vorbildern iſt in erſter Linie Aventin zu nennen,\ndeſſen freie nationale Geſinnung ex theilt, ohne fie jedoch folgerichtig dur<hzu-\nuhren. Die nachhaltige Pietät und Begeiſterung Frieſe's gilt feinem Hochſtift\nund erhöhi den officióſen Charakter ſeiner Arbeit. Der kritiſche Werth der\n\nG*\n",
+  "records": [],
+  "latency_s": 6.162767615998746,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0083.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "page_id": "adb08-0481",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Heinrich Brandanus G.",
+      "birth_date": "1657-11-06",
+      "birth_place": "Braunschweig",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…nrich Brandanus G., geb. am 6. Novbr. 1657 in Braunschweig, † am. 1. Dec. 1729 als erster Vertreter von Spener’s Schule a…"
+  ],
+  "notes": ""
+}

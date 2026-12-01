@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0372",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "573 Gartbad IL. — Gart.\n\nhatte zur Gemahlin Waldrade, die Tochter des Langobarbentönigs Abacho, welche\nyordem mit Sömg Ihendebald von Aufter ud nach dejlen Tode (T 555) mit\nShlotax 1. vermählt war, Ma Witliwe eines Berrtandien Halte fie der letere\nnach kurzer Ehe gemäß kirchlicher VBorfchritt verlaflen und mit ©. verheivathet.\nAus ihrer Ehe mit dem Baiernherzog ertvuche Thendelinpe, welche die Gemahlin\nde Langsbardenkänigg Authari wırbe und deren Eifer fir Die katholische Ie-\nligion in Verbindung mit anderen Umftänden zu ben Schluffe berechtigt, dap\nauch ihr DBater G. Ion dem Chrijterthume Huldigte Much eine Schwefler\nTheodelindens heivathete einen Langobarden, den Herzog Cwin von Trient, ihr\nBruder Gundwald ward dei demfelben Volle zum Herzog don Ati erhoben nd\nde3 Tebteven Sohn, Garihalds Enfel, Aribert, gründete fpäter eine langobardiiche\nKöntgsbhnaftiee Wol ivrgen feiner engen Verbindung mit den Sangobarden joll\n&. zuleht dur) Die Sranien bedräugt, nach jüngeren Berichten von jehr ziweiel-\nhafter Slaubrwitidigteit jammt feinen Söhnen durch den Fraufenfönig Childebert\nderjagt worden jein. Der langobardijche Geichichtichreiber Raul gibt ihm wie\nfeinem Nachrolger Zajjilo 1. den Hönigstitel, fer es, baf die beiden in der That\ngleich det alten Plarkomannenz mad Onadenfürten AG noch Könige nannten,\nfei es, daß Paul nur zum Huzdrud bringen ill, dab ihre pohitiiche Stellung\ndiefe Haisrilchen Aerrjcher mehr dem faugobardilchen rex als dem langobardiichen\ndux näherte,\nPaul. diacon., Hist, Laugebardor, IL. 21; II. 10. 30. Biüdinger, Zur\nKritif altbuier. Gedh,, Siuungsber d. Wiener Ulad., 1857, ©. 368 ff.\nHait in Göttinger Gel. Nacır. 1850, ©. 342; 1869, ©. 137.\nNiezler.\nGinribald II. (etiva Beatnn des 7. Sabrhundert®’, der dritte befannte\nBaiernderzog, Eohn ud Nadhiolger Taiftlo‘S 1., in dem wol ein Sohn, jeben-\njals cin Verwandter Gartbald’3 T., zu fucgen it. Aus feiner Regierung find\nnm Fämpfe mit den Slavın im Siüdojten überliefert. Diefelden Ichlugen die\nBaierın bei Aguntum (Simichen oder Lienz im Wufterthale?) und verheerten\nderen Marken, wurden jedoch bald von dielen befiegt und zurücdgedrängt.\nPaul, diacon. IV. 40. Nisäler,\nGorthe: Balthalar ©,, zu Pranfendberg in Dberheffen am 25. April\n1550 geboren, bejuchte die Schule zu Kalfef, wo er am Hofe des Sandgrafen\nPhilipp zugleich ala (vorzüglicher) Sängertuabe jungirte, und übernahm, nad):\ndern er jeine theologijchen Studien zu Marburg beendet Hatte, die Stelle eines\nMajcız der Stipendiatenanftalt dafelbft, worauf ex 1578 die Bjarrei zu Sixtorf\nin Dberheffen und banıt 1583 die evjte Previgerjtelle zu Alsfeld itbertragen ex-\nhielt, von wo ans cr zugleich die Kirchen und Schulvifttationsgeihäfte de&\ngleichnamigen Bezixld beforgte. Er Htarh Hier am 30, Detbr, 1598. Außer\nmehreren Gafualreden hinterließ er ein „Lexicon latino-graeenum“, welches 1602\nzu Srankfurt und hevnach noch öfter exfchten.\nStrieder, Hej. Gelehrtengefhichte, Bo. IV. ©. 296, 2.\nGert: Thiehold G, Bürger zu Schlettftadt und Dramatiker. Sein\n„sofeph” (Straßburg 1540, Angabırg 1542, Nümderg 0. $., Straßburg\n1558) gehört gu den bedentendjten und einflußveichjten deutichen Spielen des\n16. Jahrhunderts. Cr folgt im allgemeinen dem Dorbilde der bevühinten\nComoedia saera gleiches Namens von dem Anjterdaner Schullehrer Cornelius\nErocus (1536), üt aber im einzelnen ganz jelbftändig Ex führt uns zur Cr-\npoftion gleich in die böfe Stimmung der Brüder gegen Solerh ein, zeigt, wie\nNe diejer durch eine unvorfichtige Traumerzählung noch verfhärft, und verfolgt\ndann die Gechichte feines Helden bi8 zum Empfange Jacobs md jeher Söhue\nbei Pharao, Der Glanzpunkt ift der zweite Act, wo Sophora, die Gattin Poti-\n",
+  "records": [],
+  "latency_s": 4.044751045999874,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0372.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440"
+  }
+}

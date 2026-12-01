@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0213",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "Furſt und Kupferberg. 213\n\nFritſche). Pt feiner pexſönlichen Ueberzeugung au? einem entſchieden freiſinuigen\nreligiöſen Standpunkte ſtechend, verſtaitete er gern auh mehr conſervativen Stimmen,\nſich in feinem Blatte vernehmen zu laſſen. Es war aber zu bedauern, daß fi\nan< unlautere Elemenie in demſelben geltend zu machen ſu<hten. Jun wiſſen-\nſchaftlicher Hinſicht wirkte die Zeitſchrift jehx anregend dur 1hr „Liiteratur-\nblait“ daz cinen lebendigen Bertehr unter Gelehrten des betreffenden Fachs ver=\nmittelte. Es enthält eine große Zahl von Abhandlungen, Unterſuchungen, No-\ntizen 2c., die theilweiſe einen dauernden Werth behaupten. — Ein nüßliches,\naber niht durchaus zuverläſſiges bibliographiſ<hes Wert iſt Fürſt s „Bibliotheca\njadaïca“ (1819—63). Auch zur Geſchichie des Zudenthums und zur Einleiz\ntung in die Bibel hat F. Beiträge geliefert, die zwar mangelhaft, aber immer-\nhin brauchbax ſind. Ex benußte zuweilen ſeine Vorgänger ohne gründliche felb-\nſtändige Forſchung, wußte aber das Material geſchi>t zufammenzuftellen und\nfaßli< darzulegen. Wir nenuen vou feinen zahlreichen Sehriſten (baruuter auch\nUÜeberſehungen und ähnliche Arbeiten) nur no< folgende: „Cultur- und Litte-\nraturgeſchichte der Juden in Aſien“ (1849): - „Geſchichte des Karäerthums“\n(1862—69: F. folgte dabei der betreffenden hebräiſ<hen Shrift Pinsfer's, ohne\ndie erforderliche Æritif anzuwenden); „Der Kanon des Alten Teſtaments na<\nden Ueberlieferungen in Talmud und Midraſch“ (1868); „Geſchichte der bibli=\nichen Litteratur und des iüdiſ{-helleniſchen Schriſtthums“ (1867 —70).\nJakob Auerbach.\n\nFürſt und Kupferberg: Carl Joſeph Maximilian Freiherr von F.\nund F., aus einem alten in S{leſien und Böhmen begüterten Gefehle<ht, ward\n1717 in Séjlefien geboren und exhielt dort feine erſte Ausbildung. Turch ſeine\nnatürliche Begabung und ſeine guten Verbindungen Friedrich T1,, der ihn während\nfeines evſten Feldzugs von 1740 tennen lernte, empſohlen, wurde ex vom Könige\nitt frühen Altec von 23 Jahren am 29. December 1740 zum Geheimen Juſtiz-\nund Oberappellations-Gerichtsrath na Berlin bernten. Hier war er, abgeſehen\nvon feiner Theilnahme an der Coccejiſhei Commiſſion zur Abthuung der un=-\nerledigten Proceſſe in Pommern 1748, ohne Unterbrehung bis 1752 thätig.\nSeine Beziehungen zum Wiener Hof ließen ihn als befonders geèignet erſcheinen,\nbei dieſem die Regelung des verwi>elten f{Gleſiſ<hen Schuld = und Commercien=\nweſens herbeizuführen. Drei Jahre, 1752—55, hielt ihn dieſe Angelegenheit,\ndie er zur vollen Zufriedenheit beider Theile löſte, zu Wien auf, wo ex die\nStellung eines außerordentlichen Gefandten und Bevollrrächtigten ſeines Königs\neinnahm. Ueber die engere Frage ſeiner urſprünglichen Beſtimmung hinaus\nwurden au< Gutachten allgemeiner politiſcher Natur von ihm gefordert und ein\nno< erhaltenes fechabändige2 Geſchäfiäjourtal, das neben den Tagesereigniſſen\neine eben jo gründliche wie flare und objective Schilderung des Wiener Hofs\nund der Staatëverwalinng enthält, legt von dem Umfang, der Schärfe und\nFeinheit ſeiner Beobachtungen ein glänzendes Zeugniß ab, Als Lohn für feine\nBemühungen wurde er bei ſeiner Nü>kehr na< Berlin, Herbſt 1755, zum\nPräſidenten des zweiten Senats des Kammergerichts ernannt. Fn diefer Stellung\nerfreute ex fich des volſe Verixauens feines Königs, der ihn, Frihüing 1763,\ndux< die Ernennung zum erſten Präſidenten des Kammergerichts und gleichzeitig\nzurn Geheimen Etats- und Juſtizminiſter auszeichnete. Noch im October deſſelben\nJahres aber wurde er zum Präſidenten des Tribunals, zum Obexcurator fämmts-\nlichex Univerſitäten, zum Lehnsdirecior und Leiter des Zuſtizweſens in einer An-\nzahl von Provinzen gemacht, Als ſolcher nahm er eine Stellung wie heute\neiwa der Unterſtaatsſecretär neben dem Neſſortminiſter ein. Zu vollſter Harmonie\nwar ex hier mit dem Großtanzlex von Jarxiges thätig, bis ihn deſſen Tod,\nNovember 1770, auf den erſten Play in der Juſtiz berief. Am 14. Nov. d. J.\n",
+  "records": [],
+  "latency_s": 5.989831386999867,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0213.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0557",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Gemmingen — Gemmingen:Hornberg. 557\n\ngefertigt. Ausgeführt von feinen Entwürfen ift nur wenig. (Einiges auf dem\nGnte Beynuhuen in Litihauen.) ©. jtarb am 22. März 1868 zu Königsberg i. Pr.\nR. Bergau,\nGennningen: Eberhard Sriedrich Freifer: von G., von ber Bürger\nZinie des alten nach dem Siammfik Genmuingen bei Gppingen in der badijchen\nRalz benannten Geihlechts, in welden fich im 16. Jahrhundert Wolf und\nDietrich) als Beförderer der Nejormation, ım 17. Sahrhundert Reinhard als\nSttoriograph berborthaten, geb. in Seilbronn anı 5. Nov. 1726, gejt. in Stutt-\ngart am 19. Jam 1791. Wurde 17-48 wiärtembergiicher Negierungsratb, 1758\ntitulirter, 1767 wirklicher Oeheimer Rath, Negierungsraths-Präjident, Yehenpropft,\nand Prüfes des Mechfelgerihte und der Gommercial- Deputation. US reiner,\nunabhängiger Charakter war ©, bei feinen Landsleuten bochgeachtet, inähefondere\nweil er Teinen vertrauten Frennd, Regieruugzrath Huber, dem Gap des Herzogs\nKarl nicht preisgab. Gedichte, welde an feinen Göttinger Lehrer Haller erinnern,\nin den Schriften: „Roetifche Blide ins Landfeben” (vum Bodmer herandgegeben),\n752. „Brieje nehjt anderen poetifchen und profaifchen Schriften”, 1753. (Zum\nDerdınd des Verfajfers an bon Zaharis herausgegeben, 1769.) Anderes in\nden Gättinger Nufenalmanachen von 1774 und 1774. Mud, Clapier-Sonaler,\nDffendad 1786, Diele Briefe Wibreht v. Halleıs an ®. auf ber fönigl. öffentl.\nBihliothel in Stuttgart.\nKazner, Materialien zu einem Denkmal de .... ©. Franft. 1791, —\n\nDenfmal 5. & 7. dv. Gemmingen. Von 3. 2. Huber, 1793. — Bialf,\nMint. Pintarg I, 90 ff. — Stoder, Shron. d. Kant. d. Gemm. Il, 2,\n51 f. — Pal. auch Nlieolav& Reife X, 36 ff. %. Hartmann.\n\nGemutingen - Horuberg : Otto Freiherr von ©,, geb. in Heilbronn am\ntop. 1755, Itudiıte Jura, Hat aud einige jtantswiffenfehaftliche Schritten\nat As Hoffanmumerratd in Mannheim war er ein eifrigea Mitglied der\nfurpfälziichen deutfchen Geiellihaft, dal. die Ahern. Beiträge zur Gelehrjamteit.\nMit Dalberg befreundet, felbjt Dichter, intereifiete er ich lebhatt für das Nlann-\nheimer Theater, au jür Schiller'3 erjte Dramen. Seine Semiamis mollte\nMozart eombponiren (nit erhalten). Epüter überjiedelte G. nad Wien, mo er\n1798 —1805 ale badither Gelandter wirkte, Tebte dann auf jenen Gütern, zu=\nlebt in Heidelberg ; get. um 15. März 1836. Seine fchrittjtelleriiche Thätigeit\nbeginnt verhältuigmäßig Ipät und jchlek früh mit dem während jeiner Wiener\nZeit Heranzsgegebenen „Magazin hir Willenigaft und Lıtteratun” (1784 1) uud\nden Paar „Diener Gphemeriden” ab. Schon vorher, 1782 T., Hatte er bie\nRBodenfhrit „Der Weltmann” veröffentiht. Seine Dramen, Leberjegungen\nund eu mali Hilchen Unternehnrungen gehen deutlich vom Mi karınheimer Theater\nand. Auch er Hat Nouffeau's „Tygmalion” 3778 übertragen; die ziemlich mill-\nfürlide Brojabearbeitung des Shatejpeareihen Richard II, ijt ohne jedes Verdienit.\nDas Tünfactige Zrauerjpiel „Siöney und Eilly“ nennt er in jeiner Dramaturgie\neınen moraliihen Scleifftein, dem außer der Rührung alles Teble, und jprieht\nvon Areihern dv. Gngler ala Verjafirr. Den miv wahrihenlichen Zufammen-\ngang der „Exrbichaft” (1779) mit „Ber junge Geizige oder Die Erbirhaft” (aud)\nnur „Die Erbichaft” genannt) von Brandes, der fein Veanufertpt im Manuheim\nHinterlaffen hatte (Meine Lebenzgefhichte 2, a), fann id; nit erörtern, File\ndie Theatergefchichte tft noch jegt vecht tichtig Die Dalberg gewidntete „Mannz=\nhetmer Dramaturgie für das Jahr 1779” (1780). Die einzelnen Stüde führen\nuns warm, nr manchmal zu jehranz der „ülle des Herzend”, die neuen Etiide\nund die Mitglieder der Sepler’ichen Truppe, bejonderz Kran Seylev und Barchers\nvor. Die Auffaffung ift die eines noblen gebifpeten Mannes, deu jeinen 2ejfing\ngelefen hat, aber gern zwifchen entgegengefehten Standpunften vermitteln will‘;\n",
+  "records": [],
+  "latency_s": 4.718191510997713,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0557.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 436\nDetected 451 diacritics"
+  }
+}

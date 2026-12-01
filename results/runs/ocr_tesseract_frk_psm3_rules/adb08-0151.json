@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0151",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Frowein. 151\n\nausgebreitete Kenntniß der claſſiſchen Litteratur beſaß. Er ſchrieb nicht nur\nBücher ab, wie er denn auch im Beſiß einer koſtbaren Sammlung geweſen zu\nJein ſcheint, jondern wax ſelbjt poetiſch ſhaffend thätig, befang die Tugenden\nver baiwariſhen Herzöge und ihre Thaten und verfaßte eine ſtattliche Nnzahl\nvon lateiniſchen Gedichten, auch eine „Historia monasteril Tegernseensis“ Hatte\nex begonnen. Zein Hauptwerf iſt ein im zierlichſten Latein in der Zeit nach\n990 verfaßtes epiſches Gedicht, welches ſpäter, im 16. Jahrhundert, durch die\nScheere eines Buchbinder3 zerſchnitten und zu Einbänden verwendet wurde, bis\nerſt Docen und nach ihm Andreas Shmeller darauf anjmerkſam wurden, die auf\nder Mündener Hof- und Staat8bibliothel gefundenen Reſte ablöſten und ſammelten.\nQekterer gab daz föſtliche, bie Zeit ſeines Entſtehens mit yhotographiſcher Wahr=\nheit fhildernde Gedicht, welches deshalb eine wahre Fundqueile für cultur-\ngeſchichtliche Studien bildet, heraus und benannte daſſelbe „Ryodlieb“ naß vem\nHaupthelden dieſer leider große Lüden enthaltenden Fragmente. Bal. 3. Grimm\n1. Schmeller, Latein. Gedichte des 19. u. 11. Jahrhunderts, Göttingen 1838,\nS. 127-240, und Nachträge von Sc<meller in Haupt's Zeitf<rift I, 401--23.\nDa3 Beſte daraus verarbeitete &K. Simro> mit poetiſcher Freiheit in den dritien\nTheil ſeines Amelungenliedes (im fechs3ten Band des Heldenbuches). Cine pro=\njaiſche Inhalt3angabe mit weiteren Erläuterungen iſt in meiner Geſchichte dex\naltdentichen Dichtkunſt in Baiern, Regensburg 1362, S. 51-77 verſucht. Gin\nTheil der von F. in Verſen und Proſa geführten Correſpondenz mit Abt Gozbert\n(7 1001), mit dem Magiſter Meginhalm, Ruotker, Pabo und anderen Zeit=\ngenoſſen zu Tegernſee hat Pez jim 6. Bd. ſ. Theſaurus in ungenügender Weiſe\nhHerausgegeben. Im 3. 1017 nahm unfer Dichter doh noch die Weiße des\nPrieſteramies auf jein Haupt und trat in das genannte damals 1o blühende\nKloſter , woſelbſt kurz vorher und vielleicht gleichzeitig mit dem „Auodlieb“ die\nBroncethoxe und die Glasenſter für den Augsburger Dom (vgl. Hexberger's\nAßhandl. darüber Aug2b. 1860) angefertigt und vielleicht auch ſchon ein bota=\nniſcher Garten angelegt worden war. Froumund's Geburt8- und Tovesjahr\niſt unbefannt. Hyac. Holland,\nFrowein: Fabrikantenfamilie in Elberfeld ſeit dem 17. Jahrhundert. Das\nMupperthal , in welchem ſich heute die beiden Städte Elberjeld und Barmen\nzwei Stunden lang in ummterbroßener Häuſerreihe von Weſt nach Oſt erſtresen,\nkann ſich einer faſt 406jährigen Induſtrie rühmen. Schon im 15. Jahrhundert\nfertigte e2 für den Verkauf Pelz- und Lederwaaren (namentlich Beutel, Säxce\nund Ranzen) , und noc<ß lange nachdem diefe Erwerbsquelle vor einer andern\nzurücgetreten war, gaben die vielen Familien „Teſchenmacher* (aus einer von\nihnen ſtammte der bekannte Annaliſt Wernex Teſchenmachexr) durch hren Namen\nZeuqniß von der Beſchäftigung der Vorfahren. Gegen Ende des 15, Jahr\nhunderts muß das Bleichen von Garn und das Verarbeiten deſſelben zu Band\n(Linti) allgemeine Verbreitung im Thal. gefunden haben, und das letßiere war\nallerdings durch das weiche und tlare Waſſer der Wupper und der zahlreichen\nin dieſelbe fließenden Bäche , ſowie durch den ſchönen, überalt in die fleinen\nSeitenthäler fich hineinziehenden Graswuchs für dieſen Zwe beſonders geeignet.\nDabei waren die beiden Orte damal3 noH nicht zufammengebaute Studte mit\nengen Straßen, ſondern ſie beſtanden aus einer größeren Anzahl von bäuerlichen\nHufen (mansi) und Kotten, welche einerſeit3 von dem bergiſchen Hofe in Clber-\nfeld, andererſeitz von dem bergiſchen Hofe in den Döxnen zu Barmen oder dem\nMärkiſchen in Wichlinghauſen (jezt gleichjalls zu Baymen gehörig) abhimgen.\nDie Einwohner betrieben ſelbſt auch den Handel mit den Garnen und den daraus\ngewebten Bändern; fie beſuchten perſönlich die Meſſen und Märkte in Obex-\nventſchland (wie Frankfurt a. Vt.) und in den Niederlanden (Antwerpen, Tort=\n",
+  "records": [],
+  "latency_s": 4.1679755589939305,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0151.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 460"
+  }
+}

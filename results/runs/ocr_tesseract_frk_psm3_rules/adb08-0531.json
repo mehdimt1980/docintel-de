@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0531",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Geldorxp. 531\n\nfaſſung fei dem apoſtoliſ<en Glauben durchaus gemäß\". Jeßt kehrte er aber\nmicht nach Middelburg zurüc , fondern erwarb fich von feinem Freunde, Steven\nvan Zuylen von Nyevelt, Commenthur des deutſchen Hauſes zu Utrecht, die\nPaſtorſtelle der Martinikirche \"zu Tiel in Gelderland. Seine reformatoriſche\nWirkſamkeit machte ihn bald der Heterodoxis verdächtig; der Biſchof von Utrecht\nunterfagte ihm nach widey ihn erhobener Anklage die freie Predigt, und als auch\nHerzog Karl von Geldern ſich zur Bekämpfung der Ketzerei aufmachte, entzog ſich\nG. 1526 der drohendeit Geſahr. Zm folgenden Jahre hielt er ſich zu Wownns\nauf, wo ev fich verheirathete, und zu Straßburg , wo er ſich mühſam durch\nPrivatunterricht ernähren mußte. Das Rectorat an der St. Annaſchule zu\nAugsburg, welches ex 1531 erhielt, brachte feinen Lebenäumſtänden nux geringe\nBeſſerung. Als er aber vom Landgrafen Philipp von Heſſen au dex Marburger\nUniverſität 1532 zum Profeſſor der Geſchichte und 1534 der Theologie ernannt\nwar, fing eine beſſere Zeit für ihn an. =- Großen Antheil hatte ex von jett\nau an den Religtonsangelegenheiten Deutſchland3z. 1537 wohnte er der Zy-\nſammenfunft in Schmalkalden und 1540 dem evangeliſchen Convent zu Hagenau\nbei, war auc<ß unter den Unterzeichnern der heſſiſchen Kirchenordnung von 1539.\nIrrig iſt die Erzählung, ſein Tod fet die Folge der Mißhandlungen geweſen,\nwelche er auf einer Reiſe in dex Nähe von Braunſchweig von Räubern zu ex-\nleiden hatte; denn dieſer Vorfall iſt unſtreitig ſchon in das I. 1525 zu ſehen,\nals er aus Wittenberg nach Holland heimfehrte. Vielmehr raſſte die Peſt ihn\n1542 zu Marburg hin, wo ſich feine Ruheſtätte in der St. Eliſabeihlirche be-\nfindet. G. zeichnete ſich in mancher Hinſicht durc große Gelehramfeit aus.\nVeſondey3 aber hai ex Verdienſte als Hiſtorikex- Sexiverius hat uns in ſeiner\nBatayia IHlustrata mehrere ileinere Schriften Geldenhauer's aufbewahrt, wie die\n„Historia epise, Ulirajectinensnu*, „Historia Batayivca“*, „De zity Zeclandiae“,\n„Powpa exequiarum Catholici regis Hispaniorum Ferdinandi“ und andere.\nWichtiger iſt ſein „Itinerarium“, von Kift und Royaards (Archie! DI. IX.\nbl, 509 ff.) abgedruckt, welches feine Neiſſe nach Wittenberg erzählt. Seine\nHauptarbeit iſt jedo< die „Yita Philippi a Burgundia episc. Ultraject.* zu\nStraßburg herausgegeben, auch von Freheru8 und Struviu3, Rer. Germ. Serip-\ntoxes ynd Matthaeus, Analecta I, wieder abgedrudt. MWiewol jeine Be-\nurtheilung dieſe2 ihm fo nahe befreundeten Prälaten nicht ganz unpartheiiſch\niſt, zeichnet ſich dieſe Arbeit doh durch lebendige Darſtellung, wichtigen Inhalt\nund große Sachlichkeit aus, =- Auch als Apologet verdient G. Beachtung, in-\ndem jein Uebertritt zur Reformation nicht nur einen Bruch mit ſeinem Freunde\nExasmus, fondern auch einen Federkrieg mit dieſem hervorrief. Als G. nemlich\nin feinen „Epistolae Erasmi“ und „Anunotationes Erasmi“ , welche 1529 zu\nStraßburg erſchienen, einige Stellen aus Graamus' Schriften anführte, welche\ndeit Kegzerntord tadelten, erwedte er davurch den heftigen Unwillen des Rotter-\ndamer's, welcher bekanntlich den Verdacht der Heterodoxie ängſtlich fürchtete und\ndaher mit einer ſharfen Gegenſc<rift „Coutra pseudo-evangelicos* antwortete.\nUeber die Quellen zu ſeiner Biographie val. van dex Aa, Biogy. Woor-\ndenb. und Schulß Jacobi in: De Kalender voor Protest. 1862, Zu ver=\ngleichen find weiter De Hoop Scheffer, Gezch. van de Ters. in Sederl. IL\nS. 178 ff. u. Baoylte, Dict, hist, et exit. van Sſlee.\nGeldorp Gorßins, Maler, war nah van Mander, der ihn Gualdrop\nGorkius8 nennt, geboren zu Löwen in Brabant im 3. 1553, Nach dem Bericht\ndeſſelben Schriftſtellers kam G, in ſeinem 17. oder 18. Jahre nach Antwerpen\nin die Malergilde zu Frans Fratt&en dem Aelteren , ſodann zu dem Porträt-\nmaler Frans Bourbus, der damals eines großen Namens fich erfreute. Kuch\nG. fam in Ruf, und der Herzog von Terranova nahm ihn in feine Dienſte.\n34*\n",
+  "records": [],
+  "latency_s": 5.821046432000003,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0531.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 437"
+  }
+}

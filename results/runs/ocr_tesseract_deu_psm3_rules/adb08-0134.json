@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0134",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "134 Fröhlich\n\nquentur“. Das kaiferl. Münze und Anttlenenbinet bewahrt em in Del gemaltes\n\nBildniß Fröglich’.\n\nPflege ber Numtazmatit in Delterreih im 18, Kahıh.\n(Wien 1856), Winzbach, Biegraphiiches Ker. Menfel, Ler. d. 1750— 1806\nverftorb, teutichen Schrütiteller. Bu Berner.\n\nSrohlid: Friedrih Theodor ©, geb. zu Brugg im Canton Margau\nden 25. Sehr. 1803, bejuchte feit 1820 dag Gymmafinm in Zürid) umd bezog\n\n1822 die Univerfität Bafel, mm die Rechte zu jtudiren. ‚Neben diefen wiljenz\n\nfepaftlichen Studien plegte ex fein fehon früh erwachtes muflaiichs Talent al\n\nGlapierjpieler und Gomponift. Im Sräbling 1823 ging er nad) Berlin, 1m\n\ndie Weiverfitätsftudien zu vollenden, erfrantte dort in Folge des entitehenden\n\nKampfes zwiichen dem emählten Berufe umd der inter jlärker eriwachenden\n\nNeigung zur Miuftt und mußte im Sommer 1824 nad; Brugg zurüdfehren, m\n\nfeine Sejundheit wieher Herzuftellen, Nachdeın er zwei Sabre dort verweilt und\n\nfich Saft ansfchlieplih mit Mufit beichäftigt Hatte, ging ex 1826 mit Unterftügung\n\nfeiner Regierung wieder nad Berlin, um Ic ganz der Kunft zu widmen. &r\n\nnahm theoretifchen Unterricht bei Zelter und Bernd, Stein, wurde befreundet\n\nmit F. Memdelsjohn= Bartholdy und verblieh Bi8 1830 in Berlin, im welchen\n\nAahre er ale Muftloireetor nach Yaran berufen wurde Dort leitete er einen\n\nSefangverein, ein Dilettantenconeert, die Sejangajtunden der Stadl: und Can-\n\ntonsjchufe und extheilte eine Menge Privaljtinden. NE Compontit entfaltete\n\n55. eine aunberordentliche Fruchtbarkeit. Er jehrieb viele Bocal- ud Inftrnmentals\n\nwerke, darunter ein Weihnachts: und Paiftond- Oratorium, eine Pingitcantate,\n\nein zwöltitimmiges Miserere, den 1. Palm fire Chor und Dxchejter, 20 Mops\ntetten, 10 Ghorlieder, eine große Menge ein und mehrftinmige Lieder, zwei\n\nSinfonien, einige Streichqnartette, 19 Glapierfonaten w. Eine jo erjtannliche\n\nThätigtert exjchöpfte die Lebenskraft Fröhlich’s, Im einen Anfall von Schwer-\n\nmut) ertränfte ev fidh am 16. Octdr. 1836 in der Yare,\n\nAllgerreine mnjtkaliiche Zeitung, Leipzig 1837, ©, 375 fi.\nSürftennm.\nSröhlih: Sohanın 9. von Gott, Philolog und Eihulmann, geb. zu\n\nMarkt Biffingen in Schwaben am 1. März 1780, F am 31. San. 1849,\n\nNachden er das von Geijtlichen geleitete Syumalinım und Chpeeum zu Ellwangen\n\ndurchgemacht Hatte, fndirte er ziert Theologie 1797—99 zu Dillingen, dann\n\nJurtspendenz 1802— 4 in Zandehut; Da aber auch Diefes Fach feinen Neigungen\n\nnicht entiprach, erhielt er auf die Empfehlung eines Freundes, der feine Vorliebe\n\nfie Tprachlihe und philofophiiche Giudten Taste, eine LZebrerjtelle an dem te\nurgamijiiten Gymnaltınn zu Kempten 1804: Mietwol er für das Vehrfach feine\nbefondere Borbereitung mitbrachte und erfi als Lehrer ordentlich zn lomen an-\nfing, überwand doch) die Energie jeines Willens alle Hinderniffe und ex ward ein\ntüchtiger Sehrer. 1817 vwonde er an die Cherclajie nad) München verjebt und\n1823 zum Reelor der Anftalt (de& damaligen alten, jegigen Wilhelms-Gyinna=\nfiums) ernannt, welche Stelle er bi8 zu feinem Tode beffeivete, ME ein Mann\nvon Charakter, der nichts jeiner Winde vergab, wußte er unter Iehrvierigen Per\nhäftntifen immer fett Anjehen zu behaupten. Al Lehrer war er ju troden,\num anregend zu wiren, weil ıttan aber feine Kenutnifje Shäbte und den Exrnfi\njeined Strebens fühlte, entging ihm nicht die allgemeine Achtung feine Schüler.\n\nSsmmer an jich Fortbildend, verivendete ev jede freie Stunde — folche Hatte er\n\nbei Eimmerlicher Bejoldung und zahlveicher Familie fange Zeit nur wenige —\n\nzum Studium der alter Glaffiter, deren Heilung von itherfieferten Schäden ihn\nzu einer wahren Herzensangelegenheit wurde, Seine zahlveihen Berbeijerungs-\nvorschläge zu Gatuflus, Bhaedrus, Horatius, zur Tateinifchen Anthologie, Tacitus,\n",
+  "records": [],
+  "latency_s": 4.351464613995631,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0134.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 438"
+  }
+}

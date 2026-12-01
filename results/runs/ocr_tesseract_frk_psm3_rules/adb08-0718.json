@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0718",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "718 Serber,\n\neigenex Anſchaumumg , ſondern ſtreng nah den Viittheilungen dex alten Schuit-\njtellexy, Dieſe werden in ihrer Uebereinſtimmung mit oder Abweichung von der\nZeichnung des Soph. aufgezeigt, mit trittichen Bemerfungen begleitet, die\nnicht Jelten eigene philofogijche Eonjecturen enthalten odex die Andexer betrachten.\nAnßer ven geographiſchen Bemexfungen finden fich auch geſchichtliche Abſchnitte :\neit kurzer Abriß der griechiſchen Geſchichte überhaupt, Erörterungen über Ent=\nſtehung und Ausbildung der griechtichen Sprache, über die Sitten der PrieHen.\nBei der Beſchreibung eines jeden einzelnen Landes werden die Autoren auſge=\nführt, die darüber geſc<rieben Haben, nicht ſelten auß ſole eitizt, die nur hand=\njhrijtlich vorhanden waven, die G. aber voch benuzt oder von dexen Exiſtenz er durch\nFreunde gehört hat. Bei jeder Landſchaft unterſcheidet er regiones, montes,\nflumina, urbes, insulae, die er affe einzeln durchgeht, oft mit großer Ausführ-\nlichkeit, wenn ex ſich auch häufig genug deSwegen entſchuldigt, daß ex kürzer ſei\nals die Würde des Gegenſtyndes erfordere. Cndlich muß G. als Herausgeber\neines hiſtoriſchen Werk<ens genannt werden: „Ieones imperatorum et breyes\nvitae atque rerum eujusgque gesfarum indigeationes: Aus0nio, Jacobo Micxlio\nUrsine Yetis authorihus*, Straßburg 1544, dem er eine Vorrede vorangefchi>t\nvat. Das Werkhen jelbſt, mit übermäßig ſchlehten Bildmiſſen, fügt zu dem\nBilde eines jeden Kaiſers (nur ſelten fehlen die Bilder) je drei Diſtichen hinzu,\nvon denen ie eins für alle Kaiſer von Urſinu3s Belius geliefert iſt, während die\nbeiben übrigen bis zu Alexander Severus vom Anfonius, von da an bis Fer-\ndinand 1. von Zat. Micyllus herrühren.\n\nVal. die ſehr ſeltenen im Vorſtehenden behandelten Schriften des G.;\nferner Melch, Adam, Yitae jurecous, Heid. 1620, S. 133 ff. Röhrich, Geſch.\nder Reform, im Elſaß 7. u. 11. passim. Aſchbach, Geſch. der Wiener Univ.\n1. (1878), S. 316--18. Horawiß, Knalekten 3. Geſch. des Humanismus\nin Schwaben (Wien 1877), S. 49 ff., 53 ff. Ludwig Geiger.\n\nGerber: Chriſtian G., lytheriſcher Pfarrer mrd Schriftſteller, wurde 18660\nzu Görnilk unweit Borna bei Letpzig geboxen. Rachdem er 1679 zu Leipzig\nund 1684 zu Wittenberg, wo ex auß die Magiſterwürde erwarb, Theologie\nſtudirt hatte, wurde er 1685 Prediger zu Rothſchönberg , 1690 zu Lockwiß\nin der Dres8dener Inſpection und ſtarb daſelbſt den 25. Mai (nicht am\n24. März) 1731. Er iſt Verſaſſex des Kirchenliedes: „Wohl dem, dex Gott\nzum Freunde Hat“. Als Schriftſteller hat ex jich durch mehrexe Werke be\nfannt gemacht, dereit inſonderheit eines für die deutſche Sprichwörterfunde, [o=\nwie die Sitlengefehißte des 17, Zahrhundert5 bleibenden Werth behält. Zu\ndieſem , welches den Titel führt: „Unerkannte Sünden der Welt . . .“ Dreßden\n1690. 8. (dritte Edition: 3 Thile, Dreßden 1699, 3, | Weimar. Jahrbb, IT,\n299]; vierte Edition ebend. 1761, 8), exgeht fich dex Verfaſſer (S. 1287-86)\nüber die „nn<hriſilichen Sprüchwörter\", welches Kapitel er mit den folgenden\nWorten einleitet : „Nun werden etliche ſehr grobe und unflätige Sprüchwörter\njolgen, da mir grauet, ſeſbige jfürzuſtelſen, weil fie aber doch fo gemein feyn,\nfan ich nicht für über. Die groben Säun, die von dex Erbarkeit weder iu\nWorten noc< Werken nicht vil halten, yflegen zu einem Menſchen, der ihren\nGedanden nach zur Unzeit redet, zu ſagen: Du ſolſt nicht eher reden, biß die\nFuhe nieſet, nlödenn folſtu fagen: Helfe dir Gott, liche Große-Mutter . . . Es\nfömmet aber noch gröber und ärger. Biele ſprechen aus Unwillen und Ver-\nachtung zu dem Neßſten: Thue mir was ander3; Oder recht veutich . . .\" (vgl.\nGoethe's G3k, erjte Aus8g. 1773). Das 24. Kapitel ſpricht von Stok= und\nSchaldz-Narren, das 26. „von der Trunkenhait\" und endlich das 74. „von\nSntblöſfung der Brüſte“. Vgl. über ähnliche Behandlungen ſogen. gottloſer\nSprüchwörier 6. Spangenberg, Klegantiarum veteris Adami degades zex,\nGisl. 1562, 8. (München: Staatsbibl., bis jeht unbekannter erſter Druck); I.\n",
+  "records": [],
+  "latency_s": 5.999126750000869,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0718.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 441"
+  }
+}

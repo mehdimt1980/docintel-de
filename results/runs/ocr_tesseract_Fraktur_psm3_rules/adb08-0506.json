@@ -1,0 +1,44 @@
+{
+  "page_id": "adb08-0506",
+  "extractor": "ocr:tesseract:Fraktur:psm3+rules",
+  "text": "506 Geiger.\n\nein Freund des Dichters Balde, wel<hem er 1647 in heftiger Krankheit das\nLeben rettete (Weſtermayer 1868. S. 85). Malachias G. ſchrieb „Borſichtsntaþ=\nregeln gegen die Peſt“, eine Schrit über Gemüthsfraufheiten, außerdem eine\n„Vontigraphia oder Brunnen-Beſchreibung des Heilbronnens bey Benedict=\nbenren“, München 1636 und „Zlargaritologia sìve dissertatio în qua demon-\nstratur, margaritas Bavaricas in usu medicinali acquivalere orientalibus ef oc-\ncidentalibus“, Xonachii 1637.\nVgl. Denk-Leß-Würdigkeiten zur Fortführung des ſog. Partaſſi Vojci, 1737.\n1]. mit den durei in Kupfer geſtochenen Porträtmedaillen des Daniel, Tobias\nund Malachias Geiger, u. O. ZT, von Hefner: Chronif von Roſenheitn, 1860.\nS. 176, wo das Porträt des Tobios G. und deſſen Wappen in Holzſchnitt.\nHyac. Holland.\nGeiger: Franz Xav. G., hiſtoriſcher nnd Voltsſchriſtſteller, geb. ant\n7. Deebr, 1749 zu Murnau, ftudirte zu Ettal und Junsbru>, 1773 Prieſter,\nReligionëlehrer und Geſchihtêprofeſſor am Cadettencorps zu München, dann\nPfarrer, 7 am 14, Octbr, 1841. Unter feinen Schriſten ſei erwähnt: „Paſtoral=\nlehre”, 1789; „Unterricht in der Vaumgärtnerei“, 1795; „Lebensgeſchichie des\nguten und vernitnftigen Bauersmannes Wendelin“, 1791 (in 3 Auflagen);\n„Goldene Legende der Weltgeſchichte“, 1792; „Neueſtes Sitten- und Exentpel=\nbu”, in vier Auſl.\nVal. S. Vaumann, Murnau 1555. S. 195. Hyac. Holland.\nGeiger: Franz G., katholiſcher Theologe, geb. am 16. Mai 1755 zu\nHarting bei Regensburg, gef. am 8. Mai 1843 zu Luzern. Sein Tauſitame\nwar Johann Nepomuk, fein Ordensname Franz Tibuxtius; in ſernen Schriften\nnennt ex ſh Franz, G. machte feine Studien zuerſt bei den Zefuiten, dann im\nSeminax der Benedictiner zu Regensburg, 1772 wurde er zu Luzern Francis-\ncaner (1805 trat er mit päpſtlicher Exlaubniß aus dem Orden aus), Nachdem ex\n1773 die Gelübde abgelegt hatte, fehte er zu Regen8burg und Würzburg ſeine\nStudien fort. 1779 zum Prieſter geweiht, war er einige Zeit Lehrer der hebräi-\nſchen Sprache zu Regensbuxg, dann vier Jahre Profeſſor dex Poetik und Rhetorif an\ndem Gymnaſium ſeines Ordens in Offenburg (wo er einige Schau- und Singſpiele\ndichtete md leßtere auh in Muſif fehte), dann Lector dex Philoſophie in Freí-\nbuxg in der Schweiz. 1788 wurde ex Lector der Theologie im Kloſter und\nStift8predigex zu Solothurn, wo ex ſich na<h dem Ausbruche dex ſranzöſiſchen\nRevolution in ein Complott zux Wiederherſtellung des Königthums dur die\nSchweizer = Regimenter einließ, 1792 wuxde G. als Proſeſſor der Dogmatik\nund Kirchengeſchichte na< Luzern berufen, 1808 auch zum Chorherrn an dem\nSi. Leodegar-Stift im Hof ernannt. (Sein Britder Emmeram wax Proſeſſox\nder Philoſophie in Luzein, geſt. am 2. Jan. 1805) 1819 wurde G. ſeiner\nProfeſſur enthoben. Jun Luzern war G. Theologe de: Nunciatux und ein einz\nflußreicher Rathgeber der Nuncien. Er vermittelte auch, vielfach den Verkehr\ndeutſcher Biſchöfe und Geiſtlichen mit Nom und erhielt wiederholt wichtige Auſ=\nträge von der päpſtlichen Curie, Die dem „Schweizer Theologen“ von Rom\naus angebotenen tir<lihen Auêzeichnungen (Leo KIT. foll ihm fogar den Car-\ndinal3hut angeboten haben) lehnte ex ab. Auch als Schriftſteller wax G. unex-\nmüdet füx die tatholiſ<he Sache in ſireng fir<lichem Sinne thätig. Er hat tent\ngrößeres theologiſches Werk veröffentliht, aber eine große Anzahl von kleineren,\nmeiſt apologetiſchen odex polemiſchen Schriften über dogmatiſche, kirchengeſchiht-\nliche, firchenre<htlihe und politiſche Gegenſtände.\nFr. Geigers ſämmtliche Schriſten (herausgegeben von Joſeph Widmer),\n8 Bände, 1823—39 (dex 4. Vand enthält Ueberſekungen, meiſt aus dem\nFranzöſiſchen), — ZJ, Widmer, Dex fel, Chorherr Fr. Geiger, Laute aus\n",
+  "records": [
+    {
+      "name": "Franz G.",
+      "birth_date": {
+        "year": 1755,
+        "month": 5,
+        "day": 16,
+        "approximate": false
+      },
+      "birth_place": "Harting",
+      "death_date": {
+        "year": 1805,
+        "month": 1,
+        "day": 2,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": "geb. am 16. Mai 1755 zu Harting; gest. am 2. Jan. 1805"
+    }
+  ],
+  "latency_s": 5.750842512003146,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0506.jpg",
+      "stdout",
+      "-l",
+      "Fraktur",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 445"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0311",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "Gailingen. 31]\n\nDObfervatioren find, wie dev ame jagt, „Beobachtungen“ der fammergerichtlichen\nBrarid. Nechtsfragen, welde den Sammergeriht vorgelegen Haben, toerden\nexrdrtext, ihre Enticheidung nmrügetheilt und begründet, Non den Mynfingerichen\nDbevwvationen, weile ichon 14 Sahre früher und jeiiden in mebreren Auflagen\nerfchienen waren, umtericheiden Tih die Sail’fchen theils durch die Anoromuttg\nnad) Materien (ib. 1 Proceß, Dh. 2 Gontracte und Teßhoiffige Verfügungen),\ntheila durch die breitere Behandlung, weiche fi der Herfünmlichen Methode der\ntaltener mehr anihliekt. Ale Miynfinger in 3. 1584 feine Oblervationen mit\neiner fechäten Centurie vermehrt net heransgab, erfanute er Gail’s Verdienite,\nnamentlich die beflere Ordnung und den „Stilus pingwior“ beyeitwilltg an, ev bes\nIchwerte jtch jedocd) nicht ohre Grund darüber, dab &. das Aberk feines Yor-\ngängers, das er itehrjach benutzt Habe, gänzlich mit Stilffhweigen übergehe; das\njei gegen die qute fitterariiche Site, ©. erwiderte darauf in der Ansgabe von\n1586, dab er Mynfinger nicht benukt, Jondern nur aus gemeinjamer Duelfe\ngefchöpit Habe; Mynfinger dagegen habe für die jechste Kentnvie ihn ansgebeutet\nund nm, um e3 zu beritecfen, fich auf ältere fammergerichtliche Lixtheile berufen.\nAbgejehen von diejer gehäffigen Infinuation, welche Mignfinger dem ©. wohl mit\ngröberen Net Hätte zuriidgeben Lönnen, ft die Polemik in durchaus würbigem\nTone gehalten; die beiden Gegner überlebten jie nur furze Zeit. Was ji\nwiichen jte gejtellt und ©, beivonen Haben mochte Mynfinger’s Aerk zu iguoviven,\nwar wol nicht perfünliche Rivalität, nody eitte tiefere wilfenichaftliche Siiferenz,\njondern die kirchliche Gegnerichaft und die damit in Verbindung ftehende Ber-\nIchtedenheit ihrer Beziehungen zum Reihelammergeriht. Nachdem Miynfinger 1563\njeine Dbjervationen publicht hatte, wollte das Nammergeriht ihn al braun-\nihmeigijehen Deputirten zur Vijitation nicht zufaflen, weil er gegen den Eid,\nden er feiner Zeit ala Beijiker geichtuoven, die „Heumlichteit“ des Gerichts durch\nfein Werk gebrochen Habe, Zwar Hatten die Protejtationen feinen Erfolg; aflein\ndie Beritimmung ded in feiner Majorität fatholiüch gefinnten Gerichtshofes gegen\nPnnfinger, den proteftantifchen Kanzler de3 Herzogtgums Bramnichweig-Aholfen:\nbitttel, wird geblieben jein. ME dagegen &. im %. 1578 mit einen gleichen\nMerk in die Deffentlichkeit trat, war don jenem Borwirfe nicht die Rede, viel-\nmehr beeilten fich die Mitglieder des Rammergerit3 im eittem viritim ımmders\nzeichneten Schreiben ihm, dem jtreng. fatholiüichen einflußreichen NManne am Hofe\nHudolf IL, Dank und Anerkennung angzunjprechen. &3 ijt den Späteren uz-\ngaben der Chlervationen borgedrndt. Im der Sefihichte der Wilfenihaft und\nBrazis jtehen die Werte Leider gleichwerthig nebeneinander und haben lebtere\nivet Fahrhunderte lang weientlich mit bejtimmt. — Wir bejiben von &. nach drei\numfängliche Abhandlungen (Tractatus), 1. „De pace publica libri IT”; 2, „De pigno-\nrationibus“, 3. „De manum injeetienibus, impedimentis sive arrestis Imperi”.\nDie beiden exjten erfihienen ala Anhänge zu den Obfervatiouen fchon mit der eriien\nHıögabe 1578; der dritte Tractat it der vierten Ausgabe 1586 beigefügt.\nAndere Schriften von ©, jind nicht befannt und die „Opera pracstantiora”,\nColon. 1771 Fol. enthalten auber den Chiervattonen und den dazıı gehörigen\nSchriften von Fabrierus und Ihyllius mim noch diefe drei Iraclatn2.\nStinbing.\nGoilingen: Eppelein u. ©, ein mit der Gejchichte dev Stadt Kinberg\nverfnüpfter und durch Lied und Sage vielfach gefeterter Ritter und Vegelagerer\nde 14. Sahıhunderts, Geboren um 1310, defaß ex aufer jrinem Stamm\nichloffe Sailing in der Nähe Kothendurgs an der Tauber, noch wmehrexe andere\nBurgen, toie Tramenjel (Dramaus) im Bambergiichen und Wald unweit\nGungenhaufen. Nach der Eitte, der damaligen Zeit nührte fih auch ©., beifen\nBomame and) aß „Apel” (Apollonius), „Eppela”, „Neplein’, „Ektelein“ und\n",
+  "records": [],
+  "latency_s": 4.278934055000718,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0311.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 439"
+  }
+}

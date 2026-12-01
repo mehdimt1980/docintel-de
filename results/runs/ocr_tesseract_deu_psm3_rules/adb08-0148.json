@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0148",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "148 Treojhauer.\n\nauch fehen. Er wird jchwerlich 50, wahrjeheinlich nieht diel über 40 Jahre akt\ngetuorden fein. Bon ihre ift eine evangelifche Umebildung der katholischen Be=\ngrüßung der Maria, de& Salve regina, die er im N- 1524 zu Augsburg ber-\nfertigt haben foll,, mehriach gedrudt, unter andern in Sapp'3 Ntachlefe, 1727,\n1. ©. 622. Er bat auch) Kicchenlieder gedichtet, unter denen eine Bearbeitung\ndes 46. Palmes, die im 3. 1529 zu Straßburg gedruckt it und mit den\nWorten „Gott Telbft ijt onfer Fuß dvd wacht” beginnt, aus befannteften ift;\nLutherg „Ein’ feite Burg”, das gleichzeitig über benjelben Palm gedichtete\nLied, Hat das Frojcjiche Treilich verdrängt. — DD ein zu Efraßburg im -\n1535 erichtenenes mufilalifches Wert, das von Zeitaenoffen gelobt wird, und\neinen Sohannes Froih zum Berfafjer hat, von umjereu oder einem anderen ©.\nverfaßt it, vernuochte der Unterzeichtete nicht jejtzuftchen.\n\nDal. Ei, Riürnbergiiches Grlehrtenlerifon, 1. u. 5. Xheil. od), Ger\nihichte des Kirchenlieds, 3. Aufl, 1. u. 2. Bd. TFürjtemann, Liber decano-\nrum facnltatis tleol, acad. Viteb. Aoelung. Bertheau-\n\nStofhaner: Chriftoph %., der erfte Buchbrufer dev Stadt Züri), war\nzu Neuburg bei Detting in Baiern geboren, dor) fanıı das Jahı nicht fejtge-\nftelt werden. Ex taucht zuerft im $. 1519 in Zürich auf, wo das alte Bürger-\nbuch den Eintrag Hat: „Ehriftof 3. von Detting, der Bucdruder ift au Bürger\nangenommen und ihm das (Bürgerrecht) gejchenft don finer Kunft wegen.\nAttum Mitw. vor Martini 1519.” Man hat amgenonmeen, daß der Buch-\ndruer Schannes ., tuelcher von 1494 1507 zu Augsburg drudte, jein Vater\ngewejen ei, ofleın eg läpt ji dielfe Bermuthuug nicht feititellen. Db er gleich\nbei jeiner Ptieperlaflung in Zürich jelbftändig Werke drudte, läßt fi) nicht mit\nBeitimmtbett jagen, da jih Drurkwerfe mit der Jahızahl 1519 nicht nachmweijen\nlaffen. Seine eorjten Bücher tragen die Jahrzahl 1521: „Sie endet ji) das\nBüclin der lag des Arydens, gemacht durch den hochgelerten Grasmum von\nRoterdam, aetüticht durd; Meijter Leo Yud Kütpriefter des gokhus Cinjydeln, ge\ntruckt zu Zürich durch EHriftophorum Frofhoner, An dem Jar als man zelt\nnad der Gebt Chriftt M. D, XXL” 4, — „Eine mubliche vınderwyjung eines\nShriftenfihen Fürjten wol zu xegieren, gemacht dınd) Cragmum von Roterdam\ndem afterburchlanchtigiten Fürften nnd Deren Carlo erwelten Römischen Könia\nnußlih und Hrußtbar allen Kunigen, Fürften, Grvafen ıc.“ Auf der Schluß:\njeite: „Zn tütich zum erften Gedrudt in der Toblichen jtai Sinich durch Chne\njtopgorum Frojchouer in jar als man zelt nach der Seburt Ehrifti unjers [geben\nSeren 1521 Jar.” 4 % muß ein jehr tüchtiger nnd gejhieter Buchdruder\ngewefen fein, der fein Gejhäft volllonunen veritand und demgemäß auch immer\nmehr auzbehnte. Denn nicht allein, daß er viele Schriften von Ulrich Zmwingli\ndrudte, fondern er nahm bald auch die Schriften von anderen berüßnden\nTheologen und Gelehrten in feinen Verlag auf, wie zum Berfpiel die Merke\neines Bullinger, Leo Sud, Rudolph Gualther, VBibltander, Pellifan, Peter\nMartyr ze. Ehenfo finden fi) unter feinen Drud- nnd Berkagswerfen jolche\nyou Conrad Gehner, Hobhanıres Stumpf, Sohannes Fries ıc. Aber auch römijche\nund griehiiche Glafitker, forie eine große Anzahl Eleinever nnd guößerer Schriften\nin deutjher Sprache über die verjchiedenften Willenjchaiten wurden het ihn: ge=\ndiudt, wie die don Conrad Gehner verfertigten gediudten Berzeihnifje feiner\nlateinijchen und jonftigen Verlagswerte ansteilen, welche in den 5.1548, 1562\nstud 1581 unter dem Titel: „Index Hihrorum, quos Christophorus Troschoverus\nTiguri haetenus snis typis exeudit“ erichienen find. Aber das Hauptverdienft\nerwarb fih 8. durch feine Vibeldrude, welche bush Schönheit und Corvectheit\nfd) ayszeichneten und von ihm, von groß Folio big zu Suodgz, in allen müg-\n",
+  "records": [],
+  "latency_s": 4.462911643997359,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0148.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}

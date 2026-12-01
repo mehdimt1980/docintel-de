@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0372",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "2782 Garibald II. - Gaxt.\n\nhatte zur Gemahlin Waldrade, die Tochter des Langobardentönigs Wachvo, welche\nvordem mit König Theodebald von Aufter und nach deſſen Tode (7 555) mit\nGhlotax 1. vermählt wax, N13 Witiwe eines Verwandten hatte ſie der leßtere\nnach furzer Che gemäß firxchlicher Vorſchrift verlaſſen und mit G. verheirathet.\nAns ihrer Che mit dem Baiernherzog erwuchs Theodelinde, welche die Gemahlin\ndes Langobardenkömgs Authari wurde und deren Eifer für die katholiſche Ne-\nligion in Berbindung mit anderen Umſtänden zu dem Schluſſe berechtigt, daß\nauch ihr Vater G. ſchon dem Chriſtenthume huldigte. Auch eine Schweſter\nTheodelindens heivrathete einen Langobarden, den Herzog Fwin von Trient, ihx\nBruder Gundwald ward bei detnfelben Bolke zum Herzog von Aſti erhoben und\ndes lehteven Sohn, Garibalds Gnfel, Aribert, gründete ſpäter eine langobardiſche\nFönig3dynaſtie. Wol wegen feiner engen Berbindung mut den Langobarven ſoll\nG. zuleßt durch die Franten bedrängt, nach jüngeren Berichten von ſehr zweitel-\nhafter Glaubwitrdigteit ſammt feinen Söhnen durch den Frautkentönig Childevbert\nverjagt worden jein. Der langobardiſche Geſhichtſchreiber Paul gibt ihm wie\nfeinem Racſolger Taſjilo 1. den Königsatitel, fei es, daß die beiden in der That\ngleich deit alten Markomannens und Quadenfürſten fich noh Könige nannten,\nfei es, daß Baul nur zum AusdrusF bringen will, daß ihre politiſche Stellung\ndiefe haicriſchen Herrſcher mehr dem kaugobardiſhen rex als dem langobardijchen\ndux näherte,\nPanl, diaeoy., Hist. Langobardor. I. 21; 111, 10. 39. Büdinger, Zur\nKritif altbaiex. Geſch. , Situngsber. d. Wiener Akad., 1857, S. 368 ff.\nWaiß in Göttinger Gel. Nachr. 1859, S. 342; 1869, S. 137.\nRiezler,\nGaribald II. (etwa Beginn des 7. Jahrhunderts) , der dritte bekannte\nBaiernherzog, Sohn und Nachſolgex Taſſilo's 1., in dem wol ein Sohn, jeden-\njalls ein Verwandter Gartbald's 1., zu ſuchen iſt. Aus feiner Regierung ſind\nnnr Kämpfe mit den Slaven im Sitdoſten überliefert. DWiefelben ſchlugen vie\nBaiern bei Agunkum (Innichen oder Lienz im Puſterthale?) und verheerten\nderen Maxken, wurden jedoch bald von dieſen beſicagt und zurückgedrängt.\nPaal, diacon. 1V, 40. MALATLE:\nGarthe: Balthaſar G., zu Frankenberg in Oberheſſen am 25. April\n1550 geboren, beſuchte die Schule zu Kaſſel, wo er atu Hofe des Landgrafen\nPhilipp zugleich als (vorzüglicher) Sängertnabe fungirte, und übernahm , nach-\ndem er feine theologiſcher Studien zu Marburg beendet hatte, die Stelle eines\nMajors dex Stipendiatenanſtalt daſelbſt, worauf ex 1578 die Pfarrei zu Kirtorf\nin Oberheſſen und dann 1583 die exſte Predigerſtelle zu Alsfeld iibertragen ex-\nhielt, von wo aus er zugleich die Kirhen= und Shulviſitationsgefchäfte des\ngleichnamigen Bezirfs beforgte. Er ftarb hiex am 30, ODetbr. 1598. Außer\nmehreren Caſualreden hinterließ er ein „Lexicon latino-gzraeenm“, welches 1602\nzu Frankfurt und hernach noch öfter erſchien.\nStrieder, Heſſj. Gelehrtengeſ<hichte, Bd. 1V. S. 296. 49.\nGart: Thiebold G., Bürger zu Schlettſtadt und Dramatiker. Sein\n„Joſeph“ (Straßburg 1540, Angsäburg 1542, Nürnberg o. 3., Straßburg\n15589) gehört zu den bedentendſten und einflußreichſten deutſchen Spielen des\n16, Jahrhunderts. Gr folgt im allgemeinen dem Vorbilder dex berühmten\nComvedia Sacra gleiches Namens von dem Amſterdamer Schullehrer Cornelius\nCrocus (1536), iſt aber im einzelnen ganz ſelbſtändig, Ex führt uns zur Ex-\npoſition gleich in die höfe Stimmung ver Brüder gegen Joſeph ein, zeigt, wie\nſte dieſer durch eine unvorſichtige Traumerzählung noch verſchärft, und verfolgt\ndann die Geſchichte feines Helden bis zum Empfange Jacobs und ſeiner Söhue\nbei Pharao, Dex Glanzpunkt ift der zweite Act, wo Sophora, die Gattin Poti-\n",
+  "records": [],
+  "latency_s": 5.66634281000006,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0372.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440"
+  }
+}

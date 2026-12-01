@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0053",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Friedrich Eugen, H. vy. Würtemberg. 63\n\nBald darauf aber trat er als Generalfeldmarſchallteutenant in kaiſerliche Dienſte\nund erhielt 1732 die Aufgabe, die Inſel Corſica, welche ſich gegen Genua's\nOberherrſchaft aufgelehnt hatte, wieder zu unterwerfen. Bei der glücklichen\nAnzführung dieſes Auftrags zeigte ſich dex Herzog ebenſo klug als tapfer.\n1734 commandirte er gegen die Franzoſen in Oberitalien, wo er in der blu-=\ntigen Sthlacht bet Guaftalla am 19. September 1734 feinen Tod fand,\nPfiſter.\nFriedrich Eugen, Herzog von Würtemberg, geboren zu Stuttgart den\n21. Januar 1732, geſtorben zu Hohenheim den 23. December 1797. Als\nvierter (voin den älter gewordenen Kindern dritter) Sohn des vor ſeinem Re=\ngierungäantritt im öſterreichiſchen Kriegsdienſt zur katholiſchen Comieſſion Über=\ngetvetenen Herzogs Karl Alexander von Würtemberg (geſt. 1737) und der Nrarie\nAuguſte, Prinzeſſin von Thurn und Taxis, wurde ex nach dem frühen Tode\nſeines Baters mit ſeinen beiben älleren Brüdern Karl Eugen und Ludwig Eugen\nim 3, 1741 zur Auzbildung an den Hof Friedrichs des Großen nach Berlin\ngeſhift und dort wohlwollend auſgenommen, bis im JI, 1744 der älteſte dex\nBrüder die Regierung antrat, was auch die Zurückberufung der jüngeren zur\nFolge hatte. Zuerſt für den geiftlichen Stand beſtimmt fan ex bald in den\nBeſiß einiger Canonicaie (Salzburg, Conſtanz) und erhielt vom König Friedxich\ndie Coadjutor3ſtelſe bei dem Hochſtift Brezlau angeboten, zog aber den Militär=\ndienſt der geiſtlichen Laufbahn vor und wurde im I. 1749 von genanntem\nKönige zum Oberſten der Reiterei und Chef eines Dragonerregiments ernannt.\nAuch vermählte er ſich am 239. November 1733, wie ſein älieſtev Bruder, mit\neiner Nichie dez Königs, nämlich mit Friederife Dorothes Sophie, Tochter des\nMarkgrafen Friedrich Wiſhelm zu Brandenburg = SHwedt und der Sophie Do=\nrothee Marie, der vierten Schweſter Friedrichs. Im Chevertrag wurde auf der\nleßteren Nath Jeſtgeſest, daß die Nachkommenſ<aft aus dieſer Ehe im epange=\nliſchen Glauben, der Lande8confeſſion , erzogen werden ſolle, woritber eyfreut die\nStände dem Prinzen und ſeinen männlichen Erben neben der ſonſtigen Apattage\neine beſondere jährliche Unterſtüßungsſumme von 25000 fl. anwieſen. Im I.\n14756 reiſte der Prinz, um den Belagerungs8krieg kennen zu lernen, nach der\nZuſel Minorea, wo ſein Bruder Ludwig Eugen als franzöſiſcher General der\nBelagerung des Forts St. Philipp beiwohnte, hatte aber alsbald Gelegenheit,\nim preitßiſchen Dienſte während des no<M im leichen Jahre ausgebrochenen\nfiebenjährigen Krieges in einer Reihe von Shlachten ſich Lorbeeren zu exwerben.\nNachvem er fich in Sachſen erprobt, wurde ex den 17. Octobox diefes Jahres\nzum Generalmajor ernannt. Im folgenden Jahre zeichnete ex ſich befonder3 in\nbem Gefecht bei Reichenberg nach des Königs eigenem Zeugniß- durch ſeine\nwundervolle Tapferkeit aus und war in der Schlacht bei Prag nahe daran von\nFeinden umringt fein Leben zu verlieren, al3 ein Dragoner ſeines Regiments\nvem ihn bedrängenden Reitex von hinteit den Kopf ]paltete. Unmittelbar vox\nver Schlacht von Leuthen wurde er, 25 Jahre alt, zum Generallieutenant dex\nReiterei ernannt und erhielt in der Folgezeit wiederholt ein eigenes Corp3 Über=\ngeben. Zn der für Preußen unglücklichen Schlacht bei Kunersdor) bekam er\neinen Streiſſ<uß in den Rücen und als noh ſjc<werere Verwundung einen\nSchuß in den unteren Theil des rechten Fußes; zur Erholung bei feinen Ver=\nwandten in Schwedi weilend wurde ex durch ein ruſſiſches Streiſcorps aufgehoben\nund fonnte ſeine Freilaſſung nur durch einen Revers exfaufen , daß er ſich, ſo=\nbald jeine Geſundheit es geſtatte, zur Kriegägefangenſchajt ſtelle, allein dieſer\nRevers fiel ſammt Demjenigen, der ihn an den ruſſiſchen commandirenden\nGeneral übergeben follte, in vie Hände eine3 nachgeſandten preußiſchen Corp3.\nSo konnte ex im ZI. 1760 wieder am Kriege theilnehmen. E3 war ihm zwar\n",
+  "records": [],
+  "latency_s": 4.250891782001418,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0053.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 440\nDetected 241 diacritics"
+  }
+}

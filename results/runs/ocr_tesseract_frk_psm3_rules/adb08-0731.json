@@ -1,0 +1,44 @@
+{
+  "page_id": "adb08-0731",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Gerdes. 731\n\nEin umfangreicheres Urfundenbuch haubtfächlich für die Zeit der Reſormation\naab GS. von 1748 an bis 1763 unter dem Tiiel: „Serinium antiquarium 8ive\nwiscellanea Groningana nova“ in 8 Bänden heraus, worin eine große Menge\nwidhtiger Urfunden, Sebenäöbeſchreibungen zt. mitgetheilt wird, G. hat für ſeine Zeit\nfür die Reſormationsgefehichte Au2gezeichnetes geleiſtet, was um ſo mehr anzuerfennen\nift, da er ſich die Tocumente nur mit Mühe verſchaffen konnte. Nach feinem Tode\nerfchien auch ein Wert iiber die Neformation in Jtalien unter dem Titel : „8pe-\neimen Italiae reformatae, berausgegeben von Holſebed“, Seiben 1765. 4, Die\numfangreichen hifforiſchen Aufzeichnungen des Wefeler Paſtors Anton van Dorth,\nwelche jezt im Staatsarchiv zu Düſſeldor? auſbewahrt werden, ſind dem ausge=\nzeichneten Manne troß ſeinex Bemühungen leider nicht zu Geſicht gekommen.\nDie Verdienſte von G. wurden übrigens ſchon zu ſeinen Lebzeiten vielfach anexr=\nfannt, ſo ward ex 3. B. Viitglied der Akademie der Wiſſenſchaften zu Berlin.\nUeber fein Leben |. eine autobiographiſche Stizze in den Mizeell.\nDuisburg. TI, 126 ff. und eine Erweiterung derſelben in den ZTiscell. Gro-\nningana 1, 178-184. G. Kraft.\nGerdes: Geoxg Guſtav G., geb. am 8. Jan. 1709 zu Wismar, geſt.\n1758 zu Stettin, Sohn des 1725 geſtorbenen Secretärs beim ſchwediſchen Tri-\nbunal zu Wis8mar, Zoachim Henning G. Er ſtudirte nicht, wie ſich angegeben\nfindet, zu Roſto>, wol aber zu Helmſtädt, woſelbſt ex auf Grund der ..Dissey-\ntativ jnaugnr. pragmatica de debitis ex fendizs praecipue Pommeraniae gol-\nSeudis“, IHclmestadii 1732 Doetor der Rechte wurde. Noch in vemjfelben Zahre -\nirat ex die Advocatur und Procnratur bei dem Tribunal feiner Vaterſtadt an,\nwurde 1743 Senator und ging das Jahr darauf als königl. preußiſcher Juſtiz\nrath und Stadtſyndieus nach Stettin, Zu den Jahren 1736--44 gab ex zu\nMismax herau2 „Nüßliche Sammlung verſchiedenex guten Theils ungedvuckier\nSchriften und Urfunden, welche die Medtenb. Landezrechte, Geſchichte und Ver-\njaſjung erläutern fönnen.“ Als Mitglied der zu Greifswald unter dem Namen\nColleetorum hbhiztorige et juris jatrit gebildeten Gejelſſ<haſt nahm er vegſiten An=\niheil an der Bearbeitung der in zwei „Ausſerkigungen“ 1747 und 1756 er=\nſchienenen „Auzerlefenen Sammlung verſchiedener Nachrichten zur Kenntmrß des\nHerzogthum3 Vor= und Hinterpommern, wie au< der Inſel Rügen.“ Die zweite\nAusfertigung iſt ſein alleiniges Verdienſt. Noch ſeien zwei Druckſchriiten aus\nden Anfängen feiner litterariſchen Thätigkeit exwähnt: „Dizs. Je 280. quod ju-\nStum est in casn dubige ae litigiosac SncresSionis prineipnm“, Samburg 175359\nund „Diss. epist. ad Ang. Balthasarem de inrisdietjone eriminall academis\nSpecjatun Gryphicae competente“, Yismariae 1734.\nVgl. Adelung und Jöcher 17, 1414. Bernh, Krey, Beiträge zur Meckl.\nKirchen= und Gelehrtengeſchichte 1, 307. Schirrmacher.\nGerdes: Philipp Balthaſar G. =- aus einer alten meclenburgiſchen\nnah Pommern übergeſiedelten Familie, welche eine Lilie zwiſchen Blumenzweigen\nim Wappen führt und aus der zahlreiche Paſtoren, Gerichts- und Rathsmitglieder,\nunter ihnen auch dex Tribunalzpräſident David Georg yon G. (1726-29)\nhervorgingen == geb. zu Greifswald 1680, + November 1736, war der\nSohn des Profeſſors und Hofgerichtädirectors Friedrich G., geb. 1834, geſt.\n1696 , eines namhaften Juriſten, deſſen Schniten Auguſtin Balthaſar\n4, d.) 1729 in 2 Bänden herau8gab. Rachdem er die Gymnaſien zu Greifs-\nwald und Stralſund beſucht hatte, ſtudirte er ſeit 1698 in Greifswald und Halle\ndie philoſophiſchen und Rechiswiſſenſ<haften und begab fich dann nach Ro-\nitof 3u ſeinem Schwager, dem herzogl. mectenburgiſchen Regierungsrathe\nJacob Balthafar, um fich für die juriſtiſche Praxi2 auszubilden. Rach Greiſs-\nwald zurücgefehrt, begann er dieſe Lauſbahn und ward zugleich 1708 Bcentiat\n",
+  "records": [
+    {
+      "name": "Geoxg Gustav G.",
+      "birth_date": {
+        "year": 1709,
+        "month": 1,
+        "day": 8,
+        "approximate": false
+      },
+      "birth_place": "Wismar",
+      "death_date": {
+        "year": 1758,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": "Stettin",
+      "evidence": "geb. am 8. Jan. 1709 zu Wismar; gest. 1758 zu Stettin"
+    }
+  ],
+  "latency_s": 5.7873103720048675,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0731.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 427"
+  }
+}

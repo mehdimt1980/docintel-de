@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0083",
+  "extractor": "ocr:tesseract:deu:psm3+rules",
+  "text": "dries, 83\n\nSried: Lorenz &, geb. zu Mergentgeim im 9. 1491, wendete jtch\nund mit Erfolg früh den humanijtijcehen Studien zu und bejucdhte die Hodhichulen\nvon Zeipzig, Wien und in ber Frittichen Zeit des Jahre 1518 Mittenberg; in\nZeipzig hat er fich, glaubmwürdiger Meberlieferung gemäf, die Würde eines Nta-\ngiiterd der Treieu Sinite ermorben. Sm jeine Heimat) aurüdgelehrt, trat er um\n1520 ala Geheimjchreiber in die Diente des Würzburger Fürfibiichoje Sonrad LIT,\nvon Ahüngen, der ihn bereits im 5. 1524 dur Die Verleihung eines\nkleinen Sehengutes und da& Jahr darauf durch die Ernennung zum Nathe aug-\nzeichnete. Nah Allen hat &. im vollen Maße das PBertrauen feine! Heren in\nhohem Grade genoflen. DBermöge Jeines Amtes jtand er nicht num an der Epibe\ndes jüritbiichöffichen Michivs und der Ganzlei, fondern feine Stellung war zit\ngleich eine hocypolitifche, d. 5. er war als Geheimichreiber auch an ber Leitung ber\nStaatägejhätte und ber Führung der politiichen Correipondenz betheiligt. Als\nder Füritbiichof im Mai 1525 in Folge des Baurernfrieges Th geztvungen jah,\njeine Kejidenz zu verfallen und bei dem Pfalzgrafen Sudwig in Heidelberg eine\nAuffmuchteitätte und Hilfe zu fuchen, Hat ihn 5. begleitet und ift ca. 4 Wochen\njpäter mit den jieghaften Würjten wieder nah Würzbirrg zurikgelehrt. Aud)\nauf der blutigen Rundreije, die der Fürftbiihot nad Niederwerfung des Auf-\nftandes in Begleitung des Nachrichters dur) jein Hochftift unternahm, bat jich\n5. an jemer Seite befunden. Sn 3. 1530 treffen totr 5. auf dem Neichstage\nzu Nugsburg, weiterhin in einer diplomatiichen Milton in Prag und Mien,\nendlich in einer Mijfton bet Katfer Harl V. in Worms, imo er mündlich ben\nStandpunkt feines Herrn gegenüber der Bildung einer Liga gegen die Ihmal-\ntaldiihen Bunbesverwandten zu vertreten hatte (, Mechin bes Hill. Vereins für\nUnteriranfen Sb. V. Seit 3. ©. 73), Diefe Vertrauengftefhug Friejes hat\njih in wejentlichen unter den beiden nachfolgenden Fürttbiichöfen, Konrad IV,\nvon Bihra mıd Meldior v9. Zobel, bi8 au feinem am 5. Derbr. 1550 erfolgten\nZode fortgejeßt. Seine Grabjhrijt rührt von feinem jüngeren Zeitgenoflen,\nDoad. Gamerarius, her, mit dem er wahrfheinlid in der Epoche feiner Uni-\nverfitätsitubien irgendwie in nähere Berührung gefonımen war. Die Bebeuhung\nariefe'® liegt neben feiner jtaattmänniichen Thätigfeit in jeinen Zetftiingen als\nArdivar und Gelhichtfchreiber, die Zeugnifje feines arhivafiichen Wirlen® und\nArbeitens Haben ji bie auf den heutigen Tag erhalten und erlüllen mit Itets\nneuer Bewunderung (vgl, Dr. 2. Rodinger, M, 8, Fries zum fränfijch-würzh,\nKechts- und Gerichtäwejen, München 1871, nud Dr, Aug, Echäffler, Die Hohe\nKegiftvatir de M. 8 Fries, Archin des Hift. Ber. für Unterfranken, Bd. XXIT,\nSeit 1, S. 1—-159), fie Haben, wie die Aufzeichnungen, die in dus Gebiet des\nhänftich-würzburgiichen Gericht!: und de Mürnzmweienz fallen, einen umlengbar\ntiffenfchaftlihen Werth, Bon den geihichtlihen Werfen Frieje's Haben wir an\nDieter Stelle zwei Hervorzuheben, nämlich feine Gefchichte der Biihöte und de&\nSodhftiite Würzburg, und jeine Beichiähte des Banernkrieges in Dflfranfen Dez.\nin Hodilitte Würzburg. Das erftere uinfangreiche Wert hat der Kanzler Yud-\nwig in ben „Beichichtichreiber von dem Biioffthum Witrrzburg“, im 3. 1713 in\neinem freilih möglichjt incowrecten Texte veröffentlicht; der „Bauernkrieg* mar\nbis im die jüngfie Zeit in nur unvollftändigen Muszügen befannt, doch hat ber\nhiftorifche Verein zu Würzburg jebt eine bolfjtändige correcte Ausgabe defjelben\nbeichloflen und find die erften Lieferungen derjelben bereits erjchtenen, Die „CHronik”\nverwräth; unverfennbar die hohe humaniftiiche Bildung des Verfafier®, Die jhon\nangebeutet minde; unter jeine Borbildern ift in erfter Linie Aventin zu nennen,\ndejjen freie nationafe Gejinnung ex theilt, ohne jte jedoch folgerichtig durchaus:\nführen. Die nachhaltige Pietät und Begeifterung Suiele’s gilt feinem KHochitift\numdb erhöht den officidfen Charakter feiner Arbeit. Der Eritiiche Werth der\n\n5*\n",
+  "records": [],
+  "latency_s": 4.7348360489995684,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0083.jpg",
+      "stdout",
+      "-l",
+      "deu",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 442"
+  }
+}
