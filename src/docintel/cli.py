@@ -13,6 +13,7 @@ from pathlib import Path
 
 from docintel import __version__
 from docintel.data import commons, gold
+from docintel.data.gold import load_pages
 from docintel.data.http import make_client
 from docintel.data.manifest import ArticleRef, PageEntry, load_manifest, save_manifest
 from docintel.data.wikisource import (
@@ -22,6 +23,11 @@ from docintel.data.wikisource import (
     sample_pages,
     usable_pages,
 )
+from docintel.eval.report import markdown, summarize
+from docintel.extractors.base import Extractor
+from docintel.extractors.multimodal import DEFAULT_MODEL, OllamaVisionExtractor
+from docintel.extractors.tesseract import TesseractExtractor
+from docintel.runs import load_runs, run_pages
 
 
 def _data_select(args: argparse.Namespace) -> int:
@@ -91,6 +97,42 @@ def _data_gold(args: argparse.Namespace) -> int:
     return 0
 
 
+def _make_extractor(args: argparse.Namespace) -> Extractor:
+    if args.extractor == "tesseract":
+        return TesseractExtractor(lang=args.lang, psm=args.psm)
+    return OllamaVisionExtractor(model=args.model, max_side_px=args.max_side)
+
+
+def _run(args: argparse.Namespace) -> int:
+    pages = load_pages(load_manifest(args.manifest), args.data_dir)
+    if args.pages:
+        pages = [p for p in pages if p.page_id in set(args.pages)]
+    extractor = _make_extractor(args)
+    failed = 0
+    for page, result, was_run in run_pages(extractor, pages, args.runs_dir, force=args.force):
+        state = "ran" if was_run else "cached"
+        detail = f"error: {result.error}" if result.error else f"{result.latency_s:.1f} s"
+        failed += not result.ok
+        print(f"{page.page_id}: {state}, {detail}")
+    return 1 if failed else 0
+
+
+def _eval(args: argparse.Namespace) -> int:
+    pages = {p.page_id: p for p in load_pages(load_manifest(args.manifest), args.data_dir)}
+    runs = load_runs(args.runs_dir)
+    if not runs:
+        print(f"no results in {args.runs_dir}; run `docintel run ...` first")
+        return 1
+    summaries = [
+        summarize(name, results, pages, args.compute_usd_per_hour) for name, results in runs.items()
+    ]
+    text = markdown(summaries, runs, pages, args.compute_usd_per_hour)
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    args.out.write_text(text, encoding="utf-8")
+    print(text)
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="docintel",
@@ -108,6 +150,30 @@ def build_parser() -> argparse.ArgumentParser:
     select.set_defaults(func=_data_select)
     data_commands.add_parser("fetch", help="download page images").set_defaults(func=_data_fetch)
     data_commands.add_parser("gold", help="build ground-truth text").set_defaults(func=_data_gold)
+
+    run = commands.add_parser("run", help="run an extractor over the data set")
+    run.add_argument("--manifest", type=Path, default=Path("data/manifest.yaml"))
+    run.add_argument("--data-dir", type=Path, default=Path("data"))
+    run.add_argument("--runs-dir", type=Path, default=Path("results/runs"))
+    run.add_argument("--force", action="store_true", help="re-run pages that have results")
+    run.add_argument("--pages", nargs="*", help="only these page ids")
+    run_commands = run.add_subparsers(dest="extractor", required=True)
+    tess = run_commands.add_parser("tesseract", help="classic OCR (path A, text only)")
+    tess.add_argument("--lang", default="script/Fraktur")
+    tess.add_argument("--psm", type=int, default=3)
+    tess.set_defaults(func=_run)
+    vlm = run_commands.add_parser("vlm", help="local vision model in Ollama (path B)")
+    vlm.add_argument("--model", default=DEFAULT_MODEL)
+    vlm.add_argument("--max-side", type=int, default=1600)
+    vlm.set_defaults(func=_run)
+
+    ev = commands.add_parser("eval", help="score stored results into results/results.md")
+    ev.add_argument("--manifest", type=Path, default=Path("data/manifest.yaml"))
+    ev.add_argument("--data-dir", type=Path, default=Path("data"))
+    ev.add_argument("--runs-dir", type=Path, default=Path("results/runs"))
+    ev.add_argument("--out", type=Path, default=Path("results/results.md"))
+    ev.add_argument("--compute-usd-per-hour", type=float, default=None)
+    ev.set_defaults(func=_eval)
     return parser
 
 
