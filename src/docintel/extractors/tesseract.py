@@ -1,8 +1,9 @@
 """Path A, step 1: classic OCR with Tesseract.
 
 Calls the `tesseract` command line, so the only requirement is the installed
-binary and its language data (e.g. `script/Fraktur`, `frk`, `deu`). It returns
-text only; person records come from a separate field extractor.
+binary and its language data, e.g. `Fraktur` (Ubuntu's name for the Fraktur
+script model), `frk` or `deu`. It returns text only; person records come from a
+separate field extractor.
 """
 
 from __future__ import annotations
@@ -22,7 +23,7 @@ class TesseractExtractor:
 
     def __init__(
         self,
-        lang: str = "script/Fraktur",
+        lang: str = "Fraktur",
         psm: int = 3,
         binary: str = "tesseract",
         tessdata_dir: Path | None = None,

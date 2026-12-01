@@ -159,7 +159,7 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--pages", nargs="*", help="only these page ids")
     run_commands = run.add_subparsers(dest="extractor", required=True)
     tess = run_commands.add_parser("tesseract", help="classic OCR (path A, text only)")
-    tess.add_argument("--lang", default="script/Fraktur")
+    tess.add_argument("--lang", default="Fraktur")
     tess.add_argument("--psm", type=int, default=3)
     tess.set_defaults(func=_run)
     vlm = run_commands.add_parser("vlm", help="local vision model in Ollama (path B)")
