@@ -48,6 +48,7 @@ Spelling follows the ground-truth text conventions (ſ as s), see
 | Page prints | Field |
 |---|---|
 | geb., geboren, * | birth |
+| gebürtig aus …, aus … gebürtig ("native of") | birth place (no date) |
 | †, gest., starb, verstarb | death |
 | getauft (baptised), begraben (buried) | **no field.** These are different events; leave birth or death empty |
 

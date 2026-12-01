@@ -101,3 +101,22 @@ def test_no_record_without_heading_or_event(text: str) -> None:
 def test_heading_after_the_running_header() -> None:
     text = "Kopf. 209\nKopf: Jonas K., Staatsmann, geb. am 3. März 1805 in Winterthur."
     assert one(text)["birth_place"] == "Winterthur"
+
+
+@pytest.mark.parametrize("phrase", ["aus Trier gebürtig", "gebürtig aus Trier"])
+def test_native_of_gives_a_birthplace_without_a_date(phrase: str) -> None:
+    r = one(f"Probe: Victor P., {phrase}, Jesuit, starb zu Köln 1669.")
+    assert r["birth_place"] == "Trier"
+    assert "birth_date" not in r
+    assert r["death_place"] == "Köln"
+
+
+def test_native_of_fills_the_place_of_a_dated_birth() -> None:
+    r = one("Probe: Hans P., aus Ulm gebürtig, Maler, geb. 1650, † 1700.")
+    assert r["birth_place"] == "Ulm"
+    assert r["birth_date"] == PartialDate(year=1650).model_dump(exclude_none=True)
+
+
+def test_a_dated_birth_with_a_place_keeps_its_own_place() -> None:
+    r = one("Probe: Hans P., aus Ulm gebürtig, geb. 1650 zu Augsburg.")
+    assert r["birth_place"] == "Augsburg"

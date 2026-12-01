@@ -57,6 +57,11 @@ _BIRTH = [
     # geboren zu Altenfähren auf Rügen 1719 / geboren zu Mühlhausen ... am 27. Dec. 1774
     rf"geboren\s+{AT}{_place('p_')}[^.;]{{0,60}}?\s(?:{ON})?{_date('d_')}",
 ]
+# Place only, no date: "aus Trier gebürtig", "gebürtig aus Trier" (a native of Trier).
+_BIRTH_PLACE_ONLY = [
+    rf"aus\s+{_place('p_')}\s+gebürtig",
+    rf"gebürtig\s+(?:aus|von)\s+{_place('p_')}",
+]
 _DEATH = [
     # † am 2. Sept. 1800 zu Gotha / gest. 1249
     rf"(?:†|gest\.|gestorben)\s*(?:{ON})?{_date('d_')}(?:,?\s+{AT}{_place('p_')})?",
@@ -68,6 +73,7 @@ _DEATH = [
     rf"{ON}{_date('d_')}\s+(?:starb|gestorben)",
 ]
 _BIRTH_RE = [re.compile(p) for p in _BIRTH]
+_BIRTH_PLACE_RE = [re.compile(p) for p in _BIRTH_PLACE_ONLY]
 _DEATH_RE = [re.compile(p) for p in _DEATH]
 
 # "Geißler: Johann Gottfried G., ..." at the start of a line.
@@ -89,31 +95,42 @@ class Event:
 
 
 def _parse_date(m: re.Match[str], prefix: str) -> PartialDate | None:
-    year = m.group(f"{prefix}year")
+    groups = m.groupdict()
+    year = groups.get(f"{prefix}year")
     if year is None:
         return None
-    month_name = m.group(f"{prefix}month")
+    month_name = groups.get(f"{prefix}month")
     month = _MONTHS[month_name.lower()] if month_name else None
-    day = int(m.group(f"{prefix}day")) if m.group(f"{prefix}day") and month else None
+    day_text = groups.get(f"{prefix}day")
+    day = int(day_text) if day_text and month else None
     try:
         return PartialDate(
-            year=int(year), month=month, day=day, approximate=bool(m.group(f"{prefix}circa"))
+            year=int(year), month=month, day=day, approximate=bool(groups.get(f"{prefix}circa"))
         )
     except ValueError:
         return None
 
 
-def _first_event(patterns: list[re.Pattern[str]], text: str) -> Event | None:
+def _first_event(
+    patterns: list[re.Pattern[str]],
+    text: str,
+    place_only: list[re.Pattern[str]] | None = None,
+) -> Event | None:
+    """The entry's first event phrase. A place-only phrase ("aus Trier gebürtig") supplies the
+    place when the first dated phrase has none, or stands alone when there is no dated one."""
     found = [m for p in patterns if (m := p.search(text))]
-    if not found:
+    first = min(found, key=lambda m: m.start()) if found else None
+    places = [m for p in place_only or [] if (m := p.search(text))]
+    first_place = min(places, key=lambda m: m.start()) if places else None
+    if first is None and first_place is None:
         return None
-    m = min(found, key=lambda m: m.start())
-    groups = m.groupdict()
-    return Event(
-        date=_parse_date(m, "d_"),
-        place=groups.get("p_place"),
-        evidence=m.group(0),
-    )
+    date = _parse_date(first, "d_") if first else None
+    place = first.groupdict().get("p_place") if first else None
+    evidence = [first.group(0)] if first else []
+    if place is None and first_place is not None:
+        place = first_place.group("p_place")
+        evidence.append(first_place.group(0))
+    return Event(date=date, place=place, evidence="; ".join(evidence))
 
 
 def prepare(text: str) -> list[str]:
@@ -141,7 +158,7 @@ def extract_records(text: str) -> list[PersonRecord]:
     """Person records for the biographies that start in this page text."""
     records = []
     for heading, entry in _entries(prepare(text)):
-        birth = _first_event(_BIRTH_RE, entry)
+        birth = _first_event(_BIRTH_RE, entry, _BIRTH_PLACE_RE)
         death = _first_event(_DEATH_RE, entry)
         if birth is None and death is None:
             continue
