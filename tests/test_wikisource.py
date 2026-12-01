@@ -6,6 +6,7 @@ import pytest
 
 from docintel.data.wikisource import (
     Article,
+    fetch_revisions,
     fetch_volume,
     pages_with_article_start,
     parse_article,
@@ -107,3 +108,30 @@ def test_fetch_volume_follows_continuation(monkeypatch: pytest.MonkeyPatch) -> N
     articles = fetch_volume(client, 8)
     assert [a.title for a in articles] == ["ADB:A", "ADB:B"]
     assert calls[0]["gcmtitle"] == "Kategorie:ADB:Band 8"
+
+
+def test_fetch_revisions_requests_pinned_revisions_in_batches(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr("docintel.data.http.time.sleep", lambda _: None)
+    calls: list[dict[str, str]] = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        params = dict(request.url.params)
+        calls.append(params)
+        pages = [
+            {
+                "title": f"ADB:R{r}",
+                "revisions": [
+                    {"revid": int(r), "slots": {"main": {"content": wikitext("R", 1, 1)}}}
+                ],
+            }
+            for r in params["revids"].split("|")
+        ]
+        return httpx.Response(200, content=json.dumps({"query": {"pages": pages}}))
+
+    client = httpx.Client(transport=httpx.MockTransport(handler))
+    articles = fetch_revisions(client, list(range(1, 61)))
+    assert [a.revid for a in articles] == list(range(1, 61))
+    assert [len(c["revids"].split("|")) for c in calls] == [50, 10]
+    assert all(c["rvslots"] == "main" for c in calls)

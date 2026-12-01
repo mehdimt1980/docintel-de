@@ -105,7 +105,10 @@ def fetch_revisions(client: httpx.Client, revids: list[int]) -> list[Article]:
     for i in range(0, len(revids), 50):
         batch = "|".join(str(r) for r in revids[i : i + 50])
         out += _articles(
-            _query(client, {"revids": batch, "prop": "revisions", "rvprop": "ids|content"})
+            _query(
+                client,
+                {"revids": batch, "prop": "revisions", "rvprop": "ids|content", "rvslots": "main"},
+            )
         )
     return out
 
