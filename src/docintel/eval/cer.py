@@ -47,14 +47,19 @@ _EN_DASH = "\N{EN DASH}"
 _WHITESPACE = re.compile(r"\s+")
 
 
+def modernize(text: str) -> str:
+    """The normalized-level changes, keeping line breaks: hyphenated words joined, one kind of
+    long dash, modern letterforms, NFC."""
+    text = _LINE_HYPHEN.sub("", text)
+    text = _LONG_DASH.sub(_EN_DASH, text)
+    for old, new in _LETTER_MAP.items():
+        text = text.replace(old, new)
+    return unicodedata.normalize("NFC", text)
+
+
 def normalize(text: str, level: Level = "raw") -> str:
     """Prepare text for comparison at the given level."""
-    if level == "normalized":
-        text = _LINE_HYPHEN.sub("", text)
-        text = _LONG_DASH.sub(_EN_DASH, text)
-        for old, new in _LETTER_MAP.items():
-            text = text.replace(old, new)
-    text = unicodedata.normalize("NFC", text)
+    text = modernize(text) if level == "normalized" else unicodedata.normalize("NFC", text)
     return _WHITESPACE.sub(" ", text).strip()
 
 
