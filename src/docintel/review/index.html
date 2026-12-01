@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field review</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #dddad3;
+    --accent: #2f5d8a; --accent-ink: #ffffff; --ok: #2e7d4f; --warn: #a15c00; --bad: #b3261e;
+    --mark: #fbe7a1; --hit: #b9dcff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b1b1a; --panel: #242423; --ink: #ecebe7; --muted: #a3a19b; --line: #3a3936;
+      --accent: #7fb0e0; --accent-ink: #10202f; --ok: #6cc28f; --warn: #e0a64f; --bad: #ef7b73;
+      --mark: #5a4d1a; --hit: #1f4a73;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: var(--bg); color: var(--ink);
+    font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: grid; grid-template-rows: auto 1fr;
+  }
+  header {
+    display: flex; gap: 12px; align-items: center; flex-wrap: wrap;
+    padding: 8px 16px; border-bottom: 1px solid var(--line); background: var(--panel);
+  }
+  header h1 { font-size: 15px; margin: 0 8px 0 0; }
+  select, button, input, textarea {
+    font: inherit; color: inherit; background: var(--panel);
+    border: 1px solid var(--line); border-radius: 6px;
+  }
+  button { padding: 5px 10px; cursor: pointer; }
+  button:hover { border-color: var(--accent); }
+  button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+  button:disabled { opacity: .5; cursor: default; }
+  .progress { color: var(--muted); }
+  .status { margin-left: auto; color: var(--muted); }
+  .status.bad { color: var(--bad); }
+  .status.ok { color: var(--ok); }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); min-height: 0; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  .scan { overflow: auto; border-right: 1px solid var(--line); background: #8a8780; min-height: 0; }
+  .scan img { display: block; margin: 0 auto; }
+  .scan.fit img { width: 100%; height: auto; }
+  .side { overflow: auto; padding: 12px 16px 40px; min-height: 0; }
+  section { margin-bottom: 18px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted);
+       margin: 0 0 6px; display: flex; gap: 8px; align-items: center; }
+  .person { display: grid; grid-template-columns: 7.5em minmax(0, 1fr) 7.5em minmax(0, 1fr) auto;
+            gap: 4px 6px; align-items: end; padding: 8px; margin-bottom: 6px;
+            border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+  .person label { display: flex; flex-direction: column; font-size: 11px; color: var(--muted); }
+  .person label.name { grid-column: 1 / 5; }
+  .person input { width: 100%; padding: 4px 6px; font-size: 14px; color: var(--ink); }
+  .person input.date { font-variant-numeric: tabular-nums; }
+  .person input.invalid { border-color: var(--bad); outline: 1px solid var(--bad); }
+  .person .remove { grid-column: 5; grid-row: 1; align-self: end; }
+  @media (max-width: 520px) {
+    .person { grid-template-columns: 7em minmax(0, 1fr) auto; }
+    .person label.name { grid-column: 1 / 3; }
+    .person .remove { grid-column: 3; }
+  }
+  .hint { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+          margin-bottom: 6px; background: var(--panel); cursor: pointer; }
+  .hint:hover { border-color: var(--accent); }
+  .hint.done { opacity: .55; }
+  .hint.done::before { content: "✓ "; color: var(--ok); }
+  .text { background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+          padding: 10px 12px; white-space: pre-wrap; font-family: Georgia, serif; font-size: 15px; }
+  mark { background: var(--mark); color: inherit; border-radius: 2px; }
+  mark.hit { background: var(--hit); outline: 2px solid var(--accent); }
+  textarea { width: 100%; min-height: 60px; padding: 6px; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .badge { font-size: 12px; padding: 1px 6px; border-radius: 10px; border: 1px solid var(--line); }
+  .badge.ok { color: var(--ok); border-color: var(--ok); }
+  details { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; }
+  details ul { margin: 6px 0; padding-left: 18px; }
+  .muted { color: var(--muted); }
+  kbd { font-size: 11px; border: 1px solid var(--line); border-radius: 4px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Field review</h1>
+  <button id="prev" title="Previous page">←</button>
+  <select id="pages" aria-label="Page"></select>
+  <button id="next" title="Next page">→</button>
+  <span class="progress" id="progress"></span>
+  <button id="fit">Actual size</button>
+  <span class="status" id="status" role="status"></span>
+</header>
+<main>
+  <div class="scan fit" id="scan"><img id="image" alt="Page scan"></div>
+  <div class="side">
+    <section>
+      <h2>Persons <span class="badge" id="state"></span></h2>
+      <div id="records"></div>
+      <div class="actions" style="margin-top:6px">
+        <button id="add">+ Add person</button>
+        <span class="muted">Dates: <code>1726-06-14</code>, <code>1726-06</code>, <code>1726</code>, <code>~1760</code></span>
+      </div>
+    </section>
+    <section id="hints-section">
+      <h2>Review hints <span class="muted" style="text-transform:none;letter-spacing:0">phrases the draft did not use; click to find in the text</span></h2>
+      <div id="hints"></div>
+    </section>
+    <section>
+      <h2>Notes</h2>
+      <textarea id="notes" placeholder="Anything a later reader should know about this page"></textarea>
+    </section>
+    <section class="actions">
+      <button id="save">Save as draft</button>
+      <button id="review" class="primary">Mark reviewed &amp; next</button>
+      <span class="muted"><kbd>Ctrl</kbd>+<kbd>S</kbd> draft · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> reviewed</span>
+    </section>
+    <section>
+      <details>
+        <summary>Annotation rules (docs/ANNOTATION_GUIDE.md)</summary>
+        <ul>
+          <li>One record per person whose birth or death the page states, including people other than the subject.</li>
+          <li>Name as printed, abbreviations included (<i>Johann Gottfried G.</i>); not the heading word before the colon.</li>
+          <li>Birth: geb., geboren, *; “gebürtig aus X” gives the birth place only. Death: †, gest., starb.</li>
+          <li>Baptism and burial are not birth and death. Ranges and floruit dates are neither.</li>
+          <li>“um”, “ca.”, “etwa” make a date approximate: <code>~1760</code>. Old and New Style: record New Style.</li>
+          <li>Places: the settlement as printed, no preposition, no regional qualifier (<i>Langenau</i>, not <i>Langenau in der Oberlausitz</i>).</li>
+          <li>Only what this page prints counts.</li>
+        </ul>
+      </details>
+    </section>
+    <section>
+      <h2>Ground-truth text</h2>
+      <div class="text" id="text"></div>
+    </section>
+  </div>
+</main>
+<script>
+"use strict";
+const FIELDS = ["name", "birth_date", "birth_place", "death_date", "death_place"];
+const DATE = /^~?\d{3,4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/;
+const EVENTS = /geb\.|geboren|gebürtig|getauft|†|gest\.|gestorben|starb|begraben/g;
+const $ = (id) => document.getElementById(id);
+const state = { pages: [], idx: 0, page: null, dirty: false, doneHints: new Set() };
+
+function setStatus(text, kind = "") {
+  const el = $("status"); el.textContent = text; el.className = "status " + kind;
+}
+
+function markDirty() { state.dirty = true; setStatus("Unsaved changes", ""); }
+
+async function api(path, options) {
+  const res = await fetch(path, options);
+  const body = await res.json();
+  if (!res.ok) throw new Error(body.error || res.statusText);
+  return body;
+}
+
+function renderNav() {
+  const sel = $("pages");
+  sel.replaceChildren(...state.pages.map((p, i) => {
+    const o = document.createElement("option");
+    const mark = p.reviewed ? "✓" : "·";
+    o.value = String(i);
+    o.textContent = `${mark} p. ${p.printed_page}  (${p.records} persons, ${p.hints} hints)`;
+    return o;
+  }));
+  sel.value = String(state.idx);
+  const done = state.pages.filter((p) => p.reviewed).length;
+  $("progress").textContent = `${done} / ${state.pages.length} reviewed`;
+  $("prev").disabled = state.idx === 0;
+  $("next").disabled = state.idx === state.pages.length - 1;
+}
+
+const LABELS = { name: "Name, as printed", birth_date: "Birth date", birth_place: "Birth place",
+                 death_date: "Death date", death_place: "Death place" };
+
+function recordRow(record) {
+  const card = document.createElement("div");
+  card.className = "person";
+  for (const f of FIELDS) {
+    const label = document.createElement("label");
+    if (f === "name") label.className = "name";
+    label.append(LABELS[f]);
+    const input = document.createElement("input");
+    input.dataset.field = f;
+    input.value = record[f] ?? "";
+    if (f.endsWith("_date")) {
+      input.classList.add("date");
+      input.placeholder = "YYYY-MM-DD";
+      const check = () => input.classList.toggle("invalid", input.value.trim() !== "" && !DATE.test(input.value.trim()));
+      input.addEventListener("input", check); check();
+    }
+    input.addEventListener("input", markDirty);
+    label.append(input); card.append(label);
+  }
+  const del = document.createElement("button");
+  del.className = "remove"; del.textContent = "✕"; del.title = "Remove this person";
+  del.setAttribute("aria-label", "Remove this person");
+  del.addEventListener("click", () => { card.remove(); markDirty(); });
+  card.append(del);
+  return card;
+}
+
+function renderText(highlight) {
+  const box = $("text"); const text = state.page.text;
+  const ranges = [];
+  for (const m of text.matchAll(EVENTS)) ranges.push([m.index, m.index + m[0].length, "event"]);
+  if (highlight) ranges.push([highlight[0], highlight[1], "hit"]);
+  ranges.sort((a, b) => a[0] - b[0] || (a[2] === "hit" ? -1 : 1));
+  const nodes = []; let pos = 0; let hitNode = null;
+  for (const [start, end, kind] of ranges) {
+    if (start < pos) continue;  // overlapping event word inside the hit
+    nodes.push(document.createTextNode(text.slice(pos, start)));
+    const mark = document.createElement("mark");
+    mark.textContent = text.slice(start, end);
+    if (kind === "hit") { mark.className = "hit"; hitNode = mark; }
+    nodes.push(mark); pos = end;
+  }
+  nodes.push(document.createTextNode(text.slice(pos)));
+  box.replaceChildren(...nodes);
+  if (hitNode) hitNode.scrollIntoView({ block: "center", behavior: "smooth" });
+}
+
+function findHint(hint) {
+  const core = hint.replace(/^…|…$/g, "").trim();
+  const pattern = core.split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+");
+  const m = new RegExp(pattern).exec(state.page.text);
+  return m ? [m.index, m.index + m[0].length] : null;
+}
+
+function renderHints() {
+  const hints = state.page.gold.review_hints;
+  $("hints-section").hidden = hints.length === 0;
+  $("hints").replaceChildren(...hints.map((h, i) => {
+    const div = document.createElement("div");
+    div.className = "hint" + (state.doneHints.has(i) ? " done" : "");
+    div.textContent = h;
+    div.title = "Show in the text (marks it as looked at)";
+    div.addEventListener("click", () => {
+      state.doneHints.add(i); div.classList.add("done");
+      renderText(findHint(h));
+    });
+    return div;
+  }));
+}
+
+function render() {
+  const { page } = state; const gold = page.gold;
+  $("image").src = `/image/${encodeURIComponent(page.id)}`;
+  $("image").alt = `Scan of printed page ${page.printed_page}`;
+  $("records").replaceChildren(...gold.records.map(recordRow));
+  $("notes").value = gold.notes || "";
+  const badge = $("state");
+  badge.textContent = gold.reviewed ? `reviewed ${gold.reviewed_on ?? ""}` : "draft";
+  badge.className = "badge" + (gold.reviewed ? " ok" : "");
+  $("save").textContent = gold.reviewed ? "Save as draft (unreview)" : "Save as draft";
+  state.doneHints = new Set();
+  renderHints(); renderText(null); renderNav();
+  state.dirty = false; setStatus("");
+  $("scan").scrollTop = 0;
+}
+
+async function openPage(i) {
+  if (i < 0 || i >= state.pages.length) return;
+  if (state.dirty && !confirm("Discard unsaved changes on this page?")) { renderNav(); return; }
+  state.idx = i;
+  state.page = await api(`/api/pages/${encodeURIComponent(state.pages[i].id)}`);
+  history.replaceState(null, "", `#${state.page.id}`);
+  render();
+}
+
+function collect() {
+  const records = [...$("records").querySelectorAll(".person")].map((card) => {
+    const r = {};
+    for (const input of card.querySelectorAll("input")) r[input.dataset.field] = input.value.trim() || null;
+    return r;
+  }).filter((r) => FIELDS.some((f) => r[f]));
+  return { records, notes: $("notes").value };
+}
+
+async function save(reviewed) {
+  const body = { ...collect(), reviewed };
+  if (reviewed && body.records.some((r) => !r.name)) { setStatus("Every person needs a name", "bad"); return false; }
+  try {
+    const gold = await api(`/api/pages/${encodeURIComponent(state.page.id)}`, {
+      method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body),
+    });
+    state.page.gold = gold; state.dirty = false;
+    Object.assign(state.pages[state.idx], { reviewed: gold.reviewed, records: gold.records.length });
+    render();
+    setStatus(reviewed ? "Saved as reviewed" : "Saved as draft", "ok");
+    return true;
+  } catch (err) {
+    setStatus(`Not saved: ${err.message}`, "bad");
+    return false;
+  }
+}
+
+async function reviewAndNext() {
+  if (!(await save(true))) return;
+  const next = state.pages.findIndex((p, i) => i > state.idx && !p.reviewed);
+  const any = state.pages.findIndex((p) => !p.reviewed);
+  const target = next >= 0 ? next : any;
+  if (target >= 0) await openPage(target);
+  else setStatus("All pages reviewed", "ok");
+}
+
+$("prev").addEventListener("click", () => openPage(state.idx - 1));
+$("next").addEventListener("click", () => openPage(state.idx + 1));
+$("pages").addEventListener("change", (e) => openPage(Number(e.target.value)));
+$("add").addEventListener("click", () => {
+  const row = recordRow({}); $("records").append(row); row.querySelector("input").focus(); markDirty();
+});
+$("notes").addEventListener("input", markDirty);
+$("save").addEventListener("click", () => save(false));
+$("review").addEventListener("click", reviewAndNext);
+$("fit").addEventListener("click", () => {
+  const fit = $("scan").classList.toggle("fit");
+  $("fit").textContent = fit ? "Actual size" : "Fit width";
+});
+document.addEventListener("keydown", (e) => {
+  if (!(e.ctrlKey || e.metaKey)) return;
+  if (e.key === "s") { e.preventDefault(); save(false); }
+  if (e.key === "Enter") { e.preventDefault(); reviewAndNext(); }
+});
+window.addEventListener("beforeunload", (e) => { if (state.dirty) e.preventDefault(); });
+
+(async () => {
+  try {
+    state.pages = await api("/api/pages");
+    const fromHash = state.pages.findIndex((p) => `#${p.id}` === location.hash);
+    const firstOpen = state.pages.findIndex((p) => !p.reviewed);
+    await openPage(fromHash >= 0 ? fromHash : Math.max(0, firstOpen));
+  } catch (err) {
+    setStatus(`Could not load: ${err.message}`, "bad");
+  }
+})();
+</script>
+</body>
+</html>

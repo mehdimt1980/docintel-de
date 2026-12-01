@@ -29,6 +29,16 @@ uv run docintel data gold               # build ground-truth text into data/gold
 Page images are downloaded, checked against recorded checksums, and never
 committed.
 
+Field ground truth is reviewed in a local page that shows each scan beside its
+draft records, the review hints and the ground-truth text:
+
+```bash
+uv run docintel review    # http://127.0.0.1:8765, localhost only
+```
+
+Saving checks names and dates with the same models the evaluation uses, and
+"Mark reviewed" records the date. Only reviewed pages are scored.
+
 ## Architecture
 
 ```mermaid

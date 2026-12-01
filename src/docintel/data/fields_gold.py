@@ -63,6 +63,7 @@ class GoldRecord(BaseModel):
 class FieldGold(BaseModel):
     page_id: str
     reviewed: bool = False
+    reviewed_on: str | None = Field(default=None, description="Date marked reviewed (ISO).")
     drafted_by: str | None = None
     records: list[GoldRecord] = Field(default_factory=list)
     review_hints: list[str] = Field(
@@ -84,8 +85,11 @@ def load_field_gold(path: Path) -> FieldGold:
 
 
 def save_field_gold(gold: FieldGold, path: Path) -> None:
+    """Write atomically, so an interrupted save never leaves a half-written annotation file."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(gold.model_dump_json(indent=2) + "\n", encoding="utf-8")
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(gold.model_dump_json(indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
 
 
 def draft(page_id: str, text: str) -> FieldGold:

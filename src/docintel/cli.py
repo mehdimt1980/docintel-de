@@ -6,6 +6,7 @@ docintel data gold               build ground-truth text into data/gold/text/
 docintel data draft-fields       pre-fill field ground truth for review
 docintel run tesseract|vlm       run an extractor; results into results/runs/
 docintel eval                    score stored results into results/results.md
+docintel review                  review field ground truth in the browser
 """
 
 from __future__ import annotations
@@ -33,6 +34,7 @@ from docintel.extractors.multimodal import DEFAULT_MODEL, OllamaVisionExtractor
 from docintel.extractors.pipeline import OcrThenFields
 from docintel.extractors.tesseract import TesseractExtractor
 from docintel.fields.rules import extract_records
+from docintel.review.server import ReviewStore, make_server
 from docintel.runs import load_runs, run_pages
 
 
@@ -161,6 +163,19 @@ def _eval(args: argparse.Namespace) -> int:
     return 0
 
 
+def _review(args: argparse.Namespace) -> int:
+    store = ReviewStore.open(args.manifest, args.data_dir)
+    server = make_server(store, args.host, args.port)
+    print(f"Field review on http://{args.host}:{server.server_address[1]}/  (Ctrl+C to stop)")
+    try:
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close()
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="docintel",
@@ -200,6 +215,13 @@ def build_parser() -> argparse.ArgumentParser:
     vlm.add_argument("--model", default=DEFAULT_MODEL)
     vlm.add_argument("--max-side", type=int, default=1600)
     vlm.set_defaults(func=_run)
+
+    rev = commands.add_parser("review", help="review field ground truth in the browser")
+    rev.add_argument("--manifest", type=Path, default=Path("data/manifest.yaml"))
+    rev.add_argument("--data-dir", type=Path, default=Path("data"))
+    rev.add_argument("--host", default="127.0.0.1")
+    rev.add_argument("--port", type=int, default=8765)
+    rev.set_defaults(func=_review)
 
     ev = commands.add_parser("eval", help="score stored results into results/results.md")
     ev.add_argument("--manifest", type=Path, default=Path("data/manifest.yaml"))
