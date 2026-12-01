@@ -32,6 +32,14 @@ class ArticleRef(BaseModel):
     revid: int
 
 
+class TextCorrection(BaseModel):
+    """A fix to the Wikisource text where it differs from the printed page."""
+
+    find: str = Field(min_length=1)
+    replace: str
+    note: str = Field(min_length=1, description="What the scan shows and why this is a fix.")
+
+
 class PageEntry(BaseModel):
     id: str
     printed_page: int
@@ -43,6 +51,7 @@ class PageEntry(BaseModel):
     )
     image_sha256: str | None = None
     articles: list[ArticleRef]
+    corrections: list[TextCorrection] = Field(default_factory=list)
 
 
 class Manifest(BaseModel):

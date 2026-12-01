@@ -9,6 +9,7 @@ from docintel.data.manifest import (
     Manifest,
     PageEntry,
     ScanSource,
+    TextCorrection,
     TextSource,
     load_manifest,
     save_manifest,
@@ -97,3 +98,13 @@ def test_load_pages_attaches_gold_text_when_built(tmp_path: Path) -> None:
     assert pages[1].gt_text is None
     assert pages[0].image_path == tmp_path / "raw" / "adb08-0192.jpg"
     assert pages[0].source_url.endswith("?page=200")
+
+
+def test_corrections_fix_the_source_text_exactly_once() -> None:
+    fix = TextCorrection(find="1724", replace="1725", note="scan shows 1725")
+    fixed = ENTRY.model_copy(update={"corrections": [fix]})
+    assert page_text(fixed, _articles()).endswith("B: geb. 1725.\n")
+
+    ambiguous = TextCorrection(find=".", replace="!", note="matches several times")
+    with pytest.raises(ValueError, match="exactly once"):
+        page_text(ENTRY.model_copy(update={"corrections": [ambiguous]}), _articles())

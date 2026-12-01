@@ -21,7 +21,12 @@ def page_text(entry: PageEntry, articles: dict[int, Article]) -> str:
                 f"{entry.id}: revision {ref.revid} is {article.title}, not {ref.title}"
             )
         parts.append(article.pages()[entry.printed_page])
-    return "\n".join(parts) + "\n"
+    text = "\n".join(parts) + "\n"
+    for fix in entry.corrections:
+        if text.count(fix.find) != 1:
+            raise ValueError(f"{entry.id}: correction must match exactly once: {fix.find!r}")
+        text = text.replace(fix.find, fix.replace)
+    return text
 
 
 def image_path(data_dir: Path, entry: PageEntry) -> Path:
