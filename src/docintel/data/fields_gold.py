@@ -21,7 +21,9 @@ from docintel.fields.rules import extract_records, prepare
 from docintel.schema import PartialDate, PersonRecord
 
 DRAFTED_BY = "rules (docintel.fields.rules), from the ground-truth text"
-_EVENT_WORDS = re.compile(r"geb\.|geboren|getauft|†|gest\.|gestorben|starb|begraben|\*\s*\d")
+_EVENT_WORDS = re.compile(
+    r"geb\.|geboren|gebürtig|getauft|†|gest\.|gestorben|starb|begraben|\*\s*\d"
+)
 
 
 class GoldRecord(BaseModel):
