@@ -33,6 +33,19 @@ class PartialDate(BaseModel):
                 raise ValueError(f"{self.year}-{self.month:02d} has no day {self.day}")
         return self
 
+    @classmethod
+    def from_iso(cls, value: str) -> PartialDate:
+        """Parse `1650`, `1650-03` or `1650-03-12`; a leading `~` marks it approximate."""
+        text = value.strip()
+        approximate = text.startswith("~")
+        parts = text.removeprefix("~").strip().split("-")
+        if not 1 <= len(parts) <= 3 or not all(p.isdigit() for p in parts):
+            raise ValueError(f"not a partial ISO date: {value!r}")
+        year, *rest = (int(p) for p in parts)
+        month = rest[0] if rest else None
+        day = rest[1] if len(rest) > 1 else None
+        return cls(year=year, month=month, day=day, approximate=approximate)
+
     def iso(self) -> str:
         """ISO 8601 at the known precision: `1650`, `1650-03` or `1650-03-12`."""
         out = f"{self.year:04d}"

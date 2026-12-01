@@ -38,7 +38,23 @@ Both paths implement one interface, `Extractor.run(page) -> PageResult`
 
 ## Decisions and trade-offs
 
-*Planned.*
+**Path B runs a local open model, not a paid API.** `qwen3.5:4b` (Apache-2.0,
+4-bit quantized) served by [Ollama](https://ollama.com) on a laptop CPU
+(Intel i7-1165G7, 14 GiB RAM, no GPU). Nothing leaves the machine and there is no
+per-page bill, which is the setting archives and hospitals usually work in. The
+price is speed: about a minute for a short synthetic page, so a full page takes
+minutes, and the image size cap (`max_side_px`) is the main speed/accuracy dial.
+
+**One request per page returns text and records together**, constrained by a JSON
+schema (Ollama structured outputs), so the image is encoded once. Temperature 0 and
+a fixed seed keep runs repeatable. Dates come back as `YYYY[-MM[-DD]]` with `~` for
+"um"/"ca."; anything else is dropped and logged as a warning rather than guessed.
+
+**Cost of local runs is compute time**, reported as `cost_basis = "local compute"`;
+the evaluation converts latency to cost with a stated rate instead of pretending
+local inference is free.
+
+*More to come.*
 
 ## Failure analysis
 
