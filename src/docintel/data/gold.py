@@ -10,7 +10,7 @@ from docintel.schema import Page
 
 
 def page_text(entry: PageEntry, articles: dict[int, Article]) -> str:
-    """Running header, then each article's text on this page, in printed order."""
+    """Running header, each article's text on this page in printed order, then the footer."""
     if entry.running_header is None:
         raise ValueError(f"{entry.id}: running header not transcribed yet")
     parts = [entry.running_header]
@@ -21,6 +21,8 @@ def page_text(entry: PageEntry, articles: dict[int, Article]) -> str:
                 f"{entry.id}: revision {ref.revid} is {article.title}, not {ref.title}"
             )
         parts.append(article.pages()[entry.printed_page])
+    if entry.footer is not None:
+        parts.append(entry.footer)
     text = "\n".join(parts) + "\n"
     for fix in entry.corrections:
         if text.count(fix.find) != 1:

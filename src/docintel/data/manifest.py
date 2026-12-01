@@ -49,6 +49,12 @@ class PageEntry(BaseModel):
         description="Header line as printed (page number and catchword). Wikisource omits it, "
         "so it is transcribed by hand from the scan.",
     )
+    footer: str | None = Field(
+        default=None,
+        description="Printer's signature line at the foot of the first page of each sheet "
+        "(e.g. 'Allgem. deutsche Biographie. VIII. 14'), transcribed by hand; Wikisource "
+        "omits it. None on pages without one.",
+    )
     image_sha256: str | None = None
     articles: list[ArticleRef]
     corrections: list[TextCorrection] = Field(default_factory=list)

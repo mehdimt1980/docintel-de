@@ -108,3 +108,10 @@ def test_corrections_fix_the_source_text_exactly_once() -> None:
     ambiguous = TextCorrection(find=".", replace="!", note="matches several times")
     with pytest.raises(ValueError, match="exactly once"):
         page_text(ENTRY.model_copy(update={"corrections": [ambiguous]}), _articles())
+
+
+def test_footer_comes_last() -> None:
+    signed = ENTRY.model_copy(update={"footer": "Allgem. deutsche Biographie. VIII. 14"})
+    assert page_text(signed, _articles()).endswith(
+        "B: geb. 1724.\nAllgem. deutsche Biographie. VIII. 14\n"
+    )
