@@ -60,3 +60,15 @@ def test_corpus_cer_weights_by_reference_length() -> None:
 def test_corpus_cer_with_no_reference_text_is_an_error() -> None:
     with pytest.raises(ValueError):
         corpus_cer([("", "")])
+
+
+def test_ocr_rendering_of_the_fraktur_hyphen_joins_words() -> None:
+    assert normalize("Bürger=\nmeister", "normalized") == "Bürgermeister"
+    # Only after a letter: an equals sign in a formula-like line stays.
+    assert normalize("a = \nb", "normalized") == "a = b"
+
+
+@pytest.mark.parametrize("dash", ["\N{EM DASH}", "--", "\N{EN DASH}"])
+def test_long_dashes_are_written_one_way(dash: str) -> None:
+    assert normalize(f"1650{dash}52", "normalized") == "1650\N{EN DASH}52"
+    assert normalize(f"1650{dash}52", "raw") == f"1650{dash}52"

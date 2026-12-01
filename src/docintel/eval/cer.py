@@ -3,9 +3,14 @@
 - ``raw``: Unicode NFC and whitespace collapsed to single spaces. Line breaks and
   indentation are layout, not reading errors, so they are not counted.
 - ``normalized``: additionally maps historical letterforms to modern ones (long s,
-  r rotunda, superscript-e umlauts) and joins words hyphenated across lines. This
-  separates "read the glyph wrongly" from "chose a different transcription
-  convention".
+  r rotunda, superscript-e umlauts), joins words hyphenated across lines, and
+  writes every long dash the same way. This separates "read the glyph wrongly"
+  from "chose a different transcription convention".
+
+The Fraktur hyphen is a double oblique stroke. OCR engines write it as ``=`` or
+U+2E17, transcriptions as ``-``; at a line end all three join the word. Long
+dashes appear as em dash, en dash or ``--`` depending on the engine; all become
+an en dash, the Wikisource convention.
 
 CER = Levenshtein distance / reference length, counted in Unicode code points
 after NFC. The corpus figure sums distances and lengths over pages, so long pages
@@ -34,8 +39,11 @@ _LETTER_MAP = {
     f"O{_COMBINING_E}": "Ö",
     f"U{_COMBINING_E}": "Ü",
 }
-# A hyphen (ASCII, or the Fraktur double oblique hyphen) at a line end joins the word.
-_LINE_HYPHEN = re.compile("[-\N{DOUBLE OBLIQUE HYPHEN}][ \t]*\n\\s*")
+# A hyphen at a line end, after a letter, joins the word: ASCII "-", the Fraktur double
+# oblique hyphen, or "=" (how OCR engines commonly render that glyph).
+_LINE_HYPHEN = re.compile("(?<=\\w)[-=\N{DOUBLE OBLIQUE HYPHEN}][ \t]*\n\\s*")
+_LONG_DASH = re.compile("\N{EM DASH}|(?<!-)--(?!-)")
+_EN_DASH = "\N{EN DASH}"
 _WHITESPACE = re.compile(r"\s+")
 
 
@@ -43,6 +51,7 @@ def normalize(text: str, level: Level = "raw") -> str:
     """Prepare text for comparison at the given level."""
     if level == "normalized":
         text = _LINE_HYPHEN.sub("", text)
+        text = _LONG_DASH.sub(_EN_DASH, text)
         for old, new in _LETTER_MAP.items():
             text = text.replace(old, new)
     text = unicodedata.normalize("NFC", text)
