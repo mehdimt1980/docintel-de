@@ -5,15 +5,14 @@ paths are scored against it, so it must be written by a person, not by a model.
 Rules can pre-fill a draft, but every record counts only after a person has
 checked it against the scan.
 
-Status of each rule: **decided** (by the project owner) or **proposed** (to be
-confirmed or changed before annotation starts).
+All rules below were decided by the project owner (2026-12-01).
 
 ## What gets a record
 
 One record per person for whom the page states **a birth or a death**: a date,
 a place, or both. A person who is only mentioned gets no record.
 
-*Proposed.* This includes people other than the biography's subject, e.g. the
+This includes people other than the biography's subject, e.g. the
 father in "Sohn des Pfarrers Johann Daniel G. zu Görlitz (gest. am 7. Febr.
 1760)".
 
@@ -44,7 +43,7 @@ The heading word before the colon ("Geißler:") is not part of the name.
 Spelling follows the ground-truth text conventions (ſ as s), see
 [DATA.md](../DATA.md).
 
-## Dates (proposed)
+## Dates (decided)
 
 | Page prints | Field |
 |---|---|
@@ -60,7 +59,7 @@ Spelling follows the ground-truth text conventions (ſ as s), see
 - Ranges ("1650–52") and floruit dates ("druckte von 1650–52") are not births or
   deaths.
 
-## Places (proposed)
+## Places (decided)
 
 - Record the settlement name as printed, without the preposition: "zu Langenau
   in der Oberlausitz" is `Langenau`.
@@ -68,7 +67,7 @@ Spelling follows the ground-truth text conventions (ſ as s), see
   reader but are not the place.
 - Keep the historical spelling the page uses ("Würtemberg", not "Württemberg").
 
-## Matching rules for scoring (proposed)
+## Matching rules for scoring (decided)
 
 - Each field is compared after Unicode and whitespace normalization.
 - Dates must match exactly, including precision and the `~` flag.
