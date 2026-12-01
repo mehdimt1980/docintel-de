@@ -6,7 +6,7 @@
     {
       "name": "Victor G.",
       "birth_date": null,
-      "birth_place": null,
+      "birth_place": "Trier",
       "death_date": {
         "year": 1669,
         "month": 9,
@@ -14,10 +14,10 @@
         "approximate": false
       },
       "death_place": "Triex",
-      "evidence": "am 14. Septbr. 1669 zu Triex starb"
+      "evidence": "aus Trier gebürtig; am 14. Septbr. 1669 zu Triex starb"
     }
   ],
-  "latency_s": 4.314120445997105,
+  "latency_s": 4.069742879997648,
   "cost_usd": null,
   "cost_basis": "local compute",
   "tokens_in": null,
