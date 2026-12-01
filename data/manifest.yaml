@@ -16,15 +16,21 @@ pages:
   printed_page: 209
   pdf_page: 217
   running_header: Furrer. 209
+  footer: Allgem. deutsche Biographie. VIII. 14
   image_sha256: fcabe9844dd0fb88fb49e0f158cdd82bc19a3711df259a4b08b9ebc42bf09295
   articles:
   - title: ADB:Furrer, Jonas
     revid: 4747038
-  corrections: []
+  corrections:
+  - find: zu dessen Erlaß F. wesentlich mitwirkte.
+    replace: zu dessen Erlaß F. wesentlich mit-
+    note: Page ends with the hyphenated fragment 'mit='; Wikisource (revision 4747038) keeps the whole
+      word 'mitwirkte.' before the page marker, but 'wirkte.' is printed on page 210.
 - id: adb08-0298
   printed_page: 298
   pdf_page: 306
   running_header: 298 Gadebusch.
+  footer: null
   image_sha256: 8b2b5a46696e858a2fd6cabf4175b5e453bbd84b2c5f2a6159a4a58651216abd
   articles:
   - title: ADB:Gadebusch, Detlev von
@@ -36,6 +42,7 @@ pages:
   printed_page: 528
   pdf_page: 536
   running_header: 528 Geißler – Geist.
+  footer: null
   image_sha256: cea009e60ca032888ec342be2d03a7ef12f73dcd59ad8a562c4eaef21fe2e8a8
   articles:
   - title: ADB:Geißler, Henriette Wilhelmine
@@ -55,6 +62,7 @@ pages:
   printed_page: 538
   pdf_page: 546
   running_header: 538 Gelen.
+  footer: null
   image_sha256: a097a85436a234845ff27a4c710ecd0bf54200a1f551d54182af70f4418ed88a
   articles:
   - title: ADB:Gelen, Sigmund
@@ -66,6 +74,7 @@ pages:
   printed_page: 566
   pdf_page: 574
   running_header: 566 Genelli – Gengenbach.
+  footer: null
   image_sha256: 6fc2310600b17b502eaa16292882a17e6b03e28e08a6e52905e7c666f6ff891d
   articles:
   - title: ADB:Genelli, Buonaventura
@@ -76,4 +85,12 @@ pages:
     revid: 4707939
   - title: ADB:Gengenbach, Pamphilus
     revid: 4764249
-  corrections: []
+  corrections:
+  - find: '
+
+      auffaßt und ihm echt künstlerisch'
+    replace: '
+
+      selbe auffaßt und ihm echt künstlerisch'
+    note: Page starts with 'selbe', the end of a word hyphenated across from page 565; Wikisource (revision
+      4743565) places the whole word on page 565.
