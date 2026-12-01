@@ -1,0 +1,26 @@
+{
+  "page_id": "adb08-0528",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Johann Gottfried G.",
+      "birth_date": "1726-06-14",
+      "birth_place": "Langenau",
+      "death_date": "1800-09-02",
+      "death_place": "Gotha"
+    },
+    {
+      "name": "August (Christian) G.",
+      "birth_date": "1835-10-15",
+      "birth_place": "Würzburg",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
+  "review_hints": [
+    "…tha, war der Sohn des Pfarrers Johann Daniel G. zu Görlitz (gest. am 7. Febr. 1760). Er erhielt seine erste Bildung zu Görlit…",
+    "…Hofrath und Director der Bibliothek zurückrief. Als solcher starb er. Seine großen Verdienste um das Gymnasium hat Chr. Ferd.…"
+  ],
+  "notes": ""
+}

@@ -6,16 +6,20 @@ CER is corpus-level: total edits over total ground-truth characters. *Normalized
 
 | Extractor | Pages | Failed | CER raw | CER normalized | Latency mean | p50 | p95 | Cost/page |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| `ocr:tesseract:Fraktur:psm3` | 5 | 0 | 9.4% | 6.1% | 4.2 s | 4.2 s | 4.3 s | n/a (local compute) |
-| `ocr:tesseract:deu:psm3` | 5 | 0 | 12.8% | 12.6% | 3.1 s | 3.1 s | 3.3 s | n/a (local compute) |
-| `ocr:tesseract:frk:psm3` | 5 | 0 | 8.3% | 5.3% | 4.2 s | 4.3 s | 4.5 s | n/a (local compute) |
+| `ocr:tesseract:Fraktur:psm3+rules` | 5 | 0 | 9.4% | 6.1% | 4.3 s | 4.3 s | 4.5 s | n/a (local compute) |
+| `ocr:tesseract:deu:psm3+rules` | 5 | 0 | 12.8% | 12.6% | 3.7 s | 3.4 s | 4.5 s | n/a (local compute) |
+| `ocr:tesseract:frk:psm3+rules` | 5 | 0 | 8.3% | 5.3% | 4.2 s | 4.2 s | 4.4 s | n/a (local compute) |
 | `vlm:qwen3.5:4b@1600px` | 5 | 0 | 1.9% | 1.7% | 404.0 s | 408.6 s | 435.3 s | n/a (local compute) |
 
 Local runs have no API bill; their cost is compute time, shown above as latency. Pass `--compute-usd-per-hour` to price it.
 
+## Fields: persons, births, deaths
+
+No field scores yet: 0 of 5 pages have field ground truth marked reviewed (`data/gold/fields/`, see docs/ANNOTATION_GUIDE.md).
+
 ## Per page (CER normalized)
 
-| Page | `ocr:tesseract:Fraktur:psm3` | `ocr:tesseract:deu:psm3` | `ocr:tesseract:frk:psm3` | `vlm:qwen3.5:4b@1600px` |
+| Page | `ocr:tesseract:Fraktur:psm3+rules` | `ocr:tesseract:deu:psm3+rules` | `ocr:tesseract:frk:psm3+rules` | `vlm:qwen3.5:4b@1600px` |
 |---|---:|---:|---:|---:|
 | adb08-0209 | 5.6% | 11.8% | 4.5% | 2.1% |
 | adb08-0298 | 5.8% | 12.4% | 5.2% | 1.9% |

@@ -1,0 +1,18 @@
+{
+  "page_id": "adb08-0538",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Victor G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1669-09-14",
+      "death_place": "Trier"
+    }
+  ],
+  "review_hints": [
+    "…Gelen: Victor G., aus Trier gebürtig, der einzige namhafte Vertreter der quietistischen Mystik i…"
+  ],
+  "notes": ""
+}

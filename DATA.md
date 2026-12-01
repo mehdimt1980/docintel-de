@@ -95,7 +95,9 @@ proofreading every page.**
 
 | Pages | Text checked against the scan | Fields annotated |
 |---|---|---|
-| 528 | Yes, in full (one correction) | Not yet |
-| 209, 298, 538, 566 | Header, footer and both page boundaries only | Not yet |
+| 528 | Yes, in full (one correction) | Drafted by rules, not reviewed |
+| 209, 298, 538, 566 | Header, footer and both page boundaries only | Drafted by rules, not reviewed |
 
 Field annotation follows [docs/ANNOTATION_GUIDE.md](docs/ANNOTATION_GUIDE.md).
+Drafts are in `data/gold/fields/`; a page's records are used in the evaluation
+only once its file says `"reviewed": true`.

@@ -47,8 +47,8 @@ Both paths implement one interface, `Extractor.run(page) -> PageResult`
 
 ## Results
 
-**Preliminary: 5 pages, text only.** Field scores come once the field ground
-truth is annotated. Full table, per page: [results/results.md](results/results.md).
+**Preliminary: 5 pages, text only.** Field scores appear once the field ground
+truth for a page has been reviewed by a person (see below). Full table, per page: [results/results.md](results/results.md).
 
 | Extractor | CER raw | CER normalized | Time per page |
 |---|---:|---:|---:|
@@ -62,7 +62,7 @@ primary figure; it applies the ground truth's transcription conventions (long s
 as s, joined line-end hyphenation, one kind of long dash), see [DATA.md](DATA.md).
 
 ```bash
-uv run docintel run tesseract --lang frk   # path A, OCR step (seconds)
+uv run docintel run tesseract --lang frk   # path A: OCR, then rules (seconds)
 uv run docintel run vlm                    # path B (minutes per page on CPU)
 uv run docintel eval                       # writes results/results.md
 ```
@@ -93,6 +93,19 @@ a fixed seed keep runs repeatable. Dates come back as `YYYY[-MM[-DD]]` with `~` 
 **Cost of local runs is compute time**, reported as `cost_basis = "local compute"`;
 the evaluation converts latency to cost with a stated rate instead of pretending
 local inference is free.
+
+**Path A's field step is rules, not an LLM.** ADB entries follow a house style
+("Lemma: Name, … geb. am 14. Juni 1726 zu Langenau, † …"), so a few patterns
+cover the subject of each biography. They are transparent and cost nothing, and
+their limits are known: they skip biographies continued from the previous page
+and other people's births and deaths. An LLM field step on OCR text is a possible
+third variant.
+
+**Field ground truth is drafted by those same rules, so only reviewed pages
+count.** `docintel data draft-fields` pre-fills each page and lists every birth or
+death phrase the rules did not use. A draft would favour path A, so the
+evaluation reads a page's records only after a person has checked them against
+the scan and set `"reviewed": true`.
 
 **The ground truth is fixed by recorded corrections, never edited by hand.** The
 Wikisource text is pinned to exact revisions; each change (an error, a missing

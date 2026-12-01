@@ -1,0 +1,23 @@
+{
+  "page_id": "adb08-0566",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Hans Christian G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1823-12-30",
+      "death_place": null
+    },
+    {
+      "name": "Johann G.",
+      "birth_date": "1761-08-15",
+      "birth_place": "Kesmark",
+      "death_date": "1823-05-18",
+      "death_place": null
+    }
+  ],
+  "review_hints": [],
+  "notes": ""
+}

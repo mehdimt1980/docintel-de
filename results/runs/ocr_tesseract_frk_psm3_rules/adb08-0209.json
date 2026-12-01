@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0209",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "Furrer. 309\n\nFurrer: Jonas F., ſ<weizerticher Staatämann, geb, am 3. Mäxz 1805\nin Winterthur als der einzige Sohn eines achtbnren Schloſſers, erhielt ſeine Vor-\nbildung in den dortigen Schulen und entſchied ſich dann für die Jurizprudenz.\nSeit 1822 widmete er fich dieſem Studium am politiſGmen Inſtitut in Zürich,\nJeit Ofiern 1824 zunächſt zwei Semeſter in Heidelberg, wo er Thibaut, Zachariä,\nMittermaier, Schloſſer u. A. hörte, dann noch drei Semeſter in Göttingen, wp\nGöſchen , Eihghoin, Bauer, Saalfeld u. A. ſeine Lehrer waren. JIn die Vater=\nſtadt zurüfgekehrt, beveitete er fich bir Privatſtudien auf das Examen vor und\nexſangte im Frühling 1828 das Patent eines Rechtäanwalt3, zunächſt in der\nClaſſe dex Procuratoren , 1832 auf Grund einer Darſtellung des Winterthurer\nGrbrecht3 in dex höhern &laſſe der Fürſprecher. In diekem Berufe erwarb ex\nfich durh Talent und Kenntniſſe, Gewiſſenhaſtigkeit und Beredſamteit raich das\nallgemeine Vertrauen, ſo daß ex bald einer der geſuchteſten Antwälte im Canton\nwar nnd um mehr im Mittelpunkt feiner Clientel zu ſein, 1836 nach der Haupt-\nftadt Zürich überſiedelte. Bald trat F. in der au politiſGen Impulſen fo reißen Zeit\nder jogen. Regeneration auch auf den Schauplaß der öffentlichen Angelegenheiten.\n1834 auf indirectem Wege in den Großen Rath gewählt, wurde er von dieſem\nfon 1837 zu feinem Präſidenten ernannt; bei der Integräalerneuerung 1838\nvom Freiſe Neſtenbach-Heitlingen abgeordnet, befleidete er jene Chrenſtelle ſcho\n1839 wieder. In diefer Stellung wirkte er an dex Seite von Männern, wie\nF. L. Kellex f. d.), Ulrich, Füßli u. A. eifrig zum Ausbau der Inſtitutionen\nmit, welche die Verfaſſung von 1831 ins Leben gerufen oder in Ausficht geſtellt\nhaite; mit Vorliebe war er dabei, namentlich ſeit er 1837 Mitglied des Er=\nziehungörathes geworden, auf dem Gebiete des Schulweſens thätig. Dieſer Wirk=\nfamfeit machte dex Putſch vom 6. Sept. 1839 ein plößliches Ende: mit der\nganzen liveraſen Bartei ward auch F. vom öffentlichen Shauplas weggefegt\nund widmete fich nun während einiger Jahre ausfchließlich jeinent Berufe als\nAnwalt. bey die neue Ordnung der Dinge war von kurzer Dauer. Bereiti3 bei den\nWahlen von 1842 blieb die liberale Oppoſition uwr um wenige Stimmen hinter\nder Regierungspartei zurü&. FF. ward vom Kreiſe Wiedikon zu ſeinem Bertreter\nin Großen Rath erwählt und von diefem ſofort zum Biceprüſidenten, 1843 zum\nPräſidenten ernannt und als zweiter Geſandter von Zürich an die eidgenöffiſche\nTagiazung abgeordnet. Er war fortan der unbeftrittene Führer der liberalen\nKartet, welcher es nun bald gelang, das Bertrauen des Volkes und die Leitung\nder öffentlichen Geſchäfte wieder zu gewinnen. Bei der Partialerneuerung der\nRegierung am 3. April 1845 traf der conſervative Große Rath liberale Wahlen und\njtellie F. als Amtsbitrgermeiſfter (zugleich Präſident des eidgenöſſiſchen Bororts)\nan die Spipe der Execntive. Da ſeine Collegen ihren Eintriit in die Regierung\nvon der Annahme feines Mandats abhängig machten, eine gemeinfame Ablehnung\nabeyx in diejem Augenblicke die liberale Sache hö<lich gefährdet und bei den Er-\njahwahlen das Zünglein der Waage wahrſcheinlich auf die andere Seite gelenkt\nhätte, jo brachte F. dem Vaterlande das Opfer, indem er ſeine glänzende Ad-\nvofatenprazi3 mit der vergleihung3weiſe färglich befoldeten Stelle des höchſten\nStantöbeamien vertauſchte. Die Verhälimiſe, unter denen F. ſein Amt an=\ntrat, waren ſchr ſ<wierig: im Großen Rath eine Mehrheit von nur wenigen\nStimmen, im Canton eine Bewegung, welche die beſtehenden Grundlagen der\njociafen Ordnung bekämpfte, in der Eidgenoſſenſhaft eine conſeſſionelle und\nyolitiſMe Aufregung, welche durch die Aufhebung der aargauiſchen Klöſter, die\nBerufung der Jeſuiten naß Luzern und die Freiſchaarenzüge zu wildem Raxtei-\nhaß geworden war. Zm Canton zwar befſerte fich die Situation allmählich:\nvei den Wahlen von 1846 ſiegte die liberale Partei glänzend, die communiſtiſchen\nUmtriebe wurden durch ein Geſeß unterbrüft, zu deſſen Erlaß F- weſentlich mit=\n\nAlfgem, deutſche Biographie. Vl, 14\n",
+  "records": [],
+  "latency_s": 4.243235842994181,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0209.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 445"
+  }
+}

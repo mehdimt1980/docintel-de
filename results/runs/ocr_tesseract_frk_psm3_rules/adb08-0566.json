@@ -1,0 +1,39 @@
+{
+  "page_id": "adb08-0566",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "566 Genelli = Gengenbach.\n\njelbe auffaßt und ihm echt künſtleriſch alle abſtraften Begriffe jich ſofort zur\nlebendigen Geſtalt verdichten. =- Im Z, 1858 ward er durch den Großherzog\nnach Weimar berufen, wo ex fich, wie ſchon lange vorher, faſt nur der Wieder=\nholung ſeiner Jugendarbeiten widmete, aber doch wenigſtens nicht mehr mit\nNoth und Armuth zu fätnpfen hatie, wie in feinem ganzen Mantesalter, ein\nKampf, den ex aber mit jo ſtoiſ<em Helbenmuth führte, daß ex nie die antike\nHeiterkeit und S<haſfensluſt de3 merkwürdigen Mannes zu trüben vermochte, dex\nan echter Seelengröße feitte meiſten Zeitgenoſſen weit überbot. Pecht.\nGenelſi: Hans Chriſtian G., Architekt, | am 39. December 1323 im\nRlter von 60 Jahren. Er iſt mehr Theoretiker und feine Kenntniſſe umfaßten\nniht allein die Baukunſt, fondern alle Gebiete der Kunſt. Er begleitete ſeinen\njüngeren Bruder, den Maler Janu3 G, (Bater des Buonaventura G.) nach Rom,\num ſich hier als Künſtler zu vollenden. Zurütgekehrt, hielt er fich meiſt in\nMadliß im Finkenſtein'ſhen Hauſe auf. Al3 Architekt war ex nur wenig thätig,\ndagegen war ſein Wiſſen auf dem Gebiete der Alterthumswiſſenſ<aſten um=\njaſſend, wie er auch allſeitige Bildung mit dem feinſten Geſchmac vereinte. Auf\ndie Hnftleriſc<e Entwieklung ſeines Neffen Buonaventura G,. nahm er den eni=\nſchiedenſten und glüclichſten Cinfluß. G. war auch als Kunſtſchriftſteller thäng ;\nhervorzuheben iſt in dieſer Hinſicht ſeine Schriſt; „Jdee einer Akademie der\nbildenden Künfte“, Braunſchweig 1890. Dann gab er das Theater zu Aihen,\nnaß Architektur, Sceuerie und Tarſtellungskunſt mit &upfern 1318 heraus,\nWeſſely.\nGeuerſich: Johann G., geb. am 15. Aug. 1761 zu Keomark in Ungarn,\nmachte feine Studien am Lyceum zu Preßburg und unter Griezbach, Dödexlein,\nGichhorn in Jena. Nachdem er von 1788-1821 die Profeſſur der hiſtortſhen\nund philoſophiſchen Wiſſenſchaften am Lyceum zu Ke3maxk bekleidet hatte, wurde\nex als erſter Profeſſor au die am 25. Septbr. 1819 gegründete proteſtantiſch=\ntheologiſche Lehranſtalt in Wien für die Fächer der Firhengeſhichte und des\nKirchenrechts berufert, wofelbft er nach zweijähriger Wirkſamkeit am 18. Mai\n1823 gejtorben iſt. Er war einer der verdienttvollſten öſterreichiſchen Schulmänner\nfeiner Zeit, gleicß achtungswerfßh wegen ſeiner ausgebreiteien Kenntmiſſe, als\nwegen ſeines moraliſchen Charatier3. 3. G. Wennich, ſein College an dex Wiener\nevangeliſch-theologiſj<en Lehranſtalt, befennt von ihm, nie mehr Serzenögitte\nund findlichen Sinn, und ſelten ſolche Thätigkeit und ſolchen Amtzeiſer bei jo\nvorgerüdtem Alter gefunden zu haben. Er entfaltete eine fruchtbare ſchriftſtelle-\nniſche Thätigkeit auf hiſtoriſchem („Geſchichte der öſterreichiſchen Monarchie“,\n8 Bde. , 1815-17. „Trajan, ein biographiſches Gemälde“, 2 Bde,, 1811),\npädagogifhem („Beiträge zur Schulpädagogit“, 1792. „Ueber die jehige Ber=\nfaſſung der proteſtantiſchen Schulanſtalien in Ungarn“, 1803) und prattifch-\ntheologiſchem (Reden über wichtige Gegenſtände der Religion“, 1817. „Cuſe-\nbio3, jür Freunde der Religion“, 2 BVde., 1824) Gebiet.\nWurzbach , Biographiſches Lexikon ves Kaiferthums Oeſterreich, Thl. 3,\nS. 133, wo ſich auß vie übrige biographiſche Litteratur Were NGE findet.\nG. Frank,\nGengenbach: Pamphilus G., Dichtex des 16. Zahrhundert3. Er lebte\nin Baſel, wo ev zwiſchen 13909 und 23 dichtete und als Buchdruc>er eine fehr\nege Thätigkeit entwickelte. Ueber fein Leben wiſſen wir troß der zahlreichen\nSchriften, die wir von ihm beſiken, jo gut wie gar nichts. Seine Schrijten\nfind ziemlich mannigfaltiger Art. Zunächſt Meiſterliedex, von denen eine2 eine\nGeſchichte von fünf Juden behandelt, die das Bild Maxria'3 beſchintpften. Hier\nzeigt fim G. noch als eifriger Katholif, während ex ſpäter ein ebenſo eifriger\nAnhänger der Reformation wurde. In einem anderen Melſterliede erzählt er\n",
+  "records": [
+    {
+      "name": "Johann G.",
+      "birth_date": {
+        "year": 1761,
+        "month": 8,
+        "day": 15,
+        "approximate": false
+      },
+      "birth_place": "Keomark",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 15. Aug. 1761 zu Keomark"
+    }
+  ],
+  "latency_s": 4.407677497001714,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0566.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 447"
+  }
+}

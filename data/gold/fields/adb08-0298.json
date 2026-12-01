@@ -1,0 +1,25 @@
+{
+  "page_id": "adb08-0298",
+  "reviewed": false,
+  "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
+  "records": [
+    {
+      "name": "Dethlev v. G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1249",
+      "death_place": null
+    },
+    {
+      "name": "Friedrich Konrad G.",
+      "birth_date": "1719",
+      "birth_place": "Altenfähren",
+      "death_date": "1788",
+      "death_place": "Dorpat"
+    }
+  ],
+  "review_hints": [
+    "… A. als Zeuge bei einer Schenkung an das Kloster Broda, und starb bald, nachdem er dem Lübecker Dom eine Rente verliehen hatt…"
+  ],
+  "notes": ""
+}

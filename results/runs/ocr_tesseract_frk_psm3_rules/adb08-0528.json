@@ -1,0 +1,52 @@
+{
+  "page_id": "adb08-0528",
+  "extractor": "ocr:tesseract:frk:psm3+rules",
+  "text": "528 Geißler = Geiſt.\n\nRegierungsrathe Johann Georg G., mit welchem ſie im ZJ. 1793 nach Gotha\nz0g und naß Niederlegung jJeiner Stelle im JI. 1816 naß Drezden, damit im\n3. 13819 auf das von ihm erfaufte Gut Radibor bei Budiſſin in der Oberlauſit.\nIhren edlen Charakter und ihre edlen Gefühle beweiſen ihre Gedichte, die erſt nach\nihyem Tode von dem Hofrath und Oberbibliothefar Friedrich Jacobs geſammelt\nund herausgegeben wurden (1823). „Mit zarter weiblicher Scheu“ -- ſagt\nJacobs == „verbarg fie die Blüthen ihre3 Geiſtes und der glüc>lichen Stunden\nihrex Ginfamtkeit. Sie kannte die Eitelkeit nicht, daher hat bei ihrem Leben\nNiemand davon Kunde bekommen“.\n\nv, Schindel, Die dentſ<en Schrifiſtellexinnen des 19. Jahrhunderts,\n\nSeinzig 18235. ZCS. 101. Ben.\n\nGeißler: Johaun Gottfried G., geb. am 14. Zuni 1726 zu Langenatt\nin der Sberfauſik, F am 2. Sept. 1800 zu Gotha, war der Sohtt des Pfaxrers\nJohann Daniel G. zu Görlik (geſt. am 7. Febr. 1769). Er erhielt feine erſte\nBildung zu Görlit , jtudirte dann ſeit 1744 zu Leipzig, wurde daſelbſt Barea-\nlaureus (1747), dann Magiſter (1748) und trat nach Vollendung feiner Studien\nals Hauslehrer in das Stieglik'ſc<e Daus zu Leipzig. 1751 wurde ev als Con-\nrector nach Leipzig berufen. Auf die nachdrücliche Empfehlung Erneſti!'s wurde\nex 17685 Direetox des Gymnaſiums zu Gotha umd erhielt als ſolcher den Titel\nKirchenrath (1772). Obgleich der Herzog Ernft 11. ihn ſeinex beſonderen Ge-\nwogenheit und Freutdſchaft würdigte, fo folgte ex doch in ZJ. 1779 einem Rufe\nals NReetox nach Schnlpforta, welche Stelle ex his zum I. 1786 bekleidete, wo\nihn Herzog Ernſt IL als Hofrath und Director der Bibliothetf zurü&rief. Als\nſolcher jtarb er. Seine großen Verdienſte um das Gymnaſium hat Chr. Ferd.\nSulz: in Jeiner Geſchichte des Gymnaſiums zu Gotha, die um die Bibliothek\nFriedrich Jacobs im erſten Bande feiner „Beiträge“ geſchilbert. Seine wertü-\nvollen Schriften beſtehen meiſt aus Progranmmen.\n\nS. Meujel, Lexikon, Be\n\nGeißnar: Julius G,, Buchdzucker in Hilde8heim, dru>te von 1650--52,\nHeber Jein Seben iſt wenig befannt geworden, nur foviel, daß er im I. 1656\nvon den Göſſel'ſ<en Erben eine Drukerei in Hildeheim übernommen hatte, ihn\naber ſchon gegen Ende des IJ. 1652 ein frither Tod dem kaun begonnenen Ge-\nIhäſte entriß, das von 1653 au unter der Firma: Zukius G. ſel. Wittwe bis\n1656 fortgeſeßt wurde, wo dann Crich Raimtt die BuhdruFerei übernahm , der\nvon 1656--66 drucfite. Wahrſcheinlich kam Ramm durch Heiraßh der Wittwe\nG. in den Beſilß der DruFerei, die unter dev Firma; Erich Ramm ſel. Wittwe\nin den 3. 1686 und 67 vorkommt, da hier doch wohl dieſelbe Berſon auftntt,\nwelche wir als Julius Geißmar's Wittwe kennen leruten, allein es myß bei einer\nVermuthung bleiben, da ein Beweis darüber nicht erbracht werden kann, noch\nauch darüber, an wen die Duterei im I. 1667 überging.\n\nBgl. Gyotefend, Geſchichte ver Buchdrucereien in hannoverſchen und\nbraunſchweigiſchen Landen, Hatinover 1840. Gräſſe, Lehrbuch der Likteratur-\ngeſthichte III. Erſte Abih. S,. 193. Kelcner.\n\nGeiſt: Anguſt (Chriſtian) G., Landſchaftömaler, geb. am 15. Oct. 1835\nzu Würzburg, erhielt die erſte Anleitung von ſeinem Vater Andreas G., einem\nzrefflichen Thiermaler; beſuchte die polytehmfc<he Schule daſelbſt; ſiedelte 1853\nnac Münden itbex, wo er als Schüler von Friß Bamberger ſein ſchönes Talent\njo raſ< entwidelte, daß ex jchon nah zwei Jahren als ſelbſtändiger Künſtler\nauftrat. 1854 durchzog G. das Rhöngebirge, 1857 Unterfranken, deſſen male-\nniſche „Burgruinen“ er in einer Sammlung geiſtreicher Nadirungen wiedergab,\n",
+  "records": [
+    {
+      "name": "Johaun Gottfried G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1769,
+        "month": 2,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": "gest. am 7. Febr. 1769"
+    },
+    {
+      "name": "Angust (Christian) G.",
+      "birth_date": {
+        "year": 1835,
+        "month": 10,
+        "day": 15,
+        "approximate": false
+      },
+      "birth_place": "Würzburg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": "geb. am 15. Oct. 1835 zu Würzburg"
+    }
+  ],
+  "latency_s": 3.998642712002038,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": null,
+  "tokens_out": null,
+  "error": null,
+  "raw": {
+    "command": [
+      "tesseract",
+      "data/raw/adb08-0528.jpg",
+      "stdout",
+      "-l",
+      "frk",
+      "--psm",
+      "3"
+    ],
+    "version": "tesseract 5.5.0",
+    "stderr": "Estimating resolution as 436"
+  }
+}
