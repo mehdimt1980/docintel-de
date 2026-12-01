@@ -1,0 +1,157 @@
+{
+  "page_id": "adb08-0528",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "528\nGeizler — Geist.\nRegierungsrathe Johann Georg G., mit welchem sie im J. 1793 nach Gotha\nzog und nach Niederlegung seiner Stelle im J. 1816 nach Dresden, dann im\nJ. 1819 auf das von ihm erkaufte Gut Radibor bei Budissin in der Oberlausitz.\nIhren edlen Charakter und ihre edlen Gefühle beweisen ihre Gedichte, die erst nach\nihrem Tode von dem Hofrath und Oberbibliothekar Friedrich Jacobs gesammelt\nund herausgegeben wurden (1823). „Mit zarter weiblicher Scheu\" — sagt\nJacobs — „verharg sie die Blüthen ihres Geistes und der glücklichen Stunden\nihrer Einsamkeit. Sie kannte die Göttheit nicht, daher hat bei ihrem Leben\nNiemand davon Kunde bekommen\".\n\nv. Schindel, Die deutschen Schriftstellerinnen des 19. Jahrhunderts,\nLeipzig 1825, Thl. III. S. 101.\nBeck.\n\nGeizler: Johann Gottfried G., geb. am 14. Juni 1726 zu Langenau\nin der Oberlausitz, † am 2. Sept. 1800 zu Gotha, war der Sohn des Pfarrers\nJohann Daniel G. zu Görlitz (gest. am 7. Febr. 1760). Er erhielt seine erste\nBildung zu Görlitz, studirte dann seit 1744 zu Leipzig, wurde dafelbst Baccalaureus (1747), dann Magister (1748) und trat nach Vollendung seiner Studien\nals Hauslehrer in das Stieglitz'sche Haus zu Leipzig. 1751 wurde er als Conrector nach Leipzig berufen. Auf die nachdrückliche Empfehlung Ernesti's wurde\ner 1768 Director des Gymnasiums zu Gotha und erhielt als solcher den Titel\nKirchenrath (1772). Obgleich der Herzog Ernst II. ihn seiner besonderen Ge-wogenheit und Freundschaft würdigte, so folgte er doch im J. 1779 einem Ruf\nals Rector nach Schulzforta, welche Stelle er bis zum J. 1786 bekleidete, wo\nihn Herzog Ernst II. als Hofrath und Director der Bibliothek zurückrief. Als\nsolcher starb er. Seine großen Verdienste um das Gymnasium hat Chr. Ferd.\nSchulze in seiner Geschichte des Gymnasiums zu Gotha, die um die Bibliothek\nFriedrich Jacobs im ersten Bande seiner „Beiträge\" geschildert. Seine werth-vollen Schriften bestehen meist aus Programmen.\nS. Meusel, Lexikon.\nBeck.\n\nGeizmar: Julius G., Buchdrucker in Hildesheim, druckte von 1650—52.\nNeber sein Leben ist wenig bekannt geworden, nur soviel, daß er im J. 1650\nvon den Gössel'schen Erben eine Druckerei in Hildesheim übernommen hatte, ihn\naber schon gegen Ende des J. 1652 ein frischer Tod dem kaum begonnenen Ge-schäfte entriß, das von 1653 an unter der Firma: Julius G. sel. Wittwe bis\n1656 fortgesetzt wurde, wo dann Erich Ramm die Buchdruckerei übernahm, der\nvon 1656—66 druckte. Wahrscheinlich kam Ramm durch Heirath der Wittwe\nG. in den Besitz der Druckerei, die unter der Firma: Erich Ramm sel. Wittwe\nin den J. 1666 und 67 vorkommt, da hier doch wohl dieselbe Person auftritt,\nwelche wir als Julius Geizmar's Wittwe kennen lernten, allein es muß bei einer\nVermuthung bleiben, da ein Beweis darüber nicht erbracht werden kann, noch\nauch darüber, an wen die Druckerei im J. 1667 überging.\n\nVgl. Grotefend, Geschichte der Buchdruckereien in hannoverschen und\nbraunschweigischen Landen, Hannover 1840. Gräffe, Lehrbuch der Literatur-geschichte III. Erste Abth. S. 193.\nKelchner.\n\nGeist: August (Christian) G., Landschaftsmaler, geb. am 15. Oct. 1835\nzu Würzburg, erhielt die erste Anleitung von seinem Vater Andreas G., einem\ntrefflichen Thiermaler; besuchte die polytechnische Schule dafelbst; siedelte 1853\nnach München über, wo er als Schüler von Frik Bamberger sein schönes Talent\nso rasch entwickelte, daß er schon nach zwei Jahren als selbständiger Künstler\nauftrat. 1854 durchzog G. das Alpengebirge, 1857 Unterfranken, dessen male-rische „Burgruinen\" er in einer Sammlung geistreicher Radirungen wiedergab,",
+  "records": [
+    {
+      "name": "Johann Georg G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedrich Jacobs",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "v. Schindel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Johann Gottfried G.",
+      "birth_date": {
+        "year": 1726,
+        "month": 6,
+        "day": 14,
+        "approximate": false
+      },
+      "birth_place": "Langenau in der Oberlausitz",
+      "death_date": {
+        "year": 1800,
+        "month": 9,
+        "day": 2,
+        "approximate": false
+      },
+      "death_place": "Gotha",
+      "evidence": null
+    },
+    {
+      "name": "Johann Daniel G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1760,
+        "month": 2,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": "Görlitz",
+      "evidence": null
+    },
+    {
+      "name": "Ernesti",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "S. Meusel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Julius G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gössel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Erich Ramm",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Grotefend",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gräffe",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Kelchner",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "August (Christian) G.",
+      "birth_date": {
+        "year": 1835,
+        "month": 10,
+        "day": 15,
+        "approximate": false
+      },
+      "birth_place": "Würzburg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Andreas G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 435.30423061500187,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1698,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"528\\nGeizler — Geist.\\nRegierungsrathe Johann Georg G., mit welchem sie im J. 1793 nach Gotha\\nzog und nach Niederlegung seiner Stelle im J. 1816 nach Dresden, dann im\\nJ. 1819 auf das von ihm erkaufte Gut Radibor bei Budissin in der Oberlausitz.\\nIhren edlen Charakter und ihre edlen Gefühle beweisen ihre Gedichte, die erst nach\\nihrem Tode von dem Hofrath und Oberbibliothekar Friedrich Jacobs gesammelt\\nund herausgegeben wurden (1823). „Mit zarter weiblicher Scheu\\\" — sagt\\nJacobs — „verharg sie die Blüthen ihres Geistes und der glücklichen Stunden\\nihrer Einsamkeit. Sie kannte die Göttheit nicht, daher hat bei ihrem Leben\\nNiemand davon Kunde bekommen\\\".\\n\\nv. Schindel, Die deutschen Schriftstellerinnen des 19. Jahrhunderts,\\nLeipzig 1825, Thl. III. S. 101.\\nBeck.\\n\\nGeizler: Johann Gottfried G., geb. am 14. Juni 1726 zu Langenau\\nin der Oberlausitz, † am 2. Sept. 1800 zu Gotha, war der Sohn des Pfarrers\\nJohann Daniel G. zu Görlitz (gest. am 7. Febr. 1760). Er erhielt seine erste\\nBildung zu Görlitz, studirte dann seit 1744 zu Leipzig, wurde dafelbst Baccalaureus (1747), dann Magister (1748) und trat nach Vollendung seiner Studien\\nals Hauslehrer in das Stieglitz'sche Haus zu Leipzig. 1751 wurde er als Conrector nach Leipzig berufen. Auf die nachdrückliche Empfehlung Ernesti's wurde\\ner 1768 Director des Gymnasiums zu Gotha und erhielt als solcher den Titel\\nKirchenrath (1772). Obgleich der Herzog Ernst II. ihn seiner besonderen Ge-wogenheit und Freundschaft würdigte, so folgte er doch im J. 1779 einem Ruf\\nals Rector nach Schulzforta, welche Stelle er bis zum J. 1786 bekleidete, wo\\nihn Herzog Ernst II. als Hofrath und Director der Bibliothek zurückrief. Als\\nsolcher starb er. Seine großen Verdienste um das Gymnasium hat Chr. Ferd.\\nSchulze in seiner Geschichte des Gymnasiums zu Gotha, die um die Bibliothek\\nFriedrich Jacobs im ersten Bande seiner „Beiträge\\\" geschildert. Seine werth-vollen Schriften bestehen meist aus Programmen.\\nS. Meusel, Lexikon.\\nBeck.\\n\\nGeizmar: Julius G., Buchdrucker in Hildesheim, druckte von 1650—52.\\nNeber sein Leben ist wenig bekannt geworden, nur soviel, daß er im J. 1650\\nvon den Gössel'schen Erben eine Druckerei in Hildesheim übernommen hatte, ihn\\naber schon gegen Ende des J. 1652 ein frischer Tod dem kaum begonnenen Ge-schäfte entriß, das von 1653 an unter der Firma: Julius G. sel. Wittwe bis\\n1656 fortgesetzt wurde, wo dann Erich Ramm die Buchdruckerei übernahm, der\\nvon 1656—66 druckte. Wahrscheinlich kam Ramm durch Heirath der Wittwe\\nG. in den Besitz der Druckerei, die unter der Firma: Erich Ramm sel. Wittwe\\nin den J. 1666 und 67 vorkommt, da hier doch wohl dieselbe Person auftritt,\\nwelche wir als Julius Geizmar's Wittwe kennen lernten, allein es muß bei einer\\nVermuthung bleiben, da ein Beweis darüber nicht erbracht werden kann, noch\\nauch darüber, an wen die Druckerei im J. 1667 überging.\\n\\nVgl. Grotefend, Geschichte der Buchdruckereien in hannoverschen und\\nbraunschweigischen Landen, Hannover 1840. Gräffe, Lehrbuch der Literatur-geschichte III. Erste Abth. S. 193.\\nKelchner.\\n\\nGeist: August (Christian) G., Landschaftsmaler, geb. am 15. Oct. 1835\\nzu Würzburg, erhielt die erste Anleitung von seinem Vater Andreas G., einem\\ntrefflichen Thiermaler; besuchte die polytechnische Schule dafelbst; siedelte 1853\\nnach München über, wo er als Schüler von Frik Bamberger sein schönes Talent\\nso rasch entwickelte, daß er schon nach zwei Jahren als selbständiger Künstler\\nauftrat. 1854 durchzog G. das Alpengebirge, 1857 Unterfranken, dessen male-rische „Burgruinen\\\" er in einer Sammlung geistreicher Radirungen wiedergab,\",\"persons\": [{\"name\": \"Johann Georg G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Friedrich Jacobs\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"v. Schindel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Johann Gottfried G.\", \"birth_date\": \"1726-06-14\", \"birth_place\": \"Langenau in der Oberlausitz\", \"death_date\": \"1800-09-02\", \"death_place\": \"Gotha\"}, {\"name\": \"Johann Daniel G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"1760-02-07\", \"death_place\": \"Görlitz\"}, {\"name\": \"Ernesti\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"S. Meusel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Julius G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gössel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Erich Ramm\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Grotefend\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gräffe\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Kelchner\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"August (Christian) G.\", \"birth_date\": \"1835-10-15\", \"birth_place\": \"Würzburg\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Andreas G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

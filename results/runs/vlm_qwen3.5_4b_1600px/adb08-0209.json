@@ -1,0 +1,118 @@
+{
+  "page_id": "adb08-0209",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Furrer.\n\nJonas F., schweizerischer Staatsmann, geb. am 3. März 1805 in Winterthur als der einzige Sohn eines achtbaren Schlossers, erhielt seine Vorbildung in den dortigen Schulen und entschied sich dann für die Jurisprudenz. Seit 1822 widmete er sich diesem Studium am politischen Institut in Zürich, seit Ostern 1824 zunächst zwei Semester in Heidelberg, wo er Thibaut, Zachariae, Mittermaier, Schlosser u. A. hörte, dann noch drei Semester in Göttingen, wo Göschlen, Eichhorn, Bauer, Saalfeld u. A. seine Lehrer waren. In die Vaterstadt zurückgekehrt, bereitete er sich durch Privatstudien auf das Examen vor und erlangte im Frühling 1828 das Patent eines Rechtsanwalts, zunächst in der Classe der Procuratoren, 1832 auf Grund einer Darstellung des Winterthurer Erbrechts in der höheren Classe der Fürstprediger. In diesem Berufe erwuchs er sich durch Talent und Kenntnisse, Gewissenhaftigkeit und Verehrsamkeit rasch das allgemeine Vertrauen, so daß er bald einer der gesuchtesten Anwälte im Canton war und um mehr im Mittelpunkt seiner Klientel zu sein, 1836 nach der Hauptstadt Zürich übersiedelte. Bald trat F. in der an politischen Impulsen so reichen Zeit der jogen. Regeneration auch auf den Schauplatz der öffentlichen Angelegenheiten. 1834 auf indirektem Wege in den Großen Rath gewählt, wurde er von diesem schon 1837 zu seinem Präsidenten ernannt; bei der Integralerneuerung 1838 vom Kreise Neftenbach-Grettingen abgeordnet, bekleidete er jene Ehrenstelle schon 1839 wieder. In dieser Stellung wirkte er an der Seite von Männern, wie F. L. Keller (f. d.), Ulrich, Tüchli u. A. eifrig zum Ausbau der Institutionen mit, welche die Verfassung von 1831 ins Leben gerufen oder in Aussicht gestellt hatte; mit Vorliebe war er dabei, namentlich seit er 1837 Mitglied des Erziehungsrahthes geworden, auf dem Gebiete des Schulwesens thätig. Dieser Wirksamkeit machte der Putsch vom 6. Sept. 1839 ein plötzliches Ende: mit der ganzen liberalen Partei ward auch F. vom öffentlichen Schauplatz weggesetzt und widmete sich nun während einiger Jahre ausschließlich seinem Berufe als Anwalt. Aber die neue Ordnung der Dinge war von kurzer Dauer. Bereits bei den Wahlen von 1842 blieb die liberale Opposition nur um wenige Stimmen hinter der Regierungspartei zurück. F. ward vom Kreise Wiedikon zu seinem Vertreter im Großen Rath erwählt und von diesem sofort zum Vicepräsidenten, 1843 zum Präsidenten ernannt und als zweiter Gesandter von Zürich an die eidgenössische Tagessagung abgeordnet. Er war fortan der unbestrittene Führer der liberalen Partei, welcher es nun bald gelang, das Vertrauen des Volkes und die Leitung der öffentlichen Geschäfte wieder zu gewinnen. Bei der Partialerneuerung der Regierung am 3. April 1845 traf der conservative Große Rath liberale Wahlen und stellte F. als Amtsbürgermeister (zugleich Präsident des eidgenössischen Vororts) an die Spitze der Executive. Da seine Kollegen ihren Eintritt in die Regierung von der Annahme seines Mandats abhängig machten, eine gemeinsame Ablehnung aber in diesem Augenblicke die liberale Sache höchlich gefährdet und bei den Erziehungswahlen das Jünglein der Waage wahrscheinlich auf die andere Seite gelent hätte, so brachte F. dem Vaterlande das Opfer, indem er seine glänzende Advocatenpraxis mit der vergleichungsweise fährlisch besoldeten Stelle des höchsten Staatsbeamten veränderte. Die Verhältnisse, unter denen F. sein Amt austrat, waren sehr schwierig: im Großen Rath eine Mehrheit von nur wenigen Stimmen, im Canton eine Bewegung, welche die bestehenden Grundlagen der sozialen Ordnung bekämpfte, in der Eidgenossenschaft eine confessionelle und politische Aufrührung, welche durch die Auflösung der aargauischen Klöster, die Berufung der Jesuiten nach Luzern und die Freischarenzüge zu wildem Parteihass geworden war. Im Canton zwar besserte sich die Situation allmählich: bei den Wahlen von 1846 siegte die liberale Partei glänzend, die kommunistischen Umtriebe wurden durch ein Gesetz unterdrückt, zu dessen Erlass F. wesentlich mit- Allgem. deutsche Biographie. VIII.\n\n14",
+  "records": [
+    {
+      "name": "Jonas F.",
+      "birth_date": {
+        "year": 1805,
+        "month": 3,
+        "day": 3,
+        "approximate": true
+      },
+      "birth_place": "Winterthur",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Thibaut",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Zachariae",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Mittermaier",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Schlosser",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Göschlen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Eichhorn",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bauer",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Saalfeld",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "F. L. Keller",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ulrich",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Tüchli",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 380.55782166599965,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1426,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Furrer.\\n\\nJonas F., schweizerischer Staatsmann, geb. am 3. März 1805 in Winterthur als der einzige Sohn eines achtbaren Schlossers, erhielt seine Vorbildung in den dortigen Schulen und entschied sich dann für die Jurisprudenz. Seit 1822 widmete er sich diesem Studium am politischen Institut in Zürich, seit Ostern 1824 zunächst zwei Semester in Heidelberg, wo er Thibaut, Zachariae, Mittermaier, Schlosser u. A. hörte, dann noch drei Semester in Göttingen, wo Göschlen, Eichhorn, Bauer, Saalfeld u. A. seine Lehrer waren. In die Vaterstadt zurückgekehrt, bereitete er sich durch Privatstudien auf das Examen vor und erlangte im Frühling 1828 das Patent eines Rechtsanwalts, zunächst in der Classe der Procuratoren, 1832 auf Grund einer Darstellung des Winterthurer Erbrechts in der höheren Classe der Fürstprediger. In diesem Berufe erwuchs er sich durch Talent und Kenntnisse, Gewissenhaftigkeit und Verehrsamkeit rasch das allgemeine Vertrauen, so daß er bald einer der gesuchtesten Anwälte im Canton war und um mehr im Mittelpunkt seiner Klientel zu sein, 1836 nach der Hauptstadt Zürich übersiedelte. Bald trat F. in der an politischen Impulsen so reichen Zeit der jogen. Regeneration auch auf den Schauplatz der öffentlichen Angelegenheiten. 1834 auf indirektem Wege in den Großen Rath gewählt, wurde er von diesem schon 1837 zu seinem Präsidenten ernannt; bei der Integralerneuerung 1838 vom Kreise Neftenbach-Grettingen abgeordnet, bekleidete er jene Ehrenstelle schon 1839 wieder. In dieser Stellung wirkte er an der Seite von Männern, wie F. L. Keller (f. d.), Ulrich, Tüchli u. A. eifrig zum Ausbau der Institutionen mit, welche die Verfassung von 1831 ins Leben gerufen oder in Aussicht gestellt hatte; mit Vorliebe war er dabei, namentlich seit er 1837 Mitglied des Erziehungsrahthes geworden, auf dem Gebiete des Schulwesens thätig. Dieser Wirksamkeit machte der Putsch vom 6. Sept. 1839 ein plötzliches Ende: mit der ganzen liberalen Partei ward auch F. vom öffentlichen Schauplatz weggesetzt und widmete sich nun während einiger Jahre ausschließlich seinem Berufe als Anwalt. Aber die neue Ordnung der Dinge war von kurzer Dauer. Bereits bei den Wahlen von 1842 blieb die liberale Opposition nur um wenige Stimmen hinter der Regierungspartei zurück. F. ward vom Kreise Wiedikon zu seinem Vertreter im Großen Rath erwählt und von diesem sofort zum Vicepräsidenten, 1843 zum Präsidenten ernannt und als zweiter Gesandter von Zürich an die eidgenössische Tagessagung abgeordnet. Er war fortan der unbestrittene Führer der liberalen Partei, welcher es nun bald gelang, das Vertrauen des Volkes und die Leitung der öffentlichen Geschäfte wieder zu gewinnen. Bei der Partialerneuerung der Regierung am 3. April 1845 traf der conservative Große Rath liberale Wahlen und stellte F. als Amtsbürgermeister (zugleich Präsident des eidgenössischen Vororts) an die Spitze der Executive. Da seine Kollegen ihren Eintritt in die Regierung von der Annahme seines Mandats abhängig machten, eine gemeinsame Ablehnung aber in diesem Augenblicke die liberale Sache höchlich gefährdet und bei den Erziehungswahlen das Jünglein der Waage wahrscheinlich auf die andere Seite gelent hätte, so brachte F. dem Vaterlande das Opfer, indem er seine glänzende Advocatenpraxis mit der vergleichungsweise fährlisch besoldeten Stelle des höchsten Staatsbeamten veränderte. Die Verhältnisse, unter denen F. sein Amt austrat, waren sehr schwierig: im Großen Rath eine Mehrheit von nur wenigen Stimmen, im Canton eine Bewegung, welche die bestehenden Grundlagen der sozialen Ordnung bekämpfte, in der Eidgenossenschaft eine confessionelle und politische Aufrührung, welche durch die Auflösung der aargauischen Klöster, die Berufung der Jesuiten nach Luzern und die Freischarenzüge zu wildem Parteihass geworden war. Im Canton zwar besserte sich die Situation allmählich: bei den Wahlen von 1846 siegte die liberale Partei glänzend, die kommunistischen Umtriebe wurden durch ein Gesetz unterdrückt, zu dessen Erlass F. wesentlich mit- Allgem. deutsche Biographie. VIII.\\n\\n14\", \"persons\": [{\"name\": \"Jonas F.\", \"birth_date\": \"~1805-03-03\", \"birth_place\": \"Winterthur\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Thibaut\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Zachariae\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Mittermaier\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Schlosser\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Göschlen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Eichhorn\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bauer\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Saalfeld\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"F. L. Keller\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ulrich\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Tüchli\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

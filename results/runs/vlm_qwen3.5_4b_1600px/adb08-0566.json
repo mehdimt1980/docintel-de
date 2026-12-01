@@ -1,0 +1,64 @@
+{
+  "page_id": "adb08-0566",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "566\nGenelli - Gengenbach.\n\ndie auffaßt und ihm echt künstlerisch alle abstratten Begriffe sich sofort zur\nlebendigen Gestalt verdichten. — Im J. 1858 ward er durch den Großherzog\nnach Weimar berufen, wo er sich, wie schon lange vorher, fast nur der Wieder-\nholung seiner Jugendarbeiten widmete, aber doch wenigstens nicht mehr mit\nRoth und Armut zu kämpfen hatte, wie in seinem ganzen Mannesalter, ein\nKampf, den er aber mit so stoßigem Heldenmuth führte, daß er nie die antike\nHeiterkeit und Schaffenslust des merkwürdigen Mannes zu trüben vermochte, der\nan echter Seelengröße seine meisten Zeitgenossen weit überbot.\nBecht.\nGenelli: Hans Christian G., Architekt, † am 30. December 1823 im\nAlter von 60 Jahren. Er ist mehr Theoretiker und seine Kenntnisse umfassen\nnicht allein die Baukunst, sondern alle Gebiete der Kunst. Er begleitete seinen\njüngeren Bruder, den Maler Janus G. (Vater des Buonaventura G.) nach Rom,\num sich hier als Künstler zu vollenden. Zurückgekehrt, hielt er sich meist in\nMädlig im Finkenstein'schen Hause auf. Als Architekt war er nur wenig thätig,\ndagegen war sein Wissen auf dem Gebiete der Alterthumswissenschaften um-\nfassend, wie er auch allseitige Bildung mit dem feinsten Geschmack vereinte. Auf\ndie künstlerische Entwicklung seines Sefsen Buonaventura G. nahm er den ent-\nschiedensten und glücklichsten Einfluß. G. war auch als Kunstschriftsteller thätig;\nhervorzuheben ist in dieser Hinsicht seine Schrift: „Idee einer Akademie der\nbildenden Künste\", Braunschweig 1800. Dann gab er das Theater zu Nühen,\nnach Architektur, Scenerie und Darstellungskunst mit Kupfern 1818 heraus.\nWessely.\nGeuerich: Johann G., geb. am 15. Aug. 1761 zu Resmar in Ungarn,\nmachte seine Studien am Gymnasium zu Preßburg und unter Griesbach, Döderlein,\nGichhorn in Jena. Nachdem er von 1788—1821 die Professur der historischen\nund philosophischen Wissenschaften am Gymnasium zu Resmar bekleidet hatte, wurde\ner als erster Professor an die am 25. Septbr. 1819 gegründete protestantisch-\nthologische Lehranstalt in Wien für die Fächer der Kirchengeschichte und des\nKirchenrechts berufen, woselbst er nach zweijähriger Wirksamkeit am 18. Mai\n1823 gestorben ist. Er war einer der verdienstvollsten österreichischen Schulmänner\nseiner Zeit, gleich achtungswerth wegen seiner ausgebreiteten Kenntnisse, als\nwegen seines moralischen Charakters. J. G. Wenich, sein College an der Wiener\nevangelisch-theologischen Lehranstalt, kenntnt von ihm, nie mehr Herzengüte\nund kundlichen Sinn, und selten solche Thätigkeit und solchen Amtseifer bei so\nvorgerücktem Alter gefunden zu haben. Er entfaltete eine fruchtbare schriftsteller-\nische Thätigkeit auf historischem („Geschichte der österreichischen Monarchie\",\n8 Bde., 1815—17. „Trajan, ein biographisches Gemälde\", 2 Bde., 1811),\npädagogischem („Beiträge zur Schulpädagogik\", 1792. „Ueber die jetzige Ver-\nfassung der protestantischen Schulanstalten in Ungarn\", 1803) und praktisch-\nthologischem („Reden über wichtige Gegenstände der Religion\", 1817. „Gese-\nbios, für Freunde der Religion\", 2 Bde., 1824) Gebiet.\nBurzbach, Biographisches Lexikon des Kaiserthums Oesterreich, Thl. 5,\nS. 133, wo sich auch die übrige biographische Literatur verzeichnet findet.\nG. Frank.\nGengenbach: Pamphilus G., Dichter des 16. Jahrhunderts. Er lebte\nin Basel, wo er zwischen 1509 und 23 diente und als Buchdrucker eine sehr\nerge Thätigkeit entwickelte. Ueber sein Leben wissen wir troß der zahlreichen\nSchriften, die wir von ihm besitzen, jo gut wie gar nichts. Seine Schriften\nsind ziemlich mannigfaltiger Art. Zunächst Meisterlieder, von denen eines eine\nGeschichte von fünf Inden behandelt, die das Bild Maria's beschimpften. Hier\nzeigt sich G. noch als eifriger Katholik, während er später ein ebenso eifriger\nAnhänger der Reformation wurde. In einem anderen Meisterliede erzählt er",
+  "records": [
+    {
+      "name": "Hans Christian Genelli",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1823,
+        "month": 12,
+        "day": 30,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Janus Genelli",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Buonaventura Genelli",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Johann Geuerich",
+      "birth_date": {
+        "year": 1761,
+        "month": 8,
+        "day": 15,
+        "approximate": false
+      },
+      "birth_place": "Resmar in Ungarn",
+      "death_date": {
+        "year": 1823,
+        "month": 5,
+        "day": 18,
+        "approximate": false
+      },
+      "death_place": "Wien",
+      "evidence": null
+    }
+  ],
+  "latency_s": 361.5998961689984,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1304,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"566\\nGenelli - Gengenbach.\\n\\ndie auffaßt und ihm echt künstlerisch alle abstratten Begriffe sich sofort zur\\nlebendigen Gestalt verdichten. — Im J. 1858 ward er durch den Großherzog\\nnach Weimar berufen, wo er sich, wie schon lange vorher, fast nur der Wieder-\\nholung seiner Jugendarbeiten widmete, aber doch wenigstens nicht mehr mit\\nRoth und Armut zu kämpfen hatte, wie in seinem ganzen Mannesalter, ein\\nKampf, den er aber mit so stoßigem Heldenmuth führte, daß er nie die antike\\nHeiterkeit und Schaffenslust des merkwürdigen Mannes zu trüben vermochte, der\\nan echter Seelengröße seine meisten Zeitgenossen weit überbot.\\nBecht.\\nGenelli: Hans Christian G., Architekt, † am 30. December 1823 im\\nAlter von 60 Jahren. Er ist mehr Theoretiker und seine Kenntnisse umfassen\\nnicht allein die Baukunst, sondern alle Gebiete der Kunst. Er begleitete seinen\\njüngeren Bruder, den Maler Janus G. (Vater des Buonaventura G.) nach Rom,\\num sich hier als Künstler zu vollenden. Zurückgekehrt, hielt er sich meist in\\nMädlig im Finkenstein'schen Hause auf. Als Architekt war er nur wenig thätig,\\ndagegen war sein Wissen auf dem Gebiete der Alterthumswissenschaften um-\\nfassend, wie er auch allseitige Bildung mit dem feinsten Geschmack vereinte. Auf\\ndie künstlerische Entwicklung seines Sefsen Buonaventura G. nahm er den ent-\\nschiedensten und glücklichsten Einfluß. G. war auch als Kunstschriftsteller thätig;\\nhervorzuheben ist in dieser Hinsicht seine Schrift: „Idee einer Akademie der\\nbildenden Künste\\\", Braunschweig 1800. Dann gab er das Theater zu Nühen,\\nnach Architektur, Scenerie und Darstellungskunst mit Kupfern 1818 heraus.\\nWessely.\\nGeuerich: Johann G., geb. am 15. Aug. 1761 zu Resmar in Ungarn,\\nmachte seine Studien am Gymnasium zu Preßburg und unter Griesbach, Döderlein,\\nGichhorn in Jena. Nachdem er von 1788—1821 die Professur der historischen\\nund philosophischen Wissenschaften am Gymnasium zu Resmar bekleidet hatte, wurde\\ner als erster Professor an die am 25. Septbr. 1819 gegründete protestantisch-\\nthologische Lehranstalt in Wien für die Fächer der Kirchengeschichte und des\\nKirchenrechts berufen, woselbst er nach zweijähriger Wirksamkeit am 18. Mai\\n1823 gestorben ist. Er war einer der verdienstvollsten österreichischen Schulmänner\\nseiner Zeit, gleich achtungswerth wegen seiner ausgebreiteten Kenntnisse, als\\nwegen seines moralischen Charakters. J. G. Wenich, sein College an der Wiener\\nevangelisch-theologischen Lehranstalt, kenntnt von ihm, nie mehr Herzengüte\\nund kundlichen Sinn, und selten solche Thätigkeit und solchen Amtseifer bei so\\nvorgerücktem Alter gefunden zu haben. Er entfaltete eine fruchtbare schriftsteller-\\nische Thätigkeit auf historischem („Geschichte der österreichischen Monarchie\\\",\\n8 Bde., 1815—17. „Trajan, ein biographisches Gemälde\\\", 2 Bde., 1811),\\npädagogischem („Beiträge zur Schulpädagogik\\\", 1792. „Ueber die jetzige Ver-\\nfassung der protestantischen Schulanstalten in Ungarn\\\", 1803) und praktisch-\\nthologischem („Reden über wichtige Gegenstände der Religion\\\", 1817. „Gese-\\nbios, für Freunde der Religion\\\", 2 Bde., 1824) Gebiet.\\nBurzbach, Biographisches Lexikon des Kaiserthums Oesterreich, Thl. 5,\\nS. 133, wo sich auch die übrige biographische Literatur verzeichnet findet.\\nG. Frank.\\nGengenbach: Pamphilus G., Dichter des 16. Jahrhunderts. Er lebte\\nin Basel, wo er zwischen 1509 und 23 diente und als Buchdrucker eine sehr\\nerge Thätigkeit entwickelte. Ueber sein Leben wissen wir troß der zahlreichen\\nSchriften, die wir von ihm besitzen, jo gut wie gar nichts. Seine Schriften\\nsind ziemlich mannigfaltiger Art. Zunächst Meisterlieder, von denen eines eine\\nGeschichte von fünf Inden behandelt, die das Bild Maria's beschimpften. Hier\\nzeigt sich G. noch als eifriger Katholik, während er später ein ebenso eifriger\\nAnhänger der Reformation wurde. In einem anderen Meisterliede erzählt er\", \"persons\": [{\"name\": \"Hans Christian Genelli\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"1823-12-30\", \"death_place\": null}, {\"name\": \"Janus Genelli\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Buonaventura Genelli\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Johann Geuerich\", \"birth_date\": \"1761-08-15\", \"birth_place\": \"Resmar in Ungarn\", \"death_date\": \"1823-05-18\", \"death_place\": \"Wien\"}]}",
+    "warnings": []
+  }
+}
