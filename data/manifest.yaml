@@ -1,0 +1,79 @@
+title: Allgemeine Deutsche Biographie, Band 8 (Leipzig 1878)
+volume: 8
+seed: 0
+scan:
+  commons_file: Allgemeine deutsche biographie ... Auf veranlassung .. (IA allgemeinedeutsc08lili).pdf
+  licence: Public domain (Wikimedia Commons tag PD-US-expired)
+  licence_url: https://commons.wikimedia.org/wiki/File:Allgemeine_deutsche_biographie_..._Auf_veranlassung_.._(IA_allgemeinedeutsc08lili).pdf
+  image_width_px: 1920
+  pdf_page_offset: 8
+text:
+  site: https://de.wikisource.org
+  licence: Creative Commons Attribution-Share Alike 4.0
+  licence_url: https://creativecommons.org/licenses/by-sa/4.0/
+pages:
+- id: adb08-0209
+  printed_page: 209
+  pdf_page: 217
+  running_header: Furrer. 209
+  image_sha256: fcabe9844dd0fb88fb49e0f158cdd82bc19a3711df259a4b08b9ebc42bf09295
+  articles:
+  - title: ADB:Furrer, Jonas
+    revid: 4747038
+  corrections: []
+- id: adb08-0298
+  printed_page: 298
+  pdf_page: 306
+  running_header: 298 Gadebusch.
+  image_sha256: 8b2b5a46696e858a2fd6cabf4175b5e453bbd84b2c5f2a6159a4a58651216abd
+  articles:
+  - title: ADB:Gadebusch, Detlev von
+    revid: 4748454
+  - title: ADB:Gadebusch, Friedrich Konrad
+    revid: 4744034
+  corrections: []
+- id: adb08-0528
+  printed_page: 528
+  pdf_page: 536
+  running_header: 528 Geißler – Geist.
+  image_sha256: cea009e60ca032888ec342be2d03a7ef12f73dcd59ad8a562c4eaef21fe2e8a8
+  articles:
+  - title: ADB:Geißler, Henriette Wilhelmine
+    revid: 4716955
+  - title: ADB:Geißler, Johann Gottfried
+    revid: 4747358
+  - title: ADB:Geißmar, Julius
+    revid: 4711470
+  - title: ADB:Geist, August
+    revid: 4762011
+  corrections:
+  - find: durchzog G. daß Rhöngebirge
+    replace: durchzog G. das Rhöngebirge
+    note: Wikisource revision 4762011 (ADB:Geist, August) has 'daß'; the scan prints 'das' (round s, no
+      ß ligature).
+- id: adb08-0538
+  printed_page: 538
+  pdf_page: 546
+  running_header: 538 Gelen.
+  image_sha256: a097a85436a234845ff27a4c710ecd0bf54200a1f551d54182af70f4418ed88a
+  articles:
+  - title: ADB:Gelen, Sigmund
+    revid: 4757631
+  - title: ADB:Gelen, Victor
+    revid: 4719391
+  corrections: []
+- id: adb08-0566
+  printed_page: 566
+  pdf_page: 574
+  running_header: 566 Genelli – Gengenbach.
+  image_sha256: 6fc2310600b17b502eaa16292882a17e6b03e28e08a6e52905e7c666f6ff891d
+  articles:
+  - title: ADB:Genelli, Buonaventura
+    revid: 4743565
+  - title: ADB:Genelli, Hans Christian
+    revid: 4750980
+  - title: ADB:Genersich, Johann
+    revid: 4707939
+  - title: ADB:Gengenbach, Pamphilus
+    revid: 4764249
+  corrections: []

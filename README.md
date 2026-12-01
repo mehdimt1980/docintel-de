@@ -13,8 +13,21 @@ on the same pages with one re-runnable evaluation.
 
 ## Data
 
-*Planned.* Every source and licence will be recorded in [DATA.md](DATA.md).
-Page images are downloaded by a script and never committed.
+Pages from volume 8 (1878) of the *Allgemeine Deutsche Biographie*, set in
+Fraktur. The scans are public domain, on Wikimedia Commons; the ground-truth
+text is the proofread German Wikisource transcription (CC BY-SA 4.0), pinned to
+exact revisions. Pages are sampled with a fixed seed from those where a
+biography begins. Sources, licences, selection rules and every correction to the
+source text are in [DATA.md](DATA.md).
+
+```bash
+uv run docintel data select --count 5   # add sampled pages to data/manifest.yaml
+uv run docintel data fetch              # download their images into data/raw/
+uv run docintel data gold               # build ground-truth text into data/gold/text/
+```
+
+Page images are downloaded, checked against recorded checksums, and never
+committed.
 
 ## Architecture
 
@@ -70,5 +83,5 @@ uv run ruff check . && uv run ruff format --check . && uv run mypy
 
 ## Licence
 
-Code: MIT (see [LICENSE](LICENSE)). Data keeps the licence of its source; see
-[DATA.md](DATA.md).
+Code: MIT (see [LICENSE](LICENSE)). Ground-truth text under `data/gold/` is
+CC BY-SA 4.0, derived from Wikisource; see [DATA.md](DATA.md).
