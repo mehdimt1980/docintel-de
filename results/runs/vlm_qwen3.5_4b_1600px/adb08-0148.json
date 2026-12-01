@@ -1,0 +1,118 @@
+{
+  "page_id": "adb08-0148",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "148\nFroschauer.\nauch schon. Er wird schwerlich 50, wahrscheinlich nicht viel über 40 Jahre alt geworden sein. Von ihm ist eine evangelische Umbildung der katholischen Begrüßung der Maria, des Salve regina, die er im J. 1524 zu Augsburg verfertigt haben soll, mehrfach gedruckt, unter andern in Kapp's Nachlese, 1727, I. S. 622. Er hat auch Kirchenlieder gedichtet, unter denen eine Bearbeitung des 46. Psalmes, die im J. 1529 zu Straßburg gedruckt ist und mit den Worten „Gott selbst ist unser schutz und macht“ beginnt, am bekanntesten ist; Luther's „Ein' feste Burg“, das gleichzeitig über denselben Psalm gedichtete Lied, hat das Frosch'sche freilich verdrängt. — Ob ein zu Straßburg im J. 1535 erschienenes musikalisches Werk, das von Zeitgenossen gelobt wird, und einen Johannes Frosch zum Verfasser hat, von unserem oder einem anderen F. verfasst ist, vermochte der Unterzeichnete nicht festzustellen.\n\nVgl. Will, Nürnbergerisches Gelehrtenlexikon, 1. u. 5. Theil. Koch, Geschichte des Kirchenlieds, 3. Aufl., 1. u. 2. Bd. Förstemann, Liber decanorum facultatis theol. acad. Viteb. Adelung.\n\nBertheau.\n\nFroschauer: Christoph F., der erste Buchdrucker der Stadt Zürich, war zu Neuburg bei Cetting in Baiern geboren, doch kann das Jahr nicht festgestellt werden. Er taucht zuerst im J. 1519 in Zürich auf, wo das alte Bürgerbuch den Eintrag hat: „Christof F. von Cetting, der Buchdrucker ist zu Bürger aufgenommen und ihm das (Bürgerrecht) geschenkt von einer Kunst wegen. Aktum Mittw. vor Martini 1519.“ Man hat angenommen, daß der Buchdrucker Johannes F., welcher von 1494 1507 zu Augsburg druckte, sein Vater gewesen sei, allein es läßt sich diese Vermuthung nicht feststellen. Ob er gleich bei seiner Niederlassung in Zürich selbständig Werke druckte, läßt sich nicht mit Bestimmtheit sagen, da sich Druckwerke mit der Jahrzahl 1519 nicht nachweisen lassen. Seine ersten Bücher tragen die Jahrzahl 1521: „Die endet sich das Büchlin der Klag des Friedens, gemacht durch den hochgeleerten Grasnum von Rotterdam, getücht durch Meister Leo Jud Bütpriester des gothnus Einjyelden, gedruckt zu Zürich durch Christophorum Froschauer. In dem Jar als man zelt nach der Geburt Christi M. D. XXI.“ 4. — „Eine nützliche underwohning eines Christenlichen Fürsten wol zu regieren, gemacht durch Grasnum von Rotterdam dem allerdurchlauchtigsten Fürsten und Herrn Carlo erwelten Idiomischen König nützlich und jruchbar allen Königen, Fürsten, Grazen u.“ Auf der Schlüßseite: „In tütich zum ersten Gedruck in der loblichen stat Zürich durch Christophorum Froschauer im jar als man zelt nach der Geburt Christi unsern lieben Herrn 1521 Jar.“ 4. F. muß ein sehr tüchtiger und geschickter Buchdrucker gewesen sein, der sein Geschäft vollkommen verstand und demgemäß auch immer mehr ausdehnte. Denn nicht allein, daß er viele Schriften von Ulrich Zwingli druckte, sondern er nahm bald auch die Schriften von anderen berühmten Theologen und Gelehrten in seinen Verlag auf, wie zum Beispiel die Werke eines Bullinger, Leo Jud, Rudolph Gualther, Bibliander, Pellikan, Peter Martyr u. Ebenso finden sich unter seinen Druck- und Verlagswerken solche von Conrad Gesner, Johannes Stumpf, Johannes Fries u. Aber auch römische und griechische Classiker, sowie eine große Anzahl kleinerer und größerer Schriften in deutscher Sprache über die verschiedenen Wissenschaften wurden bei ihm gedruckt, wie die von Conrad Gesner verfertigten gedruckten Verzeichnisse seiner lateinischen und jonstigen Verlagswerke anweisen, welche in den J. 1548, 1562 und 1581 unter dem Titel: „Index librorum, quos Christophorus Froschoverus Tiguri hactenus suis typis excudit“ erschienen sind. Aber das Hauptverdienst erwarb sich F. durch seine Bibeldrucke, welche durch Schönheit und Correctheit sich auszeichneten und von ihm, von groß Folio bis zu Duodez, in allen mög-",
+  "records": [
+    {
+      "name": "Christoph F.",
+      "birth_date": {
+        "year": 1519,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Neuburg bei Cetting, Baiern",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Johannes F.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ulrich Zwingli",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bullinger",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Leo Jud",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Rudolph Gualther",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bibliander",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Pellikan",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Peter Martyr",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Conrad Gesner",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Johannes Stumpf",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Johannes Fries",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 423.57189263400505,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1460,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"148\\nFroschauer.\\nauch schon. Er wird schwerlich 50, wahrscheinlich nicht viel über 40 Jahre alt geworden sein. Von ihm ist eine evangelische Umbildung der katholischen Begrüßung der Maria, des Salve regina, die er im J. 1524 zu Augsburg verfertigt haben soll, mehrfach gedruckt, unter andern in Kapp's Nachlese, 1727, I. S. 622. Er hat auch Kirchenlieder gedichtet, unter denen eine Bearbeitung des 46. Psalmes, die im J. 1529 zu Straßburg gedruckt ist und mit den Worten „Gott selbst ist unser schutz und macht“ beginnt, am bekanntesten ist; Luther's „Ein' feste Burg“, das gleichzeitig über denselben Psalm gedichtete Lied, hat das Frosch'sche freilich verdrängt. — Ob ein zu Straßburg im J. 1535 erschienenes musikalisches Werk, das von Zeitgenossen gelobt wird, und einen Johannes Frosch zum Verfasser hat, von unserem oder einem anderen F. verfasst ist, vermochte der Unterzeichnete nicht festzustellen.\\n\\nVgl. Will, Nürnbergerisches Gelehrtenlexikon, 1. u. 5. Theil. Koch, Geschichte des Kirchenlieds, 3. Aufl., 1. u. 2. Bd. Förstemann, Liber decanorum facultatis theol. acad. Viteb. Adelung.\\n\\nBertheau.\\n\\nFroschauer: Christoph F., der erste Buchdrucker der Stadt Zürich, war zu Neuburg bei Cetting in Baiern geboren, doch kann das Jahr nicht festgestellt werden. Er taucht zuerst im J. 1519 in Zürich auf, wo das alte Bürgerbuch den Eintrag hat: „Christof F. von Cetting, der Buchdrucker ist zu Bürger aufgenommen und ihm das (Bürgerrecht) geschenkt von einer Kunst wegen. Aktum Mittw. vor Martini 1519.“ Man hat angenommen, daß der Buchdrucker Johannes F., welcher von 1494 1507 zu Augsburg druckte, sein Vater gewesen sei, allein es läßt sich diese Vermuthung nicht feststellen. Ob er gleich bei seiner Niederlassung in Zürich selbständig Werke druckte, läßt sich nicht mit Bestimmtheit sagen, da sich Druckwerke mit der Jahrzahl 1519 nicht nachweisen lassen. Seine ersten Bücher tragen die Jahrzahl 1521: „Die endet sich das Büchlin der Klag des Friedens, gemacht durch den hochgeleerten Grasnum von Rotterdam, getücht durch Meister Leo Jud Bütpriester des gothnus Einjyelden, gedruckt zu Zürich durch Christophorum Froschauer. In dem Jar als man zelt nach der Geburt Christi M. D. XXI.“ 4. — „Eine nützliche underwohning eines Christenlichen Fürsten wol zu regieren, gemacht durch Grasnum von Rotterdam dem allerdurchlauchtigsten Fürsten und Herrn Carlo erwelten Idiomischen König nützlich und jruchbar allen Königen, Fürsten, Grazen u.“ Auf der Schlüßseite: „In tütich zum ersten Gedruck in der loblichen stat Zürich durch Christophorum Froschauer im jar als man zelt nach der Geburt Christi unsern lieben Herrn 1521 Jar.“ 4. F. muß ein sehr tüchtiger und geschickter Buchdrucker gewesen sein, der sein Geschäft vollkommen verstand und demgemäß auch immer mehr ausdehnte. Denn nicht allein, daß er viele Schriften von Ulrich Zwingli druckte, sondern er nahm bald auch die Schriften von anderen berühmten Theologen und Gelehrten in seinen Verlag auf, wie zum Beispiel die Werke eines Bullinger, Leo Jud, Rudolph Gualther, Bibliander, Pellikan, Peter Martyr u. Ebenso finden sich unter seinen Druck- und Verlagswerken solche von Conrad Gesner, Johannes Stumpf, Johannes Fries u. Aber auch römische und griechische Classiker, sowie eine große Anzahl kleinerer und größerer Schriften in deutscher Sprache über die verschiedenen Wissenschaften wurden bei ihm gedruckt, wie die von Conrad Gesner verfertigten gedruckten Verzeichnisse seiner lateinischen und jonstigen Verlagswerke anweisen, welche in den J. 1548, 1562 und 1581 unter dem Titel: „Index librorum, quos Christophorus Froschoverus Tiguri hactenus suis typis excudit“ erschienen sind. Aber das Hauptverdienst erwarb sich F. durch seine Bibeldrucke, welche durch Schönheit und Correctheit sich auszeichneten und von ihm, von groß Folio bis zu Duodez, in allen mög-\",\"persons\": [{\"name\": \"Christoph F.\", \"birth_date\": \"~1519\", \"birth_place\": \"Neuburg bei Cetting, Baiern\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Johannes F.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ulrich Zwingli\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bullinger\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Leo Jud\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Rudolph Gualther\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bibliander\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Pellikan\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Peter Martyr\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Conrad Gesner\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Johannes Stumpf\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Johannes Fries\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

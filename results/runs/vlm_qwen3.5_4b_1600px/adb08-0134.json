@@ -1,0 +1,53 @@
+{
+  "page_id": "adb08-0134",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "134\nFrödligh.\nquentur\". Das kaiserl. Münz- und Antikencabinet bewahrt ein in Oel gemaltes\nBildnis Frödligh's.\nVgl. Bergmann, Pflege der Kunstmait in Oesterreich im 18. Jahrh.\n(Wien 1856). Wurzbach, Biographisches Lex. Meusel, Lex. d. 1750-1800\nverstorben deutschen Schriftsteller.\nWerner.\nFrödligh: Friedrich Theodor F., geb. zu Brugg im Canton Aargau\nden 25. Febr. 1803, besuchte seit 1820 das Gymnasium in Zürich und bezog\n1822 die Universität Basel, um die Rechte zu studiren. Neben diesen wissen-\nschaftlichen Studien pflegte er sein schon früh erwachtes musikalisches Talent als\nClavierspieler und Componist. Im Frühling 1823 ging er nach Berlin, um\ndie Universitätsstudien zu vollenden, erkrankte dort in Folge des entstehenden\nKampfes zwischen dem erwähnten Verufe und der immer stärker erwachenden\nNeigung zur Musik und musste im Sommer 1824 nach Brugg zurückkehren, um\nseine Gesundheit wieder herzustellen. Nachdem er zwei Jahre dort verweilt und\nsich fast ausschließlich mit Musik beschäftigt hatte, ging er 1826 mit Unterstützung\nseiner Regierung wieder nach Berlin, um sich ganz der Kunst zu widmen. Er\nnahm theoretischen Unterricht bei Zelter und Bernhard Klein, wurde befreundet\nmit F. Mendelssohn-Bartholdy und verblieb bis 1830 in Berlin, in welchem\nJahre er als Musikdirector nach Aarau berufen wurde. Dort leitete er einen\nGesangverein, ein Dilettantenconcert, die Gesangsstunden der Stadt- und Can-\ntonschule und erstellte eine Menge Privatstunden. Als Componist entfaltete\nF. eine außerordentliche Fruchtbarkeit. Er schrieb viele Vocal- und Instrumental-\nwerke, darunter ein Weihnachts- und Passions-Oratorium, eine Fingstcantate,\nein zwölfstimmiges Miserere, den 1. Psalm für Chor und Orchester, 20 Mo-\netten, 40 Chorlieder, eine große Menge ein- und mehrstimmige Lieder, zwei\nSinfonien, einige Streichquartette, 19 Claviersonaten u. Eine so erstaunliche\nThätigkeit erschöpfte die Lebenskraft Frödligh's. Zu einem Anfall von Schwer-\nmuth ertränkte er sich am 16. Octbr. 1836 in der Aare.\nAllgemeine musikalische Zeitung, Leipzig 1837, S. 375 ff.\nFürstenau.\nFrödligh: Johann F. von Gott, Philolog und Schulmann, geb. zu\nMarkt Bissingen in Schwaben am 1. März 1780, † am 31. Jan. 1849.\nNachdem er das von Geistlichen geleitete Gymnasium und Lyceum zu Ellwangen\ndurchgemacht hatte, studirte er zuerst Theologie 1797-99 zu Tübingen, dann\nJurisprudenz 1802-4 in Landsbut; da aber auch dieses Fach seinen Reigungen\nnicht entsprach, erhielt er auf die Empfehlung eines Freundes, der seine Vorliebe\nfür sprachliche und philosophische Studien kannte, eine Lehrstelle an dem neu\norganisirten Gymnasium zu Kempton 1804. Wiewol er für das Lehrfach keine\nbesondere Vorbereitung mitbrachte und erst als Lehrer ordentlich zu lernen an-\nfing, überwand doch die Energie seines Willens alle Hindernisse und er ward ein\ntüchtiger Lehrer. 1817 wurde er an die Oberklasse nach München versetzt und\n1823 zum Rector der Anstalt (des damaligen alten, jetzigen Wilhelmus-Gymna-\nsiums) ernannt, welche Stelle er bis zu seinem Tode bekleidete. Als ein Mann\nvon Charakter, der nichts seiner Würde vergab, wusste er unter schwierigen Ver-\nhältnissen immer sein Ansehen zu behaupten. Als Lehrer war er zu trocken,\num anregend zu wirken, weil man aber seine Kenntnisse schätzte und den Ernst\nseines Strebens fühlte, entging ihm nicht die allgemeine Achtung seiner Schüler.\nImmer an sich fortbildend, verwendete er jede freie Stunde — solche hatte er\nbei kümmerlicher Besoldung und zahlreicher Familie lange Zeit nur wenige —\nzum Studium der alten Classiker, deren Heilung von übertriebenen Schäden ihm\nzu einer wahren Herzensangelegenheit wurde. Seine zahlreichen Verbesserungs-\nvorschläge zu Catullus, Phaedrus, Horatius, zur lateinischen Anthologie, Tacitus,",
+  "records": [
+    {
+      "name": "Friedrich Theodor Frödligh",
+      "birth_date": {
+        "year": 1803,
+        "month": 2,
+        "day": 25,
+        "approximate": false
+      },
+      "birth_place": "Brugg, Canton Aargau",
+      "death_date": {
+        "year": 1836,
+        "month": 10,
+        "day": 16,
+        "approximate": false
+      },
+      "death_place": "Aare",
+      "evidence": null
+    },
+    {
+      "name": "Johann Frödligh von Gott",
+      "birth_date": {
+        "year": 1780,
+        "month": 3,
+        "day": 1,
+        "approximate": false
+      },
+      "birth_place": "Markt Bissingen, Schwaben",
+      "death_date": {
+        "year": 1849,
+        "month": 1,
+        "day": 31,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 395.08913932599535,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1254,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"134\\nFrödligh.\\nquentur\\\". Das kaiserl. Münz- und Antikencabinet bewahrt ein in Oel gemaltes\\nBildnis Frödligh's.\\nVgl. Bergmann, Pflege der Kunstmait in Oesterreich im 18. Jahrh.\\n(Wien 1856). Wurzbach, Biographisches Lex. Meusel, Lex. d. 1750-1800\\nverstorben deutschen Schriftsteller.\\nWerner.\\nFrödligh: Friedrich Theodor F., geb. zu Brugg im Canton Aargau\\nden 25. Febr. 1803, besuchte seit 1820 das Gymnasium in Zürich und bezog\\n1822 die Universität Basel, um die Rechte zu studiren. Neben diesen wissen-\\nschaftlichen Studien pflegte er sein schon früh erwachtes musikalisches Talent als\\nClavierspieler und Componist. Im Frühling 1823 ging er nach Berlin, um\\ndie Universitätsstudien zu vollenden, erkrankte dort in Folge des entstehenden\\nKampfes zwischen dem erwähnten Verufe und der immer stärker erwachenden\\nNeigung zur Musik und musste im Sommer 1824 nach Brugg zurückkehren, um\\nseine Gesundheit wieder herzustellen. Nachdem er zwei Jahre dort verweilt und\\nsich fast ausschließlich mit Musik beschäftigt hatte, ging er 1826 mit Unterstützung\\nseiner Regierung wieder nach Berlin, um sich ganz der Kunst zu widmen. Er\\nnahm theoretischen Unterricht bei Zelter und Bernhard Klein, wurde befreundet\\nmit F. Mendelssohn-Bartholdy und verblieb bis 1830 in Berlin, in welchem\\nJahre er als Musikdirector nach Aarau berufen wurde. Dort leitete er einen\\nGesangverein, ein Dilettantenconcert, die Gesangsstunden der Stadt- und Can-\\ntonschule und erstellte eine Menge Privatstunden. Als Componist entfaltete\\nF. eine außerordentliche Fruchtbarkeit. Er schrieb viele Vocal- und Instrumental-\\nwerke, darunter ein Weihnachts- und Passions-Oratorium, eine Fingstcantate,\\nein zwölfstimmiges Miserere, den 1. Psalm für Chor und Orchester, 20 Mo-\\netten, 40 Chorlieder, eine große Menge ein- und mehrstimmige Lieder, zwei\\nSinfonien, einige Streichquartette, 19 Claviersonaten u. Eine so erstaunliche\\nThätigkeit erschöpfte die Lebenskraft Frödligh's. Zu einem Anfall von Schwer-\\nmuth ertränkte er sich am 16. Octbr. 1836 in der Aare.\\nAllgemeine musikalische Zeitung, Leipzig 1837, S. 375 ff.\\nFürstenau.\\nFrödligh: Johann F. von Gott, Philolog und Schulmann, geb. zu\\nMarkt Bissingen in Schwaben am 1. März 1780, † am 31. Jan. 1849.\\nNachdem er das von Geistlichen geleitete Gymnasium und Lyceum zu Ellwangen\\ndurchgemacht hatte, studirte er zuerst Theologie 1797-99 zu Tübingen, dann\\nJurisprudenz 1802-4 in Landsbut; da aber auch dieses Fach seinen Reigungen\\nnicht entsprach, erhielt er auf die Empfehlung eines Freundes, der seine Vorliebe\\nfür sprachliche und philosophische Studien kannte, eine Lehrstelle an dem neu\\norganisirten Gymnasium zu Kempton 1804. Wiewol er für das Lehrfach keine\\nbesondere Vorbereitung mitbrachte und erst als Lehrer ordentlich zu lernen an-\\nfing, überwand doch die Energie seines Willens alle Hindernisse und er ward ein\\ntüchtiger Lehrer. 1817 wurde er an die Oberklasse nach München versetzt und\\n1823 zum Rector der Anstalt (des damaligen alten, jetzigen Wilhelmus-Gymna-\\nsiums) ernannt, welche Stelle er bis zu seinem Tode bekleidete. Als ein Mann\\nvon Charakter, der nichts seiner Würde vergab, wusste er unter schwierigen Ver-\\nhältnissen immer sein Ansehen zu behaupten. Als Lehrer war er zu trocken,\\num anregend zu wirken, weil man aber seine Kenntnisse schätzte und den Ernst\\nseines Strebens fühlte, entging ihm nicht die allgemeine Achtung seiner Schüler.\\nImmer an sich fortbildend, verwendete er jede freie Stunde — solche hatte er\\nbei kümmerlicher Besoldung und zahlreicher Familie lange Zeit nur wenige —\\nzum Studium der alten Classiker, deren Heilung von übertriebenen Schäden ihm\\nzu einer wahren Herzensangelegenheit wurde. Seine zahlreichen Verbesserungs-\\nvorschläge zu Catullus, Phaedrus, Horatius, zur lateinischen Anthologie, Tacitus,\",\"persons\": [{\"name\": \"Friedrich Theodor Frödligh\", \"birth_date\": \"1803-02-25\", \"birth_place\": \"Brugg, Canton Aargau\", \"death_date\": \"1836-10-16\", \"death_place\": \"Aare\"}, {\"name\": \"Johann Frödligh von Gott\", \"birth_date\": \"1780-03-01\", \"birth_place\": \"Markt Bissingen, Schwaben\", \"death_date\": \"1849-01-31\", \"death_place\": null}]}",
+    "warnings": []
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "page_id": "adb08-0718",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "718\nGerber.\n\neigener Anschauung, sondern streng nach den Mittheilungen der alten Schriftsteller. Diese werden in ihrer Uebereinstimmung mit oder Abweichung von der Zeichnung des Soph. aufgezeigt, mit kritischen Bemerkungen begleitet, die nicht selten eigene philologische Conjecturen enthalten oder die Anderen betrachten.\nAußer den geographischen Bemerkungen finden sich auch geschichtliche Abschnitte: ein kurzer Abriss der griechischen Geschichte überhaupt, Erörterungen über Entstehung und Ausbildung der griechischen Sprache, über die Sitten der Griechen.\nBei der Beschreibung eines jeden einzelnen Landes werden die Autoren aufgeführet, die darüber geschrieben haben, nicht selten auch solche citirt, die nur handschriftlich vorhanden waren, die G. aber doch benutzt oder von deren Existenz er durch Freunde gehört hat. Bei jeder Landschaft unterscheidet er regiones, montes, flumina, urbes, insulae, die er alle einzeln durchgeht, oft mit großer Ausführlichkeit, wenn er sich auch häufig genug deswegen entschuldigt, daß er kürzer sei als die Würde des Gegenstandes erfordert.\nEndlich muß G. als Herausgeber eines historischen Werckens genannt werden: „Icones imperatorum et breves vitae atque rerum cujusque gestaram indicationes: Ausonio, Jacobo Micillo Ursino Velio authoribus“, Straßburg 1544, dem er eine Vorrede vorangeschickt hat. Das Wercken selbst, mit übermäßig schlechten Bildnissen, fügt zu dem Bilde eines jeden Kaisers (nur selten fehlen die Bilder) je drei Diftichen hinzu, von denen je eins für alle Kaiser von Urfinus Belius gesiezt ist, während die beiden übrigen bis zu Alexander Severus vom Antonius, von da an bis Ferdinand I. von Jak. Micillus herrühren.\nVgl. die sehr seltenen im Vorstehenden behandelten Schriften des G.; jener Melch, Adam, Vitae iurecons. Heid. 1620, S. 133 ff. Röhrich, Gesch. der Reform. im Elsass I. u. II. passim. Aschbach, Gesch. der Wiener Univ. II. (1878), S. 316-18. Horawik, Analekten z. Gesch. des Humanismus in Schwaben (Wien 1877), S. 49 ff., 55 ff.\nLudwig Geiger.\n\nGerber: Christian G., lutherischer Pfarrer und Schriftsteller, wurde 1660 zu Görnitz unweit Borna bei Leipzig geboren. Nachdem er 1679 zu Leipzig und 1684 zu Wittenberg, wo er auch die Magisterwürde erwarb, Theologie studirt hatte, wurde er 1685 Prediger zu Rothschönberg, 1690 zu Lockwitz in der Dresdener Inspektion und starb dasebst den 25. Mai (nicht am 24. März) 1731. Er ist Verfasser des Kirchenliedes: „Wohl dem, der Gott zum Freunde hat“. Als Schriftsteller hat er sich durch mehrere Werke bekannt gemacht, deren insonderheit eines für die deutsche Sprichwörterkunde, sowie die Sitlengeschichte des 17. Jahrhunderts bleibenden Werth behält. In diesem, welches den Titel führt: „Unerkannte Sünden der Welt . . .“ Dresden 1690. 8. (dritte Edition: 3 Thle. Dresden 1699. 8. [Weimar. Jahrbö. IV, 299]; vierte Edition ebend. 1701, 8), ergeht sich der Verfasser (S. 1267-86) über die „unschriflichen Sprichwörter“, welches Kapitel er mit den folgenden Worten einleitet: „Nun werden etliche sehr grobe und unslätige Sprichwörter folgen, da mir grauet, selbige fürzustellen, weil sie aber doch so gemein seyn, tan ich nicht für über. Die groben Säm, die von der Erbarkelt weder in Worten noch Werken nicht vil halten, pflegen zu einem Menschen, der ihren Gedanken nach zur Unzeit redet, zu sagen: Du sollt nicht eher reden, bis die Kuhe niestet, alsdem solltu sagen: Helse dir Gott, liebe Große-Mutter . . . Es kommet aber noch gröber und ärger. Viele sprechen aus Unwillen und Verachtung zu dem Rechten: Thue mir was anders: Oder recht deutsch . . .“ (vgl. Goethe's Gdh, erste Ausg. 1773). Das 24. Kapitel spricht von Stock- und Schalks-Narren, das 26. „von der Trunkenheit“ und endlich das 74. „von Entblößung der Brüste“. Vgl. über ähnliche Behandlungen sogen. gottloser Sprichwörter: C. Spangenberg, Elegantiarum veteris Adami decades sex, Gisl. 1562. 8. (München: Staatsbild., bis jetzt unbekannter erster Druck); J.\n\n",
+  "records": [
+    {
+      "name": "Gerber",
+      "birth_date": {
+        "year": 1660,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Görnitz unweit Borna bei Leipzig",
+      "death_date": {
+        "year": 1731,
+        "month": 5,
+        "day": 25,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Christian G.",
+      "birth_date": {
+        "year": 1660,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Görnitz unweit Borna bei Leipzig",
+      "death_date": {
+        "year": 1731,
+        "month": 5,
+        "day": 25,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 355.9580079430016,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1272,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"718\\nGerber.\\n\\neigener Anschauung, sondern streng nach den Mittheilungen der alten Schriftsteller. Diese werden in ihrer Uebereinstimmung mit oder Abweichung von der Zeichnung des Soph. aufgezeigt, mit kritischen Bemerkungen begleitet, die nicht selten eigene philologische Conjecturen enthalten oder die Anderen betrachten.\\nAußer den geographischen Bemerkungen finden sich auch geschichtliche Abschnitte: ein kurzer Abriss der griechischen Geschichte überhaupt, Erörterungen über Entstehung und Ausbildung der griechischen Sprache, über die Sitten der Griechen.\\nBei der Beschreibung eines jeden einzelnen Landes werden die Autoren aufgeführet, die darüber geschrieben haben, nicht selten auch solche citirt, die nur handschriftlich vorhanden waren, die G. aber doch benutzt oder von deren Existenz er durch Freunde gehört hat. Bei jeder Landschaft unterscheidet er regiones, montes, flumina, urbes, insulae, die er alle einzeln durchgeht, oft mit großer Ausführlichkeit, wenn er sich auch häufig genug deswegen entschuldigt, daß er kürzer sei als die Würde des Gegenstandes erfordert.\\nEndlich muß G. als Herausgeber eines historischen Werckens genannt werden: „Icones imperatorum et breves vitae atque rerum cujusque gestaram indicationes: Ausonio, Jacobo Micillo Ursino Velio authoribus“, Straßburg 1544, dem er eine Vorrede vorangeschickt hat. Das Wercken selbst, mit übermäßig schlechten Bildnissen, fügt zu dem Bilde eines jeden Kaisers (nur selten fehlen die Bilder) je drei Diftichen hinzu, von denen je eins für alle Kaiser von Urfinus Belius gesiezt ist, während die beiden übrigen bis zu Alexander Severus vom Antonius, von da an bis Ferdinand I. von Jak. Micillus herrühren.\\nVgl. die sehr seltenen im Vorstehenden behandelten Schriften des G.; jener Melch, Adam, Vitae iurecons. Heid. 1620, S. 133 ff. Röhrich, Gesch. der Reform. im Elsass I. u. II. passim. Aschbach, Gesch. der Wiener Univ. II. (1878), S. 316-18. Horawik, Analekten z. Gesch. des Humanismus in Schwaben (Wien 1877), S. 49 ff., 55 ff.\\nLudwig Geiger.\\n\\nGerber: Christian G., lutherischer Pfarrer und Schriftsteller, wurde 1660 zu Görnitz unweit Borna bei Leipzig geboren. Nachdem er 1679 zu Leipzig und 1684 zu Wittenberg, wo er auch die Magisterwürde erwarb, Theologie studirt hatte, wurde er 1685 Prediger zu Rothschönberg, 1690 zu Lockwitz in der Dresdener Inspektion und starb dasebst den 25. Mai (nicht am 24. März) 1731. Er ist Verfasser des Kirchenliedes: „Wohl dem, der Gott zum Freunde hat“. Als Schriftsteller hat er sich durch mehrere Werke bekannt gemacht, deren insonderheit eines für die deutsche Sprichwörterkunde, sowie die Sitlengeschichte des 17. Jahrhunderts bleibenden Werth behält. In diesem, welches den Titel führt: „Unerkannte Sünden der Welt . . .“ Dresden 1690. 8. (dritte Edition: 3 Thle. Dresden 1699. 8. [Weimar. Jahrbö. IV, 299]; vierte Edition ebend. 1701, 8), ergeht sich der Verfasser (S. 1267-86) über die „unschriflichen Sprichwörter“, welches Kapitel er mit den folgenden Worten einleitet: „Nun werden etliche sehr grobe und unslätige Sprichwörter folgen, da mir grauet, selbige fürzustellen, weil sie aber doch so gemein seyn, tan ich nicht für über. Die groben Säm, die von der Erbarkelt weder in Worten noch Werken nicht vil halten, pflegen zu einem Menschen, der ihren Gedanken nach zur Unzeit redet, zu sagen: Du sollt nicht eher reden, bis die Kuhe niestet, alsdem solltu sagen: Helse dir Gott, liebe Große-Mutter . . . Es kommet aber noch gröber und ärger. Viele sprechen aus Unwillen und Verachtung zu dem Rechten: Thue mir was anders: Oder recht deutsch . . .“ (vgl. Goethe's Gdh, erste Ausg. 1773). Das 24. Kapitel spricht von Stock- und Schalks-Narren, das 26. „von der Trunkenheit“ und endlich das 74. „von Entblößung der Brüste“. Vgl. über ähnliche Behandlungen sogen. gottloser Sprichwörter: C. Spangenberg, Elegantiarum veteris Adami decades sex, Gisl. 1562. 8. (München: Staatsbild., bis jetzt unbekannter erster Druck); J.\\n\\n\", \"persons\": [{\"name\": \"Gerber\", \"birth_date\": \"~1660\", \"birth_place\": \"Görnitz unweit Borna bei Leipzig\", \"death_date\": \"1731-05-25\", \"death_place\": null}, {\"name\": \"Christian G.\", \"birth_date\": \"~1660\", \"birth_place\": \"Görnitz unweit Borna bei Leipzig\", \"death_date\": \"1731-05-25\", \"death_place\": null}]}",
+    "warnings": []
+  }
+}

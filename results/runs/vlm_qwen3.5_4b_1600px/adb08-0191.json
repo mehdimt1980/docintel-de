@@ -1,0 +1,101 @@
+{
+  "page_id": "adb08-0191",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Fußting — Fußting.\n191\nVerfassers stärker als in dem gedruckten Werk sich auspricht, befinden sich auf\nder Göttinger Bibliothek.\nNeuer Nekrolog der Deutschen, 1838. Wagenmann.\nFußting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am\n6. Septbr. 1668, trat am letztgenannten Orte 1629 in den Benedictinervorden,\nlegte ein Jahr später die Gelübde ab und empfing 1635 die Priesterweihe. Er\nhatte nachweislich nur das Amt eines Kellners, dann ungefähr ein Jahr\nlang das Confessariat in dem Benedictineskloster auf dem Gertrudenberge bei\nÖsnabrück bekleidet, als er nach dem Tode seines Abtes Herman zur Geist am\n29. März 1651 die Würde des Abts erlangte, in welche er zu Münster durch den\nBischof Christoph Bernard v. Galen eingeweiht wurde. F. hat mit löblicher Gewandtheit\ndas Steuer des Klosters als Religiose wie als Ökonom geführt und sich vor\nanderen Würdenträgern namentlich dadurch ausgezeichnet, daß er die Geschichte\nLiesborns und einiger ihm untergeordneter Frauenklöster beschrieb — ein histo-\nrisches Streben, wozu ihm in Münster vielleicht die Arbeiten des Domdechanten\nvon Mallinkrodt und das welthistorische Treiben der Gesandten, welche zu\nMünster und Ösnabrück den westfälischen Frieden vorbereiteten, näheren Anlaß\ngab. Die bis 1522 reichende Klosterchronik Liesborns hat er in den „Memora-\nbilia Liesbornensia“ (Ms.) selbständig bis zu seinem Regierungsantritte fort-\ngesetzt, die früheren Zeiten zwar an dem Faden der älteren Chroniken behandelt,\njedoch mit so vielen neuen Zufügen aus Urkunden und Handschriften, daß auch\nder diesseitige Theil einen gewissen originalen Worth beansprucht. Ohne Frage\nstammen von seiner Hand auch die chronikalen Beschreibungen der Benedictineskloster\nNeberwasser und Hegidii zu Münster, Vinnenberg bei Barendorf und\nWietmarschen im Bentheim'schen, welche um 1732 P. Wolfgang Zurnmühlen,\nein Anverwandter des gelehrten Scholasters Rünning, fast wörtlich in die\n„Descriptiones Abbatiarum Liesborn, Marienfeldt, Ueberwasser, Sanct-Nien,\nVinnenberg et Wittmarschen . . .“ (Ms.) übernahm. Während er für Binnen-\nberg über eine chronologische Anzahlung der Aebtissinnen, bei Wietmarschen über\ndie Stiftung und Stiftungsurkunde nicht hinauskommt, hat er bei allen übrigen\nKlöstern den Stoff nach den Regierungsjahren der Abte und Aebtissinnen ab-\ngetheilt und mit Ausschleibung der politischen Elemente namentlich die Cultur,\nden geistlichen und säcularen Zustand berücksichtigt, rechtsorts Urkunden, glaub-\nhafte Randbemerkungen zu den älteren Chroniken und vorgefundene historische\nAufzeichnungen in seine Darstellung aufgenommen, so in die Memorabilia eine\n„Relatio de reliquis Liesbornae venerandis“ und zum Leben seines Vorgängers\nHermann dessen geschichtliche Notata über die Klostermühlen. Außerdem tragen\ndie Bücher und diplomatischen Schriften des Klosters so treffende Erläuterungen\nund Bemerkungen von seiner Hand, daß man ihn unbedingt zu den gründlichsten\nHistoriographen desselben zählen muß.\nVgl. meine Chroniken des Klosters Liesborn 1866, S. 68 ff., 76 ff.\nNordhoff.\nFußting: Wilhelm F., Botaniker, geb. am 18. Juli 1839 zu Münster\nin Westfalen, gest. ebendaselbst am 17. Novbr. 1870, Sohn des Justizathes\nEdmund F. Nach Absolvirung des Gymnasiums seiner Vaterstadt bezog er die\nUniversität Bonn, um Rechtswissenschaft zu studiren, wandte sich aber bald ganz\nder früher mit Vorliebe nebenher getriebenen Botanik zu. Seine weitere wissen-\nschaftliche Ausbildung fand er an der Akademie zu Münster und besonders an\nden Universitäten München und Berlin. An letzterer erworb er sich am 9. Aug.\n1865 mit der werthvollen Abhandlung „De nonnullis apothecii lichenum evol-\nvendi rationibus“ den philosophischen Doctorgrad. In den Jahren 1867 und\n1868 veröffentlichte er in der botanischen Zeitung zwei Abhandlungen: „Zur",
+  "records": [
+    {
+      "name": "Fußting, Georg F.",
+      "birth_date": {
+        "year": 1610,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Münster",
+      "death_date": {
+        "year": 1668,
+        "month": 9,
+        "day": 6,
+        "approximate": false
+      },
+      "death_place": "Liesborn",
+      "evidence": null
+    },
+    {
+      "name": "Herman",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Christoph Bernard v. Galen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Mallinkrodt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Wolfgang Zurnmühlen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Rünning",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Hermann",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Fußting, Wilhelm F.",
+      "birth_date": {
+        "year": 1839,
+        "month": 7,
+        "day": 18,
+        "approximate": false
+      },
+      "birth_place": "Münster",
+      "death_date": {
+        "year": 1870,
+        "month": 11,
+        "day": 17,
+        "approximate": false
+      },
+      "death_place": "Münster",
+      "evidence": null
+    }
+  ],
+  "latency_s": 414.7214278179963,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1403,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Fußting — Fußting.\\n191\\nVerfassers stärker als in dem gedruckten Werk sich auspricht, befinden sich auf\\nder Göttinger Bibliothek.\\nNeuer Nekrolog der Deutschen, 1838. Wagenmann.\\nFußting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am\\n6. Septbr. 1668, trat am letztgenannten Orte 1629 in den Benedictinervorden,\\nlegte ein Jahr später die Gelübde ab und empfing 1635 die Priesterweihe. Er\\nhatte nachweislich nur das Amt eines Kellners, dann ungefähr ein Jahr\\nlang das Confessariat in dem Benedictineskloster auf dem Gertrudenberge bei\\nÖsnabrück bekleidet, als er nach dem Tode seines Abtes Herman zur Geist am\\n29. März 1651 die Würde des Abts erlangte, in welche er zu Münster durch den\\nBischof Christoph Bernard v. Galen eingeweiht wurde. F. hat mit löblicher Gewandtheit\\ndas Steuer des Klosters als Religiose wie als Ökonom geführt und sich vor\\nanderen Würdenträgern namentlich dadurch ausgezeichnet, daß er die Geschichte\\nLiesborns und einiger ihm untergeordneter Frauenklöster beschrieb — ein histo-\\nrisches Streben, wozu ihm in Münster vielleicht die Arbeiten des Domdechanten\\nvon Mallinkrodt und das welthistorische Treiben der Gesandten, welche zu\\nMünster und Ösnabrück den westfälischen Frieden vorbereiteten, näheren Anlaß\\ngab. Die bis 1522 reichende Klosterchronik Liesborns hat er in den „Memora-\\nbilia Liesbornensia“ (Ms.) selbständig bis zu seinem Regierungsantritte fort-\\ngesetzt, die früheren Zeiten zwar an dem Faden der älteren Chroniken behandelt,\\njedoch mit so vielen neuen Zufügen aus Urkunden und Handschriften, daß auch\\nder diesseitige Theil einen gewissen originalen Worth beansprucht. Ohne Frage\\nstammen von seiner Hand auch die chronikalen Beschreibungen der Benedictineskloster\\nNeberwasser und Hegidii zu Münster, Vinnenberg bei Barendorf und\\nWietmarschen im Bentheim'schen, welche um 1732 P. Wolfgang Zurnmühlen,\\nein Anverwandter des gelehrten Scholasters Rünning, fast wörtlich in die\\n„Descriptiones Abbatiarum Liesborn, Marienfeldt, Ueberwasser, Sanct-Nien,\\nVinnenberg et Wittmarschen . . .“ (Ms.) übernahm. Während er für Binnen-\\nberg über eine chronologische Anzahlung der Aebtissinnen, bei Wietmarschen über\\ndie Stiftung und Stiftungsurkunde nicht hinauskommt, hat er bei allen übrigen\\nKlöstern den Stoff nach den Regierungsjahren der Abte und Aebtissinnen ab-\\ngetheilt und mit Ausschleibung der politischen Elemente namentlich die Cultur,\\nden geistlichen und säcularen Zustand berücksichtigt, rechtsorts Urkunden, glaub-\\nhafte Randbemerkungen zu den älteren Chroniken und vorgefundene historische\\nAufzeichnungen in seine Darstellung aufgenommen, so in die Memorabilia eine\\n„Relatio de reliquis Liesbornae venerandis“ und zum Leben seines Vorgängers\\nHermann dessen geschichtliche Notata über die Klostermühlen. Außerdem tragen\\ndie Bücher und diplomatischen Schriften des Klosters so treffende Erläuterungen\\nund Bemerkungen von seiner Hand, daß man ihn unbedingt zu den gründlichsten\\nHistoriographen desselben zählen muß.\\nVgl. meine Chroniken des Klosters Liesborn 1866, S. 68 ff., 76 ff.\\nNordhoff.\\nFußting: Wilhelm F., Botaniker, geb. am 18. Juli 1839 zu Münster\\nin Westfalen, gest. ebendaselbst am 17. Novbr. 1870, Sohn des Justizathes\\nEdmund F. Nach Absolvirung des Gymnasiums seiner Vaterstadt bezog er die\\nUniversität Bonn, um Rechtswissenschaft zu studiren, wandte sich aber bald ganz\\nder früher mit Vorliebe nebenher getriebenen Botanik zu. Seine weitere wissen-\\nschaftliche Ausbildung fand er an der Akademie zu Münster und besonders an\\nden Universitäten München und Berlin. An letzterer erworb er sich am 9. Aug.\\n1865 mit der werthvollen Abhandlung „De nonnullis apothecii lichenum evol-\\nvendi rationibus“ den philosophischen Doctorgrad. In den Jahren 1867 und\\n1868 veröffentlichte er in der botanischen Zeitung zwei Abhandlungen: „Zur\", \"persons\": [{\"name\": \"Fußting, Georg F.\", \"birth_date\": \"~1610\", \"birth_place\": \"Münster\", \"death_date\": \"1668-09-06\", \"death_place\": \"Liesborn\"}, {\"name\": \"Herman\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Christoph Bernard v. Galen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Mallinkrodt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Wolfgang Zurnmühlen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Rünning\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Hermann\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Fußting, Wilhelm F.\", \"birth_date\": \"1839-07-18\", \"birth_place\": \"Münster\", \"death_date\": \"1870-11-17\", \"death_place\": \"Münster\"}]}",
+    "warnings": []
+  }
+}

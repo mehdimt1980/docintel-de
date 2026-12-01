@@ -120,6 +120,11 @@ At review, every page's records were kept exactly as the rules drafted them
 the rules' output on the ground-truth text; see the README for what that means
 for the field scores.
 
+Known gap: on 13 pages the subject of a biography has a birth stated in the
+text but no record, because the rules missed its word order: pages 83, 140,
+148, 213, 372, 405, 416, 418, 453, 551, 600, 671 and 718. They need a second
+review before the field scores can be read as accuracy.
+
 The data set has 40 pages. The rules that pre-fill the field drafts were written
 from the first 5 pages (209, 298, 528, 538, 566) and not tuned on the other 35,
 so those 35 measure how the rules carry over to unseen pages. On the 35 they

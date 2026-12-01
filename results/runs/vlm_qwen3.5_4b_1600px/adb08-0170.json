@@ -1,0 +1,141 @@
+{
+  "page_id": "adb08-0170",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "170\nFuchs.\nländisch, spanisch rc. übersekt. — F. hatte eine neue und erweiterte Ausgabe\ndieser Schrift vorbereitet, kam aber nicht zur Veröffentlichung derselben, da er\nvor erfolgtem Abdruck der Holzschnitte starb. Ueber den Verbleib des Manu-\nscripts ist nichts bekannt geworden, die in Holz geschnittenen Formen wurden\nzerstreut; ein Theil derselben blieb in Tübingen, wo er vielleicht noch jetzt auf-\nbewahrt wird, ein anderer soll, wie Haller mittheilt, in den Besitz von Gessner,\neinem Freunde von F., gekommen sein. Die Leistungen von F. fanden schon\nzu seinen Lebzeiten eine hohe Anerkennung; er ist der erste deutsche medicinische\nGelehrte, der einen Ruf nach dem Auslande (nach Pisa) erhalten hat, der Kaiser\nKarl erhob ihn, ohne daß er selbst hierzu irgend einen Schritt gethan hatte,\nin den Adelsstand. Die dankbare Nachwelt hat seinen Namen in der Botanik\nin der Gattung „Fuchsia“ vereignet und ihm einen ehrenvollen Platz unter den\n„Vätern der deutschen Pflanzenkunde“ eingeräumt.\nUeber sein Leben vgl. Geo. Hixler, Oratio de vita et morte D. L.\nFuchsi. Tubing. 1566. — Adam, Vita germanor. medicor. p. 172. —\nNicron, Mém. pour servir à l’hist. des hommes illustre. etc. T. XVIII. p. 214.\n— Joh. Voigt, Briefwechsel der berühmtesten Gelehrten des Zeitalters der\nReformation mit Herzog Albrecht von Preußen. Königsb. 1841. S. 260.\n— Ueber seine Leistungen in der Botanik vgl. Meyer, Geschichte der Botanik.\nBd. IV. S. 309. Rgsb. 1857.\nA. Hirsch.\nFuchs: Paul v. F., geb. am 15. Dec. 1640 zu Stettin, gest. am 7. Aug.\n1704 auf seinem Gute Malchow bei Berlin, ein preußischer Staatsmann. Einer\nangesehenen Familie Stettins entsprossen — sein Vater war dort Prediger zu\nSt. Jacobi, sein mütterlicher Großvater Paul Friedeborn, Bürgermeister und\nVerfasser einer Geschichte der Stadt, sein Oheim Paul Friedeborn stand seit\n1646 im Dienste der Kurfürstin Louise Henriette — erworb sich Paul v. F.\nauf dem Gymnasium zu Stettin und auf den Universitäten Greifswald, Helm-\nstadt, Jena, Leyden und Franeker sowie auf den zwischen oder nach den Studien-\njahren nach England und Frankreich unternommenen Reisen vielseitige litterarische\nKenntnisse und praktische Anschauungen, welche er zunächst für die Jurisprudenz\nverwethete. Schon in Leyden 21 Jahre alt verfaßte er juristische Tabellen in\nlateinischer Sprache, welche später 1671 von ihm mit einer Paraphrase der\nJustinianischen Institutionen verbunden in mehreren Auflagen als eine systema-\ntische Darstellung der Rechtslehren Verbreitung fanden. Diese litterarische\nThätigkeit und der Ruf seiner Rednereabe unterstützt durch die Gunst des\nOberpräsidenten Otto von Schwerin verschafften ihm, nachdem er eine kurze\nZeit in Berlin als Advokat beim Hof- und Kammergericht thätig gewesen war,\n1667 die Stelle eines ordentlichen Professors an der Universität Duisburg, wo\ner drei Jahre neben seinem Amte als hervorragendes Mitglied des dortigen\nPresbyteriums den Interessen der Reformirten und ihrer in Frankreich verfolgten\nGlaubensbrüder, aus deren Mitte er seine erste Gemahlin erwählt hatte, beson-\ndere Aufmerksamkeit zuwandte. Vom Kurfürsten 1670 als Geheimsekretär nach\nBerlin in den höheren Staatsdienst gezogen, machte er sich 1672 durch eine unter\ndem Namen Sincerus Germanus veröffentlichte Flugtschrift, in welcher er die\nvom Kurfürsten zur Rettung Hollands ergriffene Politik rechtfertigte, als Publieist\nehrenvoll bekannt und stieg bei wachsender Anerkennung seiner Leistungen 1679 zum\nHofrath und schließlich am 4. Sept. 1682 zum wirklichen Geheimen Rathe, als welcher\ner sich bis nahe an seinen Tod (1702) in der dauernden Gunst des großen Kurfürsten\nund seines Nachfolgers behauptete. Die Mitglieder des brandenburgischen Geheime-\nrathes, bestimmt den Kurfürsten in seinen Regierungshandlungen sowohl in ihrer\nGesammtheit als einzeln als Rathgeber und oberste Verwalter der verschiede-\ndensten Dienstzweige zu unterstützen, waren nicht wie die späteren Minister einem",
+  "records": [
+    {
+      "name": "Fuchs",
+      "birth_date": {
+        "year": 1640,
+        "month": 12,
+        "day": 15,
+        "approximate": true
+      },
+      "birth_place": "Stettin",
+      "death_date": {
+        "year": 1704,
+        "month": 8,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": "Malchow",
+      "evidence": null
+    },
+    {
+      "name": "Gessner",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Fuchsii",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Adam",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Nicron",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Voigt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Meyer",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Hirsch",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Paul v. F.",
+      "birth_date": {
+        "year": 1640,
+        "month": 12,
+        "day": 15,
+        "approximate": true
+      },
+      "birth_place": "Stettin",
+      "death_date": {
+        "year": 1704,
+        "month": 8,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": "Malchow",
+      "evidence": null
+    },
+    {
+      "name": "Otto von Schwerin",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Louise Henriette",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Paul Friedeborn",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Sincerus Germanus",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 440.255032604,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1579,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"170\\nFuchs.\\nländisch, spanisch rc. übersekt. — F. hatte eine neue und erweiterte Ausgabe\\ndieser Schrift vorbereitet, kam aber nicht zur Veröffentlichung derselben, da er\\nvor erfolgtem Abdruck der Holzschnitte starb. Ueber den Verbleib des Manu-\\nscripts ist nichts bekannt geworden, die in Holz geschnittenen Formen wurden\\nzerstreut; ein Theil derselben blieb in Tübingen, wo er vielleicht noch jetzt auf-\\nbewahrt wird, ein anderer soll, wie Haller mittheilt, in den Besitz von Gessner,\\neinem Freunde von F., gekommen sein. Die Leistungen von F. fanden schon\\nzu seinen Lebzeiten eine hohe Anerkennung; er ist der erste deutsche medicinische\\nGelehrte, der einen Ruf nach dem Auslande (nach Pisa) erhalten hat, der Kaiser\\nKarl erhob ihn, ohne daß er selbst hierzu irgend einen Schritt gethan hatte,\\nin den Adelsstand. Die dankbare Nachwelt hat seinen Namen in der Botanik\\nin der Gattung „Fuchsia“ vereignet und ihm einen ehrenvollen Platz unter den\\n„Vätern der deutschen Pflanzenkunde“ eingeräumt.\\nUeber sein Leben vgl. Geo. Hixler, Oratio de vita et morte D. L.\\nFuchsi. Tubing. 1566. — Adam, Vita germanor. medicor. p. 172. —\\nNicron, Mém. pour servir à l’hist. des hommes illustre. etc. T. XVIII. p. 214.\\n— Joh. Voigt, Briefwechsel der berühmtesten Gelehrten des Zeitalters der\\nReformation mit Herzog Albrecht von Preußen. Königsb. 1841. S. 260.\\n— Ueber seine Leistungen in der Botanik vgl. Meyer, Geschichte der Botanik.\\nBd. IV. S. 309. Rgsb. 1857.\\nA. Hirsch.\\nFuchs: Paul v. F., geb. am 15. Dec. 1640 zu Stettin, gest. am 7. Aug.\\n1704 auf seinem Gute Malchow bei Berlin, ein preußischer Staatsmann. Einer\\nangesehenen Familie Stettins entsprossen — sein Vater war dort Prediger zu\\nSt. Jacobi, sein mütterlicher Großvater Paul Friedeborn, Bürgermeister und\\nVerfasser einer Geschichte der Stadt, sein Oheim Paul Friedeborn stand seit\\n1646 im Dienste der Kurfürstin Louise Henriette — erworb sich Paul v. F.\\nauf dem Gymnasium zu Stettin und auf den Universitäten Greifswald, Helm-\\nstadt, Jena, Leyden und Franeker sowie auf den zwischen oder nach den Studien-\\njahren nach England und Frankreich unternommenen Reisen vielseitige litterarische\\nKenntnisse und praktische Anschauungen, welche er zunächst für die Jurisprudenz\\nverwethete. Schon in Leyden 21 Jahre alt verfaßte er juristische Tabellen in\\nlateinischer Sprache, welche später 1671 von ihm mit einer Paraphrase der\\nJustinianischen Institutionen verbunden in mehreren Auflagen als eine systema-\\ntische Darstellung der Rechtslehren Verbreitung fanden. Diese litterarische\\nThätigkeit und der Ruf seiner Rednereabe unterstützt durch die Gunst des\\nOberpräsidenten Otto von Schwerin verschafften ihm, nachdem er eine kurze\\nZeit in Berlin als Advokat beim Hof- und Kammergericht thätig gewesen war,\\n1667 die Stelle eines ordentlichen Professors an der Universität Duisburg, wo\\ner drei Jahre neben seinem Amte als hervorragendes Mitglied des dortigen\\nPresbyteriums den Interessen der Reformirten und ihrer in Frankreich verfolgten\\nGlaubensbrüder, aus deren Mitte er seine erste Gemahlin erwählt hatte, beson-\\ndere Aufmerksamkeit zuwandte. Vom Kurfürsten 1670 als Geheimsekretär nach\\nBerlin in den höheren Staatsdienst gezogen, machte er sich 1672 durch eine unter\\ndem Namen Sincerus Germanus veröffentlichte Flugtschrift, in welcher er die\\nvom Kurfürsten zur Rettung Hollands ergriffene Politik rechtfertigte, als Publieist\\nehrenvoll bekannt und stieg bei wachsender Anerkennung seiner Leistungen 1679 zum\\nHofrath und schließlich am 4. Sept. 1682 zum wirklichen Geheimen Rathe, als welcher\\ner sich bis nahe an seinen Tod (1702) in der dauernden Gunst des großen Kurfürsten\\nund seines Nachfolgers behauptete. Die Mitglieder des brandenburgischen Geheime-\\nrathes, bestimmt den Kurfürsten in seinen Regierungshandlungen sowohl in ihrer\\nGesammtheit als einzeln als Rathgeber und oberste Verwalter der verschiede-\\ndensten Dienstzweige zu unterstützen, waren nicht wie die späteren Minister einem\", \"persons\": [{\"name\": \"Fuchs\", \"birth_date\": \"~1640-12-15\", \"birth_place\": \"Stettin\", \"death_date\": \"1704-08-07\", \"death_place\": \"Malchow\"}, {\"name\": \"Gessner\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Fuchsii\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Adam\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Nicron\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Voigt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Meyer\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Hirsch\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Paul v. F.\", \"birth_date\": \"~1640-12-15\", \"birth_place\": \"Stettin\", \"death_date\": \"1704-08-07\", \"death_place\": \"Malchow\"}, {\"name\": \"Otto von Schwerin\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Louise Henriette\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Paul Friedeborn\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Sincerus Germanus\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

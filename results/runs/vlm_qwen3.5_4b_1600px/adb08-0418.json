@@ -1,0 +1,83 @@
+{
+  "page_id": "adb08-0418",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "418\nGaubisch.\n\ntabilitätslehre, ohne jedoch zu einer Vermittlung aller dieser Grundsätze zu\ngelangen; mit seinen Erläuterungen und Erklärungen bewegte er sich zumeist auf\nder Oberfläche, so daß die inneren Unklarheiten und Widersprüche verdeckt blieben,\nund somit wußte er dem Ganzen den Schein einer Abrundung und Vollendung\nzu geben, der um so bestechender auf die Masse wirkte, als der Verfaßer allen\nSchulen und Richtungen Rechnung getragen hatte. So erfreute sich diese Arbeit\ngroßen Beifalls und ist für Jahrzehnte das geschätzteste Werk über allgemeine\nPathologie geblieben. — Von seinen übrigen Arbeiten (ein vollständiges Ver-\nzeichnis derselben findet sich in Biographie médicale IV. p 358) sind eine kleine\nAbhandlung über den Einfluss körperlicher Leiden auf die Seele („De regimen\nmontis quod medicorum est.“ Sermon I. II. Leyd. 1747. 1764), chemisch-\npharmacologische Untersuchungen über Meerwasser und einige andere Heilmittel\n(in Adversar. varii argumenti liber, Leyd. 1771. Deutsch Jena 1772) und\neine lateinische Uebersetzung der Bibel der Natur von Swammerdam (Lugd. 1737\nin 2 Voll.) erwähnenswerth.\n\nUeber sein Leben vgl. Jan Kleeland, Oratio qua memoria II. D. Gaubii . .\ncommendatur. Harderovici 1792. Deutsch Stendal 1794.\nA. Hirsch.\n\nGaubisch (Subijius): Urban G., wurde zu Ortrand in Sachsen, im\nKreise der Stadt Meißen 1502 geboren. Sein Vater hieß Alexius G.; seine\nEltern hielten ihn zu fleißigem Schulbesuch an, da aber der Vater früh krank,\nfah sich die Mutter bald genöthigt ihren Sohn in das Augustinerkloster zu\nHain zu thun, wo er bis 1539 blieb. Um diese Zeit fing die Reformation zu\nMeißen an und G. floh mit einem anderen Ordensbruder aus dem Kloster. Da\nfügte es sich, daß Luther ihn kennen lernte und ihn mit nach Leipzig nahm. Hier\ntrat G. auf Luthers Veranlassung in die Druckerei von Jacob Berwald (J. Bd. II\nS. 554) ein, um die Buchdruckerkunst kennen zu lernen. Er begriff diese Kunst\nsehr bald und ging, nachdem er sie vollständig ausüben gelernt hatte, auf Reisen.\nUm die Zeit der Magdeburgischen Belagerung, also im J. 1551, verließ G.\nsich wieder nach Leipzig, wo er von 1551—55 druckte, und seines Lehrherren\nJacob Berwald's Schwägerin, Margarethe Niedersteter, ehelichte. Bald darauf\nerhielt er einen Ruf vom Grafen und Herren von Mansfeld, sich nach Eisleben\nzu begeben und dort eine Buchdruckerei zu errichten. Unterdessen war seine erste\nFrau gestorben und er heirathete im J. 1566 eine Tochter des Simon Gahmann,\neines Rathes der Stadt Ortrand, seiner Geburtsstadt. Aus diesen beiden Ehe\nhatte er 9 Söhne und 4 Töchter. Hier in Eisleben blühte seine Buchdruckerei\nganz besonders. Er druckte unter Anderem die beiden ersten Theile der Gesamt-\nausgabe von Luthers Schriften (1564. 1565), sowie 1566 die erste Ausgabe\nvon Luthers Tischreden. Schon bei Lebzeiten übergab er seine Buchdruckerei an\nseinen Sohn Jacob. Auch zu Halle a./S. hatte er um das J. 1578 eine\nFiliadruckerei errichtet, doch scheinen aus derselben keine bedeutenden Werke\nhervorgegangen zu sein, auch hat sie nicht lange bestanden. Nach dem Augs-\nburger Meßkatalog, Herbstverzeichnis 1578 ist aufgeführt: „Deß heiligen Kate-\nchismi oder Layen Bibel, nuh und hoheit. Auf den Geistreichen Büchern D.\nMartini Lutheri des Manes Gottes, in Frage und Antwort verfasst durch M.\nConradum Porta, Pfarrheren zu Eisleben. 8. zu Hall in Sachsen bey Urban\nGaubisch. 1578.“ Er starb im 90. Jahre seines Alters im J. 1592 hoch\ngesachtet und geehrt.\n\nVgl. Gessner, Buchdruckerkunst I, S. 97. 98. Falkenstein, Geschichte\nder Buchdruckerkunst, S. 182. Schleupner, Leichenpredigt u. Schwetschke,\nBuchdruckergeschichte von Halle, S. 50, 51.",
+  "records": [
+    {
+      "name": "Urban G.",
+      "birth_date": {
+        "year": 1502,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": "Ortrand in Sachsen, im Kreise der Stadt Meißen",
+      "death_date": {
+        "year": 1592,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Alexius G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Luther",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Jacob Berwald",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Margarethe Niedersteter",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Graf und Herren von Mansfeld",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Simon Gahmann",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 615.4604201729962,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1394,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"418\\nGaubisch.\\n\\ntabilitätslehre, ohne jedoch zu einer Vermittlung aller dieser Grundsätze zu\\ngelangen; mit seinen Erläuterungen und Erklärungen bewegte er sich zumeist auf\\nder Oberfläche, so daß die inneren Unklarheiten und Widersprüche verdeckt blieben,\\nund somit wußte er dem Ganzen den Schein einer Abrundung und Vollendung\\nzu geben, der um so bestechender auf die Masse wirkte, als der Verfaßer allen\\nSchulen und Richtungen Rechnung getragen hatte. So erfreute sich diese Arbeit\\ngroßen Beifalls und ist für Jahrzehnte das geschätzteste Werk über allgemeine\\nPathologie geblieben. — Von seinen übrigen Arbeiten (ein vollständiges Ver-\\nzeichnis derselben findet sich in Biographie médicale IV. p 358) sind eine kleine\\nAbhandlung über den Einfluss körperlicher Leiden auf die Seele („De regimen\\nmontis quod medicorum est.“ Sermon I. II. Leyd. 1747. 1764), chemisch-\\npharmacologische Untersuchungen über Meerwasser und einige andere Heilmittel\\n(in Adversar. varii argumenti liber, Leyd. 1771. Deutsch Jena 1772) und\\neine lateinische Uebersetzung der Bibel der Natur von Swammerdam (Lugd. 1737\\nin 2 Voll.) erwähnenswerth.\\n\\nUeber sein Leben vgl. Jan Kleeland, Oratio qua memoria II. D. Gaubii . .\\ncommendatur. Harderovici 1792. Deutsch Stendal 1794.\\nA. Hirsch.\\n\\nGaubisch (Subijius): Urban G., wurde zu Ortrand in Sachsen, im\\nKreise der Stadt Meißen 1502 geboren. Sein Vater hieß Alexius G.; seine\\nEltern hielten ihn zu fleißigem Schulbesuch an, da aber der Vater früh krank,\\nfah sich die Mutter bald genöthigt ihren Sohn in das Augustinerkloster zu\\nHain zu thun, wo er bis 1539 blieb. Um diese Zeit fing die Reformation zu\\nMeißen an und G. floh mit einem anderen Ordensbruder aus dem Kloster. Da\\nfügte es sich, daß Luther ihn kennen lernte und ihn mit nach Leipzig nahm. Hier\\ntrat G. auf Luthers Veranlassung in die Druckerei von Jacob Berwald (J. Bd. II\\nS. 554) ein, um die Buchdruckerkunst kennen zu lernen. Er begriff diese Kunst\\nsehr bald und ging, nachdem er sie vollständig ausüben gelernt hatte, auf Reisen.\\nUm die Zeit der Magdeburgischen Belagerung, also im J. 1551, verließ G.\\nsich wieder nach Leipzig, wo er von 1551—55 druckte, und seines Lehrherren\\nJacob Berwald's Schwägerin, Margarethe Niedersteter, ehelichte. Bald darauf\\nerhielt er einen Ruf vom Grafen und Herren von Mansfeld, sich nach Eisleben\\nzu begeben und dort eine Buchdruckerei zu errichten. Unterdessen war seine erste\\nFrau gestorben und er heirathete im J. 1566 eine Tochter des Simon Gahmann,\\neines Rathes der Stadt Ortrand, seiner Geburtsstadt. Aus diesen beiden Ehe\\nhatte er 9 Söhne und 4 Töchter. Hier in Eisleben blühte seine Buchdruckerei\\nganz besonders. Er druckte unter Anderem die beiden ersten Theile der Gesamt-\\nausgabe von Luthers Schriften (1564. 1565), sowie 1566 die erste Ausgabe\\nvon Luthers Tischreden. Schon bei Lebzeiten übergab er seine Buchdruckerei an\\nseinen Sohn Jacob. Auch zu Halle a./S. hatte er um das J. 1578 eine\\nFiliadruckerei errichtet, doch scheinen aus derselben keine bedeutenden Werke\\nhervorgegangen zu sein, auch hat sie nicht lange bestanden. Nach dem Augs-\\nburger Meßkatalog, Herbstverzeichnis 1578 ist aufgeführt: „Deß heiligen Kate-\\nchismi oder Layen Bibel, nuh und hoheit. Auf den Geistreichen Büchern D.\\nMartini Lutheri des Manes Gottes, in Frage und Antwort verfasst durch M.\\nConradum Porta, Pfarrheren zu Eisleben. 8. zu Hall in Sachsen bey Urban\\nGaubisch. 1578.“ Er starb im 90. Jahre seines Alters im J. 1592 hoch\\ngesachtet und geehrt.\\n\\nVgl. Gessner, Buchdruckerkunst I, S. 97. 98. Falkenstein, Geschichte\\nder Buchdruckerkunst, S. 182. Schleupner, Leichenpredigt u. Schwetschke,\\nBuchdruckergeschichte von Halle, S. 50, 51.\",\"persons\": [{\"name\": \"Urban G.\", \"birth_date\": \"1502\", \"birth_place\": \"Ortrand in Sachsen, im Kreise der Stadt Meißen\", \"death_date\": \"1592\", \"death_place\": null}, {\"name\": \"Alexius G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Luther\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Jacob Berwald\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Margarethe Niedersteter\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Graf und Herren von Mansfeld\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Simon Gahmann\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

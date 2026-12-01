@@ -1,0 +1,135 @@
+{
+  "page_id": "adb08-0453",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Gebhard II. — Gebhard III.\n\n453\ndung, zur Erholung, wie zur Erbauung insbesondere beigetragen zu haben. Die Zahl seiner noch bekannten Compositionen ist eine sehr große; von geistlichen sind zu nennen: zwei Passionsmusiken, mehrere Weihnachtskantaten, zwei vollständige Jahrgänge von Kirchenmusiken und zwar für je einen Sonn- oder Feiertag zwei Stücke, „Erbauliche christliche Lehren“, „Köstliche Lob- und Dankopfer“, Compositionen für Geburtsfeste fürstlicher Personen; — als weltliche: mehr als 12 Operetten, von denen fünf von der fürstl. Capelle wirklich aufgeführt wurden, über 100 „Sinfonien und Partien“ für den Flügel, Concerte für Clavier und verschiedene andere Instrumente.\n\nVgl. F. W. Marburg's Hist.-krit. Beiträge zur Aufnahme der Musik, I. Bd.; Gerber's Historiobiograph. Lexikon der Tonkünstler, ältere (I. Bd.) und neuere (II. Bd.) Ausgabe; Hiller's Lebensbeschreibung berühmter Musikgelehrten; Döring, in Ersch und Gruber's Encyclopädie, I. Sect., 55. Bd.; L. F. Hesse, Verz. schwarzburg. Gelehrten aus dem Auslande, 3. St. 1833.\n\nSchulprogr.\n\nAnemüller.\n\nGebhard II., Bischof von Constanz, geb. 949, † am 27. August 995 (wahrscheinlicher als 996). G. stammte aus einem der angesehensten Häuser von der östlichen und nordöstlichen Seite des Bodensees, von den Udalrichingern, als der jüngste Sohn des Grafen Ulrich VI., welcher nach unbestündigen Beweisen durch die Erwerbung der Stellung in Rätien oberhalb, später auch unterhalb der Landquart seine ererbte Gewalt erheblich vermehrt hatte. Der Petershauer Mönch nennt den Vater in seiner Stammbaumlegende Uozo von Bregenz, die über der Geburt des Sohnes verstorbenen Mutter Dietburg. G. kam unter Bischof Konrad (s. d. Art.) auf die Constanzzer Domschule und erhielt, als Konrads Nachfolger Gaminolfi (976—80) gestorben war, von Kaiser Otto II. Ring und Stab. Das bedeutendste, was der neue Bischof vollbrachte, war die Stiftung des Klosters Petershausen, auf einem durch ihn vom Kloster Reichenau eingetauschten, Constanz gegenüber auf dem rechten Rheinufer liegenden Grundstück, 983. Zu der reichen Ausstattung des neuen Gotteshauses trug G. mit einem großen Theile seiner Erbgüter bei, vorzüglich im Umkreise des Bodensees. So wurde nicht nur des Gründers Leben hier in seiner Stiftung, allerdings erst im 12. Jahrhundert, beschrieben; sondern der gleiche Mönch gab auch in seiner 1156 begonnenen Klosterchronik, in den kulturhistorisch interessanten Abschnitten über die Anfänge von Petershausen, eine Geschichte des Stifters und seines Hauses. G. fand seine Ruhestätte in der mit großem Fleiße durch ihn errichteten und vergitterten Kirche des hl. Papstes Gregorins zu Petershausen, worauf sich 1134 an eine erste Erhebung der Gebeine die Verehrung des Bischofs als eines Heiligen knüpfte. Der Name desselben, die Erinnerung an ihn und seinen Kultus verbindet sich voran mit dem durch seine Aussicht berühmten Gebhardsherges oberhalb Bregenz, wo sich in den Ruinen der durch die Schweden zerstörten alten udalrichingischen Feste, der Legende nach der Geburtsstätte des Bischofs, seit 1723 die G. geweihte kleine Wallfahrtskirche erhebt.\n\nDie Vita Gebhardi, ed. Wattenbach, steht in den Mon. Germ., Script. Bd. X. S. 583—94; aber ebenso wichtig sind die Nachrichten von Lib. I. der Casus monast. Petrishus.. Bd. XX. S. 627—39 (vgl. Neugart, Episcop. Constant. Bd. I. S. 297—306, sowie über die Bautätigkeit in Petershausen die Abhandlung Zell's im Freiburger Diöces.-Arch., Bd. II. S. 345 ff.).\n\nMeyer von Kruonau.\n\nGebhard III., Bischof von Constanz, † am 12. November 1110. Ein Sohn Bertolds I., Bruder Bertolds II. von Zähringen (vgl. Bd. II. S. 555), war G. einer der heftigsten Vorschüer der kirchlichen Partei in Schwaben gegen Heinrich IV. — Wol vor der Mitte des 11. Jahrhunderts geboren, hatte G.",
+  "records": [
+    {
+      "name": "Gebhard II.",
+      "birth_date": {
+        "year": 949,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": null,
+      "death_date": {
+        "year": 995,
+        "month": 8,
+        "day": 27,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ulrich VI.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Dietburg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Konrad",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gaminolfi",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Otto II.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gregorins",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gebhardsherges",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Meyer von Kruonau",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gebhard III.",
+      "birth_date": {
+        "year": 1050,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": null,
+      "death_date": {
+        "year": 1110,
+        "month": 11,
+        "day": 12,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bertold I.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bertold II.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 445.25839212599385,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1546,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Gebhard II. — Gebhard III.\\n\\n453\\ndung, zur Erholung, wie zur Erbauung insbesondere beigetragen zu haben. Die Zahl seiner noch bekannten Compositionen ist eine sehr große; von geistlichen sind zu nennen: zwei Passionsmusiken, mehrere Weihnachtskantaten, zwei vollständige Jahrgänge von Kirchenmusiken und zwar für je einen Sonn- oder Feiertag zwei Stücke, „Erbauliche christliche Lehren“, „Köstliche Lob- und Dankopfer“, Compositionen für Geburtsfeste fürstlicher Personen; — als weltliche: mehr als 12 Operetten, von denen fünf von der fürstl. Capelle wirklich aufgeführt wurden, über 100 „Sinfonien und Partien“ für den Flügel, Concerte für Clavier und verschiedene andere Instrumente.\\n\\nVgl. F. W. Marburg's Hist.-krit. Beiträge zur Aufnahme der Musik, I. Bd.; Gerber's Historiobiograph. Lexikon der Tonkünstler, ältere (I. Bd.) und neuere (II. Bd.) Ausgabe; Hiller's Lebensbeschreibung berühmter Musikgelehrten; Döring, in Ersch und Gruber's Encyclopädie, I. Sect., 55. Bd.; L. F. Hesse, Verz. schwarzburg. Gelehrten aus dem Auslande, 3. St. 1833.\\n\\nSchulprogr.\\n\\nAnemüller.\\n\\nGebhard II., Bischof von Constanz, geb. 949, † am 27. August 995 (wahrscheinlicher als 996). G. stammte aus einem der angesehensten Häuser von der östlichen und nordöstlichen Seite des Bodensees, von den Udalrichingern, als der jüngste Sohn des Grafen Ulrich VI., welcher nach unbestündigen Beweisen durch die Erwerbung der Stellung in Rätien oberhalb, später auch unterhalb der Landquart seine ererbte Gewalt erheblich vermehrt hatte. Der Petershauer Mönch nennt den Vater in seiner Stammbaumlegende Uozo von Bregenz, die über der Geburt des Sohnes verstorbenen Mutter Dietburg. G. kam unter Bischof Konrad (s. d. Art.) auf die Constanzzer Domschule und erhielt, als Konrads Nachfolger Gaminolfi (976—80) gestorben war, von Kaiser Otto II. Ring und Stab. Das bedeutendste, was der neue Bischof vollbrachte, war die Stiftung des Klosters Petershausen, auf einem durch ihn vom Kloster Reichenau eingetauschten, Constanz gegenüber auf dem rechten Rheinufer liegenden Grundstück, 983. Zu der reichen Ausstattung des neuen Gotteshauses trug G. mit einem großen Theile seiner Erbgüter bei, vorzüglich im Umkreise des Bodensees. So wurde nicht nur des Gründers Leben hier in seiner Stiftung, allerdings erst im 12. Jahrhundert, beschrieben; sondern der gleiche Mönch gab auch in seiner 1156 begonnenen Klosterchronik, in den kulturhistorisch interessanten Abschnitten über die Anfänge von Petershausen, eine Geschichte des Stifters und seines Hauses. G. fand seine Ruhestätte in der mit großem Fleiße durch ihn errichteten und vergitterten Kirche des hl. Papstes Gregorins zu Petershausen, worauf sich 1134 an eine erste Erhebung der Gebeine die Verehrung des Bischofs als eines Heiligen knüpfte. Der Name desselben, die Erinnerung an ihn und seinen Kultus verbindet sich voran mit dem durch seine Aussicht berühmten Gebhardsherges oberhalb Bregenz, wo sich in den Ruinen der durch die Schweden zerstörten alten udalrichingischen Feste, der Legende nach der Geburtsstätte des Bischofs, seit 1723 die G. geweihte kleine Wallfahrtskirche erhebt.\\n\\nDie Vita Gebhardi, ed. Wattenbach, steht in den Mon. Germ., Script. Bd. X. S. 583—94; aber ebenso wichtig sind die Nachrichten von Lib. I. der Casus monast. Petrishus.. Bd. XX. S. 627—39 (vgl. Neugart, Episcop. Constant. Bd. I. S. 297—306, sowie über die Bautätigkeit in Petershausen die Abhandlung Zell's im Freiburger Diöces.-Arch., Bd. II. S. 345 ff.).\\n\\nMeyer von Kruonau.\\n\\nGebhard III., Bischof von Constanz, † am 12. November 1110. Ein Sohn Bertolds I., Bruder Bertolds II. von Zähringen (vgl. Bd. II. S. 555), war G. einer der heftigsten Vorschüer der kirchlichen Partei in Schwaben gegen Heinrich IV. — Wol vor der Mitte des 11. Jahrhunderts geboren, hatte G.\", \"persons\": [{\"name\": \"Gebhard II.\", \"birth_date\": \"~949\", \"birth_place\": null, \"death_date\": \"995-08-27\", \"death_place\": null}, {\"name\": \"Ulrich VI.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Dietburg\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Konrad\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gaminolfi\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"976-00-00\", \"death_place\": null}, {\"name\": \"Otto II.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gregorins\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gebhardsherges\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Meyer von Kruonau\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gebhard III.\", \"birth_date\": \"~1050\", \"birth_place\": null, \"death_date\": \"1110-11-12\", \"death_place\": null}, {\"name\": \"Bertold I.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bertold II.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": [
+      "persons[4].death_date: dropped '976-00-00' (2 validation errors for PartialDate\nmonth\n  Input should be greater than or equal to 1 [type=greater_than_equal, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal\nday\n  Input should be greater than or equal to 1 [type=greater_than_equal, input_value=0, input_type=int]\n    For further information visit https://errors.pydantic.dev/2.14/v/greater_than_equal)"
+    ]
+  }
+}

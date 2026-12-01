@@ -1,0 +1,184 @@
+{
+  "page_id": "adb08-0064",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "64\nFriedrich.\n\nFriedrich: Andreas F., Bildhauer, geboren den 17. Januar 1798 zu\nRappoltsweyer im Oberrheis, Sohn eines einheimischen Holzbildners; begibt\nsich im J. 1815 nach Wien, wo er sich unter der Leitung des Bildhauers\nFischer zu einem angeborrenen Berufe vorbereitet. Nach neunmonatlichem Aufent-\nhalt zieht er nach Dresden in die Werkstatt Pettrich's, hört Bötticher's Vor-\nlesungen über Antiken. — Im J. 1819 siedelt er nach Berlin, erwirbt Schaudow's Gunst und liefert die Figur einer auf dem Sonnenwagen einher ziehenden\nVictoria. In Paris feht er seine Ausbildung unter Bosio fort. Im J. 1824\nbetritt er den klassischen Boden Roms, verfertigt unter Thorwaldsen's Leitung\ndas Bild der Nymphe Alja, welches er der Stadt Straßburg verehrte. — Hier\nschlägt er von 1826 seinen bleibenden Wohnsitz auf. 1827 fertigt er ein co-\nlossales Porträtbild von Turrene, bestimmt als Medaillon einen Obelisken im\nbadischen Dorf Sassbach zu zieren. Um dieselbe Zeit arbeitet er an einem Me-\ndailion in Sandstein, Erwin und seine zwei Kinder — den Sohn und die\nlegendenhafte Sabine — vorstellend. Ein Hauptwerk Friedrich's ist wol das\nschöne Standbild des Straßburger Bischofs Werinbar, des Hauptgründers des\nromanischen Münsters; es ist im Dome, der astronomischen Uhr gegenüber, auf-\ngestellt. — Für Gedweiler bearbeitete er eine mauer dolorosa, für Zabern die\ncolossale Figur des Stadtwappens, eines Einhorns. — Auf 1837 läßt sich das\nMedaillon des einheimischen Dichters, Ehrenfried Stöber's, zurückführen; es ziert\nden Kirchhof St. Gallen. Dem badischen Flecken Steinbach verehrte er das\nStandbild Erwins (Erwin v. Steinbach), und erhielt dagegen das Ehrenbürger-\nrecht, einen goldenen Focal und vom Großherzog von Baden den Orden des\nJägeringer Löwen. Einer hingedienen Gattin und einer Tochter widmete er\nein Grabdenkmal auf dem St. Helenen-Friedhof. Die Gewandung dieser Er-\ninnerungsbilder ist geschickt behandelt. Auch für mehrere Privatpersonen,\nu. a. für den französischen Maler Guerin verfertigte er Grabmonumente.\n— Im J. 1850 beschenkte er den Gottesacker Baden-Badens mit einer symbolischen\nFigur, die wir aber durchaus nicht als gelungen bezeichnen, obgleich sie ihm\nFocal und Ehrenbürgerrecht eintrug. Die Kirche von Bretten besitzt einen von\nF. gemeißelten Melanchthon, Offenburg die Statue des englischen Admirals\nDrake, Achern die von einem Genius bekränzte Büste des Großherzogs Leopold,\nRappoltsweyer, Friedrichs Geburtsstadt, eine allegorische Darstellung der herr-\nlischen Localität, Kolmar das Pfeffeldenkmal, eine der besten Leistungen des\nKünstlers; nur ist demselben leider nicht die gebührende Stelle im Stadtpark\nangewiesen; es steht hinter dem städtischen Museum. Das Denkmal für Stadt-\nmeister Jakob Sturm wurde den 17. Juni 1870 im Hofe des protestantischen\nGymnasiums zu Straßburg eingeweiht, aber einige Monate nach der Belagerung\ndurch eine eingerissene Mauer zerschnittert. Wir mußten mehrere Arbeiten des\nfruchtbaren Künstlers unverrühnt lassen, dürfen auch nicht verschweigen, daß\nmehreren derselben die Ruhe und das Ebenmaß eines nach klassischen Mustern\nGebildeten abgehen. Die Ehrengaben und Diplome, die ihm in seiner langen\nLebensbahn zu Theil wurden, legte er vor einigen Jahren in die Hände des\nUniversitätsarchivbibliothekars Barac nieder. — Von Alter und anderen Heim-\njuchungen tiefgebogen, verstarb er den 9. März 1877.\n\nDer elßäisiche Bildhauer Andreas Friedrich, eine (panegyrisirende) bio-\ngraphische Skizze von Gustav Wüthl, Straßburg 1876 in 12. — Journal\nd'Alsace n. 61, 1877.\n\nFriedrich: Caspar David F., geboren am 5. September 1774 zu\nGreifswald, gestorben, als Professor an der Kunstakademie zu Dresden, am 7.\nMai 1840, zeichnete sich in der Landschaftsmalerei durch eine eigenthümliche,\npoetisch gefärbte Richtung aus, welche dieser am Schluß des 18. Jahrhunderts\n\nS. Spach.",
+  "records": [
+    {
+      "name": "Andreas F.",
+      "birth_date": {
+        "year": 1798,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": "Rappoltsweyer im Oberrheis",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Fischer",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Pettrich",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bötticher",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Schaudow",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bosio",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Thorwaldsen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Turrene",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Erwin",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Sabine",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Werinbar",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gedweiler",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Zabern",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ehrenfried Stöber",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Erwin v. Steinbach",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Guérin",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Leopold",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Jakob Sturm",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Caspar David F.",
+      "birth_date": {
+        "year": 1774,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": "Greifswald",
+      "death_date": {
+        "year": 1840,
+        "month": 5,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": "Dresden",
+      "evidence": null
+    }
+  ],
+  "latency_s": 526.7282533820035,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1788,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"64\\nFriedrich.\\n\\nFriedrich: Andreas F., Bildhauer, geboren den 17. Januar 1798 zu\\nRappoltsweyer im Oberrheis, Sohn eines einheimischen Holzbildners; begibt\\nsich im J. 1815 nach Wien, wo er sich unter der Leitung des Bildhauers\\nFischer zu einem angeborrenen Berufe vorbereitet. Nach neunmonatlichem Aufent-\\nhalt zieht er nach Dresden in die Werkstatt Pettrich's, hört Bötticher's Vor-\\nlesungen über Antiken. — Im J. 1819 siedelt er nach Berlin, erwirbt Schaudow's Gunst und liefert die Figur einer auf dem Sonnenwagen einher ziehenden\\nVictoria. In Paris feht er seine Ausbildung unter Bosio fort. Im J. 1824\\nbetritt er den klassischen Boden Roms, verfertigt unter Thorwaldsen's Leitung\\ndas Bild der Nymphe Alja, welches er der Stadt Straßburg verehrte. — Hier\\nschlägt er von 1826 seinen bleibenden Wohnsitz auf. 1827 fertigt er ein co-\\nlossales Porträtbild von Turrene, bestimmt als Medaillon einen Obelisken im\\nbadischen Dorf Sassbach zu zieren. Um dieselbe Zeit arbeitet er an einem Me-\\ndailion in Sandstein, Erwin und seine zwei Kinder — den Sohn und die\\nlegendenhafte Sabine — vorstellend. Ein Hauptwerk Friedrich's ist wol das\\nschöne Standbild des Straßburger Bischofs Werinbar, des Hauptgründers des\\nromanischen Münsters; es ist im Dome, der astronomischen Uhr gegenüber, auf-\\ngestellt. — Für Gedweiler bearbeitete er eine mauer dolorosa, für Zabern die\\ncolossale Figur des Stadtwappens, eines Einhorns. — Auf 1837 läßt sich das\\nMedaillon des einheimischen Dichters, Ehrenfried Stöber's, zurückführen; es ziert\\nden Kirchhof St. Gallen. Dem badischen Flecken Steinbach verehrte er das\\nStandbild Erwins (Erwin v. Steinbach), und erhielt dagegen das Ehrenbürger-\\nrecht, einen goldenen Focal und vom Großherzog von Baden den Orden des\\nJägeringer Löwen. Einer hingedienen Gattin und einer Tochter widmete er\\nein Grabdenkmal auf dem St. Helenen-Friedhof. Die Gewandung dieser Er-\\ninnerungsbilder ist geschickt behandelt. Auch für mehrere Privatpersonen,\\nu. a. für den französischen Maler Guerin verfertigte er Grabmonumente.\\n— Im J. 1850 beschenkte er den Gottesacker Baden-Badens mit einer symbolischen\\nFigur, die wir aber durchaus nicht als gelungen bezeichnen, obgleich sie ihm\\nFocal und Ehrenbürgerrecht eintrug. Die Kirche von Bretten besitzt einen von\\nF. gemeißelten Melanchthon, Offenburg die Statue des englischen Admirals\\nDrake, Achern die von einem Genius bekränzte Büste des Großherzogs Leopold,\\nRappoltsweyer, Friedrichs Geburtsstadt, eine allegorische Darstellung der herr-\\nlischen Localität, Kolmar das Pfeffeldenkmal, eine der besten Leistungen des\\nKünstlers; nur ist demselben leider nicht die gebührende Stelle im Stadtpark\\nangewiesen; es steht hinter dem städtischen Museum. Das Denkmal für Stadt-\\nmeister Jakob Sturm wurde den 17. Juni 1870 im Hofe des protestantischen\\nGymnasiums zu Straßburg eingeweiht, aber einige Monate nach der Belagerung\\ndurch eine eingerissene Mauer zerschnittert. Wir mußten mehrere Arbeiten des\\nfruchtbaren Künstlers unverrühnt lassen, dürfen auch nicht verschweigen, daß\\nmehreren derselben die Ruhe und das Ebenmaß eines nach klassischen Mustern\\nGebildeten abgehen. Die Ehrengaben und Diplome, die ihm in seiner langen\\nLebensbahn zu Theil wurden, legte er vor einigen Jahren in die Hände des\\nUniversitätsarchivbibliothekars Barac nieder. — Von Alter und anderen Heim-\\njuchungen tiefgebogen, verstarb er den 9. März 1877.\\n\\nDer elßäisiche Bildhauer Andreas Friedrich, eine (panegyrisirende) bio-\\ngraphische Skizze von Gustav Wüthl, Straßburg 1876 in 12. — Journal\\nd'Alsace n. 61, 1877.\\n\\nFriedrich: Caspar David F., geboren am 5. September 1774 zu\\nGreifswald, gestorben, als Professor an der Kunstakademie zu Dresden, am 7.\\nMai 1840, zeichnete sich in der Landschaftsmalerei durch eine eigenthümliche,\\npoetisch gefärbte Richtung aus, welche dieser am Schluß des 18. Jahrhunderts\\n\\nS. Spach.\",\"persons\": [{\"name\": \"Andreas F.\", \"birth_date\": \"1798\", \"birth_place\": \"Rappoltsweyer im Oberrheis\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Fischer\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Pettrich\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bötticher\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Schaudow\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bosio\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Thorwaldsen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Turrene\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Erwin\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Sabine\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Werinbar\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gedweiler\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Zabern\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ehrenfried Stöber\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Erwin v. Steinbach\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Guérin\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Leopold\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Jakob Sturm\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Caspar David F.\", \"birth_date\": \"1774\", \"birth_place\": \"Greifswald\", \"death_date\": \"1840-05-07\", \"death_place\": \"Dresden\"}]}",
+    "warnings": []
+  }
+}

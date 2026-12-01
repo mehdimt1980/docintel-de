@@ -1,0 +1,51 @@
+{
+  "page_id": "adb08-0416",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "416\nGau.\nift die erste der Art, welche ein Deutscher ausgeführt hat, und die Ehre Deutsch-\nlands ist, wie die des ausgezeichneten Künstlers dabei intereffirt, daß ihre Res-\njultate bald öffentlich erscheinen mögen. Die sehr achtungswürdigen Männer zu\nCöln, deren edelmäßiger Unterstützung Herr Gau die früheren Gelegenheiten\nzu seiner Ausbildung verdankt, werden sich durch den Anblick dessen, was er\ngeleistet, würdig belohnt finden.\" Nach vielen Bemühungen gelang es, Cotta in\nStuttgart für die Übernahme des Verlags seines großen Reisewerks zu gewinnen.\nDas Werk erschien von 1821 bis 1827 in französischer und deutscher Sprache\nin 13 Lieferungen mit 60 Abbildungen. Es führte den Titel „Antiquités de\nla Nubie, ou monumens inédits des bords du Nil etc. dessins et mesures en\n1819.\" — Im J. 1822 erschien bei Cotta: „Neu entdeckte Gemälde von\nRubien an den Ufern des Nils, von der ersten bis zur zweiten Katakatte, ge-\nzeichnet und vermessen im Jahre 1819 und als Fortsetzung des großen franzö-\nsischen Werkes über Aegypten herausgegeben von F. C. Gau.\" Als Anhang\nwar dieser Fortsetzung beigegeben: „Inschriften in Rubien und Aegyp ten, ab-\ngeseichnet von F. C. Gau, kritisch bearbeitet von B. G. Niebuhr\". Am Schluff\nwar beigefügt: „Inschriften, restituirt und übersetzt von Herrn Letronne\". Nach\ndem Tode Magos' gab G. die letzte Hälfte des dritten Bandes von dessen\nPrachtwerk „Les ruines de Pompeji\" heraus. In diesem Werke hob er beson-\ners den fortlaufenden Zusammenhang zwischen den Epochen der Architektur\nund den Stadien der Cultur bei den alten Völkern hervor. Lange trug sich\nG. mit der Hoffnung auf das Stadtbauameisteramt in seiner Vaterstadt; die\nIntriguen aber, durch welche dieser Plan vereitelt wurde, bestimmten ihn, seinen\nbleibenden Wohnsitz in Paris zu nehmen. Er ließ sich naturalisiren und trat\n1821 in königliche Dienste. Unter seiner Leitung wurde die Kirche St. Julien\nle Paudre restaurirt; das Presbyterium der Kirche St. Eedevrin wurde von ihm\nerbaut. Im J. 1831 übernahm er die Errichtung eines neuen Gefangenenhauses\nbei der Barrière d'Enfer. Das Werk, welches seinem Namen nach Jahrhunderten\nnoch Ehre machen wird, ist die prachtvolle gothische Kirche St. Clothilde, im\nFaubourg St. Germain. Es ist dies sein bedeutendstes, aber auch sein letztes\nWerk. Noch nicht ganz war diese Kirche vollendet, als der Meister selbst, am\n31. Dezbr. 1853, in die Ewigkeit abberufen wurde.\nWallraf, Nachrichten über Gau in den Beiblättern der Köln. Zeitung,\n1820, Nr. 17. — Weiden, Des Kölners Fr. Christian Gau Reisen, in der\nKöln. Zeitung, 1856, Nr. 314 ff. — Eunen, Zeitbilder. — Merlo, Nach-\nrichten von dem Leben Kölnischer Künstler.\nEunen.\nGau: Hieron. David G., Arzt, den 24. Februar 1705 in Heidelberg\ngeboren, genoß den ersten Unterricht in einer Jesuiten Schule, in welcher sich seine\nnatürlichen Anlagen in glänzender Weise entwickelten; allein die Besorgniß, daß\ner, der einer protestantischen Familie angehörte und in dem Glauben derselben\nerzogen war, sich unter dem Einflusse seiner Lehrer dem Katholicismus zuwenden\nkönne, veranlaßte seinen Vater, ihn diesem Collegium zu entziehen und behufs\nweiterer Ausbildung der Leitung des berühmten Priestern und Pädagogen Francke\nin Halle zu übergeben. — Die strenge Zucht in dem Franck'schen Hause, über\nwelche sich G. lebhaft beklagte, und das ungünstige Urtheil, welches der rigoröse\nLehrer über die geistigen Fähigkeiten seines Schülers fällt, ließen es seinem\nVater gerathen erscheinen, ihn zurückzurufen und seinem Bruder, einem renom-\nmirten Ärzte in Amsterdam, zur Erziehung zu übergeben. Die ärztliche Thätig-\nkeit des Onkels erweckte in dem jungen G. die Neigung, sich dem Studium der\nMedicin zuzuwenden; mit Bewilligung seines Vaters ging er zunächst nach\nHarderwy und ein Jahr später nach Leyden, wo er bei Boerhaave die freund-\nliehste Aufnahme und die vollste Anerkennung seiner geistigen Fähigkeiten fand.",
+  "records": [
+    {
+      "name": "Gau",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1853,
+        "month": 12,
+        "day": 31,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Magos'",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Hieron. David G.",
+      "birth_date": {
+        "year": 1705,
+        "month": 2,
+        "day": 24,
+        "approximate": false
+      },
+      "birth_place": "Heidelberg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 393.39947184099583,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1234,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"416\\nGau.\\nift die erste der Art, welche ein Deutscher ausgeführt hat, und die Ehre Deutsch-\\nlands ist, wie die des ausgezeichneten Künstlers dabei intereffirt, daß ihre Res-\\njultate bald öffentlich erscheinen mögen. Die sehr achtungswürdigen Männer zu\\nCöln, deren edelmäßiger Unterstützung Herr Gau die früheren Gelegenheiten\\nzu seiner Ausbildung verdankt, werden sich durch den Anblick dessen, was er\\ngeleistet, würdig belohnt finden.\\\" Nach vielen Bemühungen gelang es, Cotta in\\nStuttgart für die Übernahme des Verlags seines großen Reisewerks zu gewinnen.\\nDas Werk erschien von 1821 bis 1827 in französischer und deutscher Sprache\\nin 13 Lieferungen mit 60 Abbildungen. Es führte den Titel „Antiquités de\\nla Nubie, ou monumens inédits des bords du Nil etc. dessins et mesures en\\n1819.\\\" — Im J. 1822 erschien bei Cotta: „Neu entdeckte Gemälde von\\nRubien an den Ufern des Nils, von der ersten bis zur zweiten Katakatte, ge-\\nzeichnet und vermessen im Jahre 1819 und als Fortsetzung des großen franzö-\\nsischen Werkes über Aegypten herausgegeben von F. C. Gau.\\\" Als Anhang\\nwar dieser Fortsetzung beigegeben: „Inschriften in Rubien und Aegyp ten, ab-\\ngeseichnet von F. C. Gau, kritisch bearbeitet von B. G. Niebuhr\\\". Am Schluff\\nwar beigefügt: „Inschriften, restituirt und übersetzt von Herrn Letronne\\\". Nach\\ndem Tode Magos' gab G. die letzte Hälfte des dritten Bandes von dessen\\nPrachtwerk „Les ruines de Pompeji\\\" heraus. In diesem Werke hob er beson-\\ners den fortlaufenden Zusammenhang zwischen den Epochen der Architektur\\nund den Stadien der Cultur bei den alten Völkern hervor. Lange trug sich\\nG. mit der Hoffnung auf das Stadtbauameisteramt in seiner Vaterstadt; die\\nIntriguen aber, durch welche dieser Plan vereitelt wurde, bestimmten ihn, seinen\\nbleibenden Wohnsitz in Paris zu nehmen. Er ließ sich naturalisiren und trat\\n1821 in königliche Dienste. Unter seiner Leitung wurde die Kirche St. Julien\\nle Paudre restaurirt; das Presbyterium der Kirche St. Eedevrin wurde von ihm\\nerbaut. Im J. 1831 übernahm er die Errichtung eines neuen Gefangenenhauses\\nbei der Barrière d'Enfer. Das Werk, welches seinem Namen nach Jahrhunderten\\nnoch Ehre machen wird, ist die prachtvolle gothische Kirche St. Clothilde, im\\nFaubourg St. Germain. Es ist dies sein bedeutendstes, aber auch sein letztes\\nWerk. Noch nicht ganz war diese Kirche vollendet, als der Meister selbst, am\\n31. Dezbr. 1853, in die Ewigkeit abberufen wurde.\\nWallraf, Nachrichten über Gau in den Beiblättern der Köln. Zeitung,\\n1820, Nr. 17. — Weiden, Des Kölners Fr. Christian Gau Reisen, in der\\nKöln. Zeitung, 1856, Nr. 314 ff. — Eunen, Zeitbilder. — Merlo, Nach-\\nrichten von dem Leben Kölnischer Künstler.\\nEunen.\\nGau: Hieron. David G., Arzt, den 24. Februar 1705 in Heidelberg\\ngeboren, genoß den ersten Unterricht in einer Jesuiten Schule, in welcher sich seine\\nnatürlichen Anlagen in glänzender Weise entwickelten; allein die Besorgniß, daß\\ner, der einer protestantischen Familie angehörte und in dem Glauben derselben\\nerzogen war, sich unter dem Einflusse seiner Lehrer dem Katholicismus zuwenden\\nkönne, veranlaßte seinen Vater, ihn diesem Collegium zu entziehen und behufs\\nweiterer Ausbildung der Leitung des berühmten Priestern und Pädagogen Francke\\nin Halle zu übergeben. — Die strenge Zucht in dem Franck'schen Hause, über\\nwelche sich G. lebhaft beklagte, und das ungünstige Urtheil, welches der rigoröse\\nLehrer über die geistigen Fähigkeiten seines Schülers fällt, ließen es seinem\\nVater gerathen erscheinen, ihn zurückzurufen und seinem Bruder, einem renom-\\nmirten Ärzte in Amsterdam, zur Erziehung zu übergeben. Die ärztliche Thätig-\\nkeit des Onkels erweckte in dem jungen G. die Neigung, sich dem Studium der\\nMedicin zuzuwenden; mit Bewilligung seines Vaters ging er zunächst nach\\nHarderwy und ein Jahr später nach Leyden, wo er bei Boerhaave die freund-\\nliehste Aufnahme und die vollste Anerkennung seiner geistigen Fähigkeiten fand.\", \"persons\": [{\"name\": \"Gau\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"1853-12-31\", \"death_place\": null}, {\"name\": \"Magos'\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Hieron. David G.\", \"birth_date\": \"1705-02-24\", \"birth_place\": \"Heidelberg\", \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

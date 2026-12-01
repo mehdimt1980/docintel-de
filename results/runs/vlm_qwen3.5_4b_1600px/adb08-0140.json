@@ -1,0 +1,158 @@
+{
+  "page_id": "adb08-0140",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "140\nFrommann.\n\ncoburgischen Dorfe, nach Garnstädt, verlegt. Herbst 1756 wurde er als\nLehrer der griechischen und der orientalischen Sprachen an das Gymnasium zu\nCoburg berufen, Ende 1761 zum Director dieser Anstalt ernannt. Da es her-\nkömmlisch war, daß der Director Dr. theologiae sei, erwarb sich J. im Jahre\n1762 diese Würde an der Universität Altorf. 1771 folgte er einem Ruf als\nAbt an das mit einer berühmten Schulanstalt verbundene (protestantische) Stift\nKlosterbergen bei Magdeburg, wo er 1. Octbr. 1774 starb. Seine zahlreichen\nSchriften — durchgängig Disputationen und Programme — verzeichnet Th. Chr.\nHarles, De vitis philologorum nostra aetate clarissimorum Vol. II, p. 73 ss.\nBurjian.\n\nFrommann: G. F. G. F., ist am 14. September 1765 zu Züllichau ge-\nboren, wo sein Großvater seit 1726, sein Vater seit 1757 die Buchhandlung\nbes 1719 vom Rabelmeister Samuel Steinbart gegründeten Waisenhauses ge-\nführt, der letztere sie 1785 eigenthümlich erworben hatte. Seine Schulbildung\nverbandte er dem Privatunterricht des reformirten Predigers Mecklin, eines\nKantianers, von 1780 bis 1782 dem Gymnasium in Rennupin, an welchem\nStruve und Lieberkühn die begabtesten Lehrer waren, und sich neben der geistigen\nund sittlichen Ausbildung ihrer Schüler auch deren leibliche Stärkung und Ab-\nhärtung angelegen sein ließen. Im October 1782 kam er aus Prima nach\nBerlin als Lehrling in die Buchhandlung des allgemein geachteten Mylius, bei\ndem Männer wie Gedike, Bietfe, Teller, Spalding, Zöllner, Engel, Dohm,\nKuhn mit seinen beiden Zöglingen, den Brüdern v. Humboldt, u. A. häufig\nverschränkten, denen der gut vorgebildete und aufgeweckte Jüngling gefallen mochte.\nRamentlich war ihm Engel gewonnen, wohl wegen ihrer gemeinschaftlichen Vor-\nliebe für die Schauspielkunst, die damals in der Döbbelin'schen Truppe mit\nFleck und andern ihre ersten Blüthen trieb. Als älterer College arbeitete neben\nihm, seit Mylius' Tode (December 1781) als Führer der Buchhandlung, Friedr.\nBieweg. Sie schlossen eine Freundschaft fürs Leben und vererbten sie auf ihre\nSöhne. Nach Beendigung der Lehrzeit im Herbst 1785 blieb J. als Gehülfe\nim Geschäfte in der frohen Hoffnung, im Frühjahr mit seinem Vater die Leip-\nziger Messe zu besuchen und ihm dann fortan zur Seite zu stehen. Da starb\ndieser plötzlich am 5. März 1786 mit Hinterlassung seiner Wittwe, noch eines\njüngeren Sohnes und einer Tochter, deren Unterhalt vom Fortbestehen des Ge-\nschäftes abhing. Die Aufgabe, dieses durch seinen Eintritt in die ihm völlig\nfremden Verhältnisse desselben zu führen, lag schwer auf dem noch nicht volle\n21 Jahre zählenden Jünglinge und es bedurfte des ernststen Zuredens des väter-\nlieb gewonnenen Friedr. Nicolai, ihn dazu zu ermuntern. Einmal entschlossen und\nzu Mutter und Schwester zurückgekehrt — der Bruder hatte die landwirthschaft-\nlische Laufbahn ergrißen — arbeitete er, gefördert durch die Freunde der Familie,\ndie nächsten acht Jahre unter Aufgebot aller Kräfte mit solchem Eifer und so\ngutem Erfolge, daß er 1794 die Handlung sammt Haus und Weinberg seinen\nMitterben ablaufen konnte. Nun erst hatte er freie Hand zu größeren Ver-\nlagsunternehmungen, auf die sein Sinn gerichtet war, und fand auch den dazu\nnöthigen Credit in dem Vertrauen auf seine Tüchtigkeit. Sein Gedanke war es,\ndas erste griechisch-deutsche Wörterbuch zu verlegen und er gewann dafür den\nProfessor in Frankfurt a. O. Schneider Saxo. — Wie eben sein offener Sinn\nund das eigene Bedürfnis ihn schon in der Knabenzeit den Freundschaftsbund\nmit dem Nachbarsohn Ebel, später mit mehreren Mitschülern hatte schließen\nlassen, so brachte ihm auch das Geschäftsleben und das gemeinschaftliche höhere\nStreifen zahlreiche Verbindungen mit Gleichgesinnten, von denen hier der Gym-\nnasialdirector Fischer und der dramatische Dichter Contessa in Hirschberg genannt\nwerden mögen, mit denen er auch in den auf Hebung der Intelligenz und Moral\n",
+  "records": [
+    {
+      "name": "Frommann",
+      "birth_date": {
+        "year": 1765,
+        "month": 9,
+        "day": 14,
+        "approximate": false
+      },
+      "birth_place": "Züllichau",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Mecklin",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Struve",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Lieberkühn",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gedike",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Bietfe",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Teller",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Spalding",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Zöllner",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Engel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Dohm",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "v. Humboldt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedr. Bieweg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Mylius",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedr. Nicolai",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Schneider Saxo",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ebel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 472.49071735199686,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1696,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"140\\nFrommann.\\n\\ncoburgischen Dorfe, nach Garnstädt, verlegt. Herbst 1756 wurde er als\\nLehrer der griechischen und der orientalischen Sprachen an das Gymnasium zu\\nCoburg berufen, Ende 1761 zum Director dieser Anstalt ernannt. Da es her-\\nkömmlisch war, daß der Director Dr. theologiae sei, erwarb sich J. im Jahre\\n1762 diese Würde an der Universität Altorf. 1771 folgte er einem Ruf als\\nAbt an das mit einer berühmten Schulanstalt verbundene (protestantische) Stift\\nKlosterbergen bei Magdeburg, wo er 1. Octbr. 1774 starb. Seine zahlreichen\\nSchriften — durchgängig Disputationen und Programme — verzeichnet Th. Chr.\\nHarles, De vitis philologorum nostra aetate clarissimorum Vol. II, p. 73 ss.\\nBurjian.\\n\\nFrommann: G. F. G. F., ist am 14. September 1765 zu Züllichau ge-\\nboren, wo sein Großvater seit 1726, sein Vater seit 1757 die Buchhandlung\\nbes 1719 vom Rabelmeister Samuel Steinbart gegründeten Waisenhauses ge-\\nführt, der letztere sie 1785 eigenthümlich erworben hatte. Seine Schulbildung\\nverbandte er dem Privatunterricht des reformirten Predigers Mecklin, eines\\nKantianers, von 1780 bis 1782 dem Gymnasium in Rennupin, an welchem\\nStruve und Lieberkühn die begabtesten Lehrer waren, und sich neben der geistigen\\nund sittlichen Ausbildung ihrer Schüler auch deren leibliche Stärkung und Ab-\\nhärtung angelegen sein ließen. Im October 1782 kam er aus Prima nach\\nBerlin als Lehrling in die Buchhandlung des allgemein geachteten Mylius, bei\\ndem Männer wie Gedike, Bietfe, Teller, Spalding, Zöllner, Engel, Dohm,\\nKuhn mit seinen beiden Zöglingen, den Brüdern v. Humboldt, u. A. häufig\\nverschränkten, denen der gut vorgebildete und aufgeweckte Jüngling gefallen mochte.\\nRamentlich war ihm Engel gewonnen, wohl wegen ihrer gemeinschaftlichen Vor-\\nliebe für die Schauspielkunst, die damals in der Döbbelin'schen Truppe mit\\nFleck und andern ihre ersten Blüthen trieb. Als älterer College arbeitete neben\\nihm, seit Mylius' Tode (December 1781) als Führer der Buchhandlung, Friedr.\\nBieweg. Sie schlossen eine Freundschaft fürs Leben und vererbten sie auf ihre\\nSöhne. Nach Beendigung der Lehrzeit im Herbst 1785 blieb J. als Gehülfe\\nim Geschäfte in der frohen Hoffnung, im Frühjahr mit seinem Vater die Leip-\\nziger Messe zu besuchen und ihm dann fortan zur Seite zu stehen. Da starb\\ndieser plötzlich am 5. März 1786 mit Hinterlassung seiner Wittwe, noch eines\\njüngeren Sohnes und einer Tochter, deren Unterhalt vom Fortbestehen des Ge-\\nschäftes abhing. Die Aufgabe, dieses durch seinen Eintritt in die ihm völlig\\nfremden Verhältnisse desselben zu führen, lag schwer auf dem noch nicht volle\\n21 Jahre zählenden Jünglinge und es bedurfte des ernststen Zuredens des väter-\\nlieb gewonnenen Friedr. Nicolai, ihn dazu zu ermuntern. Einmal entschlossen und\\nzu Mutter und Schwester zurückgekehrt — der Bruder hatte die landwirthschaft-\\nlische Laufbahn ergrißen — arbeitete er, gefördert durch die Freunde der Familie,\\ndie nächsten acht Jahre unter Aufgebot aller Kräfte mit solchem Eifer und so\\ngutem Erfolge, daß er 1794 die Handlung sammt Haus und Weinberg seinen\\nMitterben ablaufen konnte. Nun erst hatte er freie Hand zu größeren Ver-\\nlagsunternehmungen, auf die sein Sinn gerichtet war, und fand auch den dazu\\nnöthigen Credit in dem Vertrauen auf seine Tüchtigkeit. Sein Gedanke war es,\\ndas erste griechisch-deutsche Wörterbuch zu verlegen und er gewann dafür den\\nProfessor in Frankfurt a. O. Schneider Saxo. — Wie eben sein offener Sinn\\nund das eigene Bedürfnis ihn schon in der Knabenzeit den Freundschaftsbund\\nmit dem Nachbarsohn Ebel, später mit mehreren Mitschülern hatte schließen\\nlassen, so brachte ihm auch das Geschäftsleben und das gemeinschaftliche höhere\\nStreifen zahlreiche Verbindungen mit Gleichgesinnten, von denen hier der Gym-\\nnasialdirector Fischer und der dramatische Dichter Contessa in Hirschberg genannt\\nwerden mögen, mit denen er auch in den auf Hebung der Intelligenz und Moral\\n\", \"persons\": [{\"name\": \"Frommann\", \"birth_date\": \"1765-09-14\", \"birth_place\": \"Züllichau\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Mecklin\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Struve\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Lieberkühn\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gedike\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Bietfe\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Teller\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Spalding\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Zöllner\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Engel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Dohm\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"v. Humboldt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Friedr. Bieweg\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Mylius\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Friedr. Nicolai\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Schneider Saxo\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ebel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "page_id": "adb08-0671",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Georg Ernst, Grf. v. Henneberg-Schleusingen.\n\n671\nschaffenen Würde eines würzburgischen Stiftshauptmanns beleidete; 1442\nschlichtete er den Erbfolgestreit zwischen Heinrich XI. von Henneberg-Schleu-\nsingen und dessen Vetterm; 1449 wurde er zum ständigen Schiedsrichter zwischen\nWürzburg und Sachsen ernannt, 1450 verglich er den Erzbischof Dietrich von\nMainz mit den Reichsstädten Rotenburg a. T. und Halle a. S. u. a. m.\n† 25. Juli 1465 auf dem Schlosse Hartenberg und wurde in der Kirche des von\nihm gegründeten und reich ausgestatteten Chorherrenstifts zu Römhild begraben.\nVon seinen Söhnen setzte nur sein Nachfolger Friedrich II. den Stamm fort,\ndie anderen starben unverheirathet, davon einer, Philipp, als Bischof von Bam-\nberg; der jüngste der Söhne war der berühmte Erzbischof Bertold von Mainz\n(Bd. II. S. 524).\nSchultes, Diplom. Gesch. d. gräf. Hauses Henneberg, Th. I. Hildburg-\nhaußen 1786, S. 356 ff.\nGeorg Ernst, der letzte Graf von Henneberg-Schleusingen, wurde\nam 27. Mai 1511 zu Schleusingen geboren. Seine Eltern waren Wilhelm VI.\nvon Henneberg-Schleusingen und Anastasia von Brandenburg. Eine seiner\nSchwestern war die bekannte Katharina von Schwarzburg, die auf ihrem Schlosse\nRudolstadt sogar einen Aba zittern machte. Er genoß zu Schleusingen nach\nden Begriffen damaliger Zeit den besten Unterricht, sowie eine vortreffliche und\nstreng religiöse Erziehung. Als Jüngling besuchte er die Höfe von Jülich und\nKönigsberg, bereiste Russland, Polen, Schweden, Dänemark und die Niederlande\nund kam 1530 an den Hof des Landgrafen Philipp des Großmütigen von\nHessen, der seit 1521 mit Henneberg erbverbrüdet war. Philipp fand Gefallen\nan G. E., weichte ihn in alle seine Pläne ein und nahm ihn alsbald mit auf\nden Reichstag zu Augsburg, wo G. E., während seine gleichfalls anwesenden\nBrüder nobeln Passionen huldigten, die Bekanntschaften vieler bedeutender Per-\nsionen machte und namentlich der protestantischen Lehre näher trat. 1534 zogt\ner als Rittmeister im Heere Philipp's des Großmütigen, welches Ulrich von\nWürttemberg wieder in sein Land einsetzte, dann machte er in kaiserl. Diensten\n1536 den erfolgreichen Krieg Karls V. nach Südfrankreich mit und zog 1542\nals Oberster der fränkischen Kreistruppen gegen die Türken. In diesem Feld-\nzuge zeichnete er sich als Reiter und Kriegsmann aus und rettete dem späteren\nKurfürsten Moritz von Sachsen, welchen die Türken bereits vom Pferde gerissen\nhatten, das Leben. Zum Dank erwirkte Moritz nach siegreicher Beendigung des\nschmalkaldischen Krieges, daß Karl V. seine Ab sicht, die Stadt Schmalkalden zu\nzerstören, aufgab und daß hennebergische Gebiet von Durchmärschen befreite.\nNach seiner Rückkehr aus Ungarn verheirathete sich G. E. dem Wunsche seines\nVaters zufolge 1542 mit Elisabeth, Tochter des Herzogs Erich von Braunschweig\nund Wilhelm VI. trat ihm dafür 1543 die Regierung in der Grafschaft Henneberg-\nSchleusingen ab, welche Herrschaft 1549 durch Aussterben der Linie Henneberg-\nRömhild sich über die gesamuten hennebergischen Lande ausdehnte und G. E.\nden Rang eines Fürsten gab. Als Regent widmete G. E. seine Thätigkeit vor-\nzugsweise drei Zwecken: der Einführung der Reformation in seinem Lande, der\nVerbesserung des Schulwesens und, da er keine Hoffnung auf Nachkommenchaft\nhatte, also mit ihm das Haus Henneberg ausstarb, der Ordnung der Verhältnisse\nseines Landes nach seinem Tode. Durch seine vielen Verbindungen mit hervor-\nvagenden protestantischen Fürstenhäusern schon lange für den Protestantismus\ngewonnen, bekannte er sich alsbald, nachdem er an die Regierung gelangt war,\noffen zur augsburgischen Concession. Sein Vater war damals noch streng katho-\nlisch gesinnt und wurde erst merkwürdigerweise durch den Sieg des Katholicis-\nmus im schmalkaldischen Kriege für die Reformation gewonnen, der er aber nun\num so jeter anhing. G. E. konnte deshalb bei der Einführung der Reformation",
+  "records": [
+    {
+      "name": "Georg Ernst",
+      "birth_date": {
+        "year": 1511,
+        "month": 5,
+        "day": 27,
+        "approximate": true
+      },
+      "birth_place": "Schleusingen",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Wilhelm VI.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Anastasia von Brandenburg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Katharina von Schwarzburg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Rudolstadt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Philipp des Großmütigen von Hessen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ulrich von Württemberg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Karls V.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Moritz von Sachsen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Karl V.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Elisabeth",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Erich von Braunschweig",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Wilhelm VI.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Henneberg-Römhild",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 420.003699798006,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1632,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Georg Ernst, Grf. v. Henneberg-Schleusingen.\\n\\n671\\nschaffenen Würde eines würzburgischen Stiftshauptmanns beleidete; 1442\\nschlichtete er den Erbfolgestreit zwischen Heinrich XI. von Henneberg-Schleu-\\nsingen und dessen Vetterm; 1449 wurde er zum ständigen Schiedsrichter zwischen\\nWürzburg und Sachsen ernannt, 1450 verglich er den Erzbischof Dietrich von\\nMainz mit den Reichsstädten Rotenburg a. T. und Halle a. S. u. a. m.\\n† 25. Juli 1465 auf dem Schlosse Hartenberg und wurde in der Kirche des von\\nihm gegründeten und reich ausgestatteten Chorherrenstifts zu Römhild begraben.\\nVon seinen Söhnen setzte nur sein Nachfolger Friedrich II. den Stamm fort,\\ndie anderen starben unverheirathet, davon einer, Philipp, als Bischof von Bam-\\nberg; der jüngste der Söhne war der berühmte Erzbischof Bertold von Mainz\\n(Bd. II. S. 524).\\nSchultes, Diplom. Gesch. d. gräf. Hauses Henneberg, Th. I. Hildburg-\\nhaußen 1786, S. 356 ff.\\nGeorg Ernst, der letzte Graf von Henneberg-Schleusingen, wurde\\nam 27. Mai 1511 zu Schleusingen geboren. Seine Eltern waren Wilhelm VI.\\nvon Henneberg-Schleusingen und Anastasia von Brandenburg. Eine seiner\\nSchwestern war die bekannte Katharina von Schwarzburg, die auf ihrem Schlosse\\nRudolstadt sogar einen Aba zittern machte. Er genoß zu Schleusingen nach\\nden Begriffen damaliger Zeit den besten Unterricht, sowie eine vortreffliche und\\nstreng religiöse Erziehung. Als Jüngling besuchte er die Höfe von Jülich und\\nKönigsberg, bereiste Russland, Polen, Schweden, Dänemark und die Niederlande\\nund kam 1530 an den Hof des Landgrafen Philipp des Großmütigen von\\nHessen, der seit 1521 mit Henneberg erbverbrüdet war. Philipp fand Gefallen\\nan G. E., weichte ihn in alle seine Pläne ein und nahm ihn alsbald mit auf\\nden Reichstag zu Augsburg, wo G. E., während seine gleichfalls anwesenden\\nBrüder nobeln Passionen huldigten, die Bekanntschaften vieler bedeutender Per-\\nsionen machte und namentlich der protestantischen Lehre näher trat. 1534 zogt\\ner als Rittmeister im Heere Philipp's des Großmütigen, welches Ulrich von\\nWürttemberg wieder in sein Land einsetzte, dann machte er in kaiserl. Diensten\\n1536 den erfolgreichen Krieg Karls V. nach Südfrankreich mit und zog 1542\\nals Oberster der fränkischen Kreistruppen gegen die Türken. In diesem Feld-\\nzuge zeichnete er sich als Reiter und Kriegsmann aus und rettete dem späteren\\nKurfürsten Moritz von Sachsen, welchen die Türken bereits vom Pferde gerissen\\nhatten, das Leben. Zum Dank erwirkte Moritz nach siegreicher Beendigung des\\nschmalkaldischen Krieges, daß Karl V. seine Ab sicht, die Stadt Schmalkalden zu\\nzerstören, aufgab und daß hennebergische Gebiet von Durchmärschen befreite.\\nNach seiner Rückkehr aus Ungarn verheirathete sich G. E. dem Wunsche seines\\nVaters zufolge 1542 mit Elisabeth, Tochter des Herzogs Erich von Braunschweig\\nund Wilhelm VI. trat ihm dafür 1543 die Regierung in der Grafschaft Henneberg-\\nSchleusingen ab, welche Herrschaft 1549 durch Aussterben der Linie Henneberg-\\nRömhild sich über die gesamuten hennebergischen Lande ausdehnte und G. E.\\nden Rang eines Fürsten gab. Als Regent widmete G. E. seine Thätigkeit vor-\\nzugsweise drei Zwecken: der Einführung der Reformation in seinem Lande, der\\nVerbesserung des Schulwesens und, da er keine Hoffnung auf Nachkommenchaft\\nhatte, also mit ihm das Haus Henneberg ausstarb, der Ordnung der Verhältnisse\\nseines Landes nach seinem Tode. Durch seine vielen Verbindungen mit hervor-\\nvagenden protestantischen Fürstenhäusern schon lange für den Protestantismus\\ngewonnen, bekannte er sich alsbald, nachdem er an die Regierung gelangt war,\\noffen zur augsburgischen Concession. Sein Vater war damals noch streng katho-\\nlisch gesinnt und wurde erst merkwürdigerweise durch den Sieg des Katholicis-\\nmus im schmalkaldischen Kriege für die Reformation gewonnen, der er aber nun\\num so jeter anhing. G. E. konnte deshalb bei der Einführung der Reformation\", \"persons\": [{\"name\": \"Georg Ernst\", \"birth_date\": \"~1511-05-27\", \"birth_place\": \"Schleusingen\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Wilhelm VI.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Anastasia von Brandenburg\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Katharina von Schwarzburg\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Rudolstadt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Philipp des Großmütigen von Hessen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ulrich von Württemberg\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Karls V.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Moritz von Sachsen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Karl V.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Elisabeth\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Erich von Braunschweig\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Wilhelm VI.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Henneberg-Römhild\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

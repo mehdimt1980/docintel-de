@@ -1,0 +1,165 @@
+{
+  "page_id": "adb08-0481",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Gebhardi.\n\n481\n\ndelben auf pommersche Geschichte, u. A. „De Vineta et Arcona“, 1691; „De Gryphe Pomeranorum“, 1692: „De veterum Ragianorum religione“, 1693.\nFür die Geschichte der Universität Greifswald sind von Bedeutung seine handschriftlichen Arbeiten „De origine“ und „De reformatione academiae“, sowie ein Programm „Mem. mathematicorum Gryph.“, 1693, welches die Biographien sämtlicher mathematischer Professoren bis zum J. 1658 enthält. Sein Auf war so weit verbreitet, daß die Universität Halle ihm eine ordentliche Professur der Mathematik anbot. Uebergroße Anstrengung bereitete ihm aber einen so frühen Tod, daß sein greiser Genosse Rosenow ihn noch bis 1701 überlebte, worauf Jer. Pappe sein Nachfolger wurde.\n\nDähnert, Pom. Bibl. III, 377. Jücher. Rosgarten, Gesch. d. Univ.\nI, 269. Dähnert, Cat. der Univ.-Bibl.\nPyl.\n\nGebhardi: Heinrich Brandanus G., geb. am 6. Novbr. 1657 in Braunschweig, † am 1. Dec. 1729 als erster Vertreter von Spener's Schule an der Greifwalder Universität von Wichtigkeit. Von seinem Vater, Andreas G., Pastor der Martinskirche, und anderen Theologen, namentlich dem späteren Pastor an der Petrikirche zu Berlin, L. H. Thering vorgebildet, studirte er seit 1676 in Jena besonders unter Valentim Weltheim und Friedemann Beckmann Philosophie und Theologie. In der Folge widmete er sich, während er die Erziehung der Söhne des Kanzlers J. A. von Kielmannsegge in Hamburg leitete, ebendaselbst unter dem berühmten Orientalisten G. Edzardi und später in Kiel, wo er auch Kortholt, Frank und Opitz hörte) unter Wasmuth dem Studium der orientalischen Sprachen; als die Professur dieses Faches in Greifswald durch Tükelwitz' Abgang zur Präpofitur in Loitz 1685 erledigt wurde, erhielt G. diese durch Edzardi's Empfehlung und trat sie 1687 mit einer Rede „De usu et scopo literaturae hebraicae“ an. 1699 zum Magister und 1702 zum Doctor der Theologie promovirt, erhielt er, obwohl die drei Professuren der Theologie besetzt waren, dennoch durch Verwendung des Generalsuperintendenten J. Fr. Mayer, welcher seine Fähigkeiten besonders hochschätzte, eine 4. Professur und 1705 nach Hennig's Tode auch das Pastoral an der St. Jacobikirche. Schon in Hamburg von den Anschauungen des älteren Pietismus, welcher das Wesen der Religion in die Frömmigkeit des Gemüths und Reinheit der Sitte legt, ergriffen, lernte er auf einer Reise, welche er nach dem Tode seiner ersten Gattin im J. 1691 zur Aufrechterhaltung seiner Seele unternahm, Ph. Jac. Spener in Berlin kennen und schloß mit demselben nicht nur eine persönliche Freundschaft, sondern unterzog auch, von ihm angeregt, die Lehren des Pietismus einer genaueren Prüfung, welche sie ihm nicht nur mit der bisher in Greifswald unter Rango und J. Fr. Mayer herrschenden Orthodoxie als gleichberechtigt, sondern oft auch denselben überlegen erscheinen ließen. So lange Mayer lebte, vermied er es aus Dankbarkeit gegen seinen Schüler, mit seinen gegnerischen Anschauungen hervorzutreten, nach dessen Tode jedoch im J. 1712 lehnte er sie offen in Vorlesungen und Schriften und gerieth dadurch in heftigen Streit mit seinem Amtsgenossen Wirthel. Die während des nordischen Krieges von 1712—21 eingesetzte dänische Regierung begünstigte aber den Pietismus in so hohem Grade, daß sie G. zum Generalsuperintendenten an Mayer's Stelle ernannte. Nach der theilweisen Rückkehr Pommerns unter schwedische Herrschaft im Stockholmer Frieden 1721 wurde jedoch die Orthodoxie wieder höher geschätzt und Alb. Joach. von Frankewitz an Gebhardi's Stelle berufen. Indes dieser führte sein theologisches Lehramt fort und gerieth aufs neue in heftigen Streit mit dem Professor Jer. Pappe, welcher noch nach seinem Tode im J. 1729 fortdanerte. Seine zahlreichen von Biederstedt\n\nAllgem. deutsche Biographie, VIII.\n31",
+  "records": [
+    {
+      "name": "Gebhardi",
+      "birth_date": {
+        "year": 1657,
+        "month": 11,
+        "day": 6,
+        "approximate": true
+      },
+      "birth_place": "Braunschweig",
+      "death_date": {
+        "year": 1729,
+        "month": 12,
+        "day": 1,
+        "approximate": true
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Andreas G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "L. H. Thering",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "J. A. von Kielmannsegge",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "G. Edzardi",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Kortholt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Frank",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Opitz",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Tükelwitz",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "J. Fr. Mayer",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Hennig",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1705,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ph. Jac. Spener",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Rango",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Wirthel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Alb. Joach. von Frankewitz",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Jer. Pappe",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1729,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 447.2828187029954,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1647,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Gebhardi.\\n\\n481\\n\\ndelben auf pommersche Geschichte, u. A. „De Vineta et Arcona“, 1691; „De Gryphe Pomeranorum“, 1692: „De veterum Ragianorum religione“, 1693.\\nFür die Geschichte der Universität Greifswald sind von Bedeutung seine handschriftlichen Arbeiten „De origine“ und „De reformatione academiae“, sowie ein Programm „Mem. mathematicorum Gryph.“, 1693, welches die Biographien sämtlicher mathematischer Professoren bis zum J. 1658 enthält. Sein Auf war so weit verbreitet, daß die Universität Halle ihm eine ordentliche Professur der Mathematik anbot. Uebergroße Anstrengung bereitete ihm aber einen so frühen Tod, daß sein greiser Genosse Rosenow ihn noch bis 1701 überlebte, worauf Jer. Pappe sein Nachfolger wurde.\\n\\nDähnert, Pom. Bibl. III, 377. Jücher. Rosgarten, Gesch. d. Univ.\\nI, 269. Dähnert, Cat. der Univ.-Bibl.\\nPyl.\\n\\nGebhardi: Heinrich Brandanus G., geb. am 6. Novbr. 1657 in Braunschweig, † am 1. Dec. 1729 als erster Vertreter von Spener's Schule an der Greifwalder Universität von Wichtigkeit. Von seinem Vater, Andreas G., Pastor der Martinskirche, und anderen Theologen, namentlich dem späteren Pastor an der Petrikirche zu Berlin, L. H. Thering vorgebildet, studirte er seit 1676 in Jena besonders unter Valentim Weltheim und Friedemann Beckmann Philosophie und Theologie. In der Folge widmete er sich, während er die Erziehung der Söhne des Kanzlers J. A. von Kielmannsegge in Hamburg leitete, ebendaselbst unter dem berühmten Orientalisten G. Edzardi und später in Kiel, wo er auch Kortholt, Frank und Opitz hörte) unter Wasmuth dem Studium der orientalischen Sprachen; als die Professur dieses Faches in Greifswald durch Tükelwitz' Abgang zur Präpofitur in Loitz 1685 erledigt wurde, erhielt G. diese durch Edzardi's Empfehlung und trat sie 1687 mit einer Rede „De usu et scopo literaturae hebraicae“ an. 1699 zum Magister und 1702 zum Doctor der Theologie promovirt, erhielt er, obwohl die drei Professuren der Theologie besetzt waren, dennoch durch Verwendung des Generalsuperintendenten J. Fr. Mayer, welcher seine Fähigkeiten besonders hochschätzte, eine 4. Professur und 1705 nach Hennig's Tode auch das Pastoral an der St. Jacobikirche. Schon in Hamburg von den Anschauungen des älteren Pietismus, welcher das Wesen der Religion in die Frömmigkeit des Gemüths und Reinheit der Sitte legt, ergriffen, lernte er auf einer Reise, welche er nach dem Tode seiner ersten Gattin im J. 1691 zur Aufrechterhaltung seiner Seele unternahm, Ph. Jac. Spener in Berlin kennen und schloß mit demselben nicht nur eine persönliche Freundschaft, sondern unterzog auch, von ihm angeregt, die Lehren des Pietismus einer genaueren Prüfung, welche sie ihm nicht nur mit der bisher in Greifswald unter Rango und J. Fr. Mayer herrschenden Orthodoxie als gleichberechtigt, sondern oft auch denselben überlegen erscheinen ließen. So lange Mayer lebte, vermied er es aus Dankbarkeit gegen seinen Schüler, mit seinen gegnerischen Anschauungen hervorzutreten, nach dessen Tode jedoch im J. 1712 lehnte er sie offen in Vorlesungen und Schriften und gerieth dadurch in heftigen Streit mit seinem Amtsgenossen Wirthel. Die während des nordischen Krieges von 1712—21 eingesetzte dänische Regierung begünstigte aber den Pietismus in so hohem Grade, daß sie G. zum Generalsuperintendenten an Mayer's Stelle ernannte. Nach der theilweisen Rückkehr Pommerns unter schwedische Herrschaft im Stockholmer Frieden 1721 wurde jedoch die Orthodoxie wieder höher geschätzt und Alb. Joach. von Frankewitz an Gebhardi's Stelle berufen. Indes dieser führte sein theologisches Lehramt fort und gerieth aufs neue in heftigen Streit mit dem Professor Jer. Pappe, welcher noch nach seinem Tode im J. 1729 fortdanerte. Seine zahlreichen von Biederstedt\\n\\nAllgem. deutsche Biographie, VIII.\\n31\", \"persons\": [{\"name\": \"Gebhardi\", \"birth_date\": \"~1657-11-06\", \"birth_place\": \"Braunschweig\", \"death_date\": \"~1729-12-01\", \"death_place\": null}, {\"name\": \"Andreas G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"L. H. Thering\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"J. A. von Kielmannsegge\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"G. Edzardi\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Kortholt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Frank\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Opitz\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Tükelwitz\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"J. Fr. Mayer\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Hennig\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"~1705\", \"death_place\": null}, {\"name\": \"Ph. Jac. Spener\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Rango\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Wirthel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Alb. Joach. von Frankewitz\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Jer. Pappe\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"~1729\", \"death_place\": null}]}",
+    "warnings": []
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "page_id": "adb08-0053",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Friedrich Eugen, H. v. Württemberg.\n\nBald darauf aber trat er als Generalfeldmarschalllieutenant in kaiserliche Dienste und erhielt 1732 die Aufgabe, die Insel Corsica, welche sich gegen Gennas Oberherrschaft aufgelehnt hatte, wieder zu unterwerfen. Bei der glücklichen Ausührung dieses Auftrags zeigte sich der Herzog ebenso flug als tapfer.\n\n1734 commandirte er gegen die Franzosen in Oberitalien, wo er in der blutigen Schlacht bei Guastalla am 19. September 1734 seinen Tod fand.\n\nPistler.\n\nFriedrich Eugen, Herzog von Württemberg, geboren zu Stuttgart den 21. Januar 1732, gestorben zu Hohenheim den 23. December 1797. Als vierter (von den älter gewordenen Kindern dritter) Sohn des vor seinem Regierungsantritt im österreichischen Kriegsdienst zur katholischen Conession übergetretenen Herzogs Karl Alexander von Württemberg (gest. 1737) und der Marie Auguste, Prinzessin von Thurn und Taxis, wurde er nach dem frühen Tode seines Vaters mit seinen beiden älteren Brüdern Karl Eugen und Ludwig Eugen im J. 1741 zur Ausbildung an den Hof Friedrichs des Großen nach Berlin geschickt und dort wohlwollend aufgenommen, bis im J. 1744 der älteste der Brüder die Regierung antrat, was auch die Zurückberufung der jüngeren zur Folge hatte. Zuerst für den geistlichen Stand bestimmt kam er bald in den Besitz einiger Canonicate (Salzburg, Constanz) und erhielt vom König Friedrich die Coadjutorstelle bei dem Hochstift Breslau angeboten, zog aber den Militärdienst der geistlichen Laufbahn vor und wurde im J. 1749 zu genanntem Könige zum Obersten der Reiterei und Chef eines Dragonerregiments ernannt.\n\nAuch vermählte er sich am 29. November 1753, wie sein ältester Bruder, mit einer Nichte des Königs, nämlich mit Friederike Dorothee Sophie, Tochter des Markgrafen Friedrich Wilhelm zu Brandenburg-Schwedt und der Sophie Dorothee Marie, der vierten Schwester Friedrichs. Im Ehevertrag wurde auf der letzten Rath festgesetzt, daß die Nachkommenschaft aus dieser Ehe im evangelischen Glauben, der Landesconfession, erzogen werden solle, worüber erstür die Stände dem Prinzen und seinen männlichen Erben neben der sonstigen Apanage eine besondere jährliche Unterstützungsumme von 25000 fl. anweisen. Im J. 1756 reiste der Prinz, um den Belagerungkrieg kennen zu lernen, nach der Insel Minorca, wo sein Bruder Ludwig Eugen als französischer General der Belagerung des Forts St. Philipp bewohnte, hatte aber alsbald Gelegenheit, im preußischen Dienste während des noch im gleichen Jahre ausgebrochenen siebenjährigen Krieges in einer Reihe von Schlachten sich Vorbeeren zu erwerben. Nachdem er sich in Sachsen erprobt, wurde er den 17. October dieses Jahres zum Generalmajor ernannt. Im folgenden Jahre zeichnete er sich besonders in dem Gefecht bei Reichenberg nach des Königs eigenem Zeugniß durch seine wundervolle Tapferkeit aus und war in der Schlacht bei Prag nahe daran von Feinden umringt sein Leben zu verlieren, als ein Dragoner seines Regiments dem ihn bedrängenden Reiter von hinten den Kopf spaltete. Unmittelbar vor der Schlacht von Leuthen wurde er, 25 Jahre alt, zum Generallieutenant der Reiterei ernannt und erhielt in der Folgezeit wiederholt ein eigenes Corps übergeben. In der für Preußen unglücklichen Schlacht bei Kunersdorf bekam er einen Streißschuß in den Rücken und als noch schwerere Verwundung einen Schuß in den unteren Theil des rechten Fußes; zur Erholung bei seinen Verwandten in Schwedt weilend wurde er durch ein russisches Streitcorps aufgehoben und konnte seine Freilassung nur durch einen Rebers erkaufen, daß er sich, sobald seine Gesundheit es gestatte, zur Kriegsgefangenschaft stellte, allein dieser Rebers fiel samt Demjenigen, der ihn an den russischen commandirenden General übergeben sollte, in die Hände eines nachgesandten preußischen Corps. So konnte er im J. 1760 wieder am Kriege theilnehmen. Es war ihm zwar",
+  "records": [
+    {
+      "name": "Friedrich Eugen, H. v. Württemberg",
+      "birth_date": {
+        "year": 1732,
+        "month": 1,
+        "day": 21,
+        "approximate": false
+      },
+      "birth_place": "Stuttgart",
+      "death_date": {
+        "year": 1797,
+        "month": 12,
+        "day": 23,
+        "approximate": false
+      },
+      "death_place": "Hohenheim",
+      "evidence": null
+    },
+    {
+      "name": "Karl Alexander von Württemberg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1737,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Marie Auguste, Prinzessin von Thurn und Taxis",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Karl Eugen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ludwig Eugen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friederike Dorothee Sophie",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedrich Wilhelm zu Brandenburg-Schwedt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Sophie Dorothee Marie",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 424.8952074800036,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1329,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Friedrich Eugen, H. v. Württemberg.\\n\\nBald darauf aber trat er als Generalfeldmarschalllieutenant in kaiserliche Dienste und erhielt 1732 die Aufgabe, die Insel Corsica, welche sich gegen Gennas Oberherrschaft aufgelehnt hatte, wieder zu unterwerfen. Bei der glücklichen Ausührung dieses Auftrags zeigte sich der Herzog ebenso flug als tapfer.\\n\\n1734 commandirte er gegen die Franzosen in Oberitalien, wo er in der blutigen Schlacht bei Guastalla am 19. September 1734 seinen Tod fand.\\n\\nPistler.\\n\\nFriedrich Eugen, Herzog von Württemberg, geboren zu Stuttgart den 21. Januar 1732, gestorben zu Hohenheim den 23. December 1797. Als vierter (von den älter gewordenen Kindern dritter) Sohn des vor seinem Regierungsantritt im österreichischen Kriegsdienst zur katholischen Conession übergetretenen Herzogs Karl Alexander von Württemberg (gest. 1737) und der Marie Auguste, Prinzessin von Thurn und Taxis, wurde er nach dem frühen Tode seines Vaters mit seinen beiden älteren Brüdern Karl Eugen und Ludwig Eugen im J. 1741 zur Ausbildung an den Hof Friedrichs des Großen nach Berlin geschickt und dort wohlwollend aufgenommen, bis im J. 1744 der älteste der Brüder die Regierung antrat, was auch die Zurückberufung der jüngeren zur Folge hatte. Zuerst für den geistlichen Stand bestimmt kam er bald in den Besitz einiger Canonicate (Salzburg, Constanz) und erhielt vom König Friedrich die Coadjutorstelle bei dem Hochstift Breslau angeboten, zog aber den Militärdienst der geistlichen Laufbahn vor und wurde im J. 1749 zu genanntem Könige zum Obersten der Reiterei und Chef eines Dragonerregiments ernannt.\\n\\nAuch vermählte er sich am 29. November 1753, wie sein ältester Bruder, mit einer Nichte des Königs, nämlich mit Friederike Dorothee Sophie, Tochter des Markgrafen Friedrich Wilhelm zu Brandenburg-Schwedt und der Sophie Dorothee Marie, der vierten Schwester Friedrichs. Im Ehevertrag wurde auf der letzten Rath festgesetzt, daß die Nachkommenschaft aus dieser Ehe im evangelischen Glauben, der Landesconfession, erzogen werden solle, worüber erstür die Stände dem Prinzen und seinen männlichen Erben neben der sonstigen Apanage eine besondere jährliche Unterstützungsumme von 25000 fl. anweisen. Im J. 1756 reiste der Prinz, um den Belagerungkrieg kennen zu lernen, nach der Insel Minorca, wo sein Bruder Ludwig Eugen als französischer General der Belagerung des Forts St. Philipp bewohnte, hatte aber alsbald Gelegenheit, im preußischen Dienste während des noch im gleichen Jahre ausgebrochenen siebenjährigen Krieges in einer Reihe von Schlachten sich Vorbeeren zu erwerben. Nachdem er sich in Sachsen erprobt, wurde er den 17. October dieses Jahres zum Generalmajor ernannt. Im folgenden Jahre zeichnete er sich besonders in dem Gefecht bei Reichenberg nach des Königs eigenem Zeugniß durch seine wundervolle Tapferkeit aus und war in der Schlacht bei Prag nahe daran von Feinden umringt sein Leben zu verlieren, als ein Dragoner seines Regiments dem ihn bedrängenden Reiter von hinten den Kopf spaltete. Unmittelbar vor der Schlacht von Leuthen wurde er, 25 Jahre alt, zum Generallieutenant der Reiterei ernannt und erhielt in der Folgezeit wiederholt ein eigenes Corps übergeben. In der für Preußen unglücklichen Schlacht bei Kunersdorf bekam er einen Streißschuß in den Rücken und als noch schwerere Verwundung einen Schuß in den unteren Theil des rechten Fußes; zur Erholung bei seinen Verwandten in Schwedt weilend wurde er durch ein russisches Streitcorps aufgehoben und konnte seine Freilassung nur durch einen Rebers erkaufen, daß er sich, sobald seine Gesundheit es gestatte, zur Kriegsgefangenschaft stellte, allein dieser Rebers fiel samt Demjenigen, der ihn an den russischen commandirenden General übergeben sollte, in die Hände eines nachgesandten preußischen Corps. So konnte er im J. 1760 wieder am Kriege theilnehmen. Es war ihm zwar\", \"persons\": [{\"name\": \"Friedrich Eugen, H. v. Württemberg\", \"birth_date\": \"1732-01-21\", \"birth_place\": \"Stuttgart\", \"death_date\": \"1797-12-23\", \"death_place\": \"Hohenheim\"}, {\"name\": \"Karl Alexander von Württemberg\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"1737\", \"death_place\": null}, {\"name\": \"Marie Auguste, Prinzessin von Thurn und Taxis\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Karl Eugen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ludwig Eugen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Friederike Dorothee Sophie\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Friedrich Wilhelm zu Brandenburg-Schwedt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Sophie Dorothee Marie\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

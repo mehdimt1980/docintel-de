@@ -1,0 +1,94 @@
+{
+  "page_id": "adb08-0600",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "600 Georg, H. v. Baiern-Landshut.\nden halben Kopf hinweg. Der König äusserte in seinem Schmerze: „Ich habe\n3000 Prinzen in diesem einzigen verloren.“ So nahe dem Markgrafen dieser\nTod ging, so äusserte er doch, er sei zufrieden, weil der König unverletzt geblieben\nsei. Die Prinzessin Sibylla Magdalena wurde die Gemahlin des Grafen Jo-\nhann von Nassau-Zidstein. Die erste Gemahlin hatte ihm überhaupt 15 Kinder\ngeboren. Als sie im April 1614 gestorben war, trat er noch im Spätherbste\ndesselben Jahres in den Ehestand mit der Gräfin Agatha von Erbach. Sie\ngebar ihrem Gemahle drei Prinzessinnen, von denen zwei, Anna und Elisabeth,\nsich durch ihre reiche Begabung und hinterlassene litterarische Arbeiten hervorthaten.\nAls ihm auch diese Gemahlin im Jahr 1621 durch den Tod von der Seite\ngenommen wurde, verheirathete er sich zum dritten Male mit Elisabeth Stolz,\nder Tochter eines Amtmanns von Staufenberg. Ein Töchterlein aus dieser\nEhe starb in frühester Jugend. Sie pflegte ihn treulich in seinem Alter und\nüberlebte ihn um 14 Jahre. Noch immer fehlt eine ausführliche, auf archi-\nvallische Quellen gestützte Biographie dieses vortrefflichen Fürsten.\nLedderhofe.\nGeorg der Reiche, Herzog von Baiern-Landshut, geb. in Landshut\nam 15. Aug. 1455, ward bis zum 13. Lebensjahre unter Aufsicht der Mutter,\nAmalie von Sachsen, in Burghausen erzogen. Seitdem er Martini 1468 seinen\nEinzug in Landshut gehalten, ward er vom Vater, Herzog Ludwig dem Reichen,\nbereits zu den Regierungsgeschäften, besonders zur Verablung der neuen Landes-\norbnung, zugezogen. Seine Verlobung mit Ludmilla, Tochter des Böhmtenkönigs\nGeorg Podiehrad, wurde aus politischen Gründen rückgängig und eine Verbindung\nmit Kaiser Friedrichs Tochter vergedens angestrebt; am 14. Novbr. 1475 ver-\nmählte er sich mit Hedwig, Tochter des Königs Kasimir IV. von Polen. Fast\nalle Fürsten des südlichen und mittleren Deutschland wohnten der Hochzeit bei,\nwo der Landschuter Hof, durch Reichthum und Prunkliebe berühmt, einen alles\nüberbietenden, oft geschilderten Aufwand entfaltete. Am 18. Januar 1479 folgte\nG. dem Vater in der Regierung des Landshuter und des damit vereinigten\nIngolstädter Antheils der bairischen Lände. Einer seiner ersten Gelasse verbot\nallen Amtleuten und Pflegern Geschenke anzunehmen; andere richteten sich gegen\nWaldverweisung, hohen Zinsfuß, Kleiderprunk; 1501 wurden seine sämtlichen\nzahlreichen Verordnungen in der sogenannten grossen Landesordnung Herzog\nGeorgs verbunden. Im Verein mit seinem Better Albrecht von Baiern-München\nliess G. durch eine Commission das Landrecht Kaiser Ludwigs umarbeiten; doch\nscheiterte die beabsichtigte Reform damals noch an dem Widerstreben der Land-\nfände, die mit Missvergnügen bemerkten, welch breiter Strom römischen Rechtes\nin den neuen Gesetzen ihre altgewohnten Anschauungen zu durchbrechen drohte.\nNicht minder nahm es die Ritterschaft dem Herzoge übel, daß er bei den Er-\nnennungen seiner Pfleger und Richter weniger die Zugehörigkeit zum einheimischen\nAdel als Kenntniss des römischen Rechtes berücksichtigte. Wie in Recht und\nBeamtenwesen macht die Regierung des Herzogs auch in militärischer Richtung\neinen entschiedenen Schritt aus mittelalterlichen gegen moderne Zustände hin.\nDie Gefahr, die vom schwäbischen Bunde drohte, veranlaßte ihn 1488 ein stehendes\nHeer zu werben, für dessen Unterhalt von den Unterthanen eine Kriegsteuer ge-\nfordert ward. Doch kam es nach dieser Seite zu keinem Zusammenstoße und\nüberhaupt unter Georgs Regierung zu keinen bedeutenden kriegerischen Ereignissen.\nAls er 1480 über ein Vierteljahr in Wien verweilte, wo er vom Kaiser die\nLeben empfing, hatte er zwar ein wohlgerüstetes Heer bei sich, das er gegen die\nTürken zu führen gedachte, ließ jedoch auf den Rath des Kaisers seine kriegerischen\nPläne fallen. Vergedens bemühte er sich damals eine Ausöhnung zwischen\nFriedrich und Mathias von Ungarn herbeizuführen. Das Anfinnen auf Kriegs-",
+  "records": [
+    {
+      "name": "Georg",
+      "birth_date": {
+        "year": 1455,
+        "month": 8,
+        "day": 15,
+        "approximate": false
+      },
+      "birth_place": "Landshut",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Amalie von Sachsen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ludwig der Reiche",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Georg Podiehrad",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedrich",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Kasimir IV.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Hedwig",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Albrecht von Baiern-München",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Kaiser Ludwig",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 380.23389725000015,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1411,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"600 Georg, H. v. Baiern-Landshut.\\nden halben Kopf hinweg. Der König äusserte in seinem Schmerze: „Ich habe\\n3000 Prinzen in diesem einzigen verloren.“ So nahe dem Markgrafen dieser\\nTod ging, so äusserte er doch, er sei zufrieden, weil der König unverletzt geblieben\\nsei. Die Prinzessin Sibylla Magdalena wurde die Gemahlin des Grafen Jo-\\nhann von Nassau-Zidstein. Die erste Gemahlin hatte ihm überhaupt 15 Kinder\\ngeboren. Als sie im April 1614 gestorben war, trat er noch im Spätherbste\\ndesselben Jahres in den Ehestand mit der Gräfin Agatha von Erbach. Sie\\ngebar ihrem Gemahle drei Prinzessinnen, von denen zwei, Anna und Elisabeth,\\nsich durch ihre reiche Begabung und hinterlassene litterarische Arbeiten hervorthaten.\\nAls ihm auch diese Gemahlin im Jahr 1621 durch den Tod von der Seite\\ngenommen wurde, verheirathete er sich zum dritten Male mit Elisabeth Stolz,\\nder Tochter eines Amtmanns von Staufenberg. Ein Töchterlein aus dieser\\nEhe starb in frühester Jugend. Sie pflegte ihn treulich in seinem Alter und\\nüberlebte ihn um 14 Jahre. Noch immer fehlt eine ausführliche, auf archi-\\nvallische Quellen gestützte Biographie dieses vortrefflichen Fürsten.\\nLedderhofe.\\nGeorg der Reiche, Herzog von Baiern-Landshut, geb. in Landshut\\nam 15. Aug. 1455, ward bis zum 13. Lebensjahre unter Aufsicht der Mutter,\\nAmalie von Sachsen, in Burghausen erzogen. Seitdem er Martini 1468 seinen\\nEinzug in Landshut gehalten, ward er vom Vater, Herzog Ludwig dem Reichen,\\nbereits zu den Regierungsgeschäften, besonders zur Verablung der neuen Landes-\\norbnung, zugezogen. Seine Verlobung mit Ludmilla, Tochter des Böhmtenkönigs\\nGeorg Podiehrad, wurde aus politischen Gründen rückgängig und eine Verbindung\\nmit Kaiser Friedrichs Tochter vergedens angestrebt; am 14. Novbr. 1475 ver-\\nmählte er sich mit Hedwig, Tochter des Königs Kasimir IV. von Polen. Fast\\nalle Fürsten des südlichen und mittleren Deutschland wohnten der Hochzeit bei,\\nwo der Landschuter Hof, durch Reichthum und Prunkliebe berühmt, einen alles\\nüberbietenden, oft geschilderten Aufwand entfaltete. Am 18. Januar 1479 folgte\\nG. dem Vater in der Regierung des Landshuter und des damit vereinigten\\nIngolstädter Antheils der bairischen Lände. Einer seiner ersten Gelasse verbot\\nallen Amtleuten und Pflegern Geschenke anzunehmen; andere richteten sich gegen\\nWaldverweisung, hohen Zinsfuß, Kleiderprunk; 1501 wurden seine sämtlichen\\nzahlreichen Verordnungen in der sogenannten grossen Landesordnung Herzog\\nGeorgs verbunden. Im Verein mit seinem Better Albrecht von Baiern-München\\nliess G. durch eine Commission das Landrecht Kaiser Ludwigs umarbeiten; doch\\nscheiterte die beabsichtigte Reform damals noch an dem Widerstreben der Land-\\nfände, die mit Missvergnügen bemerkten, welch breiter Strom römischen Rechtes\\nin den neuen Gesetzen ihre altgewohnten Anschauungen zu durchbrechen drohte.\\nNicht minder nahm es die Ritterschaft dem Herzoge übel, daß er bei den Er-\\nnennungen seiner Pfleger und Richter weniger die Zugehörigkeit zum einheimischen\\nAdel als Kenntniss des römischen Rechtes berücksichtigte. Wie in Recht und\\nBeamtenwesen macht die Regierung des Herzogs auch in militärischer Richtung\\neinen entschiedenen Schritt aus mittelalterlichen gegen moderne Zustände hin.\\nDie Gefahr, die vom schwäbischen Bunde drohte, veranlaßte ihn 1488 ein stehendes\\nHeer zu werben, für dessen Unterhalt von den Unterthanen eine Kriegsteuer ge-\\nfordert ward. Doch kam es nach dieser Seite zu keinem Zusammenstoße und\\nüberhaupt unter Georgs Regierung zu keinen bedeutenden kriegerischen Ereignissen.\\nAls er 1480 über ein Vierteljahr in Wien verweilte, wo er vom Kaiser die\\nLeben empfing, hatte er zwar ein wohlgerüstetes Heer bei sich, das er gegen die\\nTürken zu führen gedachte, ließ jedoch auf den Rath des Kaisers seine kriegerischen\\nPläne fallen. Vergedens bemühte er sich damals eine Ausöhnung zwischen\\nFriedrich und Mathias von Ungarn herbeizuführen. Das Anfinnen auf Kriegs-\",\"persons\": [{\"name\": \"Georg\", \"birth_date\": \"1455-08-15\", \"birth_place\": \"Landshut\", \"death_date\": null, \"death_place\": null}, {\"name\": \"Amalie von Sachsen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ludwig der Reiche\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Georg Podiehrad\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Friedrich\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Kasimir IV.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Hedwig\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Albrecht von Baiern-München\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Kaiser Ludwig\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "page_id": "adb08-0507",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Geiger.\n\n507\ndessen Leben, 1843. — R. Retrolog XXI (1843), 1, S. 381—390. —\nWeber und Welte, Kirchenlexikon IV, 354. — Werner, Geschichte der kathol.\nTheologie S. 360.\n\nGeiger: Johann Burtard G., Jurist, geb. am 5. Febr. 1743 in\nNürnberg, gest. am 13. Septbr. 1809 in Erlangen, ward, nachdem er seinen\nVater, den Waldbreiber Johann G. 1752 verloren, in dem Hause seines\nmütterlichen Großvaters Schunter in seiner Vaterstadt erzogen und besuchte das\ndortige Gymnasium Aegidianum unter Solger. 1759 bezog er die Universität\nErlangen um Jurisprudenz zu studiren und ward schon am 11. Novbr. 1762 zum\nDoctor promovirt, im December desselben Jahres zum außerordentlichen Professor\nernannt und ein Jahr darauf zum ordentlichen Professor in der juristischen Fa-\ncultät befördert. Die ungewöhnlich frühzeitige Anstellung, welche er, wie man annahm,\ndem Einflusse seines Schwiegervaters, des Hofrath Seidel, Dekans der Uni-versität, und der Gunst des Geheimrath Grafen von Eilrod verdankte, erregte\nwie die Personalacten ergeben, großen Unwillen. Indess gelang es ihm durch\ntüchtige Führung seines Amtes den Eindruck des etwas anomalen Erwerbs zu\nüberwinden. Er ward Mitglied des Spruchcollegiums und des Senats, erhielt\n1770 den Hofrathstitel, ward 1777 von der philosophischen Facultät mit dem\nDoctor titel beehrt, 1778 Scholar des Erlanger Gymnasiums und rückte allmählig\nin die besser besoldeten Professuren seiner Facultät vor. Das Decanat bekleidete er\nzwanzigmal, oft das Amt des Procanzlers und schließlich das Provecturat. Er\nwird uns geschildert als gewandter und beliebter Lehrer, begabt mit dem glück-\nliehsten Gedächtniß, von eifernem Fleiße, der sein Studierzimmer nur verließ um\nsich zu seinen Vorlesungen zu begeben, welche er 3 bis 4 Stunden täglich mit\ngroßer Treue hielt, jedoch auszußen pflegte, wenn ein Gewitter im Anzuge war,\ndessen Ausbruch ihn seit seiner Kindheit mit unüberwindlicher Angst erfüllte.\nSeine Lehrthätigkeit umfaßte die Encyklopädie, den Prozeß, das Kirchenrecht,\nallgemeine Rechtsgeschichte und Geschichte des deutschen Reichs. Daneben hielt\ner praktische Uebungen und war in so ausgedehntem Maße als Rechtsconsulent\nund Mitglied des Spruchcollegiums thätig, daß ihm für umfassende litterarische\nArbeiten keine Zeit blieb. Außer einigen Dissertationen und Gutachten sowie\neinen Beiträgen für die Zeitschrift „Die neueste juristische Litteratur“ (Erlangen\n1776—84), hat er mit seinem Schwiegersohne Chr. Fr. Glück herausgegeben:\n„Wervürdige Rechtsfälle und Abhandlungen aus allen Theilen der Rechts-\ngeschichte, mit beigefügten Urtheilen und Gutachten der Erlanger Juristen-\nFacultät“, Erlangen 1792—1806. 3 Theile. Nachdem ihm im J. 1808 ein\nSchlaganfall die linke Seite gelähmt, der Tod ihm seine Frau nach 45jähriger\nEhe im Februar 1809 entrissen hatte, starb er von Kummer gebeugt, aber\nthätig bis zum letzten Tage seines Lebens, an welchem er noch 4 Stunden lang\nVorlesungen gehalten hatte. Die Personalacten ergeben, daß seine Vermögens-\nverhältnisse bei einem Gehalte von 1200 Fl. sehr mäßig geworden waren, wäh-rend er früher ein auskömmliches Vermögen von seinem Vater erbett hatte.\n\nVgl. Memoriam J. B. Geigeri — Prorector F. Th. Loschge — com-mendat, Erlangen 1809. 4.\n\nGeiger: Lazarus G., geb. am 21. Mai 1829 in Frankfurt a. M., gest. am\n29. August 1870. G., der Sohn eines jüdischen Privatgelehrten, erhielt bis\nzum 14. Jahre seine Bildung auf der katholischen Selectenschule seiner Vater-stadt, wurde, gegen seine Neigung von den Eltern zum Kaufmannsstande be-stimmt, Buchhändler, verließ aber diesen Beruf sehr bald, um sich auf dem\nGymnasium zu Frankfurt zu einem gelehrten Berufe vorzubereiten, studierte in\nBonn, Heidelberg, Würzburg namentlich Philosophie und Sprachwissenschaft.\nVon 1861 bis zu seinem Tode war er Lehrer der deutschen Sprache, mathe-",
+  "records": [
+    {
+      "name": "Johann Burtard Geiger",
+      "birth_date": {
+        "year": 1743,
+        "month": 2,
+        "day": 5,
+        "approximate": false
+      },
+      "birth_place": "Nürnberg",
+      "death_date": {
+        "year": 1809,
+        "month": 9,
+        "day": 13,
+        "approximate": false
+      },
+      "death_place": "Erlangen",
+      "evidence": null
+    },
+    {
+      "name": "Johann G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Schunter",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Hofrath Seidel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Geheimrath Grafen von Eilrod",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Chr. Fr. Glück",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Lazarus Geiger",
+      "birth_date": {
+        "year": 1829,
+        "month": 5,
+        "day": 21,
+        "approximate": false
+      },
+      "birth_place": "Frankfurt a. M.",
+      "death_date": {
+        "year": 1870,
+        "month": 8,
+        "day": 29,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 416.6080096730002,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1469,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Geiger.\\n\\n507\\ndessen Leben, 1843. — R. Retrolog XXI (1843), 1, S. 381—390. —\\nWeber und Welte, Kirchenlexikon IV, 354. — Werner, Geschichte der kathol.\\nTheologie S. 360.\\n\\nGeiger: Johann Burtard G., Jurist, geb. am 5. Febr. 1743 in\\nNürnberg, gest. am 13. Septbr. 1809 in Erlangen, ward, nachdem er seinen\\nVater, den Waldbreiber Johann G. 1752 verloren, in dem Hause seines\\nmütterlichen Großvaters Schunter in seiner Vaterstadt erzogen und besuchte das\\ndortige Gymnasium Aegidianum unter Solger. 1759 bezog er die Universität\\nErlangen um Jurisprudenz zu studiren und ward schon am 11. Novbr. 1762 zum\\nDoctor promovirt, im December desselben Jahres zum außerordentlichen Professor\\nernannt und ein Jahr darauf zum ordentlichen Professor in der juristischen Fa-\\ncultät befördert. Die ungewöhnlich frühzeitige Anstellung, welche er, wie man annahm,\\ndem Einflusse seines Schwiegervaters, des Hofrath Seidel, Dekans der Uni-versität, und der Gunst des Geheimrath Grafen von Eilrod verdankte, erregte\\nwie die Personalacten ergeben, großen Unwillen. Indess gelang es ihm durch\\ntüchtige Führung seines Amtes den Eindruck des etwas anomalen Erwerbs zu\\nüberwinden. Er ward Mitglied des Spruchcollegiums und des Senats, erhielt\\n1770 den Hofrathstitel, ward 1777 von der philosophischen Facultät mit dem\\nDoctor titel beehrt, 1778 Scholar des Erlanger Gymnasiums und rückte allmählig\\nin die besser besoldeten Professuren seiner Facultät vor. Das Decanat bekleidete er\\nzwanzigmal, oft das Amt des Procanzlers und schließlich das Provecturat. Er\\nwird uns geschildert als gewandter und beliebter Lehrer, begabt mit dem glück-\\nliehsten Gedächtniß, von eifernem Fleiße, der sein Studierzimmer nur verließ um\\nsich zu seinen Vorlesungen zu begeben, welche er 3 bis 4 Stunden täglich mit\\ngroßer Treue hielt, jedoch auszußen pflegte, wenn ein Gewitter im Anzuge war,\\ndessen Ausbruch ihn seit seiner Kindheit mit unüberwindlicher Angst erfüllte.\\nSeine Lehrthätigkeit umfaßte die Encyklopädie, den Prozeß, das Kirchenrecht,\\nallgemeine Rechtsgeschichte und Geschichte des deutschen Reichs. Daneben hielt\\ner praktische Uebungen und war in so ausgedehntem Maße als Rechtsconsulent\\nund Mitglied des Spruchcollegiums thätig, daß ihm für umfassende litterarische\\nArbeiten keine Zeit blieb. Außer einigen Dissertationen und Gutachten sowie\\neinen Beiträgen für die Zeitschrift „Die neueste juristische Litteratur“ (Erlangen\\n1776—84), hat er mit seinem Schwiegersohne Chr. Fr. Glück herausgegeben:\\n„Wervürdige Rechtsfälle und Abhandlungen aus allen Theilen der Rechts-\\ngeschichte, mit beigefügten Urtheilen und Gutachten der Erlanger Juristen-\\nFacultät“, Erlangen 1792—1806. 3 Theile. Nachdem ihm im J. 1808 ein\\nSchlaganfall die linke Seite gelähmt, der Tod ihm seine Frau nach 45jähriger\\nEhe im Februar 1809 entrissen hatte, starb er von Kummer gebeugt, aber\\nthätig bis zum letzten Tage seines Lebens, an welchem er noch 4 Stunden lang\\nVorlesungen gehalten hatte. Die Personalacten ergeben, daß seine Vermögens-\\nverhältnisse bei einem Gehalte von 1200 Fl. sehr mäßig geworden waren, wäh-rend er früher ein auskömmliches Vermögen von seinem Vater erbett hatte.\\n\\nVgl. Memoriam J. B. Geigeri — Prorector F. Th. Loschge — com-mendat, Erlangen 1809. 4.\\n\\nGeiger: Lazarus G., geb. am 21. Mai 1829 in Frankfurt a. M., gest. am\\n29. August 1870. G., der Sohn eines jüdischen Privatgelehrten, erhielt bis\\nzum 14. Jahre seine Bildung auf der katholischen Selectenschule seiner Vater-stadt, wurde, gegen seine Neigung von den Eltern zum Kaufmannsstande be-stimmt, Buchhändler, verließ aber diesen Beruf sehr bald, um sich auf dem\\nGymnasium zu Frankfurt zu einem gelehrten Berufe vorzubereiten, studierte in\\nBonn, Heidelberg, Würzburg namentlich Philosophie und Sprachwissenschaft.\\nVon 1861 bis zu seinem Tode war er Lehrer der deutschen Sprache, mathe-\", \"persons\": [{\"name\": \"Johann Burtard Geiger\", \"birth_date\": \"1743-02-05\", \"birth_place\": \"Nürnberg\", \"death_date\": \"1809-09-13\", \"death_place\": \"Erlangen\"}, {\"name\": \"Johann G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Schunter\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Hofrath Seidel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Geheimrath Grafen von Eilrod\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Chr. Fr. Glück\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Lazarus Geiger\", \"birth_date\": \"1829-05-21\", \"birth_place\": \"Frankfurt a. M.\", \"death_date\": \"1870-08-29\", \"death_place\": null}]}",
+    "warnings": []
+  }
+}

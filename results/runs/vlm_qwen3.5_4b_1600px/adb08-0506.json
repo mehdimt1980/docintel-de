@@ -1,0 +1,53 @@
+{
+  "page_id": "adb08-0506",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "506 Geiger.\nein Freund des Dichters Balde, welchem er 1647 in heftiger Krankheit das\nLeben rettete (Westermayer 1868. S. 85). Malachias G. schrieb „Vorsichtsmaß-\nregeln gegen die Pest“, eine Schrift über Gemüthskrankheiten, außerdem eine\n„Fontigraphia oder Brunnen-Beschreibung des Heilbrunnens bey Benedicti-\nbeuren“, München 1636 und „Margaritologia sive dissertatio in qua demon-\nstratur, margaritas Bavaricas in usu medicinali equivalere orientalibus et oc-\ncidentalibus“, Monachii 1637.\nVgl. Denk-Leß-Würdigkeiten zur Fortführung des sog. Parnassi Bojci, 1737.\nII. mit den drei in Kupfer gestochenen Porträtmedaillen des Daniel, Tobias\nund Malachias Geiger, u. O. I. von Hejner: Chronik von Rosenheim, 1860.\nS. 176, wo das Portrait des Tobias G. und dessen Wappen in Holzschnitt.\nHyac. Holland.\nGeiger: Franz Xav. G., historischer und Volkschriftsteller, geb. am\n7. Decbr. 1749 zu Murnau, studirte zu Ettal und Innsbruck, 1773 Priester,\nReligionslehrer und Geschichtsprofessor am Cadettencorps zu München, dann\nPfarrer, † am 14. Octbr. 1841. Unter seinen Schriften sei erwähnt: „Pastoral-\nlehre“, 1789; „Unterricht in der Baumgärtnerei“, 1795; „Lebensgeschichte des\nguten und vernünftigen Bauersmannes Wendelin“, 1791 (in 3 Auflagen);\n„Goldene Legende der Weltgeschichte“, 1792; „Neuestes Sitten- und Erempel-\nbuch“, in vier Aufl.\nVgl. S. Baumann, Murnau 1855. S. 195. Hyac. Holland.\nGeiger: Franz G., katholischer Theologe, geb. am 16. Mai 1755 zu\nHarting bei Regensburg, gest. am 8. Mai 1843 zu Luzern. Sein Taufname\nwar Johann Nepomuk, sein Ordensname Franz Tiburtius; in seinen Schriften\nnennt er sich Franz. G. machte seine Studien zuerst bei den Jesuiten, dann im\nSeminar der Benedictiner zu Regensburg, 1772 wurde er zu Luzern Franciscan-\ner (1805 trat er mit päpstlicher Erlaubniß aus dem Orden aus). Nachdem er\n1773 die Gelübde abgelegt hatte, setzte er zu Regensburg und Würzburg seine\nStudien fort. 1779 zum Priester geweiht, war er einige Zeit Lehrer der hebräi-\nschen Sprache zu Regensburg, dann vier Jahre Professor der Poetik und Rhetorik an\ndem Gymnasium seines Ordens in Offenburg (wo er einige Schau- und Singspiele\nbichtete und lehrte auch in Musik fakte), dann Lector der Philosophie in Frei-\nburg in der Schweiz. 1788 wurde er Lector der Theologie im Kloster und\nStiftsprediger zu Solothurn, wo er sich nach dem Ausbruche der französischen\nRevolution in ein Complokt zur Wiederherstellung des Königthums durch die\nSchweizer-Regimenter einließ. 1792 wurde G. als Professor der Dogmatik\nund Kirchengeschichte nach Luzern berufen, 1808 auch zum Chorherrn an dem\nSt. Leodegar-Stift im Hof ernannt. (Sein Bruder Emmeram war Professor\nder Philosophie in Luzern, gest. am 2. Jan. 1806.) 1819 wurde G. seiner\nProfesur enthoben. Zu Luzern war G. Theologe der Nunciatur und ein ein-\nflußreicher Rathgeber der Nuncien. Er vermittelte auch vielfach den Verkehr\ndeutscher Bischöfe und Geistlichen mit Rom und erhielt wiederholt wichtige Auf-\nträge von der päpstlichen Curie. Die dem „Schweizer Theologen“ von Rom\naus angebotenen kirchlichen Auszeichnungen (Leo XII. soll ihm sogar den Car-\ndinalshut angeboten haben) lehnte er ab. Auch als Schriftsteller war G. unver-\nmieden für die katholische Sache in streng kirchlichem Sinne thätig. Er hat kein\ngrößeres theologisches Werk veröffentlicht, aber eine große Anzahl von kleineren,\nmeist apologetischen oder polemischen Schriften über dogmatische, kirchengeschicht-\nliche, kirchenrechtliche und politische Gegenstände.\nFr. Geiger's sämmliche Schriften (herausgegeben von Joseph Widmer),\n8 Bände, 1823—39 (der 4. Band enthält Uebersetzungen, meist aus dem\nFranzösischen). — J. Widmer, Der sel. Chorherr Fr. Geiger, Laute aus",
+  "records": [
+    {
+      "name": "Geiger, Franz Xav.",
+      "birth_date": {
+        "year": 1749,
+        "month": 12,
+        "day": 7,
+        "approximate": false
+      },
+      "birth_place": "Murnau",
+      "death_date": {
+        "year": 1841,
+        "month": 10,
+        "day": 14,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Geiger, Franz G.",
+      "birth_date": {
+        "year": 1755,
+        "month": 5,
+        "day": 16,
+        "approximate": false
+      },
+      "birth_place": "Harting bei Regensburg",
+      "death_date": {
+        "year": 1843,
+        "month": 5,
+        "day": 8,
+        "approximate": false
+      },
+      "death_place": "Luzern",
+      "evidence": null
+    }
+  ],
+  "latency_s": 372.3340060900082,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1309,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"506 Geiger.\\nein Freund des Dichters Balde, welchem er 1647 in heftiger Krankheit das\\nLeben rettete (Westermayer 1868. S. 85). Malachias G. schrieb „Vorsichtsmaß-\\nregeln gegen die Pest“, eine Schrift über Gemüthskrankheiten, außerdem eine\\n„Fontigraphia oder Brunnen-Beschreibung des Heilbrunnens bey Benedicti-\\nbeuren“, München 1636 und „Margaritologia sive dissertatio in qua demon-\\nstratur, margaritas Bavaricas in usu medicinali equivalere orientalibus et oc-\\ncidentalibus“, Monachii 1637.\\nVgl. Denk-Leß-Würdigkeiten zur Fortführung des sog. Parnassi Bojci, 1737.\\nII. mit den drei in Kupfer gestochenen Porträtmedaillen des Daniel, Tobias\\nund Malachias Geiger, u. O. I. von Hejner: Chronik von Rosenheim, 1860.\\nS. 176, wo das Portrait des Tobias G. und dessen Wappen in Holzschnitt.\\nHyac. Holland.\\nGeiger: Franz Xav. G., historischer und Volkschriftsteller, geb. am\\n7. Decbr. 1749 zu Murnau, studirte zu Ettal und Innsbruck, 1773 Priester,\\nReligionslehrer und Geschichtsprofessor am Cadettencorps zu München, dann\\nPfarrer, † am 14. Octbr. 1841. Unter seinen Schriften sei erwähnt: „Pastoral-\\nlehre“, 1789; „Unterricht in der Baumgärtnerei“, 1795; „Lebensgeschichte des\\nguten und vernünftigen Bauersmannes Wendelin“, 1791 (in 3 Auflagen);\\n„Goldene Legende der Weltgeschichte“, 1792; „Neuestes Sitten- und Erempel-\\nbuch“, in vier Aufl.\\nVgl. S. Baumann, Murnau 1855. S. 195. Hyac. Holland.\\nGeiger: Franz G., katholischer Theologe, geb. am 16. Mai 1755 zu\\nHarting bei Regensburg, gest. am 8. Mai 1843 zu Luzern. Sein Taufname\\nwar Johann Nepomuk, sein Ordensname Franz Tiburtius; in seinen Schriften\\nnennt er sich Franz. G. machte seine Studien zuerst bei den Jesuiten, dann im\\nSeminar der Benedictiner zu Regensburg, 1772 wurde er zu Luzern Franciscan-\\ner (1805 trat er mit päpstlicher Erlaubniß aus dem Orden aus). Nachdem er\\n1773 die Gelübde abgelegt hatte, setzte er zu Regensburg und Würzburg seine\\nStudien fort. 1779 zum Priester geweiht, war er einige Zeit Lehrer der hebräi-\\nschen Sprache zu Regensburg, dann vier Jahre Professor der Poetik und Rhetorik an\\ndem Gymnasium seines Ordens in Offenburg (wo er einige Schau- und Singspiele\\nbichtete und lehrte auch in Musik fakte), dann Lector der Philosophie in Frei-\\nburg in der Schweiz. 1788 wurde er Lector der Theologie im Kloster und\\nStiftsprediger zu Solothurn, wo er sich nach dem Ausbruche der französischen\\nRevolution in ein Complokt zur Wiederherstellung des Königthums durch die\\nSchweizer-Regimenter einließ. 1792 wurde G. als Professor der Dogmatik\\nund Kirchengeschichte nach Luzern berufen, 1808 auch zum Chorherrn an dem\\nSt. Leodegar-Stift im Hof ernannt. (Sein Bruder Emmeram war Professor\\nder Philosophie in Luzern, gest. am 2. Jan. 1806.) 1819 wurde G. seiner\\nProfesur enthoben. Zu Luzern war G. Theologe der Nunciatur und ein ein-\\nflußreicher Rathgeber der Nuncien. Er vermittelte auch vielfach den Verkehr\\ndeutscher Bischöfe und Geistlichen mit Rom und erhielt wiederholt wichtige Auf-\\nträge von der päpstlichen Curie. Die dem „Schweizer Theologen“ von Rom\\naus angebotenen kirchlichen Auszeichnungen (Leo XII. soll ihm sogar den Car-\\ndinalshut angeboten haben) lehnte er ab. Auch als Schriftsteller war G. unver-\\nmieden für die katholische Sache in streng kirchlichem Sinne thätig. Er hat kein\\ngrößeres theologisches Werk veröffentlicht, aber eine große Anzahl von kleineren,\\nmeist apologetischen oder polemischen Schriften über dogmatische, kirchengeschicht-\\nliche, kirchenrechtliche und politische Gegenstände.\\nFr. Geiger's sämmliche Schriften (herausgegeben von Joseph Widmer),\\n8 Bände, 1823—39 (der 4. Band enthält Uebersetzungen, meist aus dem\\nFranzösischen). — J. Widmer, Der sel. Chorherr Fr. Geiger, Laute aus\", \"persons\": [{\"name\": \"Geiger, Franz Xav.\", \"birth_date\": \"1749-12-07\", \"birth_place\": \"Murnau\", \"death_date\": \"1841-10-14\", \"death_place\": null}, {\"name\": \"Geiger, Franz G.\", \"birth_date\": \"1755-05-16\", \"birth_place\": \"Harting bei Regensburg\", \"death_date\": \"1843-05-08\", \"death_place\": \"Luzern\"}]}",
+    "warnings": []
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "page_id": "adb08-0299",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Gadebusch.\n\nbereits bis K. Leopold gediehen war, als sie zum größten Leidwesen ihres Verfassers 1755 in einer Feuersbrunst unterging. Seine bedeutende Kenntnis der historischen Litteratur Westeuropas's, wie das seine späteren Werke bezeugen, ist aus diesen ältern Studien zu erklären. Sein eigentliches Arbeitsfeld wurde bald die Geschichte Livlands. Ueber den ungünstigsten Umständen hat er diese in Angriff genommen, in einer kleinen armen Stadt, ohne öffentliche Bibliothek, nach Quellen, die nur zum kleinsten Theil gedruckt waren, die er sich vielsach erst abschrittlich beschaffen mußte. Um so anerkenntswerther ist, was er geleistet. Nach einigen Vorarbeiten, die sich bereits durch Kenntnis und Sorgfalt auszeichnen — „Abhandlungen von Livländischen Geschichtschreibern",
+  "records": [
+    {
+      "name": "K. Leopold",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Thomas Heinrich G.",
+      "birth_date": {
+        "year": 1736,
+        "month": 8,
+        "day": 11,
+        "approximate": false
+      },
+      "birth_place": "Stolpe",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 187.6569778369958,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 283,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Gadebusch.\\n\\nbereits bis K. Leopold gediehen war, als sie zum größten Leidwesen ihres Verfassers 1755 in einer Feuersbrunst unterging. Seine bedeutende Kenntnis der historischen Litteratur Westeuropas's, wie das seine späteren Werke bezeugen, ist aus diesen ältern Studien zu erklären. Sein eigentliches Arbeitsfeld wurde bald die Geschichte Livlands. Ueber den ungünstigsten Umständen hat er diese in Angriff genommen, in einer kleinen armen Stadt, ohne öffentliche Bibliothek, nach Quellen, die nur zum kleinsten Theil gedruckt waren, die er sich vielsach erst abschrittlich beschaffen mußte. Um so anerkenntswerther ist, was er geleistet. Nach einigen Vorarbeiten, die sich bereits durch Kenntnis und Sorgfalt auszeichnen — „Abhandlungen von Livländischen Geschichtschreibern\", \"persons\": [{\"name\": \"K. Leopold\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Thomas Heinrich G.\", \"birth_date\": \"1736-08-11\", \"birth_place\": \"Stolpe\", \"death_date\": null, \"death_place\": null}]\n  \t\t\t\t\t\t\t\t\t}",
+    "warnings": []
+  }
+}

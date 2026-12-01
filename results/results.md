@@ -6,23 +6,74 @@ CER is corpus-level: total edits over total ground-truth characters. *Normalized
 
 | Extractor | Pages | Failed | CER raw | CER normalized | Latency mean | p50 | p95 | Cost/page |
 |---|---:|---:|---:|---:|---:|---:|---:|---|
-| `ocr:tesseract:Fraktur:psm3+rules` | 5 | 0 | 9.4% | 6.1% | 4.1 s | 4.1 s | 4.3 s | n/a (local compute) |
-| `ocr:tesseract:deu:psm3+rules` | 5 | 0 | 12.8% | 12.6% | 3.9 s | 4.3 s | 4.5 s | n/a (local compute) |
-| `ocr:tesseract:frk:psm3+rules` | 5 | 0 | 8.3% | 5.3% | 4.2 s | 4.1 s | 4.7 s | n/a (local compute) |
-| `vlm:qwen3.5:4b@1600px` | 5 | 0 | 1.9% | 1.7% | 404.0 s | 408.6 s | 435.3 s | n/a (local compute) |
+| `ocr:tesseract:Fraktur:psm3+rules` | 40 | 0 | 8.7% | 5.7% | 5.8 s | 5.9 s | 7.1 s | n/a (local compute) |
+| `ocr:tesseract:deu:psm3+rules` | 40 | 0 | 12.0% | 11.6% | 4.5 s | 4.5 s | 4.9 s | n/a (local compute) |
+| `ocr:tesseract:frk:psm3+rules` | 40 | 0 | 8.1% | 5.3% | 5.0 s | 5.4 s | 6.1 s | n/a (local compute) |
+| `vlm:qwen3.5:4b@1600px` | 40 | 0 | 4.2% | 4.0% | 414.8 s | 414.7 s | 526.7 s | n/a (local compute) |
 
 Local runs have no API bill; their cost is compute time, shown above as latency. Pass `--compute-usd-per-hour` to price it.
 
 ## Fields: persons, births, deaths
 
-No field scores yet: 0 of 5 pages have field ground truth marked reviewed (`data/gold/fields/`, see docs/ANNOTATION_GUIDE.md).
+Scored on the 40 of 40 pages whose field ground truth has been reviewed. Micro-averaged over all fields. *Fuzzy* accepts names and places with similarity of at least 90%; dates are always exact. Records with no birth or death are not records under the annotation guide and are dropped.
+
+| Extractor | Pages | Precision | Recall | F1 | F1 fuzzy | Dropped (no event) |
+|---|---:|---:|---:|---:|---:|---:|
+| `ocr:tesseract:Fraktur:psm3+rules` | 40 | 0.74 | 0.17 | 0.28 | 0.33 | 0 |
+| `ocr:tesseract:deu:psm3+rules` | 40 | 0.32 | 0.09 | 0.14 | 0.16 | 0 |
+| `ocr:tesseract:frk:psm3+rules` | 40 | 0.76 | 0.33 | 0.46 | 0.53 | 0 |
+| `vlm:qwen3.5:4b@1600px` | 40 | 0.21 | 0.51 | 0.29 | 0.29 | 298 |
+
+F1 per field (exact):
+
+| Extractor | name | birth_date | birth_place | death_date | death_place |
+|---|---:|---:|---:|---:|---:|
+| `ocr:tesseract:Fraktur:psm3+rules` | 0.23 | 0.38 | 0.38 | 0.17 | 0.18 |
+| `ocr:tesseract:deu:psm3+rules` | 0.05 | 0.32 | 0.21 | n/a | n/a |
+| `ocr:tesseract:frk:psm3+rules` | 0.44 | 0.58 | 0.45 | 0.25 | 0.62 |
+| `vlm:qwen3.5:4b@1600px` | 0.29 | 0.23 | 0.27 | 0.36 | 0.36 |
 
 ## Per page (CER normalized)
 
 | Page | `ocr:tesseract:Fraktur:psm3+rules` | `ocr:tesseract:deu:psm3+rules` | `ocr:tesseract:frk:psm3+rules` | `vlm:qwen3.5:4b@1600px` |
 |---|---:|---:|---:|---:|
+| adb08-0053 | 4.8% | 10.1% | 3.8% | 1.0% |
+| adb08-0064 | 5.2% | 10.0% | 4.8% | 2.6% |
+| adb08-0083 | 5.8% | 12.3% | 5.0% | 1.1% |
+| adb08-0117 | 6.0% | 11.6% | 5.5% | 2.8% |
+| adb08-0134 | 5.9% | 13.0% | 4.6% | 1.7% |
+| adb08-0140 | 7.0% | 11.9% | 6.3% | 1.8% |
+| adb08-0146 | 6.9% | 12.5% | 5.4% | 2.5% |
+| adb08-0148 | 6.5% | 13.0% | 6.9% | 2.0% |
+| adb08-0151 | 4.0% | 9.3% | 3.8% | 1.6% |
+| adb08-0170 | 5.1% | 12.3% | 5.1% | 0.7% |
+| adb08-0173 | 6.1% | 11.4% | 4.9% | 2.3% |
+| adb08-0191 | 6.2% | 12.1% | 6.5% | 1.5% |
 | adb08-0209 | 5.6% | 11.8% | 4.5% | 2.1% |
+| adb08-0213 | 5.0% | 11.8% | 5.1% | 1.0% |
+| adb08-0253 | 6.2% | 10.7% | 5.1% | 1.8% |
 | adb08-0298 | 5.8% | 12.4% | 5.2% | 1.9% |
+| adb08-0299 | 5.4% | 11.8% | 5.0% | 80.4% |
+| adb08-0311 | 5.2% | 12.0% | 4.7% | 1.5% |
+| adb08-0314 | 6.7% | 11.7% | 5.9% | 1.3% |
+| adb08-0372 | 6.4% | 11.6% | 5.5% | 1.4% |
+| adb08-0405 | 4.4% | 10.4% | 5.3% | 1.9% |
+| adb08-0416 | 5.3% | 11.1% | 5.3% | 1.5% |
+| adb08-0418 | 5.4% | 11.9% | 6.1% | 1.5% |
+| adb08-0453 | 5.3% | 11.3% | 4.9% | 1.2% |
+| adb08-0457 | 5.3% | 10.8% | 6.1% | 14.1% |
+| adb08-0481 | 6.8% | 11.5% | 5.9% | 1.6% |
+| adb08-0502 | 4.8% | 11.2% | 4.6% | 1.9% |
+| adb08-0506 | 4.9% | 10.8% | 5.1% | 0.8% |
+| adb08-0507 | 5.1% | 10.8% | 4.9% | 2.4% |
 | adb08-0528 | 6.9% | 12.2% | 6.1% | 1.1% |
+| adb08-0531 | 6.0% | 11.0% | 4.5% | 1.9% |
 | adb08-0538 | 6.0% | 12.4% | 5.7% | 1.6% |
+| adb08-0551 | 5.5% | 10.2% | 4.5% | 1.1% |
+| adb08-0557 | 6.9% | 12.7% | 5.8% | 2.0% |
 | adb08-0566 | 6.5% | 14.0% | 5.0% | 2.0% |
+| adb08-0573 | 5.8% | 11.9% | 5.7% | 1.8% |
+| adb08-0600 | 5.4% | 11.0% | 5.2% | 1.1% |
+| adb08-0671 | 5.0% | 11.6% | 5.1% | 1.3% |
+| adb08-0718 | 5.9% | 11.4% | 6.2% | 2.2% |
+| adb08-0731 | 6.9% | 11.9% | 6.2% | 1.3% |

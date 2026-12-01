@@ -1,0 +1,53 @@
+{
+  "page_id": "adb08-0173",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Unmuth empfand er es gleich den übrigen Collegien des Geheimenrathes, wie Kolbe, seitdem die Königströmung vollzogen, ohne Mitglied jenes Collegiums zu sein oder es werden zu wollen, die wichtigsten Staatsgeschäfte unabhängig von demselben ausführen, und in Äglen einen diplomatischen Gehilfen gefunden hatte, der ihn F. entbehrlieh erscheinen ließ. Als die alten Räte sich darüber unzufrieden äußerten, nöthigt sie ein Befehl des Königs (Mai 1701) schriftlich zu erklären, was sie an dem Einkünften auszuheben hätten. Gleich den anderen erniedrigt sich auch F. dazu, jede Unzufriedenheit in Abrede zu stellen. Dennoch wird ihnen die Strafe nicht erlassen; für eine große Zahl derselben findet sich in der nächsten Zeit Anlass sie abzuziehen oder zur Abdantung zu nöthigen. Auch F. wird bestraft, indem das mit der Postverwaltung bis dahin verbundene sehr einträgliche Amt eines Postmeisters von demselben getrennt und Kolbe überwiesen wird. Aber F. verläßt darum doch seinen Dienst nicht, „läßt kein Mißvergnügen blicken, meldet ein Zeitgenosse, und affectirt nichts als sein Vergnügen zu suchen.“ In der That hat er während seiner letzten Lebensjahre den unbedingten Fürstendiener nicht verleugnet. Obgleich hinter Äglen sichtlich zurückgesetzt, huldigt er, wo ihm politische Angelegenheiten aufgetragen werden, der neuen Politik des Hofes. Schwerlich ist es seine Ueberzeugung, wenn er im März 1700 die Neutralität, zu der sich der König beim Ausbruch des nordischen Krieges entschließt, in einem Erlass an die preußischen Botschafter im Auslande rechtfertigt. Dieser Gesinnung verdankt er es dann, daß er im August 1702 in den Reichs-Freiherrnstand erhoben und 1703 das Ehrenamt eines Kanzlers von Hinterpommern erhielt.\n\nRanke, Genesis d. Pr. St. 2. Drosten, Preuß. Politik III. 3 und IV. 1.\nF. v. Salpius, Paul v. Fuchs. 1877.\nTh. Hirsch.\n\nFuchs: Wilh. F., Dr. philos., Berg- und Hüttenmann, zuletzt Dirigent des Montanwesens in Serbien, geb. 1802 (?) zu Leutschau im Zipser Comitate, gest. 28. Jan. 1833 zu Belgrad, war der Sohn eines Pastors und Superintendents, der ihn das Gymnasium in Lemberg besuchen ließ. Nach des Vaters frühem Tode mußte F. bei sehr beeengten Vermögensverhältnissen trachten, ein möglich rasch zur Versorgung führendes Brodstudium zu ergreifen und wählte hierzu die pharmaceutische Laufbahn. 1826 machte er in Wien den vorschriftsmäßigen pharmaceutischen Kurs durch und betrieb in seinen Studien mit Vorliebe Chemie und Botanik, in der ihn Jacquin hilfreich unterstützte. Nachdem er durch eine Abhandlung über die Bremberger Pechkohle sich den Doctorhut erworben hatte, übernahm er die Herausgabe eines Herbariums der Flora von Schneeberg, ohne aber Glück damit zu haben. Auf einer Reise wurde F. in Chemnitz der Art von dem bergmännischen Beruf angesprochen, daß er sich entschloß, noch nachträglich die montanistischen Studien aufzugreifen und bezog 1832 die Bergakademie dafelbst, die er gut vorbereitet, wie er war, in einem Jahre absolvirte, so daß er schon 1834 als Praktikant beim Probieramt zu Schmollnitz eine Verwendung fand. Noch in demselben Jahre kam er nun weiter als Probieradjunkt nach Agordo, dann 1836 als Hüttenmeister nach Szakta, 1838 als Hüttenverwalter wieder nach Schmollnitz berufen und endlich kehrte er in gleicher Stellung wieder nach Agordo in die venetianischen Alpen zurück. Hier setzte er seine schon früher begonnenen geognostischen Studien fort, sammelte reichlich Versteinerungen, welche das Material zu F. von Hauer's so wichtiger paläontologischen Arbeit, über die Versteinerungen aus den venetianischen Alpen lieferten. 1839 hatte er die Freude, Mohr auf einer wissenschaftlichen Reise durch sein Alpengebiet begleiten zu dürfen, zugleich aber auch den Schmerz, seinen Lehrer in Agordo sterben zu sehen. Mit Halmayer und Leydoldt setzte er dem großen Mineralogen ein biographisches Denkmal. 1840 publicirte er „Darstel-",
+  "records": [
+    {
+      "name": "Fuchs",
+      "birth_date": {
+        "year": 1802,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Leutschau, Zipser Comitate",
+      "death_date": {
+        "year": 1833,
+        "month": 1,
+        "day": 28,
+        "approximate": false
+      },
+      "death_place": "Belgrad",
+      "evidence": null
+    },
+    {
+      "name": "Wilh. F.",
+      "birth_date": {
+        "year": 1802,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Leutschau, Zipser Comitate",
+      "death_date": {
+        "year": 1833,
+        "month": 1,
+        "day": 28,
+        "approximate": false
+      },
+      "death_place": "Belgrad",
+      "evidence": null
+    }
+  ],
+  "latency_s": 362.9779883769952,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1168,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Unmuth empfand er es gleich den übrigen Collegien des Geheimenrathes, wie Kolbe, seitdem die Königströmung vollzogen, ohne Mitglied jenes Collegiums zu sein oder es werden zu wollen, die wichtigsten Staatsgeschäfte unabhängig von demselben ausführen, und in Äglen einen diplomatischen Gehilfen gefunden hatte, der ihn F. entbehrlieh erscheinen ließ. Als die alten Räte sich darüber unzufrieden äußerten, nöthigt sie ein Befehl des Königs (Mai 1701) schriftlich zu erklären, was sie an dem Einkünften auszuheben hätten. Gleich den anderen erniedrigt sich auch F. dazu, jede Unzufriedenheit in Abrede zu stellen. Dennoch wird ihnen die Strafe nicht erlassen; für eine große Zahl derselben findet sich in der nächsten Zeit Anlass sie abzuziehen oder zur Abdantung zu nöthigen. Auch F. wird bestraft, indem das mit der Postverwaltung bis dahin verbundene sehr einträgliche Amt eines Postmeisters von demselben getrennt und Kolbe überwiesen wird. Aber F. verläßt darum doch seinen Dienst nicht, „läßt kein Mißvergnügen blicken, meldet ein Zeitgenosse, und affectirt nichts als sein Vergnügen zu suchen.“ In der That hat er während seiner letzten Lebensjahre den unbedingten Fürstendiener nicht verleugnet. Obgleich hinter Äglen sichtlich zurückgesetzt, huldigt er, wo ihm politische Angelegenheiten aufgetragen werden, der neuen Politik des Hofes. Schwerlich ist es seine Ueberzeugung, wenn er im März 1700 die Neutralität, zu der sich der König beim Ausbruch des nordischen Krieges entschließt, in einem Erlass an die preußischen Botschafter im Auslande rechtfertigt. Dieser Gesinnung verdankt er es dann, daß er im August 1702 in den Reichs-Freiherrnstand erhoben und 1703 das Ehrenamt eines Kanzlers von Hinterpommern erhielt.\\n\\nRanke, Genesis d. Pr. St. 2. Drosten, Preuß. Politik III. 3 und IV. 1.\\nF. v. Salpius, Paul v. Fuchs. 1877.\\nTh. Hirsch.\\n\\nFuchs: Wilh. F., Dr. philos., Berg- und Hüttenmann, zuletzt Dirigent des Montanwesens in Serbien, geb. 1802 (?) zu Leutschau im Zipser Comitate, gest. 28. Jan. 1833 zu Belgrad, war der Sohn eines Pastors und Superintendents, der ihn das Gymnasium in Lemberg besuchen ließ. Nach des Vaters frühem Tode mußte F. bei sehr beeengten Vermögensverhältnissen trachten, ein möglich rasch zur Versorgung führendes Brodstudium zu ergreifen und wählte hierzu die pharmaceutische Laufbahn. 1826 machte er in Wien den vorschriftsmäßigen pharmaceutischen Kurs durch und betrieb in seinen Studien mit Vorliebe Chemie und Botanik, in der ihn Jacquin hilfreich unterstützte. Nachdem er durch eine Abhandlung über die Bremberger Pechkohle sich den Doctorhut erworben hatte, übernahm er die Herausgabe eines Herbariums der Flora von Schneeberg, ohne aber Glück damit zu haben. Auf einer Reise wurde F. in Chemnitz der Art von dem bergmännischen Beruf angesprochen, daß er sich entschloß, noch nachträglich die montanistischen Studien aufzugreifen und bezog 1832 die Bergakademie dafelbst, die er gut vorbereitet, wie er war, in einem Jahre absolvirte, so daß er schon 1834 als Praktikant beim Probieramt zu Schmollnitz eine Verwendung fand. Noch in demselben Jahre kam er nun weiter als Probieradjunkt nach Agordo, dann 1836 als Hüttenmeister nach Szakta, 1838 als Hüttenverwalter wieder nach Schmollnitz berufen und endlich kehrte er in gleicher Stellung wieder nach Agordo in die venetianischen Alpen zurück. Hier setzte er seine schon früher begonnenen geognostischen Studien fort, sammelte reichlich Versteinerungen, welche das Material zu F. von Hauer's so wichtiger paläontologischen Arbeit, über die Versteinerungen aus den venetianischen Alpen lieferten. 1839 hatte er die Freude, Mohr auf einer wissenschaftlichen Reise durch sein Alpengebiet begleiten zu dürfen, zugleich aber auch den Schmerz, seinen Lehrer in Agordo sterben zu sehen. Mit Halmayer und Leydoldt setzte er dem großen Mineralogen ein biographisches Denkmal. 1840 publicirte er „Darstel-\",\"persons\": [{\"name\": \"Fuchs\", \"birth_date\": \"~1802\", \"birth_place\": \"Leutschau, Zipser Comitate\", \"death_date\": \"1833-01-28\", \"death_place\": \"Belgrad\"}, {\"name\": \"Wilh. F.\", \"birth_date\": \"~1802\", \"birth_place\": \"Leutschau, Zipser Comitate\", \"death_date\": \"1833-01-28\", \"death_place\": \"Belgrad\"}]}",
+    "warnings": []
+  }
+}

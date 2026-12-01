@@ -1,0 +1,184 @@
+{
+  "page_id": "adb08-0372",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "372 Garibald II. — Gart.\n\nhatte zur Gemahlin Walbrade, die Tochter des Langobardenkönigs Wacho, welche vordem mit König Theodebald von Auster und nach dessen Tode († 555) mit Chlotar I. vermählt war. Als Wittwe eines Verwandten hatte sie der letztere nach kurzer Ehe gemäß kirchlicher Vorschrift verlassen und mit G. verheirathet.\nAus ihrer Ehe mit dem Baiernherzog erwuchs Theodelinde, welche die Gemahlin des Langobardenkönigs Authari wurde und deren Gifer für die katholische Religion in Verbindung mit anderen Umständen zu dem Schlusse berechtigt, daß auch ihr Vater G. schon dem Christenthume huldigte. Auch eine Schwester Theodelindens heirathete einen Langobarden, den Herzog Ewin von Trient, ihr Bruder Gundwald ward bei demselben Volke zum Herzog von Asti erhoben und des letzteren Sohn, Garibalds Enkel, Aribert, gründete später eine langobardische Königsdynastie. Wol wegen seiner engen Verbindung mit den Langobarden soll G. zuletzt durch die Franken bedrängt, nach jüngerer Berichten von sehr zweifelhafter Glaubwürdigkeit samt seinen Söhnen durch den Frankenkönig Childbert verjagt worden sein. Der langobardische Geschichtschreiber Paul gibt ihm wie seinem Nachfolger Tassilo I. den Königstitel, sei es, daß die beiden in der That gleich den alten Markomannen- und Quadenfürsten sich noch Könige nannten, sei es, daß Paul nur zum Ausdruck bringen will, daß ihre politische Stellung diese bairischen Herrscher mehr dem langobardischen rex als dem langobardischen dux näherte.\n\nPaul. diacon., Hist. Langobardor. I. 21; III. 10. 30. Büdinger, Zur Kritik altbairer. Gesch., Sitzungsber. d. Wiener Akad., 1857, S. 368 ff.\nWatt in Göttinger Gel. Nachr. 1850, S. 342; 1869, S. 137.\n\nNiezler.\n\nGaribald II. (etwa Beginn des 7. Jahrhunderts), der dritte bekannte Baiernherzog, Sohn und Nachfolger Tassilo's I., in dem wol ein Sohn, jedenfalls ein Verwandter Garibald's I., zu suchen ist. Aus seiner Regierung sind nur Kämpfe mit den Slaven im Südosten überliefert. Dieselben schlugen die Baiern bei Aguntum (Junichen oder Lienz im Pusterthale?) und verheerten deren Marken, wurden jedoch bald von diesen besiegt und zurückgedrängt.\n\nPaul. diacon., IV. 40.\n\nNiezler.\n\nGartbe: Balthasar G., zu Frankenberg in Oberheffen am 25. April 1550 geboren, besuchte die Schule zu Kassel, wo er am Hofe des Landgrafen Philipp zugleich als (vorzüglicher) Sängernabe jungirte, und übernahm, nachdem er seine theologischen Studien zu Marburg beendet hatte, die Stelle eines Majors der Stipendiatenanstalt dieselbst, worauf er 1578 die Pfarrei zu Kirtorf in Oberheffen und dann 1583 die erste Predigerstelle zu Alfeld übertragen erhielt, von wo aus er zugleich die Kirchen- und Schulvisitationsgeschäfte des gleichnamigen Bezirkes besorgte. Er starb hier am 30. Octbr. 1598. Außer mehreren Casualreden hinterließ er ein „Lexicon latino-graecum“, welches 1602 zu Frankfurt und hernach noch öfter erschien.\n\nStrieder, Hess. Gelehrtengeschichte, Bd. IV. S. 296.\n\nGart: Thiebold G., Bürger zu Schlettstadt und Dramatiker. Sein „Joseph“ (Straßburg 1540, Augsburg 1542, Nürnberg o. J., Straßburg 1559) gehört zu den bedeutendsten und einflußreichsten deutschen Spielen des 16. Jahrhunderts. Er folgt im allgemeinen dem Vorbilde der berühmten Commedia sacra gleiches Namens von dem Münsterauer Schullehrer Cornelius Grocus (1536), ist aber im einzelnen ganz selbständig. Er führt uns zur Exposition gleich in die böse Stimmung der Brüder gegen Joseph ein, zeigt, wie sie dieser durch eine unvorsichtige Traumervählung noch verschärft, und verfolgt dann die Geschichte seines Helden bis zum Empfange Jacobs und seiner Söhne bei Pharao. Der Glanzpunkt ist der zweite Act, wo Sophora, die Gattin Poti-",
+  "records": [
+    {
+      "name": "Walbrade",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Wacho",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Theodebald von Auster",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 555,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Chlotar I.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Theodelinde",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Authari",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ewin von Trient",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gundwald",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Aribert",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Tassilo I.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Büdingen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Watt",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Garibald II.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Balthasar G.",
+      "birth_date": {
+        "year": 1550,
+        "month": 4,
+        "day": 25,
+        "approximate": false
+      },
+      "birth_place": "Frankenberg in Oberheffen",
+      "death_date": {
+        "year": 1598,
+        "month": 10,
+        "day": 30,
+        "approximate": false
+      },
+      "death_place": "Oberheffen",
+      "evidence": null
+    },
+    {
+      "name": "Philipp",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Cornelius Grocus",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Joseph",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Sophora",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 484.32094455000333,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1722,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"372 Garibald II. — Gart.\\n\\nhatte zur Gemahlin Walbrade, die Tochter des Langobardenkönigs Wacho, welche vordem mit König Theodebald von Auster und nach dessen Tode († 555) mit Chlotar I. vermählt war. Als Wittwe eines Verwandten hatte sie der letztere nach kurzer Ehe gemäß kirchlicher Vorschrift verlassen und mit G. verheirathet.\\nAus ihrer Ehe mit dem Baiernherzog erwuchs Theodelinde, welche die Gemahlin des Langobardenkönigs Authari wurde und deren Gifer für die katholische Religion in Verbindung mit anderen Umständen zu dem Schlusse berechtigt, daß auch ihr Vater G. schon dem Christenthume huldigte. Auch eine Schwester Theodelindens heirathete einen Langobarden, den Herzog Ewin von Trient, ihr Bruder Gundwald ward bei demselben Volke zum Herzog von Asti erhoben und des letzteren Sohn, Garibalds Enkel, Aribert, gründete später eine langobardische Königsdynastie. Wol wegen seiner engen Verbindung mit den Langobarden soll G. zuletzt durch die Franken bedrängt, nach jüngerer Berichten von sehr zweifelhafter Glaubwürdigkeit samt seinen Söhnen durch den Frankenkönig Childbert verjagt worden sein. Der langobardische Geschichtschreiber Paul gibt ihm wie seinem Nachfolger Tassilo I. den Königstitel, sei es, daß die beiden in der That gleich den alten Markomannen- und Quadenfürsten sich noch Könige nannten, sei es, daß Paul nur zum Ausdruck bringen will, daß ihre politische Stellung diese bairischen Herrscher mehr dem langobardischen rex als dem langobardischen dux näherte.\\n\\nPaul. diacon., Hist. Langobardor. I. 21; III. 10. 30. Büdinger, Zur Kritik altbairer. Gesch., Sitzungsber. d. Wiener Akad., 1857, S. 368 ff.\\nWatt in Göttinger Gel. Nachr. 1850, S. 342; 1869, S. 137.\\n\\nNiezler.\\n\\nGaribald II. (etwa Beginn des 7. Jahrhunderts), der dritte bekannte Baiernherzog, Sohn und Nachfolger Tassilo's I., in dem wol ein Sohn, jedenfalls ein Verwandter Garibald's I., zu suchen ist. Aus seiner Regierung sind nur Kämpfe mit den Slaven im Südosten überliefert. Dieselben schlugen die Baiern bei Aguntum (Junichen oder Lienz im Pusterthale?) und verheerten deren Marken, wurden jedoch bald von diesen besiegt und zurückgedrängt.\\n\\nPaul. diacon., IV. 40.\\n\\nNiezler.\\n\\nGartbe: Balthasar G., zu Frankenberg in Oberheffen am 25. April 1550 geboren, besuchte die Schule zu Kassel, wo er am Hofe des Landgrafen Philipp zugleich als (vorzüglicher) Sängernabe jungirte, und übernahm, nachdem er seine theologischen Studien zu Marburg beendet hatte, die Stelle eines Majors der Stipendiatenanstalt dieselbst, worauf er 1578 die Pfarrei zu Kirtorf in Oberheffen und dann 1583 die erste Predigerstelle zu Alfeld übertragen erhielt, von wo aus er zugleich die Kirchen- und Schulvisitationsgeschäfte des gleichnamigen Bezirkes besorgte. Er starb hier am 30. Octbr. 1598. Außer mehreren Casualreden hinterließ er ein „Lexicon latino-graecum“, welches 1602 zu Frankfurt und hernach noch öfter erschien.\\n\\nStrieder, Hess. Gelehrtengeschichte, Bd. IV. S. 296.\\n\\nGart: Thiebold G., Bürger zu Schlettstadt und Dramatiker. Sein „Joseph“ (Straßburg 1540, Augsburg 1542, Nürnberg o. J., Straßburg 1559) gehört zu den bedeutendsten und einflußreichsten deutschen Spielen des 16. Jahrhunderts. Er folgt im allgemeinen dem Vorbilde der berühmten Commedia sacra gleiches Namens von dem Münsterauer Schullehrer Cornelius Grocus (1536), ist aber im einzelnen ganz selbständig. Er führt uns zur Exposition gleich in die böse Stimmung der Brüder gegen Joseph ein, zeigt, wie sie dieser durch eine unvorsichtige Traumervählung noch verschärft, und verfolgt dann die Geschichte seines Helden bis zum Empfange Jacobs und seiner Söhne bei Pharao. Der Glanzpunkt ist der zweite Act, wo Sophora, die Gattin Poti-\", \"persons\": [{\"name\": \"Walbrade\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Wacho\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Theodebald von Auster\", \"birth_date\": null, \"birth_place\": null, \"death_date\": \"555\", \"death_place\": null}, {\"name\": \"Chlotar I.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"G.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Theodelinde\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Authari\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ewin von Trient\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Gundwald\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Aribert\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Tassilo I.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Büdingen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Watt\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Garibald II.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Balthasar G.\", \"birth_date\": \"1550-04-25\", \"birth_place\": \"Frankenberg in Oberheffen\", \"death_date\": \"1598-10-30\", \"death_place\": \"Oberheffen\"}, {\"name\": \"Philipp\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Cornelius Grocus\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Joseph\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Sophora\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

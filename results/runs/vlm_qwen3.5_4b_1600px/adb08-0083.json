@@ -1,0 +1,83 @@
+{
+  "page_id": "adb08-0083",
+  "extractor": "vlm:qwen3.5:4b@1600px",
+  "text": "Fries.\n\nFries: Lorenz F., geb. zu Mergentheim im J. 1491, wendete sich und mit Erfolg früh den humanistischen Studien zu und besuchte die Hochschulen von Leipzig, Wien und in der kritischen Zeit des Jahres 1518 Wittenberg; in Leipzig hat er sich, glaubwürdiger Ueberlieferung gemäß, die Würde eines Magisters der freien Künste erworben. In seine Heimath zurückgekehrt, trat er um 1520 als Geheimschreiber in die Dienste des Würzburger Fürstbischofs Konrad III. von Thüngen, der ihn bereits im J. 1524 durch die Verleihung eines kleinen Lehengutes und das Jahr darauf durch die Ernennung zum Rathe auszeichnete. Nach Allen hat F. im vollen Maße das Vertrauen seines Herrn in hohem Grade genossen. Vermöge seines Amtes stand er nicht nur an der Spitze des fürstbischöflichen Archivs und der Kanzlei, sondern seine Stellung war zugleich eine hochpolitische, d. h. er war als Geheimschreiber auch an der Leitung der Staatsgeschäfte und der Führung der politischen Correspondenz betheiliget. Als der Fürstbischof im Mai 1525 in Folge des Bauernkrieges sich gezwungen sah, seine Residenz zu verlassen und bei dem Pfalzgrafen Ludwig in Heidelberg eine Zufluchtsstätte und Hilfe zu suchen, hat ihn F. begleitet und ist ca. 4 Wochen später mit den sieghaften Fürsten wieder nach Würzburg zurückgekehrt. Auch auf der blutigen Rundreise, die der Fürstbischof nach Niederwerfung des Aufstandes in Begleitung des Nachrichters durch sein Hochstift unternahm, hat sich F. an seiner Seite befunden. Im J. 1530 treffen wir F. auf dem Reichstage zu Augsburg, weiterhin in einer diplomatischen Mission in Prag und Wien, endlich in einer Mission bei Kaiser Karl V. in Worms, wo er mündlich den Standpunkt seines Herrn gegenüber der Bildung einer Liga gegen die schmal-kaldischen Bundesverwandten zu vertreten hatte (s. Archiv des hist. Vereins für Unterfranken Bd. V. Heft 3. S. 73). Diese Vertrauensstellung Fries's hat sich im wesentlichen unter den beiden nachfolgenden Fürstbischofen, Konrad IV. von Bibra und Melchior v. Zobel, bis zu seinem am 5. Decbr. 1550 erfolgten Tode fortgesetzt. Seine Grabinschrift rührt von seinem jüngeren Zeitgenossen, Joach. Camerarius, her, mit dem er wahrscheinlich in der Epoche seiner Universitätsstudien irgendwie in nähere Berührung gekommen war. Die Bedeutung Fries's liegt neben seiner staatsmännischen Thätigkeit in seinen Leistungen als Archivar und Geschichtschreiber, die Zeugnisse seines archivistischen Wirkens und Arbeitens haben sich bis auf den heutigen Tag erhalten und erfüllen mit stets neuer Bewunderung (vgl. Dr. L. Rockinger, M. S. Fries zum fränkisch-würzb. Rechts- und Gerichtswesen, München 1871, und Dr. Aug. Schäfler, Die hohe Registratur des M. L. Fries, Archiv des hist. Ver. für Unterfranken, Bd. XXII. Heft 1, S. 1–189), sie haben, wie die Aufzeichnungen, die in das Gebiet des fränkisch-würzburgischen Gerichts- und des Münzwesens fallen, einen ungleich wissenschaftlichen Werth. Von den geschichtlichen Werken Fries's haben wir an dieser Stelle zwei hervorzuheben, nämlich seine Geschichte der Bischöfe und des Hochstifts Würzburg, und seine Geschichte des Bauernkrieges in Ostfranken bei dem Hochstift Würzburg. Das erstere umfangreiche Werk hat der Kanzler Ludwig in den „Geschichtschreiber von dem Bischofshum Würzburg“, im J. 1713 in einem freilich möglichst incorrecten Texte veröffentlicht; der „Bauernkrieg“ war bis in die jüngste Zeit in nur unvollständigen Auszügen bekannt, doch hat der historische Verein zu Würzburg jetzt eine vollständige correcte Ausgabe desselben beschloßen und sind die ersten Lieferungen derselben bereits erschienen. Die „Chronik“ verräth unterkennbar die hohe humanistische Bildung des Verfassers, die schon angedeutet wurde; unter seine Vorbilder ist in erster Linie Aventin zu nennen, dessen freie nationale Gesinnung er theilt, ohne sie jedoch folgerichtig durchzuführen. Die nachhaltige Pietät und Begeisterung Fries's gilt seinem Hochstift und erhöht den officiellen Charakter seiner Arbeit. Der kritische Werth der\n\n83",
+  "records": [
+    {
+      "name": "Lorenz F.",
+      "birth_date": {
+        "year": 1491,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Mergentheim",
+      "death_date": {
+        "year": 1550,
+        "month": 12,
+        "day": 5,
+        "approximate": true
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Konrad III. von Thüngen",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Ludwig",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Konrad IV.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Melchior v. Zobel",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Joach. Camerarius",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Karl V.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 404.17340030299965,
+  "cost_usd": null,
+  "cost_basis": "local compute",
+  "tokens_in": 1732,
+  "tokens_out": 1308,
+  "error": null,
+  "raw": {
+    "content": "{\"text\": \"Fries.\\n\\nFries: Lorenz F., geb. zu Mergentheim im J. 1491, wendete sich und mit Erfolg früh den humanistischen Studien zu und besuchte die Hochschulen von Leipzig, Wien und in der kritischen Zeit des Jahres 1518 Wittenberg; in Leipzig hat er sich, glaubwürdiger Ueberlieferung gemäß, die Würde eines Magisters der freien Künste erworben. In seine Heimath zurückgekehrt, trat er um 1520 als Geheimschreiber in die Dienste des Würzburger Fürstbischofs Konrad III. von Thüngen, der ihn bereits im J. 1524 durch die Verleihung eines kleinen Lehengutes und das Jahr darauf durch die Ernennung zum Rathe auszeichnete. Nach Allen hat F. im vollen Maße das Vertrauen seines Herrn in hohem Grade genossen. Vermöge seines Amtes stand er nicht nur an der Spitze des fürstbischöflichen Archivs und der Kanzlei, sondern seine Stellung war zugleich eine hochpolitische, d. h. er war als Geheimschreiber auch an der Leitung der Staatsgeschäfte und der Führung der politischen Correspondenz betheiliget. Als der Fürstbischof im Mai 1525 in Folge des Bauernkrieges sich gezwungen sah, seine Residenz zu verlassen und bei dem Pfalzgrafen Ludwig in Heidelberg eine Zufluchtsstätte und Hilfe zu suchen, hat ihn F. begleitet und ist ca. 4 Wochen später mit den sieghaften Fürsten wieder nach Würzburg zurückgekehrt. Auch auf der blutigen Rundreise, die der Fürstbischof nach Niederwerfung des Aufstandes in Begleitung des Nachrichters durch sein Hochstift unternahm, hat sich F. an seiner Seite befunden. Im J. 1530 treffen wir F. auf dem Reichstage zu Augsburg, weiterhin in einer diplomatischen Mission in Prag und Wien, endlich in einer Mission bei Kaiser Karl V. in Worms, wo er mündlich den Standpunkt seines Herrn gegenüber der Bildung einer Liga gegen die schmal-kaldischen Bundesverwandten zu vertreten hatte (s. Archiv des hist. Vereins für Unterfranken Bd. V. Heft 3. S. 73). Diese Vertrauensstellung Fries's hat sich im wesentlichen unter den beiden nachfolgenden Fürstbischofen, Konrad IV. von Bibra und Melchior v. Zobel, bis zu seinem am 5. Decbr. 1550 erfolgten Tode fortgesetzt. Seine Grabinschrift rührt von seinem jüngeren Zeitgenossen, Joach. Camerarius, her, mit dem er wahrscheinlich in der Epoche seiner Universitätsstudien irgendwie in nähere Berührung gekommen war. Die Bedeutung Fries's liegt neben seiner staatsmännischen Thätigkeit in seinen Leistungen als Archivar und Geschichtschreiber, die Zeugnisse seines archivistischen Wirkens und Arbeitens haben sich bis auf den heutigen Tag erhalten und erfüllen mit stets neuer Bewunderung (vgl. Dr. L. Rockinger, M. S. Fries zum fränkisch-würzb. Rechts- und Gerichtswesen, München 1871, und Dr. Aug. Schäfler, Die hohe Registratur des M. L. Fries, Archiv des hist. Ver. für Unterfranken, Bd. XXII. Heft 1, S. 1–189), sie haben, wie die Aufzeichnungen, die in das Gebiet des fränkisch-würzburgischen Gerichts- und des Münzwesens fallen, einen ungleich wissenschaftlichen Werth. Von den geschichtlichen Werken Fries's haben wir an dieser Stelle zwei hervorzuheben, nämlich seine Geschichte der Bischöfe und des Hochstifts Würzburg, und seine Geschichte des Bauernkrieges in Ostfranken bei dem Hochstift Würzburg. Das erstere umfangreiche Werk hat der Kanzler Ludwig in den „Geschichtschreiber von dem Bischofshum Würzburg“, im J. 1713 in einem freilich möglichst incorrecten Texte veröffentlicht; der „Bauernkrieg“ war bis in die jüngste Zeit in nur unvollständigen Auszügen bekannt, doch hat der historische Verein zu Würzburg jetzt eine vollständige correcte Ausgabe desselben beschloßen und sind die ersten Lieferungen derselben bereits erschienen. Die „Chronik“ verräth unterkennbar die hohe humanistische Bildung des Verfassers, die schon angedeutet wurde; unter seine Vorbilder ist in erster Linie Aventin zu nennen, dessen freie nationale Gesinnung er theilt, ohne sie jedoch folgerichtig durchzuführen. Die nachhaltige Pietät und Begeisterung Fries's gilt seinem Hochstift und erhöht den officiellen Charakter seiner Arbeit. Der kritische Werth der\\n\\n83\", \"persons\": [{\"name\": \"Lorenz F.\", \"birth_date\": \"~1491\", \"birth_place\": \"Mergentheim\", \"death_date\": \"~1550-12-05\", \"death_place\": null}, {\"name\": \"Konrad III. von Thüngen\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Ludwig\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Konrad IV.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Melchior v. Zobel\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Joach. Camerarius\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}, {\"name\": \"Karl V.\", \"birth_date\": null, \"birth_place\": null, \"death_date\": null, \"death_place\": null}]}",
+    "warnings": []
+  }
+}

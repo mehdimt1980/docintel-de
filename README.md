@@ -4,12 +4,25 @@ Turn scanned German-language historical pages into clean structured records
 (persons, dates, places), and compare classic OCR against a multimodal model
 on the same pages with one re-runnable evaluation.
 
-> Status: early. The skeleton, schema and metrics are in place; data, extractors
-> and results follow. Sections marked *planned* are not written yet.
+> Status: 40 pages, both paths run and evaluated. The field ground truth is
+> incomplete on 13 pages (see the failure analysis), so the field scores below
+> are provisional; the text scores are not affected.
 
 ## Problem
 
-*Planned.*
+Archives, libraries and registries hold millions of printed pages whose facts
+(who was born where and when, who died where) are locked in images. Getting them
+out takes two steps: reading the page (OCR) and pulling structured records out
+of the text. Classic OCR is fast and cheap but struggles with historical type
+such as Fraktur, and its errors pass straight into the extraction step. A
+multimodal model reads the image and returns the records in one pass, but it is
+slower, harder to audit, and can produce text that is not on the page.
+
+This project measures that trade-off on one concrete source, with every number
+re-computable from committed outputs: how accurate the text is (character error
+rate), how accurate the records are (precision, recall and F1 per field), and
+what each page costs in time. Everything runs locally, which is the setting
+archives and hospitals with sensitive material usually need.
 
 ## Data
 
@@ -57,19 +70,42 @@ Both paths implement one interface, `Extractor.run(page) -> PageResult`
 
 ## Results
 
-**Preliminary: 5 pages, text only.** Field scores appear once the field ground
-truth for a page has been reviewed by a person (see below). Full table, per page: [results/results.md](results/results.md).
+40 pages, all runs on the same laptop CPU (Intel i7-1165G7, no GPU). The full
+tables, with per-page CER and per-field F1, are in
+[results/results.md](results/results.md).
 
-| Extractor | CER raw | CER normalized | Time per page |
-|---|---:|---:|---:|
-| Tesseract 5.5, `frk` model | 8.3% | 5.3% | 4.2 s |
-| Tesseract 5.5, `Fraktur` script model | 9.4% | 6.1% | 4.2 s |
-| Tesseract 5.5, `deu` (modern German) | 12.8% | 12.6% | 3.1 s |
-| `qwen3.5:4b`, local vision model, 1600 px | 1.9% | 1.7% | 404 s |
+**Text**
 
-All runs on the same laptop CPU (Intel i7-1165G7, no GPU). *Normalized* is the
-primary figure; it applies the ground truth's transcription conventions (long s
-as s, joined line-end hyphenation, one kind of long dash), see [DATA.md](DATA.md).
+| Extractor | CER raw | CER normalized | Median page | Time per page (p50) |
+|---|---:|---:|---:|---:|
+| Tesseract 5.5, `frk` model | 8.1% | 5.3% | 5.2% | 5.4 s |
+| Tesseract 5.5, `Fraktur` script model | 8.7% | 5.7% | 5.8% | 5.9 s |
+| Tesseract 5.5, `deu` (modern German) | 12.0% | 11.6% | 11.6% | 4.5 s |
+| `qwen3.5:4b`, local vision model, 1600 px | 4.2% | 4.0% | 1.7% | 415 s |
+
+*Normalized* is the primary figure; it applies the ground truth's transcription
+conventions (long s as s, joined line-end hyphenation, one kind of long dash), see
+[DATA.md](DATA.md). CER is corpus-level, so two vision-model pages that lost
+text (see the failure analysis) weigh heavily: it beats `frk` on 38 of 40 pages,
+and its median page error is a third of Tesseract's.
+
+**Fields (provisional)**
+
+| Extractor | Precision | Recall | F1 | F1, fuzzy names and places |
+|---|---:|---:|---:|---:|
+| `frk` + rules | 0.76 | 0.33 | 0.46 | 0.53 |
+| `Fraktur` + rules | 0.74 | 0.17 | 0.28 | 0.33 |
+| `deu` + rules | 0.32 | 0.09 | 0.14 | 0.16 |
+| `qwen3.5:4b` | 0.21 | 0.51 | 0.29 | 0.29 |
+
+Micro-averaged over name, birth date and place, death date and place; dates must
+match exactly. **Read these as agreement with the rules, not as accuracy.** The
+field ground truth was drafted by the same rules that are path A's field step and
+kept unchanged in review, so the rules on clean text score 1.0 by construction,
+the path A rows measure how much OCR damage costs the rules, and the vision model
+is charged for every real person the rules missed. On 13 pages that is the
+subject of the biography (see the failure analysis). Cost per page is compute
+time; `docintel eval --compute-usd-per-hour RATE` turns it into money.
 
 ```bash
 uv run docintel run tesseract --lang frk   # path A: OCR, then rules (seconds)
@@ -87,7 +123,7 @@ Tesseract or the model installed.
 4-bit quantized) served by [Ollama](https://ollama.com) on a laptop CPU
 (Intel i7-1165G7, 14 GiB RAM, no GPU). Nothing leaves the machine and there is no
 per-page bill, which is the setting archives and hospitals usually work in. The
-price is speed: about 6.7 minutes per ADB page at 1600 px, roughly 100 times
+price is speed: about 7 minutes per ADB page at 1600 px, roughly 80 times
 slower than Tesseract, and the image size cap (`max_side_px`) is the main
 speed/accuracy dial.
 
@@ -125,19 +161,53 @@ a note, and the build fails if it does not match exactly once.
 
 ## Failure analysis
 
-*Preliminary, from the first 5 pages; field errors follow with the field ground
-truth.*
+**Tesseract (`frk`) mostly confuses Fraktur letters that look alike.** On the
+first 5 pages, of roughly 1,000 character edits on 19,100 ground-truth
+characters, the largest groups are long s read as f (75), r read as x (50), "ch"
+read as "<" or "ß", and "tz" read as "ß". Specks at the foot of a page come out
+as short runs of noise. Its errors are spread evenly: every page is between 3.8%
+and 6.9%.
 
-**Tesseract (`frk`) mostly confuses Fraktur letters that look alike.** Of roughly
-1,000 character edits on 19,100 ground-truth characters, the largest groups are
-long s read as f (75), r read as x (50), "ch" read as "<" or "ß", and "tz" read
-as "ß". Specks at the foot of a page come out as short runs of noise.
+**The vision model's text errors are few but not evenly spread.** On most pages
+they are real misreadings, not formatting: "Göschlen" for "Göschen",
+"Oberheffen" for "Oberhessen", "Kupjerberg" for "Kupferberg". Two pages carry
+most of its corpus error, and both lose text rather than misread it. On page 299
+it stopped after 283 output tokens, a fifth of the page (80% CER). On page 457 it
+skipped two passages of a few lines each (14% CER). Neither shows up as an
+error; the response is valid JSON. Without those two pages its normalized CER
+is 1.6% instead of 4.0%. This is the failure that matters most for an archive: OCR garbles
+text visibly, while this model drops it silently. A length check against the
+image's text area would catch both.
 
-**The local vision model's text errors are real misreadings**, not formatting:
-"Göschlen" for "Göschen", for example. It writes modern s even when told to keep
-long s, which is why its raw and normalized CER are nearly equal. Its first
-record lists are noisy: on page 209 it returned 12 "persons", 11 of them names
-with no birth or death, and it marked an exact birth date as approximate.
+**The vision model's records are noisy in ways the schema does not prevent.** Of
+365 records it returned, 298 have no birth or death and are dropped by the
+annotation rules (page 209 alone had 12 "persons"). Of the 67 left:
+
+- **It names people inconsistently.** "Geiger, Franz Xav.", "Gebhardi" or
+  "Johann Geuerich" where the page prints "Franz Xav. G." or "Johann G." These
+  fall below the 0.7 name similarity used to pair records, so a correct record
+  counts as one miss and one extra. This happened on at least 5 pages, and it is
+  most of the vision model's recall loss.
+- **It lists one person twice**, under the surname and under the full name
+  (pages 551 and 718).
+- **It hedges or shortens dates.** Where it and the ground truth both give a
+  date for the same person, 8 differ: 4 exact dates marked approximate, 2 full
+  dates cut to the year, and 2 misread digits (1833 for 1853, 1689 for 1669).
+
+**Path A's field errors are mostly OCR errors.** The rules find 28 records on the
+clean text and 13 on `frk` output, all 13 pairing with a ground-truth record; the rest
+are lost because a heading or a "geb." was misread. With the `Fraktur` model
+only 7 survive, and with `deu` 7 of 10.
+
+**The field ground truth misses the subject of the biography on 13 pages.** The
+drafts were kept unchanged in review, and the rules miss common word orders:
+place before date ("geb. zu Mergentheim im J. 1491", page 83), the verb last
+("am 25. April 1550 geboren", page 372), or a heading without a colon ("Georg
+der Reiche, … geb. in Landshut am 15. Aug. 1455", page 600). The pages are 83,
+140, 148, 213, 372, 405, 416, 418, 453, 551, 600, 671 and 718. On all of them the
+vision model found the person, and each is scored as a false positive. Until
+these pages are reviewed again, the field table says how close each path comes
+to the rules, and the vision model's precision is understated.
 
 **The ground truth needed fixing too.** Comparing outputs with it found a
 transcription error in Wikisource, a printer's signature line Wikisource leaves
