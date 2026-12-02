@@ -112,18 +112,30 @@ proofreading every page.**
 
 | Pages | Text checked against the scan | Fields |
 |---|---|---|
-| 528 | Yes, in full (one correction) | Marked reviewed by the project owner, 2026-12-01 |
-| The other 39 | Page number, header, footer and both page boundaries | Marked reviewed by the project owner, 2026-12-01 |
+| 528 | Yes, in full (one correction) | Marked reviewed by the project owner |
+| 53, 83, 140, 148, 213, 372, 405, 416, 418, 453, 551, 600, 671, 718 | Page number, header, footer and both page boundaries | Drafts kept by the owner; 16 records added by Claude (AI assistant) from the text, 2026-12-02, not checked against the scan |
+| The other 25 | Page number, header, footer and both page boundaries | Marked reviewed by the project owner |
 
-At review, every page's records were kept exactly as the rules drafted them
-(no record added, removed or changed). The field ground truth therefore equals
-the rules' output on the ground-truth text; see the README for what that means
-for the field scores.
+The owner marked all 40 pages reviewed on 2026-12-01 and 2026-12-02 and kept
+every record the rules drafted, so 28 of the 44 records equal the rules' output
+on the ground-truth text. On 14 pages the rules missed the subject of a
+biography. At the owner's instruction, Claude added those 16 records from the
+ground-truth text, following docs/ANNOTATION_GUIDE.md; each file's `notes` says
+so. Choices where the text left room for reading:
 
-Known gap: on 13 pages the subject of a biography has a birth stated in the
-text but no record, because the rules missed its word order: pages 83, 140,
-148, 213, 372, 405, 416, 418, 453, 551, 600, 671 and 718. They need a second
-review before the field scores can be read as accuracy.
+| Page | Record | Choice |
+|---|---|---|
+| 53 | Karl Alexander von Würtemberg | Included: mentioned in passing, "gest. 1737" |
+| 148 | Christoph F. | Birth place `Neuburg` from "zu Neuburg bei Oetting in Baiern"; qualifiers dropped |
+| 213 | Carl Joseph Maximilian Freiherr von F. und K. | Birth place `Schlesien`: the text gives only the region |
+| 372 | Balthasar G. | Death place `Alsfeld`, from "Er starb hier", after his post at Alsfeld |
+| 405 | Polychromius G. | Death left empty: "† nach 1822" is not a date |
+| 551, 718 | | "ebendaselbst" and "daselbst" resolved to the place named just before |
+
+Not added: a man named only "dieser" (page 140, "starb … 1786"), a person named
+only "G." closing the previous article (page 671, "† 25. Juli 1465"), and other
+people mentioned in passing with a date on pages the owner reviewed, such as
+"Abt Gozbert († 1001)" on page 151.
 
 The data set has 40 pages. The rules that pre-fill the field drafts were written
 from the first 5 pages (209, 298, 528, 538, 566) and not tuned on the other 35,

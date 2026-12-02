@@ -19,19 +19,19 @@ Scored on the 40 of 40 pages whose field ground truth has been reviewed. Micro-a
 
 | Extractor | Pages | Precision | Recall | F1 | F1 fuzzy | Dropped (no event) |
 |---|---:|---:|---:|---:|---:|---:|
-| `ocr:tesseract:Fraktur:psm3+rules` | 40 | 0.74 | 0.17 | 0.28 | 0.33 | 0 |
-| `ocr:tesseract:deu:psm3+rules` | 40 | 0.32 | 0.09 | 0.14 | 0.16 | 0 |
-| `ocr:tesseract:frk:psm3+rules` | 40 | 0.76 | 0.33 | 0.46 | 0.53 | 0 |
-| `vlm:qwen3.5:4b@1600px` | 40 | 0.21 | 0.51 | 0.29 | 0.29 | 298 |
+| `ocr:tesseract:Fraktur:psm3+rules` | 40 | 0.74 | 0.11 | 0.19 | 0.23 | 0 |
+| `ocr:tesseract:deu:psm3+rules` | 40 | 0.32 | 0.06 | 0.10 | 0.11 | 0 |
+| `ocr:tesseract:frk:psm3+rules` | 40 | 0.76 | 0.21 | 0.33 | 0.38 | 0 |
+| `vlm:qwen3.5:4b@1600px` | 40 | 0.31 | 0.49 | 0.38 | 0.39 | 298 |
 
 F1 per field (exact):
 
 | Extractor | name | birth_date | birth_place | death_date | death_place |
 |---|---:|---:|---:|---:|---:|
-| `ocr:tesseract:Fraktur:psm3+rules` | 0.23 | 0.38 | 0.38 | 0.17 | 0.18 |
-| `ocr:tesseract:deu:psm3+rules` | 0.05 | 0.32 | 0.21 | n/a | n/a |
-| `ocr:tesseract:frk:psm3+rules` | 0.44 | 0.58 | 0.45 | 0.25 | 0.62 |
-| `vlm:qwen3.5:4b@1600px` | 0.29 | 0.23 | 0.27 | 0.36 | 0.36 |
+| `ocr:tesseract:Fraktur:psm3+rules` | 0.16 | 0.26 | 0.26 | 0.12 | 0.13 |
+| `ocr:tesseract:deu:psm3+rules` | 0.04 | 0.23 | 0.14 | n/a | n/a |
+| `ocr:tesseract:frk:psm3+rules` | 0.32 | 0.41 | 0.32 | 0.18 | 0.47 |
+| `vlm:qwen3.5:4b@1600px` | 0.43 | 0.26 | 0.35 | 0.46 | 0.38 |
 
 ## Per page (CER normalized)
 

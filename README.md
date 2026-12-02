@@ -4,9 +4,9 @@ Turn scanned German-language historical pages into clean structured records
 (persons, dates, places), and compare classic OCR against a multimodal model
 on the same pages with one re-runnable evaluation.
 
-> Status: 40 pages, both paths run and evaluated. The field ground truth is
-> incomplete on 13 pages (see the failure analysis), so the field scores below
-> are provisional; the text scores are not affected.
+> Status: 40 pages, both paths run and evaluated. 16 of the 44 field
+> ground-truth records were added by an AI assistant from the text and have not
+> been checked against the scan by a person (see the failure analysis).
 
 ## Problem
 
@@ -89,23 +89,24 @@ conventions (long s as s, joined line-end hyphenation, one kind of long dash), s
 text (see the failure analysis) weigh heavily: it beats `frk` on 38 of 40 pages,
 and its median page error is a third of Tesseract's.
 
-**Fields (provisional)**
+**Fields**
 
 | Extractor | Precision | Recall | F1 | F1, fuzzy names and places |
 |---|---:|---:|---:|---:|
-| `frk` + rules | 0.76 | 0.33 | 0.46 | 0.53 |
-| `Fraktur` + rules | 0.74 | 0.17 | 0.28 | 0.33 |
-| `deu` + rules | 0.32 | 0.09 | 0.14 | 0.16 |
-| `qwen3.5:4b` | 0.21 | 0.51 | 0.29 | 0.29 |
+| `qwen3.5:4b` | 0.31 | 0.49 | 0.38 | 0.39 |
+| `frk` + rules | 0.76 | 0.21 | 0.33 | 0.38 |
+| `Fraktur` + rules | 0.74 | 0.11 | 0.19 | 0.23 |
+| `deu` + rules | 0.32 | 0.06 | 0.10 | 0.11 |
 
 Micro-averaged over name, birth date and place, death date and place; dates must
-match exactly. **Read these as agreement with the rules, not as accuracy.** The
-field ground truth was drafted by the same rules that are path A's field step and
-kept unchanged in review, so the rules on clean text score 1.0 by construction,
-the path A rows measure how much OCR damage costs the rules, and the vision model
-is charged for every real person the rules missed. On 13 pages that is the
-subject of the biography (see the failure analysis). Cost per page is compute
-time; `docintel eval --compute-usd-per-hour RATE` turns it into money.
+match exactly. The ground truth has 44 persons with a birth or death. 28 are the
+rules' drafts on the clean text, kept in review; 16, on 14 pages where the rules
+missed the subject of a biography, were added from the text by an AI assistant at
+the owner's request and are not yet checked against the scan (see the failure
+analysis). The two paths fail in opposite directions: the rules are precise but
+find few people, and the vision model finds most people but names and dates them
+loosely. Cost per page is compute time; `docintel eval --compute-usd-per-hour
+RATE` turns it into money.
 
 ```bash
 uv run docintel run tesseract --lang frk   # path A: OCR, then rules (seconds)
@@ -151,8 +152,9 @@ tuned on the other 35, which therefore show how rules carry over to unseen pages
 **Field ground truth is drafted by those same rules, so only reviewed pages
 count.** `docintel data draft-fields` pre-fills each page and lists every birth or
 death phrase the rules did not use. A draft would favour path A, so the
-evaluation reads a page's records only after a person has checked them against
-the scan and set `"reviewed": true`.
+evaluation reads a page's records only once they are marked `"reviewed": true`.
+Review kept every draft; the missing subjects on 14 pages were then added by an
+AI assistant from the text and are still to be checked against the scan.
 
 **The ground truth is fixed by recorded corrections, never edited by hand.** The
 Wikisource text is pinned to exact revisions; each change (an error, a missing
@@ -181,33 +183,41 @@ image's text area would catch both.
 
 **The vision model's records are noisy in ways the schema does not prevent.** Of
 365 records it returned, 298 have no birth or death and are dropped by the
-annotation rules (page 209 alone had 12 "persons"). Of the 67 left:
+annotation rules (page 209 alone had 12 "persons"). Of the 67 left, 32 pair with
+one of the 44 ground-truth persons. What goes wrong:
 
-- **It names people inconsistently.** "Geiger, Franz Xav.", "Gebhardi" or
-  "Johann Geuerich" where the page prints "Franz Xav. G." or "Johann G." These
-  fall below the 0.7 name similarity used to pair records, so a correct record
-  counts as one miss and one extra. This happened on at least 5 pages, and it is
-  most of the vision model's recall loss.
+- **It names people its own way.** "Geiger, Franz Xav.", "Gebhardi" or
+  "Frommann" where the page prints "Franz Xav. G.", "Heinrich Brandanus G." or
+  "C. F. E. F." These fall below the 0.7 name similarity used to pair records,
+  so a correct person counts as one miss and one extra. 11 of its 12 misses are
+  people it did find, with matching dates, under another name. Asking for the
+  name as printed in the prompt, or pairing on dates as well as names, would
+  recover most of its recall.
 - **It lists one person twice**, under the surname and under the full name
   (pages 551 and 718).
-- **It hedges or shortens dates.** Where it and the ground truth both give a
-  date for the same person, 8 differ: 4 exact dates marked approximate, 2 full
-  dates cut to the year, and 2 misread digits (1833 for 1853, 1689 for 1669).
+- **It hedges dates.** Where it and the ground truth both give a date for the
+  same person, 16 differ: 12 exact dates marked approximate, 2 full dates cut to
+  the year, and 2 misread digits (1833 for 1853, 1689 for 1669).
 
-**Path A's field errors are mostly OCR errors.** The rules find 28 records on the
-clean text and 13 on `frk` output, all 13 pairing with a ground-truth record; the rest
-are lost because a heading or a "geb." was misread. With the `Fraktur` model
-only 7 survive, and with `deu` 7 of 10.
+**Path A's field errors are partly the rules, partly OCR.** On the clean text the
+rules find 28 of the 44 persons: they miss common word orders such as place
+before date ("geb. zu Mergentheim im J. 1491", page 83), the verb last ("am 25.
+April 1550 geboren", page 372), or a heading without a colon ("Georg der Reiche,
+… geb. in Landshut am 15. Aug. 1455", page 600). On `frk` output they find 13,
+all pairing with a ground-truth person; the rest are lost because a heading or a
+"geb." was misread. With the `Fraktur` model only 7 survive, and with `deu` 7
+of 10.
 
-**The field ground truth misses the subject of the biography on 13 pages.** The
-drafts were kept unchanged in review, and the rules miss common word orders:
-place before date ("geb. zu Mergentheim im J. 1491", page 83), the verb last
-("am 25. April 1550 geboren", page 372), or a heading without a colon ("Georg
-der Reiche, … geb. in Landshut am 15. Aug. 1455", page 600). The pages are 83,
-140, 148, 213, 372, 405, 416, 418, 453, 551, 600, 671 and 718. On all of them the
-vision model found the person, and each is scored as a false positive. Until
-these pages are reviewed again, the field table says how close each path comes
-to the rules, and the vision model's precision is understated.
+**The field ground truth is partly unchecked.** The 28 records the rules drafted
+were kept in review. On 14 pages (53, 83, 140, 148, 213, 372, 405, 416, 418, 453,
+551, 600, 671, 718) the drafts had no record for the subject of the biography, so
+16 records were added from the ground-truth text by an AI assistant (Claude),
+following [the annotation guide](docs/ANNOTATION_GUIDE.md), at the owner's
+request. Each file says so in its notes. These records are not yet checked
+against the scan by a person; where the text was open to reading, the choices
+are listed in [DATA.md](DATA.md). People mentioned only in passing with a date
+("Abt Gozbert († 1001)", page 151) are still missing on some pages, so the vision
+model's precision remains somewhat understated.
 
 **The ground truth needed fixing too.** Comparing outputs with it found a
 transcription error in Wikisource, a printer's signature line Wikisource leaves
