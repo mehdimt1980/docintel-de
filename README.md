@@ -1,5 +1,7 @@
 # docintel-de
 
+*Deutsch: [README.de.md](README.de.md)*
+
 Turn scanned German-language historical pages into clean structured records
 (persons, dates, places), and compare classic OCR against a multimodal model
 on the same pages with one re-runnable evaluation.
@@ -169,8 +171,8 @@ tuned on the other 35, which therefore show how rules carry over to unseen pages
 count.** `docintel data draft-fields` pre-fills each page and lists every birth or
 death phrase the rules did not use. A draft would favour path A, so the
 evaluation reads a page's records only once they are marked `"reviewed": true`.
-Review kept every draft; the missing subjects on 14 pages were then added by an
-AI assistant from the text and are still to be checked against the scan.
+Review kept every draft; the ground truth was then completed from the text by an
+AI assistant and is still to be checked against the scans.
 
 **The ground truth is fixed by recorded corrections, never edited by hand.** The
 Wikisource text is pinned to exact revisions; each change (an error, a missing
@@ -245,7 +247,7 @@ disagreement looked like invented precision ("† 1249" against Claude's
 rules had drafted the original.
 
 **Path A's field errors are partly the rules, partly OCR.** On the clean text the
-rules find 28 of the 44 persons: they miss common word orders such as place
+rules find 28 of the 64 persons: they miss common word orders such as place
 before date ("geb. zu Mergentheim im J. 1491", page 83), the verb last ("am 25.
 April 1550 geboren", page 372), or a heading without a colon ("Georg der Reiche,
 … geb. in Landshut am 15. Aug. 1455", page 600). On `frk` output they find 13,
