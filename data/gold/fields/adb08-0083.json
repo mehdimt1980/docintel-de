@@ -1,11 +1,19 @@
 {
   "page_id": "adb08-0083",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Lorenz F.",
+      "birth_date": "1491",
+      "birth_place": "Mergentheim",
+      "death_date": "1550-12-05",
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "…Fries: Lorenz F., geb. zu Mergentheim im J. 1491, wendete sich und mit Erfolg früh…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

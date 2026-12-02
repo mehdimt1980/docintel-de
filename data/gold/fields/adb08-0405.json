@@ -1,9 +1,17 @@
 {
   "page_id": "adb08-0405",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Polychromius G.",
+      "birth_date": "1740-08-21",
+      "birth_place": "Mainz",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "… Dieser Ehe entsprossen ein Sohn und zwei Töchter. Der Sohn starb im ersten Lebensjahre; die zweite Tochter kam erst nach des…",
     "…helichte sich mit dem Violinisten, Hofmusikus Peter Fux und starb am 29. Aug. 1852 im 81. Lebensjahre. Therese, die jüngere u…",
@@ -11,5 +19,5 @@
     "…Gaßmann: Polychromius G., Theolog, geb. zu Mainz am 21. August 1740, † nach 1822, legte am 30. Apri…",
     "…Polychromius G., Theolog, geb. zu Mainz am 21. August 1740, † nach 1822, legte am 30. April 1758 zu Andernach das Ordensg…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

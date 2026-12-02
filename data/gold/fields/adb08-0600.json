@@ -1,14 +1,22 @@
 {
   "page_id": "adb08-0600",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Georg der Reiche",
+      "birth_date": "1455-08-15",
+      "birth_place": "Landshut",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "…u-Idstein. Die erste Gemahlin hatte ihm überhaupt 15 Kinder geboren. Als sie im April 1614 gestorben war, trat er noch im Späth…",
     "…atte ihm überhaupt 15 Kinder geboren. Als sie im April 1614 gestorben war, trat er noch im Spätherbste desselben Jahres in den Eh…",
     "…es Amtmanns von Staufenberg. Ein Töchterlein aus dieser Ehe starb in frühester Jugend. Sie pflegte ihn treulich in seinem Alt…",
     "…Georg der Reiche, Herzog von Baiern-Landshut, geb. in Landshut am 15. Aug. 1455, ward bis zum 13. Lebensjahre …"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

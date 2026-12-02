@@ -1,13 +1,21 @@
 {
   "page_id": "adb08-0140",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "C. F. E. F.",
+      "birth_date": "1765-09-14",
+      "birth_place": "Züllichau",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "…he) Stift Klosterbergen bei Magdeburg, wo er 1. Octbr. 1774 starb. Seine zahlreichen Schriften – durchgängig Disputationen un…",
     "…ommann: C. F. E. F., ist am 14. September 1765 zu Züllichau geboren, wo sein Großvater seit 1726, sein Vater seit 1757 die Buch…",
     "…sse zu besuchen und ihm dann fortan zur Seite zu stehen. Da starb dieser plötzlich am 5. März 1786 mit Hinterlassung seiner W…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

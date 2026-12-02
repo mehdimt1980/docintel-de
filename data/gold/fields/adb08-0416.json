@@ -1,11 +1,19 @@
 {
   "page_id": "adb08-0416",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Hieron. David G.",
+      "birth_date": "1705-02-24",
+      "birth_place": "Heidelberg",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "… Hieron. David G., Arzt, den 24. Februar 1705 in Heidelberg geboren, genoß den ersten Unterricht in einer Jesuitenschule, in we…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

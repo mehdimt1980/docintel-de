@@ -1,11 +1,19 @@
 {
   "page_id": "adb08-0213",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Carl Joseph Maximilian Freiherr von F. und K.",
+      "birth_date": "1717",
+      "birth_place": "Schlesien",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "…en und Böhmen begüterten Geschlecht, ward 1717 in Schlesien geboren und erhielt dort seine erste Ausbildung. Durch seine natürl…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

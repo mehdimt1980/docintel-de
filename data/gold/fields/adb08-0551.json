@@ -1,12 +1,20 @@
 {
   "page_id": "adb08-0551",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "August Heinrich Christian G.",
+      "birth_date": "1769-01-21",
+      "birth_place": "Braunschweig",
+      "death_date": "1842-04-20",
+      "death_place": "Braunschweig"
+    }
+  ],
   "review_hints": [
     "…Gelpke: August Heinrich Christian G., geb. zu Braunschweig am 21. Jan. 1769, gest. ebendaselbst am 20.…",
     "…inrich Christian G., geb. zu Braunschweig am 21. Jan. 1769, gest. ebendaselbst am 20. April 1842, war der Sohn eines Lehrers …"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

@@ -1,12 +1,20 @@
 {
   "page_id": "adb08-0718",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Christian G.",
+      "birth_date": "1660",
+      "birth_place": "Görnitz",
+      "death_date": "1731-05-25",
+      "death_place": "Lockwitz"
+    }
+  ],
   "review_hints": [
     "…riftsteller, wurde 1660 zu Görnitz unweit Borna bei Leipzig geboren. Nachdem er 1679 zu Leipzig und 1684 zu Wittenberg, wo er a…",
     "…schönberg, 1690 zu Lockwitz in der Dresdener Inspection und starb daselbst den 25. Mai (nicht am 24. März) 1731. Er ist Verfa…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

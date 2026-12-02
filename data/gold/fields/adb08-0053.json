@@ -1,13 +1,28 @@
 {
   "page_id": "adb08-0053",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Friedrich Eugen",
+      "birth_date": "1732-01-21",
+      "birth_place": "Stuttgart",
+      "death_date": "1797-12-23",
+      "death_place": "Hohenheim"
+    },
+    {
+      "name": "Karl Alexander von Würtemberg",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1737",
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "…Friedrich Eugen, Herzog von Würtemberg, geboren zu Stuttgart den 21. Januar 1732, gestorben zu Hohenheim de…",
     "…g von Würtemberg, geboren zu Stuttgart den 21. Januar 1732, gestorben zu Hohenheim den 23. December 1797. Als vierter (von den äl…",
     "…ssion übergetretenen Herzogs Karl Alexander von Würtemberg (gest. 1737) und der Marie Auguste, Prinzessin von Thurn und Taxis…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }

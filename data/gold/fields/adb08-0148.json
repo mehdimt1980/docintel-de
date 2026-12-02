@@ -1,11 +1,19 @@
 {
   "page_id": "adb08-0148",
   "reviewed": true,
-  "reviewed_on": "2026-12-01",
+  "reviewed_on": "2026-12-02",
   "drafted_by": "rules (docintel.fields.rules), from the ground-truth text",
-  "records": [],
+  "records": [
+    {
+      "name": "Christoph F.",
+      "birth_date": null,
+      "birth_place": "Neuburg",
+      "death_date": null,
+      "death_place": null
+    }
+  ],
   "review_hints": [
     "…cker der Stadt Zürich, war zu Neuburg bei Oetting in Baiern geboren, doch kann das Jahr nicht festgestellt werden. Er taucht zu…"
   ],
-  "notes": ""
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
 }
