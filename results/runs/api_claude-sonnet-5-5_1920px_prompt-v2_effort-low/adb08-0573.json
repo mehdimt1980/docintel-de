@@ -1,0 +1,49 @@
+{
+  "page_id": "adb08-0573",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "Genßschedel — Genßler.\n573\njeder ehrgeizige Prinz konnte bei der absoluten Wahlfreiheit des Volkes den\nGriff nach der Krone wagen und, fand er Anhang, den Bürgerkrieg entzünden.\nG. lernte den Seniorat bei den Mauren kennen, mit welchen er in Krieg und\nFriede in stetem Verkehre stand und wählte gerade dieses Princip, weil es mehr\nals jedes andere die Vernung eines Waffenunfähigen auf den Thron und die\nNothwendigkeit einer Regentschaft ausschließt. G. starb im Januar 477. Sein\nName war noch 60 Jahre lang der Glanz und der gefürchtete Schild des von\nihm gegründeten Reiches.\nDie Literatur s. bei Gelimer; dazu Hermann Schulze, De testamento\nGenserici, Jena 1859, und hierüber Dahn, in v. Pözl's Münchener Krit.\nVierteljahrsschrift 1860. Dahn.\nGenßschedel: Burchard G., Verfasser einer werthvollen Sammlung von\nSpruchgedichten aus dem ersten Viertel des 17. Jahrhunderts. Ueber seine\nLebensumstände ist nichts weiter bekannt als das wenige, was er selbst auf dem\nTitel seines Buches angibt: daß er aus Schweinfurt gebürtig war oder doch\ndaselbst als „Ecclesiastes\" und „Philologus\" lebte; die Vorrede seines Buches\naber schrieb er 1618 in Warmbrunn bei Hirschberg in Schlesien. Seine Schrift\nist betitelt: „Ethica Christiana Rhythmica. Ein christliches schönes Reimbuch . . .\nAus vielen guten nützlichen Büchern zusammengetragen . . . Durch M. Burg-\nhartium Gensschedelium Suinphordianum Osterofrancum: Ecclesiastem et Phi-\nlologum\". Leipzig 1619. 8. Wie er selbst in der Dedication bemerkt, waren\ndie Quellen für seine Sprüche und Sprichwörter die Schriften der Reformatoren,\nältere Spruchdichter, sowie besonders Stammbücher und er hält sie fern von\nallem Anstößigen, Rohen und Gemeinen, wodurch gerade so viele Volksbücher\nseiner Zeit sich hervorthun zu müssen glaubten. Ein anderweitiges Werk Gens-\nschedel's, dessen er in der Zueignung des genannten als bereits herausgegeben\nErwähnung thut und wozu das Besprochene den weltlichen Theil bilden solle,\nsind (Weller, Annalen II. S. 190): „Christliche Gebett in Teutsche Reymen ge-\nsaßt . . .\" Freyberg 1619. 8.\nHoffmann v. Fallersleben, Spenden zur deutschen Litteraturgeschichte,\nS. 21—26, woselbst auch 19 der Ethica Christiana abgedruckt sind.\nJ. Franck.\nGenßler: Johann Andreas G., Theologe und Historiker, geb. am\n12. Mai 1748 zu Hildburghausen, † am 19. Mai 1831. Den ersten Unter-\nricht empfing er in seiner Vaterstadt und auf dem Gymnasium zu Coburg,\nworan sich dann das Fachstudium der Theologie auf der Jenaer Hochschule\nschloß. 1768 kehrte er nach seinem Geburtsorte zurück, um hier bis zu seinem\nTode in verschiedenen Stellungen zu wirken; so u. a. 1777 als Lehrer des Erb-\nprinzen Friedrich von Hildburghausen. Um Kirche, Schule und Staat hat er\nsich während dieser Zeit mannigfache Verdienste erworben, besonders seit ihm\n1790 durch Ernennung zum Hofprediger zugleich der Eintritt in das Consistorium\neröffnet war. 1797 wurde er zum Consistorialrath und Oberhofprediger, 1800\nzum geheimen Kirchenrath, 1819 zum Generalsuperintendenten befördert. Eifrige\nlitterarische Thätigkeit auf geschichtlichem Gebiet ist es aber vor allem, die G.\neinen dauernden Namen sichert. Schon von seiner frühesten Studienzeit an trieb\ner neben dem Fachstudium mit Vorliebe Geschichte und Genealogie, und zahl-\nreiche Arbeiten zeigen, daß es ihm an Begabung und Gelehrsamkeit in dieser\nRichtung keineswegs fehlte. Seine Leistungen bewegen sich besonders auf dem\nGebiete der ostfränkischen Geschichte, und man darf ihn da neben jene gleich-\nzeitigen Forscher, wie Schultes, Sprenger, Stumpf u. A. stellen, die die Er-\nforschung der Geschichte dieser Provinz auf solider quellenmäßiger Grundlage mit\nErfolg anstrebten. Sein Hauptwerk ist die „Geschichte des fränkischen Gaues",
+  "records": [
+    {
+      "name": "G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 477,
+        "month": 1,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Johann Andreas G.",
+      "birth_date": {
+        "year": 1748,
+        "month": 5,
+        "day": 12,
+        "approximate": false
+      },
+      "birth_place": "Hildburghausen",
+      "death_date": {
+        "year": 1831,
+        "month": 5,
+        "day": 19,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 13.204909556006896,
+  "cost_usd": 0.027934,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2005,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"Genßschedel — Genßler.\\n573\\njeder ehrgeizige Prinz konnte bei der absoluten Wahlfreiheit des Volkes den\\nGriff nach der Krone wagen und, fand er Anhang, den Bürgerkrieg entzünden.\\nG. lernte den Seniorat bei den Mauren kennen, mit welchen er in Krieg und\\nFriede in stetem Verkehre stand und wählte gerade dieses Princip, weil es mehr\\nals jedes andere die Vernung eines Waffenunfähigen auf den Thron und die\\nNothwendigkeit einer Regentschaft ausschließt. G. starb im Januar 477. Sein\\nName war noch 60 Jahre lang der Glanz und der gefürchtete Schild des von\\nihm gegründeten Reiches.\\nDie Literatur s. bei Gelimer; dazu Hermann Schulze, De testamento\\nGenserici, Jena 1859, und hierüber Dahn, in v. Pözl's Münchener Krit.\\nVierteljahrsschrift 1860. Dahn.\\nGenßschedel: Burchard G., Verfasser einer werthvollen Sammlung von\\nSpruchgedichten aus dem ersten Viertel des 17. Jahrhunderts. Ueber seine\\nLebensumstände ist nichts weiter bekannt als das wenige, was er selbst auf dem\\nTitel seines Buches angibt: daß er aus Schweinfurt gebürtig war oder doch\\ndaselbst als „Ecclesiastes\\\" und „Philologus\\\" lebte; die Vorrede seines Buches\\naber schrieb er 1618 in Warmbrunn bei Hirschberg in Schlesien. Seine Schrift\\nist betitelt: „Ethica Christiana Rhythmica. Ein christliches schönes Reimbuch . . .\\nAus vielen guten nützlichen Büchern zusammengetragen . . . Durch M. Burg-\\nhartium Gensschedelium Suinphordianum Osterofrancum: Ecclesiastem et Phi-\\nlologum\\\". Leipzig 1619. 8. Wie er selbst in der Dedication bemerkt, waren\\ndie Quellen für seine Sprüche und Sprichwörter die Schriften der Reformatoren,\\nältere Spruchdichter, sowie besonders Stammbücher und er hält sie fern von\\nallem Anstößigen, Rohen und Gemeinen, wodurch gerade so viele Volksbücher\\nseiner Zeit sich hervorthun zu müssen glaubten. Ein anderweitiges Werk Gens-\\nschedel's, dessen er in der Zueignung des genannten als bereits herausgegeben\\nErwähnung thut und wozu das Besprochene den weltlichen Theil bilden solle,\\nsind (Weller, Annalen II. S. 190): „Christliche Gebett in Teutsche Reymen ge-\\nsaßt . . .\\\" Freyberg 1619. 8.\\nHoffmann v. Fallersleben, Spenden zur deutschen Litteraturgeschichte,\\nS. 21—26, woselbst auch 19 der Ethica Christiana abgedruckt sind.\\nJ. Franck.\\nGenßler: Johann Andreas G., Theologe und Historiker, geb. am\\n12. Mai 1748 zu Hildburghausen, † am 19. Mai 1831. Den ersten Unter-\\nricht empfing er in seiner Vaterstadt und auf dem Gymnasium zu Coburg,\\nworan sich dann das Fachstudium der Theologie auf der Jenaer Hochschule\\nschloß. 1768 kehrte er nach seinem Geburtsorte zurück, um hier bis zu seinem\\nTode in verschiedenen Stellungen zu wirken; so u. a. 1777 als Lehrer des Erb-\\nprinzen Friedrich von Hildburghausen. Um Kirche, Schule und Staat hat er\\nsich während dieser Zeit mannigfache Verdienste erworben, besonders seit ihm\\n1790 durch Ernennung zum Hofprediger zugleich der Eintritt in das Consistorium\\neröffnet war. 1797 wurde er zum Consistorialrath und Oberhofprediger, 1800\\nzum geheimen Kirchenrath, 1819 zum Generalsuperintendenten befördert. Eifrige\\nlitterarische Thätigkeit auf geschichtlichem Gebiet ist es aber vor allem, die G.\\neinen dauernden Namen sichert. Schon von seiner frühesten Studienzeit an trieb\\ner neben dem Fachstudium mit Vorliebe Geschichte und Genealogie, und zahl-\\nreiche Arbeiten zeigen, daß es ihm an Begabung und Gelehrsamkeit in dieser\\nRichtung keineswegs fehlte. Seine Leistungen bewegen sich besonders auf dem\\nGebiete der ostfränkischen Geschichte, und man darf ihn da neben jene gleich-\\nzeitigen Forscher, wie Schultes, Sprenger, Stumpf u. A. stellen, die die Er-\\nforschung der Geschichte dieser Provinz auf solider quellenmäßiger Grundlage mit\\nErfolg anstrebten. Sein Hauptwerk ist die „Geschichte des fränkischen Gaues\",\"persons\":[{\"name\":\"G.\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"477-01\",\"death_place\":null},{\"name\":\"Johann Andreas G.\",\"birth_date\":\"1748-05-12\",\"birth_place\":\"Hildburghausen\",\"death_date\":\"1831-05-19\",\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011Chcg453QcXbTMPzMKWCSC"
+  }
+}

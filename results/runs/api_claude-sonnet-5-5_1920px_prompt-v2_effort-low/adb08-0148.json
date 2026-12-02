@@ -1,0 +1,26 @@
+{
+  "page_id": "adb08-0148",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "148 Froschauer.\nauch schon. Er wird schwerlich 50, wahrscheinlich nicht viel über 40 Jahre alt\ngeworden sein. Von ihm ist eine evangelische Umbildung der katholischen Be=\ngrüßung der Maria, des Salve regina, die er im J. 1524 zu Augsburg ver=\nfertigt haben soll, mehrfach gedruckt, unter andern in Kapp's Nachlese, 1727,\nI. S. 622. Er hat auch Kirchenlieder gedichtet, unter denen eine Bearbeitung\ndes 46. Psalmes, die im J. 1529 zu Straßburg gedruckt ist und mit den\nWorten „Gott selbst ist unser schutz vnd macht\" beginnt, am bekanntesten ist;\nLuther's „Ein' feste Burg\", das gleichzeitig über denselben Psalm gedichtete\nLied, hat das Frosch'sche freilich verdrängt. — Ob ein zu Straßburg im J.\n1535 erschienenes musikalisches Werk, das von Zeitgenossen gelobt wird, und\neinen Johannes Frosch zum Verfasser hat, von unserem oder einem anderen F.\nverfaßt ist, vermochte der Unterzeichnete nicht festzustellen.\nVgl. Will, Nürnbergisches Gelehrtenlexikon, 1. u. 5. Theil. Koch, Ge=\nschichte des Kirchenlieds, 3. Aufl., 1. u. 2. Bd. Förstemann, Liber decano-\nrum facultatis theol. acad. Viteb. Adelung. Bertheau.\nFroschauer: Christoph F., der erste Buchdrucker der Stadt Zürich, war\nzu Neuburg bei Oetting in Baiern geboren, doch kann das Jahr nicht festge=\nstellt werden. Er taucht zuerst im J. 1519 in Zürich auf, wo das alte Bürger=\nbuch den Eintrag hat: „Christof F. von Oetting, der Buchdrucker ist zu Bürger\naufgenommen und ihm das (Bürgerrecht) geschenkt von finer Kunst wegen.\nAktum Mitw. vor Martini 1519.\" Man hat angenommen, daß der Buch=\ndrucker Johannes F., welcher von 1494 1507 zu Augsburg druckte, sein Vater\ngewesen sei, allein es läßt sich diese Vermuthung nicht feststellen. Ob er gleich\nbei seiner Niederlassung in Zürich selbständig Werke druckte, läßt sich nicht mit\nBestimmtheit sagen, da sich Druckwerke mit der Jahrzahl 1519 nicht nachweisen\nlassen.",
+  "records": [
+    {
+      "name": "Christoph F.",
+      "birth_date": null,
+      "birth_place": "Neuburg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 11.40618233299756,
+  "cost_usd": 0.018444,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 1056,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"148 Froschauer.\\nauch schon. Er wird schwerlich 50, wahrscheinlich nicht viel über 40 Jahre alt\\ngeworden sein. Von ihm ist eine evangelische Umbildung der katholischen Be=\\ngrüßung der Maria, des Salve regina, die er im J. 1524 zu Augsburg ver=\\nfertigt haben soll, mehrfach gedruckt, unter andern in Kapp's Nachlese, 1727,\\nI. S. 622. Er hat auch Kirchenlieder gedichtet, unter denen eine Bearbeitung\\ndes 46. Psalmes, die im J. 1529 zu Straßburg gedruckt ist und mit den\\nWorten „Gott selbst ist unser schutz vnd macht\\\" beginnt, am bekanntesten ist;\\nLuther's „Ein' feste Burg\\\", das gleichzeitig über denselben Psalm gedichtete\\nLied, hat das Frosch'sche freilich verdrängt. — Ob ein zu Straßburg im J.\\n1535 erschienenes musikalisches Werk, das von Zeitgenossen gelobt wird, und\\neinen Johannes Frosch zum Verfasser hat, von unserem oder einem anderen F.\\nverfaßt ist, vermochte der Unterzeichnete nicht festzustellen.\\nVgl. Will, Nürnbergisches Gelehrtenlexikon, 1. u. 5. Theil. Koch, Ge=\\nschichte des Kirchenlieds, 3. Aufl., 1. u. 2. Bd. Förstemann, Liber decano-\\nrum facultatis theol. acad. Viteb. Adelung. Bertheau.\\nFroschauer: Christoph F., der erste Buchdrucker der Stadt Zürich, war\\nzu Neuburg bei Oetting in Baiern geboren, doch kann das Jahr nicht festge=\\nstellt werden. Er taucht zuerst im J. 1519 in Zürich auf, wo das alte Bürger=\\nbuch den Eintrag hat: „Christof F. von Oetting, der Buchdrucker ist zu Bürger\\naufgenommen und ihm das (Bürgerrecht) geschenkt von finer Kunst wegen.\\nAktum Mitw. vor Martini 1519.\\\" Man hat angenommen, daß der Buch=\\ndrucker Johannes F., welcher von 1494 1507 zu Augsburg druckte, sein Vater\\ngewesen sei, allein es läßt sich diese Vermuthung nicht feststellen. Ob er gleich\\nbei seiner Niederlassung in Zürich selbständig Werke druckte, läßt sich nicht mit\\nBestimmtheit sagen, da sich Druckwerke mit der Jahrzahl 1519 nicht nachweisen\\nlassen.\",\"persons\":[{\"name\":\"Christoph F.\",\"birth_date\":null,\"birth_place\":\"Neuburg\",\"death_date\":null,\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcfcRL5gTJ89b73vXQD7"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "page_id": "adb08-0528",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "528 Geißler — Geist.\nRegierungsrathe Johann Georg G., mit welchem sie im J. 1793 nach Gotha\nzog und nach Niederlegung seiner Stelle im J. 1816 nach Dresden, dann im\nJ. 1819 auf das von ihm erkaufte Gut Radibor bei Budissin in der Oberlausitz.\nIhren edlen Charakter und ihre edlen Gefühle beweisen ihre Gedichte, die erst nach\nihrem Tode von dem Hofrath und Oberbibliothekar Friedrich Jacobs gesammelt\nund herausgegeben wurden (1823). „Mit zarter weiblicher Scheu\" — sagt\nJacobs — „verbarg sie die Blüthen ihres Geistes und der glücklichen Stunden\nihrer Einsamkeit. Sie kannte die Eitelkeit nicht, daher hat bei ihrem Leben\nNiemand davon Kunde bekommen\".\nv. Schindel, Die deutschen Schriftstellerinnen des 19. Jahrhunderts,\nLeipzig 1825, Thl. III. S. 101. Beck.\nGeißler: Johann Gottfried G., geb. am 14. Juni 1726 zu Langenau\nin der Oberlausitz, † am 2. Sept. 1800 zu Gotha, war der Sohn des Pfarrers\nJohann Daniel G. zu Görlitz (gest. am 7. Febr. 1760). Er erhielt seine erste\nBildung zu Görlitz, studirte dann seit 1744 zu Leipzig, wurde daselbst Bacca-\nlaureus (1747), dann Magister (1748) und trat nach Vollendung seiner Studien\nals Hauslehrer in das Stieglitz'sche Haus zu Leipzig. 1751 wurde er als Con-\nrector nach Leipzig berufen. Auf die nachdrückliche Empfehlung Ernesti's wurde\ner 1768 Director des Gymnasiums zu Gotha und erhielt als solcher den Titel\nKirchenrath (1772). Obgleich der Herzog Ernst II. ihn seiner besonderen Ge-\nwogenheit und Freundschaft würdigte, so folgte er doch im J. 1779 einem Rufe\nals Rector nach Schulpforta, welche Stelle er bis zum J. 1786 bekleidete, wo\nihn Herzog Ernst II. als Hofrath und Director der Bibliothek zurückrief. Als\nsolcher starb er. Seine großen Verdienste um das Gymnasium hat Chr. Ferd.\nSchulze in seiner Geschichte des Gymnasiums zu Gotha, die um die Bibliothek\nFriedrich Jacobs im ersten Bande seiner „Beiträge\" geschildert. Seine werth-\nvollen Schriften bestehen meist aus Programmen.\nS. Meusel, Lexikon. Beck.\nGeißmar: Julius G., Buchdrucker in Hildesheim, druckte von 1650—52.\nUeber sein Leben ist wenig bekannt geworden, nur soviel, daß er im J. 1650\nvon den Gößel'schen Erben eine Druckerei in Hildesheim übernommen hatte, ihn\naber schon gegen Ende des J. 1652 ein früher Tod dem kaum begonnenen Ge-\nschäfte entriß, das von 1653 an unter der Firma: Julius G. sel. Wittwe bis\n1656 fortgesetzt wurde, wo dann Erich Ramm die Buchdruckerei übernahm, der\nvon 1656—66 druckte. Wahrscheinlich kam Ramm durch Heirath der Wittwe\nG. in den Besitz der Druckerei, die unter der Firma: Erich Ramm sel. Wittwe\nin den J. 1666 und 67 vorkommt, da hier doch wohl dieselbe Person auftritt,\nwelche wir als Julius Geißmar's Wittwe kennen lernten, allein es muß bei einer\nVermuthung bleiben, da ein Beweis darüber nicht erbracht werden kann, noch\nauch darüber, an wen die Druckerei im J. 1667 überging.\nVgl. Grotefend, Geschichte der Buchdruckereien in hannoverschen und\nbraunschweigischen Landen, Hannover 1840. Gräße, Lehrbuch der Litteratur-\ngeschichte III. Erste Abth. S. 193. Kelchner.\nGeist: August (Christian) G., Landschaftsmaler, geb. am 15. Oct. 1835\nzu Würzburg, erhielt die erste Anleitung von seinem Vater Andreas G., einem\ntrefflichen Thiermaler; besuchte die polytechnische Schule daselbst; siedelte 1853\nnach München über, wo er als Schüler von Fritz Bamberger sein schönes Talent\nso rasch entwickelte, daß er schon nach zwei Jahren als selbständiger Künstler\nauftrat. 1854 durchzog G. das Rhöngebirge, 1857 Unterfranken, dessen male-\nrische „Burgruinen\" er in einer Sammlung geistreicher Radirungen wiedergab,",
+  "records": [
+    {
+      "name": "Johann Gottfried G.",
+      "birth_date": {
+        "year": 1726,
+        "month": 6,
+        "day": 14,
+        "approximate": false
+      },
+      "birth_place": "Langenau",
+      "death_date": {
+        "year": 1800,
+        "month": 9,
+        "day": 2,
+        "approximate": false
+      },
+      "death_place": "Gotha",
+      "evidence": null
+    },
+    {
+      "name": "Johann Daniel G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1760,
+        "month": 2,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "August (Christian) G.",
+      "birth_date": {
+        "year": 1835,
+        "month": 10,
+        "day": 15,
+        "approximate": false
+      },
+      "birth_place": "Würzburg",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 18.29755339899566,
+  "cost_usd": 0.028514,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2063,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"528 Geißler — Geist.\\nRegierungsrathe Johann Georg G., mit welchem sie im J. 1793 nach Gotha\\nzog und nach Niederlegung seiner Stelle im J. 1816 nach Dresden, dann im\\nJ. 1819 auf das von ihm erkaufte Gut Radibor bei Budissin in der Oberlausitz.\\nIhren edlen Charakter und ihre edlen Gefühle beweisen ihre Gedichte, die erst nach\\nihrem Tode von dem Hofrath und Oberbibliothekar Friedrich Jacobs gesammelt\\nund herausgegeben wurden (1823). „Mit zarter weiblicher Scheu\\\" — sagt\\nJacobs — „verbarg sie die Blüthen ihres Geistes und der glücklichen Stunden\\nihrer Einsamkeit. Sie kannte die Eitelkeit nicht, daher hat bei ihrem Leben\\nNiemand davon Kunde bekommen\\\".\\nv. Schindel, Die deutschen Schriftstellerinnen des 19. Jahrhunderts,\\nLeipzig 1825, Thl. III. S. 101. Beck.\\nGeißler: Johann Gottfried G., geb. am 14. Juni 1726 zu Langenau\\nin der Oberlausitz, † am 2. Sept. 1800 zu Gotha, war der Sohn des Pfarrers\\nJohann Daniel G. zu Görlitz (gest. am 7. Febr. 1760). Er erhielt seine erste\\nBildung zu Görlitz, studirte dann seit 1744 zu Leipzig, wurde daselbst Bacca-\\nlaureus (1747), dann Magister (1748) und trat nach Vollendung seiner Studien\\nals Hauslehrer in das Stieglitz'sche Haus zu Leipzig. 1751 wurde er als Con-\\nrector nach Leipzig berufen. Auf die nachdrückliche Empfehlung Ernesti's wurde\\ner 1768 Director des Gymnasiums zu Gotha und erhielt als solcher den Titel\\nKirchenrath (1772). Obgleich der Herzog Ernst II. ihn seiner besonderen Ge-\\nwogenheit und Freundschaft würdigte, so folgte er doch im J. 1779 einem Rufe\\nals Rector nach Schulpforta, welche Stelle er bis zum J. 1786 bekleidete, wo\\nihn Herzog Ernst II. als Hofrath und Director der Bibliothek zurückrief. Als\\nsolcher starb er. Seine großen Verdienste um das Gymnasium hat Chr. Ferd.\\nSchulze in seiner Geschichte des Gymnasiums zu Gotha, die um die Bibliothek\\nFriedrich Jacobs im ersten Bande seiner „Beiträge\\\" geschildert. Seine werth-\\nvollen Schriften bestehen meist aus Programmen.\\nS. Meusel, Lexikon. Beck.\\nGeißmar: Julius G., Buchdrucker in Hildesheim, druckte von 1650—52.\\nUeber sein Leben ist wenig bekannt geworden, nur soviel, daß er im J. 1650\\nvon den Gößel'schen Erben eine Druckerei in Hildesheim übernommen hatte, ihn\\naber schon gegen Ende des J. 1652 ein früher Tod dem kaum begonnenen Ge-\\nschäfte entriß, das von 1653 an unter der Firma: Julius G. sel. Wittwe bis\\n1656 fortgesetzt wurde, wo dann Erich Ramm die Buchdruckerei übernahm, der\\nvon 1656—66 druckte. Wahrscheinlich kam Ramm durch Heirath der Wittwe\\nG. in den Besitz der Druckerei, die unter der Firma: Erich Ramm sel. Wittwe\\nin den J. 1666 und 67 vorkommt, da hier doch wohl dieselbe Person auftritt,\\nwelche wir als Julius Geißmar's Wittwe kennen lernten, allein es muß bei einer\\nVermuthung bleiben, da ein Beweis darüber nicht erbracht werden kann, noch\\nauch darüber, an wen die Druckerei im J. 1667 überging.\\nVgl. Grotefend, Geschichte der Buchdruckereien in hannoverschen und\\nbraunschweigischen Landen, Hannover 1840. Gräße, Lehrbuch der Litteratur-\\ngeschichte III. Erste Abth. S. 193. Kelchner.\\nGeist: August (Christian) G., Landschaftsmaler, geb. am 15. Oct. 1835\\nzu Würzburg, erhielt die erste Anleitung von seinem Vater Andreas G., einem\\ntrefflichen Thiermaler; besuchte die polytechnische Schule daselbst; siedelte 1853\\nnach München über, wo er als Schüler von Fritz Bamberger sein schönes Talent\\nso rasch entwickelte, daß er schon nach zwei Jahren als selbständiger Künstler\\nauftrat. 1854 durchzog G. das Rhöngebirge, 1857 Unterfranken, dessen male-\\nrische „Burgruinen\\\" er in einer Sammlung geistreicher Radirungen wiedergab,\",\"persons\":[{\"name\":\"Johann Gottfried G.\",\"birth_date\":\"1726-06-14\",\"birth_place\":\"Langenau\",\"death_date\":\"1800-09-02\",\"death_place\":\"Gotha\"},{\"name\":\"Johann Daniel G.\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"1760-02-07\",\"death_place\":null},{\"name\":\"August (Christian) G.\",\"birth_date\":\"1835-10-15\",\"birth_place\":\"Würzburg\",\"death_date\":null,\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcfMyG31WkRdXWtZAbwc"
+  }
+}

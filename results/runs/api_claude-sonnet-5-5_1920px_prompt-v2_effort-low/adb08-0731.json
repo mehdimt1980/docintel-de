@@ -1,0 +1,85 @@
+{
+  "page_id": "adb08-0731",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "Gerdes.                                                                                    731\n\nEin umfangreicheres Urkundenbuch hauptsächlich für die Zeit der Reformation\ngab G. von 1748 an bis 1763 unter dem Titel: „Scrinium antiquarium sive\nmiscellanea Groningana nova\" in 8 Bänden heraus, worin eine große Menge\nwichtiger Urkunden, Lebensbeschreibungen rc. mitgetheilt wird. G. hat für seine Zeit\nfür die Reformationsgeschichte Ausgezeichnetes geleistet, was um so mehr anzuerkennen\nist, da er sich die Documente nur mit Mühe verschaffen konnte. Nach seinem Tode\nerschien auch ein Werk über die Reformation in Italien unter dem Titel: „Spe-\ncimen Italiae reformatae, herausgegeben von Hollebeck\", Leiden 1765. 4. Die\numfangreichen historischen Aufzeichnungen des Weseler Pastors Anton van Dorth,\nwelche jetzt im Staatsarchiv zu Düsseldorf aufbewahrt werden, sind dem ausge-\nzeichneten Manne trotz seiner Bemühungen leider nicht zu Gesicht gekommen.\nDie Verdienste von G. wurden übrigens schon zu seinen Lebzeiten vielfach aner-\nkannt, so ward er z. B. Mitglied der Akademie der Wissenschaften zu Berlin.\n    Ueber sein Leben s. eine autobiographische Skizze in den Miscell.\nDuisburg. I, 126 ff. und eine Erweiterung derselben in den Miscell. Gro-\nningana I, 178—184.                                                    E. Krafft.\n\nGerdes: Georg Gustav G., geb. am 8. Jan. 1709 zu Wismar, gest.\n1758 zu Stettin, Sohn des 1725 gestorbenen Secretärs beim schwedischen Tri-\nbunal zu Wismar, Joachim Henning G. Er studirte nicht, wie sich angegeben\nfindet, zu Rostock, wol aber zu Helmstädt, woselbst er auf Grund der „Disser-\ntatio inaugur. pragmatica de debitis ex feudis praecipue Pommeraniae sol-\nvendis\", Helmstadii 1732 Doctor der Rechte wurde. Noch in demselben Jahre\ntrat er die Advocatur und Procuratur bei dem Tribunal seiner Vaterstadt an,\nwurde 1743 Senator und ging das Jahr darauf als königl. preußischer Justiz-\nrath und Stadtsyndicus nach Stettin. In den Jahren 1736—44 gab er zu\nWismar heraus „Nützliche Sammlung verschiedener guten Theils ungedruckter\nSchriften und Urkunden, welche die Mecklenb. Landesrechte, Geschichte und Ver-\nfassung erläutern können.\" Als Mitglied der zu Greifswald unter dem Namen\nCollectorum historiae et iuris patrii gebildeten Gesellschaft nahm er regsten An-\ntheil an der Bearbeitung der in zwei „Ausfertigungen\" 1747 und 1756 er-\nschienenen „Auserlesenen Sammlung verschiedener Nachrichten zur Kenntniß des\nHerzogthums Vor- und Hinterpommern, wie auch der Insel Rügen.\" Die zweite\nAusfertigung ist sein alleiniges Verdienst. Noch seien zwei Druckschriften aus\nden Anfängen seiner litterarischen Thätigkeit erwähnt: „Diss. de eo, quod ju-\nstum est in casu dubiae ac litigiosae successionis principum\", Hamburg 1730\nund „Diss. epist. ad Aug. Balthasarem de iurisdictione criminali academiis\nspeciatim Gryphicae competente\". Vismariae 1734.\n    Vgl. Adelung und Jöcher II, 1414. Bernh. Krey, Beiträge zur Meckl.\nKirchen- und Gelehrtengeschichte I, 307.                          Schirrmacher.\n\nGerdes: Philipp Balthasar G. — aus einer alten mecklenburgischen\nnach Pommern übergesiedelten Familie, welche eine Lilie zwischen Blumenzweigen\nim Wappen führt und aus der zahlreiche Pastoren, Gerichts- und Rathsmitglieder,\nunter ihnen auch der Tribunalspräsident David Georg von G. (1726—29)\nhervorgingen — geb. zu Greifswald 1680, † November 1736, war der\nSohn des Professors und Hofgerichtsdirectors Friedrich G., geb. 1634, gest.\n1696, eines namhaften Juristen, dessen Schriften Augustin Balthasar\n(s. d. 1729 in 2 Bänden herausgab. Nachdem er die Gymnasien zu Greifs-\nwald und Stralsund besucht hatte, studirte er seit 1698 in Greifswald und Halle\ndie philosophischen und Rechtswissenschaften und begab sich dann nach Ro-\nstock zu seinem Schwager, dem herzogl. mecklenburgischen Regierungsrathe\nJacob Balthasar, um sich für die juristische Praxis auszubilden. Nach Greifs-\nwald zurückgekehrt, begann er diese Laufbahn und ward zugleich 1708 Licentiat",
+  "records": [
+    {
+      "name": "Georg Gustav G.",
+      "birth_date": {
+        "year": 1709,
+        "month": 1,
+        "day": 8,
+        "approximate": false
+      },
+      "birth_place": "Wismar",
+      "death_date": {
+        "year": 1758,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": "Stettin",
+      "evidence": null
+    },
+    {
+      "name": "Joachim Henning G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1725,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Philipp Balthasar G.",
+      "birth_date": {
+        "year": 1680,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": "Greifswald",
+      "death_date": {
+        "year": 1736,
+        "month": 11,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedrich G.",
+      "birth_date": {
+        "year": 1634,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": null,
+      "death_date": {
+        "year": 1696,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 18.943463994000922,
+  "cost_usd": 0.029924,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2204,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"Gerdes.                                                                                    731\\n\\nEin umfangreicheres Urkundenbuch hauptsächlich für die Zeit der Reformation\\ngab G. von 1748 an bis 1763 unter dem Titel: „Scrinium antiquarium sive\\nmiscellanea Groningana nova\\\" in 8 Bänden heraus, worin eine große Menge\\nwichtiger Urkunden, Lebensbeschreibungen rc. mitgetheilt wird. G. hat für seine Zeit\\nfür die Reformationsgeschichte Ausgezeichnetes geleistet, was um so mehr anzuerkennen\\nist, da er sich die Documente nur mit Mühe verschaffen konnte. Nach seinem Tode\\nerschien auch ein Werk über die Reformation in Italien unter dem Titel: „Spe-\\ncimen Italiae reformatae, herausgegeben von Hollebeck\\\", Leiden 1765. 4. Die\\numfangreichen historischen Aufzeichnungen des Weseler Pastors Anton van Dorth,\\nwelche jetzt im Staatsarchiv zu Düsseldorf aufbewahrt werden, sind dem ausge-\\nzeichneten Manne trotz seiner Bemühungen leider nicht zu Gesicht gekommen.\\nDie Verdienste von G. wurden übrigens schon zu seinen Lebzeiten vielfach aner-\\nkannt, so ward er z. B. Mitglied der Akademie der Wissenschaften zu Berlin.\\n    Ueber sein Leben s. eine autobiographische Skizze in den Miscell.\\nDuisburg. I, 126 ff. und eine Erweiterung derselben in den Miscell. Gro-\\nningana I, 178—184.                                                    E. Krafft.\\n\\nGerdes: Georg Gustav G., geb. am 8. Jan. 1709 zu Wismar, gest.\\n1758 zu Stettin, Sohn des 1725 gestorbenen Secretärs beim schwedischen Tri-\\nbunal zu Wismar, Joachim Henning G. Er studirte nicht, wie sich angegeben\\nfindet, zu Rostock, wol aber zu Helmstädt, woselbst er auf Grund der „Disser-\\ntatio inaugur. pragmatica de debitis ex feudis praecipue Pommeraniae sol-\\nvendis\\\", Helmstadii 1732 Doctor der Rechte wurde. Noch in demselben Jahre\\ntrat er die Advocatur und Procuratur bei dem Tribunal seiner Vaterstadt an,\\nwurde 1743 Senator und ging das Jahr darauf als königl. preußischer Justiz-\\nrath und Stadtsyndicus nach Stettin. In den Jahren 1736—44 gab er zu\\nWismar heraus „Nützliche Sammlung verschiedener guten Theils ungedruckter\\nSchriften und Urkunden, welche die Mecklenb. Landesrechte, Geschichte und Ver-\\nfassung erläutern können.\\\" Als Mitglied der zu Greifswald unter dem Namen\\nCollectorum historiae et iuris patrii gebildeten Gesellschaft nahm er regsten An-\\ntheil an der Bearbeitung der in zwei „Ausfertigungen\\\" 1747 und 1756 er-\\nschienenen „Auserlesenen Sammlung verschiedener Nachrichten zur Kenntniß des\\nHerzogthums Vor- und Hinterpommern, wie auch der Insel Rügen.\\\" Die zweite\\nAusfertigung ist sein alleiniges Verdienst. Noch seien zwei Druckschriften aus\\nden Anfängen seiner litterarischen Thätigkeit erwähnt: „Diss. de eo, quod ju-\\nstum est in casu dubiae ac litigiosae successionis principum\\\", Hamburg 1730\\nund „Diss. epist. ad Aug. Balthasarem de iurisdictione criminali academiis\\nspeciatim Gryphicae competente\\\". Vismariae 1734.\\n    Vgl. Adelung und Jöcher II, 1414. Bernh. Krey, Beiträge zur Meckl.\\nKirchen- und Gelehrtengeschichte I, 307.                          Schirrmacher.\\n\\nGerdes: Philipp Balthasar G. — aus einer alten mecklenburgischen\\nnach Pommern übergesiedelten Familie, welche eine Lilie zwischen Blumenzweigen\\nim Wappen führt und aus der zahlreiche Pastoren, Gerichts- und Rathsmitglieder,\\nunter ihnen auch der Tribunalspräsident David Georg von G. (1726—29)\\nhervorgingen — geb. zu Greifswald 1680, † November 1736, war der\\nSohn des Professors und Hofgerichtsdirectors Friedrich G., geb. 1634, gest.\\n1696, eines namhaften Juristen, dessen Schriften Augustin Balthasar\\n(s. d. 1729 in 2 Bänden herausgab. Nachdem er die Gymnasien zu Greifs-\\nwald und Stralsund besucht hatte, studirte er seit 1698 in Greifswald und Halle\\ndie philosophischen und Rechtswissenschaften und begab sich dann nach Ro-\\nstock zu seinem Schwager, dem herzogl. mecklenburgischen Regierungsrathe\\nJacob Balthasar, um sich für die juristische Praxis auszubilden. Nach Greifs-\\nwald zurückgekehrt, begann er diese Laufbahn und ward zugleich 1708 Licentiat\",\"persons\":[{\"name\":\"Georg Gustav G.\",\"birth_date\":\"1709-01-08\",\"birth_place\":\"Wismar\",\"death_date\":\"1758\",\"death_place\":\"Stettin\"},{\"name\":\"Joachim Henning G.\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"1725\",\"death_place\":null},{\"name\":\"Philipp Balthasar G.\",\"birth_date\":\"1680\",\"birth_place\":\"Greifswald\",\"death_date\":\"1736-11\",\"death_place\":null},{\"name\":\"Friedrich G.\",\"birth_date\":\"1634\",\"birth_place\":null,\"death_date\":\"1696\",\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011Chcg8FL99QHyP47dScrzE"
+  }
+}

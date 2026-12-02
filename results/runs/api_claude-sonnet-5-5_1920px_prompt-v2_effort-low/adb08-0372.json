@@ -1,0 +1,49 @@
+{
+  "page_id": "adb08-0372",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "372 Garibald II. — Gart.\nhatte zur Gemahlin Waldrade, die Tochter des Langobardenkönigs Wacho, welche\nvordem mit König Theodebald von Auster und nach dessen Tode († 555) mit\nChlotar I. vermählt war. Als Wittwe eines Verwandten hatte sie der letztere\nnach kurzer Ehe gemäß kirchlicher Vorschrift verlassen und mit G. verheirathet.\nAus ihrer Ehe mit dem Baiernherzog erwuchs Theodelinde, welche die Gemahlin\ndes Langobardenkönigs Authari wurde und deren Eifer für die katholische Re-\nligion in Verbindung mit anderen Umständen zu dem Schlusse berechtigt, daß\nauch ihr Vater G. schon dem Christenthume huldigte. Auch eine Schwester\nTheodelindens heirathete einen Langobarden, den Herzog Ewin von Trient, ihr\nBruder Gundwald ward bei demselben Volke zum Herzog von Asti erhoben und\ndes letzteren Sohn, Garibalds Enkel, Aribert, gründete später eine langobardische\nKönigsdynastie. Wol wegen seiner engen Verbindung mit den Langobarden soll\nG. zuletzt durch die Franken bedrängt, nach jüngeren Berichten von sehr zweifel-\nhafter Glaubwürdigkeit sammt seinen Söhnen durch den Frankenkönig Childebert\nverjagt worden sein. Der langobardische Geschichtschreiber Paul gibt ihm wie\nseinem Nachfolger Tassilo I. den Königstitel, sei es, daß die beiden in der That\ngleich den alten Markomannen- und Quadenfürsten sich noch Könige nannten,\nsei es, daß Paul nur zum Ausdruck bringen will, daß ihre politische Stellung\ndiese baierischen Herrscher mehr dem langobardischen rex als dem langobardischen\ndux näherte.\nPaul. diacon., Hist. Langobardor. I. 21; III. 10. 30. Büdinger, Zur\nKritik altbaier. Gesch., Sitzungsber. d. Wiener Akad., 1857, S. 368 ff.\nWaitz in Göttinger Gel. Nachr. 1850, S. 342; 1869, S. 137.\nRiezler.\nGaribald II. (etwa Beginn des 7. Jahrhunderts), der dritte bekannte\nBaiernherzog, Sohn und Nachfolger Tassilo's I., in dem wol ein Sohn, jeden-\nfalls ein Verwandter Garibald's I., zu suchen ist. Aus seiner Regierung sind\nnur Kämpfe mit den Slaven im Südosten überliefert. Dieselben schlugen die\nBaiern bei Agintum (Innichen oder Lienz im Pusterthale?) und verheerten\nderen Marken, wurden jedoch bald von diesen besiegt und zurückgedrängt.\nPaul. diacon. IV. 40.\nRiezler.\nGarthe: Balthasar G., zu Frankenberg in Oberhessen am 25. April\n1550 geboren, besuchte die Schule zu Kassel, wo er am Hofe des Landgrafen\nPhilipp zugleich als (vorzüglicher) Sängerknabe fungirte, und übernahm, nach-\ndem er seine theologischen Studien zu Marburg beendet hatte, die Stelle eines\nMajors der Stipendiatenanstalt daselbst, worauf er 1578 die Pfarrei zu Kirtorf\nin Oberhessen und dann 1583 die erste Predigerstelle zu Alsfeld übertragen er-\nhielt, von wo aus er zugleich die Kirchen- und Schulvisitationsgeschäfte des\ngleichnamigen Bezirks besorgte. Er starb hier am 30. Octbr. 1598. Außer\nmehreren Casualreden hinterließ er ein „Lexicon latino-graecum\", welches 1602\nzu Frankfurt und hernach noch öfter erschien.\nStrieder, Hess. Gelehrtengeschichte, Bd. IV. S. 296.\nH.\nGart: Thiebold G., Bürger zu Schlettstadt und Dramatiker. Sein\n„Joseph\" (Straßburg 1540, Augsburg 1542, Nürnberg o. J., Straßburg\n1559) gehört zu den bedeutendsten und einflußreichsten deutschen Spielen des\n16. Jahrhunderts. Er folgt im allgemeinen dem Vorbilde der berühmten\nComoedia sacra gleiches Namens von dem Amsterdamer Schullehrer Cornelius\nCrocus (1536), ist aber im einzelnen ganz selbständig. Er führt uns zur Ex-\nposition gleich in die böse Stimmung der Brüder gegen Joseph ein, zeigt, wie\nsie dieser durch eine unvorsichtige Traumerzählung noch verschärft, und verfolgt\ndann die Geschichte seines Helden bis zum Empfange Jacobs und seiner Söhne\nbei Pharao. Der Glanzpunkt ist der zweite Act, wo Sophora, die Gattin Poti-",
+  "records": [
+    {
+      "name": "Theodebald",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 555,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Balthasar G.",
+      "birth_date": {
+        "year": 1550,
+        "month": 4,
+        "day": 25,
+        "approximate": false
+      },
+      "birth_place": "Frankenberg",
+      "death_date": {
+        "year": 1598,
+        "month": 10,
+        "day": 30,
+        "approximate": false
+      },
+      "death_place": "Alsfeld",
+      "evidence": null
+    }
+  ],
+  "latency_s": 13.616363378998358,
+  "cost_usd": 0.028234,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2035,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"372 Garibald II. — Gart.\\nhatte zur Gemahlin Waldrade, die Tochter des Langobardenkönigs Wacho, welche\\nvordem mit König Theodebald von Auster und nach dessen Tode († 555) mit\\nChlotar I. vermählt war. Als Wittwe eines Verwandten hatte sie der letztere\\nnach kurzer Ehe gemäß kirchlicher Vorschrift verlassen und mit G. verheirathet.\\nAus ihrer Ehe mit dem Baiernherzog erwuchs Theodelinde, welche die Gemahlin\\ndes Langobardenkönigs Authari wurde und deren Eifer für die katholische Re-\\nligion in Verbindung mit anderen Umständen zu dem Schlusse berechtigt, daß\\nauch ihr Vater G. schon dem Christenthume huldigte. Auch eine Schwester\\nTheodelindens heirathete einen Langobarden, den Herzog Ewin von Trient, ihr\\nBruder Gundwald ward bei demselben Volke zum Herzog von Asti erhoben und\\ndes letzteren Sohn, Garibalds Enkel, Aribert, gründete später eine langobardische\\nKönigsdynastie. Wol wegen seiner engen Verbindung mit den Langobarden soll\\nG. zuletzt durch die Franken bedrängt, nach jüngeren Berichten von sehr zweifel-\\nhafter Glaubwürdigkeit sammt seinen Söhnen durch den Frankenkönig Childebert\\nverjagt worden sein. Der langobardische Geschichtschreiber Paul gibt ihm wie\\nseinem Nachfolger Tassilo I. den Königstitel, sei es, daß die beiden in der That\\ngleich den alten Markomannen- und Quadenfürsten sich noch Könige nannten,\\nsei es, daß Paul nur zum Ausdruck bringen will, daß ihre politische Stellung\\ndiese baierischen Herrscher mehr dem langobardischen rex als dem langobardischen\\ndux näherte.\\nPaul. diacon., Hist. Langobardor. I. 21; III. 10. 30. Büdinger, Zur\\nKritik altbaier. Gesch., Sitzungsber. d. Wiener Akad., 1857, S. 368 ff.\\nWaitz in Göttinger Gel. Nachr. 1850, S. 342; 1869, S. 137.\\nRiezler.\\nGaribald II. (etwa Beginn des 7. Jahrhunderts), der dritte bekannte\\nBaiernherzog, Sohn und Nachfolger Tassilo's I., in dem wol ein Sohn, jeden-\\nfalls ein Verwandter Garibald's I., zu suchen ist. Aus seiner Regierung sind\\nnur Kämpfe mit den Slaven im Südosten überliefert. Dieselben schlugen die\\nBaiern bei Agintum (Innichen oder Lienz im Pusterthale?) und verheerten\\nderen Marken, wurden jedoch bald von diesen besiegt und zurückgedrängt.\\nPaul. diacon. IV. 40.\\nRiezler.\\nGarthe: Balthasar G., zu Frankenberg in Oberhessen am 25. April\\n1550 geboren, besuchte die Schule zu Kassel, wo er am Hofe des Landgrafen\\nPhilipp zugleich als (vorzüglicher) Sängerknabe fungirte, und übernahm, nach-\\ndem er seine theologischen Studien zu Marburg beendet hatte, die Stelle eines\\nMajors der Stipendiatenanstalt daselbst, worauf er 1578 die Pfarrei zu Kirtorf\\nin Oberhessen und dann 1583 die erste Predigerstelle zu Alsfeld übertragen er-\\nhielt, von wo aus er zugleich die Kirchen- und Schulvisitationsgeschäfte des\\ngleichnamigen Bezirks besorgte. Er starb hier am 30. Octbr. 1598. Außer\\nmehreren Casualreden hinterließ er ein „Lexicon latino-graecum\\\", welches 1602\\nzu Frankfurt und hernach noch öfter erschien.\\nStrieder, Hess. Gelehrtengeschichte, Bd. IV. S. 296.\\nH.\\nGart: Thiebold G., Bürger zu Schlettstadt und Dramatiker. Sein\\n„Joseph\\\" (Straßburg 1540, Augsburg 1542, Nürnberg o. J., Straßburg\\n1559) gehört zu den bedeutendsten und einflußreichsten deutschen Spielen des\\n16. Jahrhunderts. Er folgt im allgemeinen dem Vorbilde der berühmten\\nComoedia sacra gleiches Namens von dem Amsterdamer Schullehrer Cornelius\\nCrocus (1536), ist aber im einzelnen ganz selbständig. Er führt uns zur Ex-\\nposition gleich in die böse Stimmung der Brüder gegen Joseph ein, zeigt, wie\\nsie dieser durch eine unvorsichtige Traumerzählung noch verschärft, und verfolgt\\ndann die Geschichte seines Helden bis zum Empfange Jacobs und seiner Söhne\\nbei Pharao. Der Glanzpunkt ist der zweite Act, wo Sophora, die Gattin Poti-\",\"persons\":[{\"name\":\"Theodebald\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"555\",\"death_place\":null},{\"name\":\"Balthasar G.\",\"birth_date\":\"1550-04-25\",\"birth_place\":\"Frankenberg\",\"death_date\":\"1598-10-30\",\"death_place\":\"Alsfeld\"}]}",
+    "warnings": [],
+    "request_id": "msg_011Chcfoh7eTZURbmBywwXqh"
+  }
+}

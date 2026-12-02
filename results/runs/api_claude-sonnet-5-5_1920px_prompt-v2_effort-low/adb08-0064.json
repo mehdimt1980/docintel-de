@@ -1,0 +1,54 @@
+{
+  "page_id": "adb08-0064",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "64 Friedrich.\n\nFriedrich: Andreas F., Bildhauer, geboren den 17. Januar 1798 zu Rappoltsweiler im Oberelsaß, Sohn eines einheimischen Holzbildners; begibt sich im J. 1815 nach Wien, wo er sich unter der Leitung des Bildhauers Fischer zu einem angeborenen Berufe vorbereitet. Nach neunmonatlichem Aufenthalt zieht er nach Dresden in die Werkstatt Pettrich's, hört Bötticher's Vorlesungen über Antiken. — Im J. 1819 siedelt er nach Berlin, erwirbt Schadow's Gunst und liefert die Figur einer auf dem Sonnenwagen einher ziehenden Victoria. In Paris setzt er seine Ausbildung unter Bosio fort. Im J. 1824 betritt er den classischen Boden Roms, verfertigt unter Thorwäldsen's Leitung das Bild der Nymphe Alsa, welches er der Stadt Straßburg verehrte. — Hier schlägt er von 1826 seinen bleibenden Wohnsitz auf. 1827 fertigt er ein colossales Porträtbild von Turenne, bestimmt als Medaillon einen Obelisken im badischen Dorf Sasbach zu zieren. Um dieselbe Zeit arbeitet er an einem Medaillon in Sandstein, Erwin und seine zwei Kinder — den Sohn und die legendenhafte Sabine — vorstellend. Ein Hauptwerk Friedrich's ist wol das schöne Standbild des Straßburger Bischofs Werinhar, des Hauptgründers des romanischen Münsters; es ist im Dome, der astronomischen Uhr gegenüber, aufgestellt. — Für Gebweiler bearbeitete er eine mater dolorosa, für Zabern die colossale Figur des Stadtwappens, eines Einhorns. — Auf 1837 läßt sich das Medaillon des einheimischen Dichters, Ehrenfried Stöber's, zurückführen; es ziert den Kirchhof St. Gallen. Dem badischen Flecken Steinbach verehrte er das Standbild Erwins (Erwin v. Steinbach), und erhielt dagegen das Ehrenbürgerrecht, einen goldenen Pocal und vom Großherzog von Baden den Orden des Zähringer Löwen. Einer hingeschiedenen Gattin und einer Tochter widmete er ein Grabdenkmal auf dem St. Helenen-Friedhof. Die Gewandung dieser Erinnerungsbildnisse ist geschickt behandelt. Auch für mehrere Privatpersonen, u. a. für den französischen Maler Guérin verfertigte er Grabmonumente. — Im J. 1850 beschenkte er den Gottesacker Baden-Badens mit einer symbolischen Figur, die wir aber durchaus nicht als gelungen bezeichnen, obgleich sie ihm Pocal und Ehrenbürgerrecht eintrug. Die Kirche von Bretten besitzt einen von F. gemeißelten Melanchthon, Offenburg die Statue des englischen Admirals Drake, Achern die von einem Genius bekränzte Büste des Großherzogs Leopold, Rappoltsweiler, Friedrichs Geburtsstadt, eine allegorische Darstellung der herrlichen Localität, Kolmar das Pfeffeldenkmal, eine der besten Leistungen des Künstlers, nur ist demselben leider nicht die gebührende Stelle im Stadtpark angewiesen; es steht hinter dem städtischen Museum. Das Denkmal für Stadtmeister Jakob Sturm wurde den 17. Juni 1870 im Hofe des protestantischen Gymnasiums zu Straßburg eingeweiht, aber einige Monate nach der Belagerung durch eine eingerissene Mauer zerschmettert. Wir mußten mehrere Arbeiten des fruchtbaren Künstlers unerwähnt lassen, dürfen auch nicht verschweigen, daß mehreren derselben die Ruhe und das Ebenmaß eines nach classischen Mustern Gebildeten abgehen. Die Ehrengaben und Diplome, die ihm in seiner langen Laufbahn zu Theil wurden, legte er vor einigen Jahren in die Hände des Universitätsoberbibliothekars Barack nieder. — Von Alter und anderen Heimsuchungen tiefgebeugt, verstarb er den 9. März 1877.\n\nDer elsäßische Bildhauer Andreas Friedrich, eine (panegyrisirende) biographische Skizze von Gustav Mühl, Straßburg 1876 in 12. — Journal d'Alsace n. 61, 1877. L. Spach.\n\nFriedrich: Caspar David F., geboren am 5. September 1774 zu Greifswald, gestorben, als Professor an der Kunstakademie zu Dresden, am 7. Mai 1840, zeichnete sich in der Landschaftsmalerei durch eine eigenthümliche, poetisch gefärbte Richtung aus, welche dieser am Schluß des 18. Jahrhunderts",
+  "records": [
+    {
+      "name": "Andreas F.",
+      "birth_date": {
+        "year": 1798,
+        "month": 1,
+        "day": 17,
+        "approximate": false
+      },
+      "birth_place": "Rappoltsweiler",
+      "death_date": {
+        "year": 1877,
+        "month": 3,
+        "day": 9,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Caspar David F.",
+      "birth_date": {
+        "year": 1774,
+        "month": 9,
+        "day": 5,
+        "approximate": false
+      },
+      "birth_place": "Greifswald",
+      "death_date": {
+        "year": 1840,
+        "month": 5,
+        "day": 7,
+        "approximate": false
+      },
+      "death_place": "Dresden",
+      "evidence": null
+    }
+  ],
+  "latency_s": 12.452956212990102,
+  "cost_usd": 0.027864,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 1998,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"64 Friedrich.\\n\\nFriedrich: Andreas F., Bildhauer, geboren den 17. Januar 1798 zu Rappoltsweiler im Oberelsaß, Sohn eines einheimischen Holzbildners; begibt sich im J. 1815 nach Wien, wo er sich unter der Leitung des Bildhauers Fischer zu einem angeborenen Berufe vorbereitet. Nach neunmonatlichem Aufenthalt zieht er nach Dresden in die Werkstatt Pettrich's, hört Bötticher's Vorlesungen über Antiken. — Im J. 1819 siedelt er nach Berlin, erwirbt Schadow's Gunst und liefert die Figur einer auf dem Sonnenwagen einher ziehenden Victoria. In Paris setzt er seine Ausbildung unter Bosio fort. Im J. 1824 betritt er den classischen Boden Roms, verfertigt unter Thorwäldsen's Leitung das Bild der Nymphe Alsa, welches er der Stadt Straßburg verehrte. — Hier schlägt er von 1826 seinen bleibenden Wohnsitz auf. 1827 fertigt er ein colossales Porträtbild von Turenne, bestimmt als Medaillon einen Obelisken im badischen Dorf Sasbach zu zieren. Um dieselbe Zeit arbeitet er an einem Medaillon in Sandstein, Erwin und seine zwei Kinder — den Sohn und die legendenhafte Sabine — vorstellend. Ein Hauptwerk Friedrich's ist wol das schöne Standbild des Straßburger Bischofs Werinhar, des Hauptgründers des romanischen Münsters; es ist im Dome, der astronomischen Uhr gegenüber, aufgestellt. — Für Gebweiler bearbeitete er eine mater dolorosa, für Zabern die colossale Figur des Stadtwappens, eines Einhorns. — Auf 1837 läßt sich das Medaillon des einheimischen Dichters, Ehrenfried Stöber's, zurückführen; es ziert den Kirchhof St. Gallen. Dem badischen Flecken Steinbach verehrte er das Standbild Erwins (Erwin v. Steinbach), und erhielt dagegen das Ehrenbürgerrecht, einen goldenen Pocal und vom Großherzog von Baden den Orden des Zähringer Löwen. Einer hingeschiedenen Gattin und einer Tochter widmete er ein Grabdenkmal auf dem St. Helenen-Friedhof. Die Gewandung dieser Erinnerungsbildnisse ist geschickt behandelt. Auch für mehrere Privatpersonen, u. a. für den französischen Maler Guérin verfertigte er Grabmonumente. — Im J. 1850 beschenkte er den Gottesacker Baden-Badens mit einer symbolischen Figur, die wir aber durchaus nicht als gelungen bezeichnen, obgleich sie ihm Pocal und Ehrenbürgerrecht eintrug. Die Kirche von Bretten besitzt einen von F. gemeißelten Melanchthon, Offenburg die Statue des englischen Admirals Drake, Achern die von einem Genius bekränzte Büste des Großherzogs Leopold, Rappoltsweiler, Friedrichs Geburtsstadt, eine allegorische Darstellung der herrlichen Localität, Kolmar das Pfeffeldenkmal, eine der besten Leistungen des Künstlers, nur ist demselben leider nicht die gebührende Stelle im Stadtpark angewiesen; es steht hinter dem städtischen Museum. Das Denkmal für Stadtmeister Jakob Sturm wurde den 17. Juni 1870 im Hofe des protestantischen Gymnasiums zu Straßburg eingeweiht, aber einige Monate nach der Belagerung durch eine eingerissene Mauer zerschmettert. Wir mußten mehrere Arbeiten des fruchtbaren Künstlers unerwähnt lassen, dürfen auch nicht verschweigen, daß mehreren derselben die Ruhe und das Ebenmaß eines nach classischen Mustern Gebildeten abgehen. Die Ehrengaben und Diplome, die ihm in seiner langen Laufbahn zu Theil wurden, legte er vor einigen Jahren in die Hände des Universitätsoberbibliothekars Barack nieder. — Von Alter und anderen Heimsuchungen tiefgebeugt, verstarb er den 9. März 1877.\\n\\nDer elsäßische Bildhauer Andreas Friedrich, eine (panegyrisirende) biographische Skizze von Gustav Mühl, Straßburg 1876 in 12. — Journal d'Alsace n. 61, 1877. L. Spach.\\n\\nFriedrich: Caspar David F., geboren am 5. September 1774 zu Greifswald, gestorben, als Professor an der Kunstakademie zu Dresden, am 7. Mai 1840, zeichnete sich in der Landschaftsmalerei durch eine eigenthümliche, poetisch gefärbte Richtung aus, welche dieser am Schluß des 18. Jahrhunderts\",\"persons\":[{\"name\":\"Andreas F.\",\"birth_date\":\"1798-01-17\",\"birth_place\":\"Rappoltsweiler\",\"death_date\":\"1877-03-09\",\"death_place\":null},{\"name\":\"Caspar David F.\",\"birth_date\":\"1774-09-05\",\"birth_place\":\"Greifswald\",\"death_date\":\"1840-05-07\",\"death_place\":\"Dresden\"}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcfVP3Tt1obCrAdiXAcT"
+  }
+}

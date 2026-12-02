@@ -1,0 +1,54 @@
+{
+  "page_id": "adb08-0191",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "Verfassers stärker als in dem gedruckten Werk sich ausspricht, befinden sich auf\nder Göttinger Bibliothek.\n Neuer Nekrolog der Deutschen, 1838. Wagenmann.\n Fuisting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am\n6. Septbr. 1668, trat am letztgenannten Orte 1629 in den Benedictinerorden,\nlegte ein Jahr später die Gelübde ab und empfing 1635 die Priesterweihe. Er\nhatte nachweislich nur das Amt eines Kellners, dann ungefähr ein Jahr\nlang das Confessariat in dem Benedictinessenkloster auf dem Gertrudenberge bei\nOsnabrück bekleidet, als er nach dem Tode seines Abtes Herman zur Geist am\n29. März 1651 die Würde des Abts erlangte, in welche er zu Münster durch den\nBischof Christoph Bernard v. Galen eingeweiht wurde. F. hat mit löblicher Gewandt=\nheit das Steuer des Klosters als Religiose wie als Oeconom geführt und sich vor\nanderen Würdenträgern namentlich dadurch ausgezeichnet, daß er die Geschichte\nLiesborns und einiger ihm untergeordneter Frauenklöster beschrieb — ein histo=\nrisches Streben, wozu ihm in Münster vielleicht die Arbeiten des Domdechanten\nvon Mallinckrodt und das welthistorische Treiben der Gesandten, welche zu\nMünster und Osnabrück den westfälischen Frieden vorbereiteten, näheren Anlaß\ngab. Die bis 1522 reichende Klosterchronik Liesborns hat er in den „Memora-\nbilia Liesbornensia\" (Ms.) selbständig bis zu seinem Regierungsantritte fort=\ngesetzt, die früheren Zeiten zwar an dem Faden der älteren Chroniken behandelt,\njedoch mit so vielen neuen Zusätzen aus Urkunden und Handschriften, daß auch\nder diesseitige Theil einen gewissen originalen Werth beansprucht. Ohne Frage\nstammen von seiner Hand auch die chronikalen Beschreibungen der Benedictinessen=\nklöster Neberwasser und Aegidii zu Münster, Vinnenberg bei Warendorf und\nWietmarschen im Bentheim'schen, welche um 1732 P. Wolfgang Zurmühlen,\nein Anverwandter des gelehrten Scholasters Nünning, fast wörtlich in die\n„Descriptiones Abbatiarum Liesborn, Marienfeldt, Ueberwasser, Sanct-Ilien,\nVinnenberg et Wittmarschen . . .\" (Ms.) übernahm. Während er für Vinnen=\nberg über eine chronologische Aufzählung der Aebtissinnen, bei Wietmarschen über\ndie Stiftung und Stiftungsurkunde nicht hinauskömmt, hat er bei allen übrigen\nKlöstern den Stoff nach den Regierungsjahren der Aebte und Aebtissinnen ab=\ngetheilt und mit Ausscheidung der politischen Elemente namentlich die Cultur,\nden geistlichen und säcularen Zustand berücksichtigt, rechtorts Urkunden, glaub=\nhafte Randbemerkungen zu den älteren Chroniken und vorgefundene historische\nAufzeichnungen in seine Darstellung aufgenommen, so in die Memorabilia eine\n„Relatio de reliquiis Liesbornae venerandis\" und zum Leben seines Vorgängers\nHermann dessen geschichtliche Notata über die Klostermühlen. Außerdem tragen\ndie Bücher und diplomatischen Schriften des Klosters so treffende Erläuterungen\nund Bemerkungen von seiner Hand, daß man ihn unbedingt zu den gründlichsten\nHistoriographen desselben zählen muß.\n Vgl. meine Chronisten des Klosters Liesborn 1866, S. 68 ff., 76 ff.\n Nordhoff.\n Füisting: Wilhelm F., Botaniker, geb. am 18. Juli 1839 zu Münster\nin Westfalen, gest. ebendaselbst am 17. Novbr. 1870, Sohn des Justizrathes\nEdmund F. Nach Absolvirung des Gymnasiums seiner Vaterstadt bezog er die\nUniversität Bonn, um Rechtswissenschaft zu studiren, wandte sich aber bald ganz\nder früher mit Vorliebe nebenher getriebenen Botanik zu. Seine weitere wissen=\nschaftliche Ausbildung fand er an der Akademie zu Münster und besonders an\nden Universitäten München und Berlin. An letzterer erwarb er sich am 9. Aug.\n1865 mit der werthvollen Abhandlung „De nonnullis apothecii lichenum evol-\nvendi rationibus\" den philosophischen Doctorgrad. In den Jahren 1867 und\n1868 veröffentlichte er in der botanischen Zeitung zwei Abhandlungen: „Zur",
+  "records": [
+    {
+      "name": "Georg F.",
+      "birth_date": {
+        "year": 1610,
+        "month": null,
+        "day": null,
+        "approximate": true
+      },
+      "birth_place": "Münster",
+      "death_date": {
+        "year": 1668,
+        "month": 9,
+        "day": 6,
+        "approximate": false
+      },
+      "death_place": "Liesborn",
+      "evidence": null
+    },
+    {
+      "name": "Wilhelm F.",
+      "birth_date": {
+        "year": 1839,
+        "month": 7,
+        "day": 18,
+        "approximate": false
+      },
+      "birth_place": "Münster",
+      "death_date": {
+        "year": 1870,
+        "month": 11,
+        "day": 17,
+        "approximate": false
+      },
+      "death_place": "Münster",
+      "evidence": null
+    }
+  ],
+  "latency_s": 12.941780374996597,
+  "cost_usd": 0.028006,
+  "cost_basis": "API list price",
+  "tokens_in": 3873,
+  "tokens_out": 2026,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"Verfassers stärker als in dem gedruckten Werk sich ausspricht, befinden sich auf\\nder Göttinger Bibliothek.\\n Neuer Nekrolog der Deutschen, 1838. Wagenmann.\\n Fuisting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am\\n6. Septbr. 1668, trat am letztgenannten Orte 1629 in den Benedictinerorden,\\nlegte ein Jahr später die Gelübde ab und empfing 1635 die Priesterweihe. Er\\nhatte nachweislich nur das Amt eines Kellners, dann ungefähr ein Jahr\\nlang das Confessariat in dem Benedictinessenkloster auf dem Gertrudenberge bei\\nOsnabrück bekleidet, als er nach dem Tode seines Abtes Herman zur Geist am\\n29. März 1651 die Würde des Abts erlangte, in welche er zu Münster durch den\\nBischof Christoph Bernard v. Galen eingeweiht wurde. F. hat mit löblicher Gewandt=\\nheit das Steuer des Klosters als Religiose wie als Oeconom geführt und sich vor\\nanderen Würdenträgern namentlich dadurch ausgezeichnet, daß er die Geschichte\\nLiesborns und einiger ihm untergeordneter Frauenklöster beschrieb — ein histo=\\nrisches Streben, wozu ihm in Münster vielleicht die Arbeiten des Domdechanten\\nvon Mallinckrodt und das welthistorische Treiben der Gesandten, welche zu\\nMünster und Osnabrück den westfälischen Frieden vorbereiteten, näheren Anlaß\\ngab. Die bis 1522 reichende Klosterchronik Liesborns hat er in den „Memora-\\nbilia Liesbornensia\\\" (Ms.) selbständig bis zu seinem Regierungsantritte fort=\\ngesetzt, die früheren Zeiten zwar an dem Faden der älteren Chroniken behandelt,\\njedoch mit so vielen neuen Zusätzen aus Urkunden und Handschriften, daß auch\\nder diesseitige Theil einen gewissen originalen Werth beansprucht. Ohne Frage\\nstammen von seiner Hand auch die chronikalen Beschreibungen der Benedictinessen=\\nklöster Neberwasser und Aegidii zu Münster, Vinnenberg bei Warendorf und\\nWietmarschen im Bentheim'schen, welche um 1732 P. Wolfgang Zurmühlen,\\nein Anverwandter des gelehrten Scholasters Nünning, fast wörtlich in die\\n„Descriptiones Abbatiarum Liesborn, Marienfeldt, Ueberwasser, Sanct-Ilien,\\nVinnenberg et Wittmarschen . . .\\\" (Ms.) übernahm. Während er für Vinnen=\\nberg über eine chronologische Aufzählung der Aebtissinnen, bei Wietmarschen über\\ndie Stiftung und Stiftungsurkunde nicht hinauskömmt, hat er bei allen übrigen\\nKlöstern den Stoff nach den Regierungsjahren der Aebte und Aebtissinnen ab=\\ngetheilt und mit Ausscheidung der politischen Elemente namentlich die Cultur,\\nden geistlichen und säcularen Zustand berücksichtigt, rechtorts Urkunden, glaub=\\nhafte Randbemerkungen zu den älteren Chroniken und vorgefundene historische\\nAufzeichnungen in seine Darstellung aufgenommen, so in die Memorabilia eine\\n„Relatio de reliquiis Liesbornae venerandis\\\" und zum Leben seines Vorgängers\\nHermann dessen geschichtliche Notata über die Klostermühlen. Außerdem tragen\\ndie Bücher und diplomatischen Schriften des Klosters so treffende Erläuterungen\\nund Bemerkungen von seiner Hand, daß man ihn unbedingt zu den gründlichsten\\nHistoriographen desselben zählen muß.\\n Vgl. meine Chronisten des Klosters Liesborn 1866, S. 68 ff., 76 ff.\\n Nordhoff.\\n Füisting: Wilhelm F., Botaniker, geb. am 18. Juli 1839 zu Münster\\nin Westfalen, gest. ebendaselbst am 17. Novbr. 1870, Sohn des Justizrathes\\nEdmund F. Nach Absolvirung des Gymnasiums seiner Vaterstadt bezog er die\\nUniversität Bonn, um Rechtswissenschaft zu studiren, wandte sich aber bald ganz\\nder früher mit Vorliebe nebenher getriebenen Botanik zu. Seine weitere wissen=\\nschaftliche Ausbildung fand er an der Akademie zu Münster und besonders an\\nden Universitäten München und Berlin. An letzterer erwarb er sich am 9. Aug.\\n1865 mit der werthvollen Abhandlung „De nonnullis apothecii lichenum evol-\\nvendi rationibus\\\" den philosophischen Doctorgrad. In den Jahren 1867 und\\n1868 veröffentlichte er in der botanischen Zeitung zwei Abhandlungen: „Zur\",\"persons\":[{\"name\":\"Georg F.\",\"birth_date\":\"~1610\",\"birth_place\":\"Münster\",\"death_date\":\"1668-09-06\",\"death_place\":\"Liesborn\"},{\"name\":\"Wilhelm F.\",\"birth_date\":\"1839-07-18\",\"birth_place\":\"Münster\",\"death_date\":\"1870-11-17\",\"death_place\":\"Münster\"}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcfgzxWhENRzGuSqRqp5"
+  }
+}

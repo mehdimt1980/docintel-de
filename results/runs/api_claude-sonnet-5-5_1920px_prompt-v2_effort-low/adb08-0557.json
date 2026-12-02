@@ -1,0 +1,54 @@
+{
+  "page_id": "adb08-0557",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "Gemmingen — Gemmingen-Hornberg.\n557\ngefertigt. Ausgeführt von seinen Entwürfen ist nur wenig. (Einiges auf dem\nGute Beynuhnen in Litthauen.) G. starb am 22. März 1868 zu Königsberg i. Pr.\nR. Bergau.\nGemmingen: Eberhard Friedrich Freiherr von G., von der Bürger\nLinie des alten nach dem Stammsitz Gemmingen bei Eppingen in der badischen\nPfalz benannten Geschlechts, in welchem sich im 16. Jahrhundert Wolf und\nDietrich als Beförderer der Reformation, im 17. Jahrhundert Reinhard als\nHistoriograph hervorthaten, geb. in Heilbronn am 5. Nov. 1726, gest. in Stutt-\ngart am 19. Jan. 1791. Wurde 1748 württembergischer Regierungsrath, 1758\ntitulirter, 1767 wirklicher Geheimer Rath, Regierungsraths-Präsident, Lehenpropst,\nauch Präses des Wechselgerichts und der Commercial-Deputation. Als reiner,\nunabhängiger Charakter war G. bei seinen Landsleuten hochgeachtet, insbesondere\nweil er seinen vertrauten Freund, Regierungsrath Huber, dem Haß des Herzogs\nKarl nicht preisgab. Gedichte, welche an seinen Göttinger Lehrer Haller erinnern,\nin den Schriften: „Poetische Blicke ins Landleben\" (von Bodmer herausgegeben),\n1752. „Briefe nebst anderen poetischen und prosaischen Schriften\", 1753. (Zum\nVerdruß des Verfassers auch von Zachariä herausgegeben, 1769.) Anderes in\nden Göttinger Musenalmanachen von 1771 und 1774. Auch Clavier-Sonaten,\nOffenbach 1786. Viele Briefe Albrecht v. Hallers an G. auf der königl. öffentl.\nBibliothek in Stuttgart.\nKazner, Materialien zu einem Denkmal des . . . G. Frankf. 1791. —\nDenkmal f. E. F. v. Gemmingen. Von J. L. Huber, 1793. — Pfaff,\nWürt. Plutarch I, 90 ff. — Stocker, Chron. d. Fam. v. Gemm. II, 2,\n51 ff. — Vgl. auch Nicolai's Reise X, 36 ff. J. Hartmann.\nGemmingen-Hornberg: Otto Freiherr von G., geb. in Heilbronn am\n8. Nov. 1755, studirte Jura, hat auch einige staatswissenschaftliche Schriften\nverfaßt. Als Hofkammerrath in Mannheim war er ein eifriges Mitglied der\nkurpfälzischen deutschen Gesellschaft, vgl. die Rhein. Beiträge zur Gelehrsamkeit.\nMit Dalberg befreundet, selbst Dichter, interessirte er sich lebhaft für das Mann-\nheimer Theater, auch für Schiller's erste Dramen. Seine Semiramis wollte\nMozart componiren (nicht erhalten). Später übersiedelte G. nach Wien, wo er\n1799—1805 als badischer Gesandter wirkte, lebte dann auf seinen Gütern, zu-\nletzt in Heidelberg; gest. am 15. März 1836. Seine schriftstellerische Thätigkeit\nbeginnt verhältnißmäßig spät und schloß früh mit dem während seiner Wiener\nZeit herausgegebenen „Magazin für Wissenschaft und Litteratur\" (1784 f.) und\nden paar „Wiener Ephemeriden\" ab. Schon vorher, 1782 f., hatte er die\nWochenschrift „Der Weltmann\" veröffentlicht. Seine Dramen, Uebersetzungen\nund journalistischen Unternehmungen gehen deutlich vom Mannheimer Theater\naus. Auch er hat Rousseau's „Pygmalion\" 1778 übertragen; die ziemlich will-\nkürliche Prosabearbeitung des Shakespeare'schen Richard II. ist ohne jedes Verdienst.\nDas fünfactige Trauerspiel „Sidney und Silly\" nennt er in seiner Dramaturgie\neinen moralischen Schleifstein, dem außer der Rührung alles fehle, und spricht\nvon Freiherrn v. Gugler als Verfasser. Den mir wahrscheinlichen Zusammen-\nhang der „Erbschaft\" (1779) mit „Der junge Geizige oder die Erbschaft\" (auch\nnur „Die Erbschaft\" genannt) von Brandes, der sein Manuscript in Mannheim\nhinterlassen hatte (Meine Lebensgeschichte 2, 274), kann ich nicht erörtern. Für\ndie Theatergeschichte ist noch jetzt recht wichtig die Dalberg gewidmete „Mann-\nheimer Dramaturgie für das Jahr 1779\" (1780). Die einzelnen Stücke führen\nuns warm, nur manchmal zu sehr aus der „Fülle des Herzens\", die neuen Stücke\nund die Mitglieder der Seyler'schen Truppe, besonders Frau Seyler und Borchers\nvor. Die Auffassung ist die eines noblen gebildeten Mannes, der seinen Lessing\ngelesen hat, aber gern zwischen entgegengesetzten Standpunkten vermitteln will;",
+  "records": [
+    {
+      "name": "Eberhard Friedrich Freiherr von G.",
+      "birth_date": {
+        "year": 1726,
+        "month": 11,
+        "day": 5,
+        "approximate": false
+      },
+      "birth_place": "Heilbronn",
+      "death_date": {
+        "year": 1791,
+        "month": 1,
+        "day": 19,
+        "approximate": false
+      },
+      "death_place": "Stuttgart",
+      "evidence": null
+    },
+    {
+      "name": "Otto Freiherr von G.",
+      "birth_date": {
+        "year": 1755,
+        "month": 11,
+        "day": 8,
+        "approximate": false
+      },
+      "birth_place": "Heilbronn",
+      "death_date": {
+        "year": 1836,
+        "month": 3,
+        "day": 15,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 15.66130306199193,
+  "cost_usd": 0.029824,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2194,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"Gemmingen — Gemmingen-Hornberg.\\n557\\ngefertigt. Ausgeführt von seinen Entwürfen ist nur wenig. (Einiges auf dem\\nGute Beynuhnen in Litthauen.) G. starb am 22. März 1868 zu Königsberg i. Pr.\\nR. Bergau.\\nGemmingen: Eberhard Friedrich Freiherr von G., von der Bürger\\nLinie des alten nach dem Stammsitz Gemmingen bei Eppingen in der badischen\\nPfalz benannten Geschlechts, in welchem sich im 16. Jahrhundert Wolf und\\nDietrich als Beförderer der Reformation, im 17. Jahrhundert Reinhard als\\nHistoriograph hervorthaten, geb. in Heilbronn am 5. Nov. 1726, gest. in Stutt-\\ngart am 19. Jan. 1791. Wurde 1748 württembergischer Regierungsrath, 1758\\ntitulirter, 1767 wirklicher Geheimer Rath, Regierungsraths-Präsident, Lehenpropst,\\nauch Präses des Wechselgerichts und der Commercial-Deputation. Als reiner,\\nunabhängiger Charakter war G. bei seinen Landsleuten hochgeachtet, insbesondere\\nweil er seinen vertrauten Freund, Regierungsrath Huber, dem Haß des Herzogs\\nKarl nicht preisgab. Gedichte, welche an seinen Göttinger Lehrer Haller erinnern,\\nin den Schriften: „Poetische Blicke ins Landleben\\\" (von Bodmer herausgegeben),\\n1752. „Briefe nebst anderen poetischen und prosaischen Schriften\\\", 1753. (Zum\\nVerdruß des Verfassers auch von Zachariä herausgegeben, 1769.) Anderes in\\nden Göttinger Musenalmanachen von 1771 und 1774. Auch Clavier-Sonaten,\\nOffenbach 1786. Viele Briefe Albrecht v. Hallers an G. auf der königl. öffentl.\\nBibliothek in Stuttgart.\\nKazner, Materialien zu einem Denkmal des . . . G. Frankf. 1791. —\\nDenkmal f. E. F. v. Gemmingen. Von J. L. Huber, 1793. — Pfaff,\\nWürt. Plutarch I, 90 ff. — Stocker, Chron. d. Fam. v. Gemm. II, 2,\\n51 ff. — Vgl. auch Nicolai's Reise X, 36 ff. J. Hartmann.\\nGemmingen-Hornberg: Otto Freiherr von G., geb. in Heilbronn am\\n8. Nov. 1755, studirte Jura, hat auch einige staatswissenschaftliche Schriften\\nverfaßt. Als Hofkammerrath in Mannheim war er ein eifriges Mitglied der\\nkurpfälzischen deutschen Gesellschaft, vgl. die Rhein. Beiträge zur Gelehrsamkeit.\\nMit Dalberg befreundet, selbst Dichter, interessirte er sich lebhaft für das Mann-\\nheimer Theater, auch für Schiller's erste Dramen. Seine Semiramis wollte\\nMozart componiren (nicht erhalten). Später übersiedelte G. nach Wien, wo er\\n1799—1805 als badischer Gesandter wirkte, lebte dann auf seinen Gütern, zu-\\nletzt in Heidelberg; gest. am 15. März 1836. Seine schriftstellerische Thätigkeit\\nbeginnt verhältnißmäßig spät und schloß früh mit dem während seiner Wiener\\nZeit herausgegebenen „Magazin für Wissenschaft und Litteratur\\\" (1784 f.) und\\nden paar „Wiener Ephemeriden\\\" ab. Schon vorher, 1782 f., hatte er die\\nWochenschrift „Der Weltmann\\\" veröffentlicht. Seine Dramen, Uebersetzungen\\nund journalistischen Unternehmungen gehen deutlich vom Mannheimer Theater\\naus. Auch er hat Rousseau's „Pygmalion\\\" 1778 übertragen; die ziemlich will-\\nkürliche Prosabearbeitung des Shakespeare'schen Richard II. ist ohne jedes Verdienst.\\nDas fünfactige Trauerspiel „Sidney und Silly\\\" nennt er in seiner Dramaturgie\\neinen moralischen Schleifstein, dem außer der Rührung alles fehle, und spricht\\nvon Freiherrn v. Gugler als Verfasser. Den mir wahrscheinlichen Zusammen-\\nhang der „Erbschaft\\\" (1779) mit „Der junge Geizige oder die Erbschaft\\\" (auch\\nnur „Die Erbschaft\\\" genannt) von Brandes, der sein Manuscript in Mannheim\\nhinterlassen hatte (Meine Lebensgeschichte 2, 274), kann ich nicht erörtern. Für\\ndie Theatergeschichte ist noch jetzt recht wichtig die Dalberg gewidmete „Mann-\\nheimer Dramaturgie für das Jahr 1779\\\" (1780). Die einzelnen Stücke führen\\nuns warm, nur manchmal zu sehr aus der „Fülle des Herzens\\\", die neuen Stücke\\nund die Mitglieder der Seyler'schen Truppe, besonders Frau Seyler und Borchers\\nvor. Die Auffassung ist die eines noblen gebildeten Mannes, der seinen Lessing\\ngelesen hat, aber gern zwischen entgegengesetzten Standpunkten vermitteln will;\",\"persons\":[{\"name\":\"Eberhard Friedrich Freiherr von G.\",\"birth_date\":\"1726-11-05\",\"birth_place\":\"Heilbronn\",\"death_date\":\"1791-01-19\",\"death_place\":\"Stuttgart\"},{\"name\":\"Otto Freiherr von G.\",\"birth_date\":\"1755-11-08\",\"birth_place\":\"Heilbronn\",\"death_date\":\"1836-03-15\",\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011Chcg2vThazRKzSKHS1jck"
+  }
+}

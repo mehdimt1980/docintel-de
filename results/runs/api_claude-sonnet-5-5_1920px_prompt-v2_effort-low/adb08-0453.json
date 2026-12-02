@@ -1,0 +1,49 @@
+{
+  "page_id": "adb08-0453",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "Gebhard II. — Gebhard III. 453\n\ndung, zur Erholung, wie zur Erbauung insbesondere beigetragen zu haben. Die\nZahl seiner noch bekannten Compositionen ist eine sehr große; von geistlichen\nsind zu nennen: zwei Passionsmusiken, mehrere Weihnachtscantaten, zwei voll=\nständige Jahrgänge von Kirchenmusiken und zwar für je einen Sonn= oder Feier=\ntag zwei Stücke, „Erbauliche christliche Lehren\", „Köstliche Lob= und Dankopfer\",\nCompositionen für Geburtsfeste fürstlicher Personen; — als weltliche: mehr als\n12 Operetten, von denen fünf von der fürstl. Capelle wirklich aufgeführt wurden,\nüber 100 „Sinfonien und Partien\" für den Flügel, Concerte für Clavier und\nverschiedene andere Instrumente.\n Vgl. F. W. Marpurg's Hist.-krit. Beyträge zur Aufnahme der Musik,\nI. Bd.; Gerber's Histor.-biograph. Lexikon der Tonkünstler, ältere (I. Bd.)\nund neuere (II. Bd.) Ausgabe; Hiller's Lebensbeschreibung berühmter Musik=\ngelehrten; Döring, in Ersch und Gruber's Encyklopädie, 1. Sect., 55. Bd.;\nL. F. Hesse, Verz. schwarzburg. Gelehrten aus dem Auslande, 3. St. 1833.\nSchulprogr. Anemüller.\n Gebhard II., Bischof von Constanz, geb. 949, † am 27. August 995\n(wahrscheinlicher als 996). G. stammte aus einem der angesehensten Häuser von\nder östlichen und nordöstlichen Seite des Bodensees, von den Udalrichingern,\nals der jüngste Sohn des Grafen Ulrich VI., welcher nach urkundlichen Beweisen\ndurch die Erwerbung der Stellung in Rätien oberhalb, später auch unterhalb\nder Landquart seine ererbte Gewalt erheblich vermehrt hatte. Der Petershauser\nMönch nennt den Vater in seiner Stammbaumlegende Uozo von Bregenz, die\nüber der Geburt des Sohnes verstorbene Mutter Dietpurg. G. kam unter\nBischof Konrad (s. d. Art.) auf die Constanzer Domschule und erhielt, als Kon=\nrads Nachfolger Gaminolf (976—80) gestorben war, von Kaiser Otto II. Ring\nund Stab. Das bedeutendste, was der neue Bischof vollbrachte, war die Stif=\ntung des Klosters Petershausen, auf einem durch ihn vom Kloster Reichenau\neingetauschten, Constanz gegenüber auf dem rechten Rheinufer liegenden Grund=\nstücke, 983. Zu der reichen Ausstattung des neuen Gotteshauses trug G. mit\neinem großen Theile seiner Erbgüter bei, vorzüglich im Umkreise des Boden=\nsees. So wurde nicht nur des Gründers Leben hier in seiner Stiftung, aller=\ndings erst im 12. Jahrhundert, beschrieben; sondern der gleiche Mönch gab auch\nin seiner 1156 begonnenen Klosterchronik, in den kulturhistorisch interessanten\nAbschnitten über die Anfänge von Petershausen, eine Geschichte des Stifters und\nseines Hauses. G. fand seine Ruhestätte in der mit großem Fleiße durch ihn\nerrichteten und verzierten Kirche des hl. Papstes Gregorius zu Petershausen,\nworauf sich 1134 an eine erste Erhebung der Gebeine die Verehrung des Bischofs\nals eines Heiligen knüpfte. Der Name desselben, die Erinnerung an ihn und\nseinen Kultus verbindet sich voran mit dem durch seine Aussicht berühmten\nGebhardsberge oberhalb Bregenz, wo sich in den Ruinen der durch die Schweden\nzerstörten alten udalrichingischen Feste, der Legende nach der Geburtsstätte des\nBischofs, seit 1723 die G. geweihte kleine Wallfahrtskirche erhebt.\n Die Vita Gebehardi, ed. Wattenbach, steht in den Mon. Germ., Script.\nBd. X. S. 583—94; aber ebenso wichtig sind die Nachrichten von Lib. I.\nder Casus monast. Petrishus. Bd. XX. S. 627—39 (vgl. Neugart, Episcop.\nConstant. Bd. I. S. 297—306, sowie über die Bauthätigkeit in Petershausen\ndie Abhandlung Zell's im Freiburger Diöcef.-Arch., Bd. II. S. 345 ff.).\n Meyer von Knonau.\n Gebhard III., Bischof von Constanz, † am 12. November 1110. Ein\nSohn Bertolds I., Bruder Bertolds II. von Zähringen (vgl. Bd. II. S. 535),\nwar G. einer der heftigsten Vorfechter der kirchlichen Partei in Schwaben gegen\nHeinrich IV. — Wol vor der Mitte des 11. Jahrhunderts geboren, hatte G.",
+  "records": [
+    {
+      "name": "Gebhard II.",
+      "birth_date": {
+        "year": 949,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": null,
+      "death_date": {
+        "year": 995,
+        "month": 8,
+        "day": 27,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Gebhard III.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1110,
+        "month": 11,
+        "day": 12,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 18.73488120699767,
+  "cost_usd": 0.028744,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2086,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"Gebhard II. — Gebhard III. 453\\n\\ndung, zur Erholung, wie zur Erbauung insbesondere beigetragen zu haben. Die\\nZahl seiner noch bekannten Compositionen ist eine sehr große; von geistlichen\\nsind zu nennen: zwei Passionsmusiken, mehrere Weihnachtscantaten, zwei voll=\\nständige Jahrgänge von Kirchenmusiken und zwar für je einen Sonn= oder Feier=\\ntag zwei Stücke, „Erbauliche christliche Lehren\\\", „Köstliche Lob= und Dankopfer\\\",\\nCompositionen für Geburtsfeste fürstlicher Personen; — als weltliche: mehr als\\n12 Operetten, von denen fünf von der fürstl. Capelle wirklich aufgeführt wurden,\\nüber 100 „Sinfonien und Partien\\\" für den Flügel, Concerte für Clavier und\\nverschiedene andere Instrumente.\\n Vgl. F. W. Marpurg's Hist.-krit. Beyträge zur Aufnahme der Musik,\\nI. Bd.; Gerber's Histor.-biograph. Lexikon der Tonkünstler, ältere (I. Bd.)\\nund neuere (II. Bd.) Ausgabe; Hiller's Lebensbeschreibung berühmter Musik=\\ngelehrten; Döring, in Ersch und Gruber's Encyklopädie, 1. Sect., 55. Bd.;\\nL. F. Hesse, Verz. schwarzburg. Gelehrten aus dem Auslande, 3. St. 1833.\\nSchulprogr. Anemüller.\\n Gebhard II., Bischof von Constanz, geb. 949, † am 27. August 995\\n(wahrscheinlicher als 996). G. stammte aus einem der angesehensten Häuser von\\nder östlichen und nordöstlichen Seite des Bodensees, von den Udalrichingern,\\nals der jüngste Sohn des Grafen Ulrich VI., welcher nach urkundlichen Beweisen\\ndurch die Erwerbung der Stellung in Rätien oberhalb, später auch unterhalb\\nder Landquart seine ererbte Gewalt erheblich vermehrt hatte. Der Petershauser\\nMönch nennt den Vater in seiner Stammbaumlegende Uozo von Bregenz, die\\nüber der Geburt des Sohnes verstorbene Mutter Dietpurg. G. kam unter\\nBischof Konrad (s. d. Art.) auf die Constanzer Domschule und erhielt, als Kon=\\nrads Nachfolger Gaminolf (976—80) gestorben war, von Kaiser Otto II. Ring\\nund Stab. Das bedeutendste, was der neue Bischof vollbrachte, war die Stif=\\ntung des Klosters Petershausen, auf einem durch ihn vom Kloster Reichenau\\neingetauschten, Constanz gegenüber auf dem rechten Rheinufer liegenden Grund=\\nstücke, 983. Zu der reichen Ausstattung des neuen Gotteshauses trug G. mit\\neinem großen Theile seiner Erbgüter bei, vorzüglich im Umkreise des Boden=\\nsees. So wurde nicht nur des Gründers Leben hier in seiner Stiftung, aller=\\ndings erst im 12. Jahrhundert, beschrieben; sondern der gleiche Mönch gab auch\\nin seiner 1156 begonnenen Klosterchronik, in den kulturhistorisch interessanten\\nAbschnitten über die Anfänge von Petershausen, eine Geschichte des Stifters und\\nseines Hauses. G. fand seine Ruhestätte in der mit großem Fleiße durch ihn\\nerrichteten und verzierten Kirche des hl. Papstes Gregorius zu Petershausen,\\nworauf sich 1134 an eine erste Erhebung der Gebeine die Verehrung des Bischofs\\nals eines Heiligen knüpfte. Der Name desselben, die Erinnerung an ihn und\\nseinen Kultus verbindet sich voran mit dem durch seine Aussicht berühmten\\nGebhardsberge oberhalb Bregenz, wo sich in den Ruinen der durch die Schweden\\nzerstörten alten udalrichingischen Feste, der Legende nach der Geburtsstätte des\\nBischofs, seit 1723 die G. geweihte kleine Wallfahrtskirche erhebt.\\n Die Vita Gebehardi, ed. Wattenbach, steht in den Mon. Germ., Script.\\nBd. X. S. 583—94; aber ebenso wichtig sind die Nachrichten von Lib. I.\\nder Casus monast. Petrishus. Bd. XX. S. 627—39 (vgl. Neugart, Episcop.\\nConstant. Bd. I. S. 297—306, sowie über die Bauthätigkeit in Petershausen\\ndie Abhandlung Zell's im Freiburger Diöcef.-Arch., Bd. II. S. 345 ff.).\\n Meyer von Knonau.\\n Gebhard III., Bischof von Constanz, † am 12. November 1110. Ein\\nSohn Bertolds I., Bruder Bertolds II. von Zähringen (vgl. Bd. II. S. 535),\\nwar G. einer der heftigsten Vorfechter der kirchlichen Partei in Schwaben gegen\\nHeinrich IV. — Wol vor der Mitte des 11. Jahrhunderts geboren, hatte G.\",\"persons\":[{\"name\":\"Gebhard II.\",\"birth_date\":\"949\",\"birth_place\":null,\"death_date\":\"0995-08-27\",\"death_place\":null},{\"name\":\"Gebhard III.\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"1110-11-12\",\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcftTLKiL4FnFiGEvnXL"
+  }
+}

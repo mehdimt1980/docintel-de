@@ -4,9 +4,10 @@ Turn scanned German-language historical pages into clean structured records
 (persons, dates, places), and compare classic OCR against a multimodal model
 on the same pages with one re-runnable evaluation.
 
-> Status: 40 pages, both paths run and evaluated. 16 of the 44 field
-> ground-truth records were added by an AI assistant from the text and have not
-> been checked against the scan by a person (see the failure analysis).
+> Status: 40 pages, both paths run and evaluated: Tesseract, a local vision
+> model and Claude Sonnet 5.5 over the API. The field ground truth is incomplete
+> and partly written by an AI assistant (see the failure analysis), so the field
+> scores understate the vision models.
 
 ## Problem
 
@@ -21,8 +22,9 @@ slower, harder to audit, and can produce text that is not on the page.
 This project measures that trade-off on one concrete source, with every number
 re-computable from committed outputs: how accurate the text is (character error
 rate), how accurate the records are (precision, recall and F1 per field), and
-what each page costs in time. Everything runs locally, which is the setting
-archives and hospitals with sensitive material usually need.
+what each page costs in time and money. Path A and the local vision model run
+on a laptop, the setting archives and hospitals with sensitive material usually
+need; a hosted model (Claude Sonnet 5.5) shows what the paid alternative buys.
 
 ## Data
 
@@ -58,7 +60,7 @@ Saving checks names and dates with the same models the evaluation uses, and
 flowchart LR
   M[manifest.yaml] --> F[fetch + verify checksums] --> P[Page: image + GT text + GT fields]
   P --> A1[Path A: OCR<br/>Tesseract / Kraken] --> A2[Field extraction<br/>rules, optional LLM]
-  P --> B[Path B: multimodal model<br/>image to text + fields]
+  P --> B[Path B: multimodal model<br/>image to text + fields<br/>local Ollama / Claude API]
   A2 --> R[PageResult]
   B --> R
   R --> E[Eval: CER, field P/R/F1,<br/>cost/page, latency p50/p95]
@@ -70,29 +72,33 @@ Both paths implement one interface, `Extractor.run(page) -> PageResult`
 
 ## Results
 
-40 pages, all runs on the same laptop CPU (Intel i7-1165G7, no GPU). The full
+40 pages. Local runs on one laptop CPU (Intel i7-1165G7, no GPU); Claude over the
+Anthropic API, Sonnet 5.5 at low effort, $1.13 for all 40 pages. The full
 tables, with per-page CER and per-field F1, are in
 [results/results.md](results/results.md).
 
 **Text**
 
-| Extractor | CER raw | CER normalized | Median page | Time per page (p50) |
-|---|---:|---:|---:|---:|
-| Tesseract 5.5, `frk` model | 8.1% | 5.3% | 5.2% | 5.4 s |
-| Tesseract 5.5, `Fraktur` script model | 8.7% | 5.7% | 5.8% | 5.9 s |
-| Tesseract 5.5, `deu` (modern German) | 12.0% | 11.6% | 11.6% | 4.5 s |
-| `qwen3.5:4b`, local vision model, 1600 px | 4.2% | 4.0% | 1.7% | 415 s |
+| Extractor | CER raw | CER normalized | Median page | Time per page (p50) | Cost per page |
+|---|---:|---:|---:|---:|---:|
+| Claude Sonnet 5.5, API, 1920 px | 2.3% | 1.7% | 0.3% | 15 s | $0.028 |
+| `qwen3.5:4b`, local vision model, 1600 px | 4.2% | 4.0% | 1.7% | 415 s | local |
+| Tesseract 5.5, `frk` model | 8.1% | 5.3% | 5.2% | 5.4 s | local |
+| Tesseract 5.5, `Fraktur` script model | 8.7% | 5.7% | 5.8% | 5.9 s | local |
+| Tesseract 5.5, `deu` (modern German) | 12.0% | 11.6% | 11.6% | 4.5 s | local |
 
 *Normalized* is the primary figure; it applies the ground truth's transcription
 conventions (long s as s, joined line-end hyphenation, one kind of long dash), see
-[DATA.md](DATA.md). CER is corpus-level, so two vision-model pages that lost
-text (see the failure analysis) weigh heavily: it beats `frk` on 38 of 40 pages,
-and its median page error is a third of Tesseract's.
+[DATA.md](DATA.md). CER is corpus-level, so a page that lost text weighs heavily.
+Both vision models lose text silently on a few pages (see the failure analysis):
+without its one such page Claude's CER is 0.4%, and the local model beats `frk`
+on 38 of 40 pages.
 
 **Fields**
 
 | Extractor | Precision | Recall | F1 | F1, fuzzy names and places |
 |---|---:|---:|---:|---:|
+| Claude Sonnet 5.5 | 0.69 | 0.96 | 0.80 | 0.81 |
 | `qwen3.5:4b` | 0.31 | 0.49 | 0.38 | 0.39 |
 | `frk` + rules | 0.76 | 0.21 | 0.33 | 0.38 |
 | `Fraktur` + rules | 0.74 | 0.11 | 0.19 | 0.23 |
@@ -103,14 +109,16 @@ match exactly. The ground truth has 44 persons with a birth or death. 28 are the
 rules' drafts on the clean text, kept in review; 16, on 14 pages where the rules
 missed the subject of a biography, were added from the text by an AI assistant at
 the owner's request and are not yet checked against the scan (see the failure
-analysis). The two paths fail in opposite directions: the rules are precise but
-find few people, and the vision model finds most people but names and dates them
-loosely. Cost per page is compute time; `docintel eval --compute-usd-per-hour
-RATE` turns it into money.
+analysis). The rules are precise but find few people; the local model finds
+half of them and names and dates them loosely; Claude finds 43 of the 44. Most of
+Claude's "false positives" are facts the ground truth lacks (see the failure
+analysis), so its precision is understated. Local cost is compute time;
+`docintel eval --compute-usd-per-hour RATE` turns it into money.
 
 ```bash
 uv run docintel run tesseract --lang frk   # path A: OCR, then rules (seconds)
-uv run docintel run vlm                    # path B (minutes per page on CPU)
+uv run docintel run vlm                    # path B, local (minutes per page on CPU)
+uv run --env-file .env docintel run claude # path B, API (paid; ANTHROPIC_API_KEY in .env)
 uv run docintel eval                       # writes results/results.md
 ```
 
@@ -120,21 +128,30 @@ Tesseract or the model installed.
 
 ## Decisions and trade-offs
 
-**Path B runs a local open model, not a paid API.** `qwen3.5:4b` (Apache-2.0,
+**Path B runs a local open model first, and a paid API second.** `qwen3.5:4b` (Apache-2.0,
 4-bit quantized) served by [Ollama](https://ollama.com) on a laptop CPU
 (Intel i7-1165G7, 14 GiB RAM, no GPU). Nothing leaves the machine and there is no
 per-page bill, which is the setting archives and hospitals usually work in. The
 price is speed: about 7 minutes per ADB page at 1600 px, roughly 80 times
 slower than Tesseract, and the image size cap (`max_side_px`) is the main
-speed/accuracy dial.
+speed/accuracy dial. Claude Sonnet 5.5 over the Anthropic API was added with the
+owner's approval as the paid comparison: same prompt and JSON schema, 15 seconds
+and about 3 cents a page, priced at list price from the tokens each request
+used. It runs at low effort, since transcription needs little reasoning, and
+without a fallback model, so a refusal or cut-off answer is recorded as an error
+rather than answered by a different model. The page images are public domain, so
+sending them to an API raises no data question here; for restricted material
+only the local path would be allowed.
 
 **Tesseract is called as a command, with the Fraktur models Ubuntu ships**
 (`frk`, `Fraktur`), and `deu` as a baseline that shows what a modern-type model
 does to Fraktur. No Python wrapper, so the only requirement is the binary.
 
 **One request per page returns text and records together**, constrained by a JSON
-schema (Ollama structured outputs), so the image is encoded once. Temperature 0 and
-a fixed seed keep runs repeatable. Dates come back as `YYYY[-MM[-DD]]` with `~` for
+schema (structured outputs in Ollama and in the Anthropic API), so the image is
+encoded once. Locally, temperature 0 and a fixed seed keep runs repeatable; the
+current Claude models accept no sampling settings, so a Claude re-run can differ
+slightly, and the stored results are what the table reports. Dates come back as `YYYY[-MM[-DD]]` with `~` for
 "um"/"ca."; anything else is dropped and logged as a warning rather than guessed.
 
 **Cost of local runs is compute time**, reported as `cost_basis = "local compute"`;
@@ -199,6 +216,29 @@ one of the 44 ground-truth persons. What goes wrong:
   same person, 16 differ: 12 exact dates marked approximate, 2 full dates cut to
   the year, and 2 misread digits (1833 for 1853, 1689 for 1669).
 
+**Claude Sonnet 5.5 is close to the ground truth, and its errors are the hard
+kind.** It transcribes most pages almost exactly (median 0.3% CER) and finds 43
+of the 44 ground-truth persons. What goes wrong:
+
+- **It stopped halfway through page 148** at a sentence end and reported a normal
+  finish (52% CER on that page). As with the local model, the loss is silent.
+- **It adds precision the page does not have**: "† 1249" became `1249-08-09`
+  (page 298). This is the most dangerous error in the set, because it looks like
+  a careful reading.
+- **It modernizes now and then**: "Würtemberg" as "Württemberg" (page 53), and
+  "Altenfähren" read as "Altensähren" (page 298), an f taken for a long s.
+
+**Most of Claude's "false positives" are facts the ground truth lacks.** Its 17
+extra persons and most of its field disagreements are stated on the page:
+deaths the rules missed for persons already in the ground truth ("† am. 1. Dec.
+1729", page 481; "verstarb er den 9. März 1877", page 64), births ("geb. in
+Heilbronn am 8. Nov. 1755", page 557), and other people mentioned with a date
+("G. starb im Januar 477", page 573; "Johann Daniel G.", the annotation guide's
+own example on page 528). The ground truth records only what the rules drafted
+plus the missing subjects added later, so it is complete for subjects, not for
+every person and field. Completing it would raise Claude's and the local model's
+precision, not the rules'.
+
 **Path A's field errors are partly the rules, partly OCR.** On the clean text the
 rules find 28 of the 44 persons: they miss common word orders such as place
 before date ("geb. zu Mergentheim im J. 1491", page 83), the verb last ("am 25.
@@ -216,8 +256,11 @@ following [the annotation guide](docs/ANNOTATION_GUIDE.md), at the owner's
 request. Each file says so in its notes. These records are not yet checked
 against the scan by a person; where the text was open to reading, the choices
 are listed in [DATA.md](DATA.md). People mentioned only in passing with a date
-("Abt Gozbert († 1001)", page 151) are still missing on some pages, so the vision
-model's precision remains somewhat understated.
+("Abt Gozbert († 1001)", page 151) and some deaths of persons already recorded
+are still missing. One caution for reading the Claude row: the 16 added records
+were written by a Claude model (Opus 5.5, from the ground-truth text, not from
+Claude Sonnet's output). A shared reading habit could favour Claude Sonnet on
+those records; checking them against the scans would remove that doubt.
 
 **The ground truth needed fixing too.** Comparing outputs with it found a
 transcription error in Wikisource, a printer's signature line Wikisource leaves

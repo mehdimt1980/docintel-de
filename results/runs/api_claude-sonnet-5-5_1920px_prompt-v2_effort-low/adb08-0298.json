@@ -1,0 +1,49 @@
+{
+  "page_id": "adb08-0298",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "298 Gadebusch.\n\nGadebusch: Dethlev v. G., Herr von Lositz, † 1249, gehört wahr-\nscheinlich zu einer Seitenlinie des rügischen Fürstenhauses, da er ebenso, wie\ndie urkundlich als Agnaten desselben nachweisbaren Geschlechter von Putbus und\nvon dem Bughe, einen Adler über einer Schachtafel im Wappen führte, und in\nden Urkunden stets als erster Zeuge mit der Bezeichnung „dominus“ nach den\nregierenden Herrschern erscheint. Er schloß sich in dem früheren Zeitraume seines\nLebens besonders nahe an das mecklenburgische Fürstenhaus, welches ebenfalls\nim verwandtschaftlichen Zusammenhang mit Rügen gestanden haben soll und\nbegleitete wahrscheinlich Heinrich Borvin I. auf seinem Zuge gegen Livland.\nNach dessen Tode im J. 1227 führte er die Vormundschaft über seine unmün-\ndigen Enkel Johann I. von Mecklenburg, Nicolaus I. von Werle, Heinrich Bor-\nvin III. von Rostock und Pribislav II. von Parchim, in Gemeinschaft mit an-\nderen Edlen des Landes und erhielt zugleich das angesehene Amt eines Burg-\ngrafen oder Castellans von Gadebusch, sowie den umfangreichen Grundbesitz von\nBitensee, Rosenow, Alt=Pokrent, Wokenstedt und Kossebade. An dem dänischen\nKriege vom J. 1234—36, welchen Waldemar II. gegen Lübeck und Pommern\nführte, und in dem Holstein, Mecklenburg und Rügen mit dem König verbündet\nwaren, nahm G. und sein Vetter (consanguineus), der Bischof Brunward von\nSchwerin einen lebhaften Antheil, dieser, indem er die Grenzen seiner Diöcese\nüber die zu Cammin gehörenden Länder Lositz, Gützkow, Lassan und Wolgast\nauszudehnen suchte, jener, indem er das Land Lositz (Loitz) zwischen der Trebel\nund Schwinge besetzte, und von Mecklenburg, später von Pommern zu Lehn em-\npfing. In Folge dessen wendete er den Schluß seines Lebens den pommerschen\nLanden zu, gründete im J. 1242 die Stadt Loitz, erweiterte deren Feldmark\nund verlieh ihr das lübische Recht, sowie als städtisches Siegel einen Theil seines\nWappens, den Adlerflügel, welchen er durch zwei Säulen, resp. Thürme, zu\nbeiden Seiten vermehrte. In der Folge erscheint er auch als Beistand der\npommerschen Herzoge, Barnim I. und Wartislaw III. u. A. als Zeuge bei\neiner Schenkung an das Kloster Broda, und starb bald, nachdem er dem Lübecker\nDom eine Rente verliehen hatte, am 9. August 1249. Die Herrschaft Lositz\nging zuerst an seine Söhne Werner und Heinrich von Lositz und später an\ndas Fürstenthum Rügen über, bis sie 1325 mit Pommern vereinigt wurde.\nVon Dethlev von Gadebusch's Bruder, Heinrich von Bützow, stammte Dethlev von\nMarlow und von einem dritten Bruder die Geschlechter von Dechow und der\nGrafen von Hahn.\nLisch, Mecklenb. Jahrb. XIV, 83—94. A. G. Schwarz in Dähnerts Pom.\nBibl. II, 147. Fabricius, Rüg. Urk. III, 33—35. Cod. Pom. Dipl.\nNo. 399. 426. Klempin, Pom. Urk.buch, Nr. 477. 500. 441. Lübecker\nMemorialbuch, Fol. 183. Mecklenb. Jahrb. XXI, 187. Mecklenb. Urk.buch\nNr. 630. Pyl.\n\nGadebusch: Friedrich Konrad G., livländischer Geschichtsforscher, wurde\ngeboren zu Altensähren auf Rügen 1719 und starb zu Dorpat 1788. Er\nstudirte zu Greifswald, kam 1748 als Hauslehrer nach Livland, wirkte seit 1754\nals Jurist in Dorpat, wurde 1766 Syndicus und 1771 Bürgermeister der Stadt.\nNeben seiner großen praktischen Berufsthätigkeit war G. ein unermüdlicher Ar-\nbeiter und Forscher von einer erstaunlichen schriftstellerischen Fruchtbarkeit. Nur\nder geringste Theil seiner Arbeiten liegt in den gedruckten 15 Bänden historischer\nSchriften vor, viel mehr, über 130 Bände, zumeist auch geschichtlichen Inhalts\nhinterließ er handschriftlich und darunter sehr tüchtige Arbeiten, wie namentlich\nseine „Geschichte des livländischen Adels“ in 27 Bänden. Für den wissenschaft-\nlichen Werth seiner Studien war es entschieden von günstigem Einfluß, daß er\nvon der allgemeinen Geschichte ausging, eine große Reichshistorie verfaßte, die",
+  "records": [
+    {
+      "name": "Dethlev v. G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1249,
+        "month": 8,
+        "day": 9,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Friedrich Konrad G.",
+      "birth_date": {
+        "year": 1719,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "birth_place": "Altensähren",
+      "death_date": {
+        "year": 1788,
+        "month": null,
+        "day": null,
+        "approximate": false
+      },
+      "death_place": "Dorpat",
+      "evidence": null
+    }
+  ],
+  "latency_s": 13.98247279401403,
+  "cost_usd": 0.028894,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2101,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"298 Gadebusch.\\n\\nGadebusch: Dethlev v. G., Herr von Lositz, † 1249, gehört wahr-\\nscheinlich zu einer Seitenlinie des rügischen Fürstenhauses, da er ebenso, wie\\ndie urkundlich als Agnaten desselben nachweisbaren Geschlechter von Putbus und\\nvon dem Bughe, einen Adler über einer Schachtafel im Wappen führte, und in\\nden Urkunden stets als erster Zeuge mit der Bezeichnung „dominus“ nach den\\nregierenden Herrschern erscheint. Er schloß sich in dem früheren Zeitraume seines\\nLebens besonders nahe an das mecklenburgische Fürstenhaus, welches ebenfalls\\nim verwandtschaftlichen Zusammenhang mit Rügen gestanden haben soll und\\nbegleitete wahrscheinlich Heinrich Borvin I. auf seinem Zuge gegen Livland.\\nNach dessen Tode im J. 1227 führte er die Vormundschaft über seine unmün-\\ndigen Enkel Johann I. von Mecklenburg, Nicolaus I. von Werle, Heinrich Bor-\\nvin III. von Rostock und Pribislav II. von Parchim, in Gemeinschaft mit an-\\nderen Edlen des Landes und erhielt zugleich das angesehene Amt eines Burg-\\ngrafen oder Castellans von Gadebusch, sowie den umfangreichen Grundbesitz von\\nBitensee, Rosenow, Alt=Pokrent, Wokenstedt und Kossebade. An dem dänischen\\nKriege vom J. 1234—36, welchen Waldemar II. gegen Lübeck und Pommern\\nführte, und in dem Holstein, Mecklenburg und Rügen mit dem König verbündet\\nwaren, nahm G. und sein Vetter (consanguineus), der Bischof Brunward von\\nSchwerin einen lebhaften Antheil, dieser, indem er die Grenzen seiner Diöcese\\nüber die zu Cammin gehörenden Länder Lositz, Gützkow, Lassan und Wolgast\\nauszudehnen suchte, jener, indem er das Land Lositz (Loitz) zwischen der Trebel\\nund Schwinge besetzte, und von Mecklenburg, später von Pommern zu Lehn em-\\npfing. In Folge dessen wendete er den Schluß seines Lebens den pommerschen\\nLanden zu, gründete im J. 1242 die Stadt Loitz, erweiterte deren Feldmark\\nund verlieh ihr das lübische Recht, sowie als städtisches Siegel einen Theil seines\\nWappens, den Adlerflügel, welchen er durch zwei Säulen, resp. Thürme, zu\\nbeiden Seiten vermehrte. In der Folge erscheint er auch als Beistand der\\npommerschen Herzoge, Barnim I. und Wartislaw III. u. A. als Zeuge bei\\neiner Schenkung an das Kloster Broda, und starb bald, nachdem er dem Lübecker\\nDom eine Rente verliehen hatte, am 9. August 1249. Die Herrschaft Lositz\\nging zuerst an seine Söhne Werner und Heinrich von Lositz und später an\\ndas Fürstenthum Rügen über, bis sie 1325 mit Pommern vereinigt wurde.\\nVon Dethlev von Gadebusch's Bruder, Heinrich von Bützow, stammte Dethlev von\\nMarlow und von einem dritten Bruder die Geschlechter von Dechow und der\\nGrafen von Hahn.\\nLisch, Mecklenb. Jahrb. XIV, 83—94. A. G. Schwarz in Dähnerts Pom.\\nBibl. II, 147. Fabricius, Rüg. Urk. III, 33—35. Cod. Pom. Dipl.\\nNo. 399. 426. Klempin, Pom. Urk.buch, Nr. 477. 500. 441. Lübecker\\nMemorialbuch, Fol. 183. Mecklenb. Jahrb. XXI, 187. Mecklenb. Urk.buch\\nNr. 630. Pyl.\\n\\nGadebusch: Friedrich Konrad G., livländischer Geschichtsforscher, wurde\\ngeboren zu Altensähren auf Rügen 1719 und starb zu Dorpat 1788. Er\\nstudirte zu Greifswald, kam 1748 als Hauslehrer nach Livland, wirkte seit 1754\\nals Jurist in Dorpat, wurde 1766 Syndicus und 1771 Bürgermeister der Stadt.\\nNeben seiner großen praktischen Berufsthätigkeit war G. ein unermüdlicher Ar-\\nbeiter und Forscher von einer erstaunlichen schriftstellerischen Fruchtbarkeit. Nur\\nder geringste Theil seiner Arbeiten liegt in den gedruckten 15 Bänden historischer\\nSchriften vor, viel mehr, über 130 Bände, zumeist auch geschichtlichen Inhalts\\nhinterließ er handschriftlich und darunter sehr tüchtige Arbeiten, wie namentlich\\nseine „Geschichte des livländischen Adels“ in 27 Bänden. Für den wissenschaft-\\nlichen Werth seiner Studien war es entschieden von günstigem Einfluß, daß er\\nvon der allgemeinen Geschichte ausging, eine große Reichshistorie verfaßte, die\",\"persons\":[{\"name\":\"Dethlev v. G.\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"1249-08-09\",\"death_place\":null},{\"name\":\"Friedrich Konrad G.\",\"birth_date\":\"1719\",\"birth_place\":\"Altensähren\",\"death_date\":\"1788\",\"death_place\":\"Dorpat\"}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcfLvGAzYFLXCTPgtWo7"
+  }
+}

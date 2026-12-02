@@ -1,0 +1,57 @@
+{
+  "page_id": "adb08-0405",
+  "extractor": "api:claude-sonnet-5-5@1920px:prompt-v2:effort-low",
+  "text": "Gaßmann.                                                                                      405\n\n(Italien 1759) — „Issipile“ (Italien 1760) — „Ezio“ (Italien 1761) —\n„Catone in Utica“ (Italien 1761) — „L'Olimpiade“ (Wien 1764) — „Il\nmondo della luna“ (Venedig 1765) — „Il trionfo d'amore“ (Schönbrunn, zur\nVermählung Josephs II., 1767 in Venedig) — „Amor e Psyche“ (Wien 1767)\n— „Gli Uccellatori“ (Venedig 1768) — „Il filosofo inamorato“ (Venedig 1768,\nWien 1771) — „La notte critica“ (Wien 1768, deutsch: „Die unruhige Nacht“\n1783) — „I viaggiatori ridicoli“ (Wien 1769) — „Un pazzo ne fà cento“\n(Venedig 1769) — „La contessina“ (Mährisch-Neustadt 1770, Wien 1771;\ndeutsch von Hiller: „Die junge Gräfin“) — „L'amor artigiano“ (Rom, Wien\n1770; deutsch von Reese: „Die Liebe unter den Handwerksleuten“, Wien 1779)\n— „Le Pescatrici“ (Wien 1771) — „I Rovinati“ (Wien 1772) — „L'amore\ne venere“ (Wien 1772) — „La casa di Campagna“ (Wien 1773). Im Mu-\nseum der Gesellschaft der Musikfreunde zu Wien befindet sich Gaßmann's Gyps-\nbüste, ein ausdrucksvoller schöner Kopf und sein in Oel gemaltes Bild. Der\nHaydn-Verein besitzt sein nach einer Zeichnung von Antonius Hickel in Kupfer\ngestochenes Porträt von J. Balzer. G. hatte sich im September 1768 mit Bar-\nbara Damm, der Tochter eines gebildeten, aus adelichem Geschlecht entsprossenen\nGewerbsmannes vermählt. Dieser Ehe entsprossen ein Sohn und zwei Töchter.\nDer Sohn starb im ersten Lebensjahre; die zweite Tochter kam erst nach des\nVaters Tode zur Welt. Für letztere erbot sich die Kaiserin selbst als Taufpathe\nund sorgte überhaupt für die Familie mit kaiserlicher Großmuth. Die Töchter\nwurden zuerst von Karl Friberth, Capellmeister am Jesuiten-Collegium im Gesang\nunterrichtet, später aber von Joseph II. Salieri zur höheren Ausbildung zu-\ngewiesen. Salieri, Gaßmann's würdigster Schüler, wurde somit Gelegenheit\ngeboten, die Liebe seines Lehrers, der ihm in Italien hülfreiche Hand geleistet\nund für sein künstlerisches Wirken väterlich gesorgt hatte, auf die schönste Weise\nan dessen Töchtern zu entgelten. Beide wurden im Herbst 1790 am Hoftheater\nfür kleinere Singparthien angestellt; die ältere, Maria Anna, blieb hier bis\n1807 in einer mehr untergeordneten Stellung, verehelichte sich mit dem Violi-\nnisten, Hofmusikus Peter Fux und starb am 29. Aug. 1852 im 81. Lebensjahre.\nTherese, die jüngere und begabtere, sang gleichzeitig in der italienischen und\ndeutschen Oper, erlangte einige Bedeutung aber erst bei der ersten Aufführung\nder Zauberflöte in der inneren Stadt (Kärnthnerthor-Theater) am 24. Februar\n1801. Sie sang damals mit Erfolg die „Königin der Nacht“ und trat dann\nin noch mehreren großen Rollen auf, als „Gräfin“ (Figaro's Hochzeit), „Elvira“\n(Don Juan, Opferfest), „Maria“ (Maria von Montalban), „Vitellia“ (Titus),\nsang auch in Schuppanzigh's Augarten-Concerten und wurde von der hohen\nAristokratie und der Kaiserin vielfach ausgezeichnet. Daß Haydn sie nicht in\nseinen beiden großen Oratorien singen ließ, sondern ihre Nebenbuhlerin, Mlle.\nSaal, und bei den fürstlichen Privataufführungen Mlle. Gherardi vorzog, konnte\nsie nicht verschmerzen. Ihr Stern glänzte nur kurze Zeit; sie sang bis 1808\nin der Oper, dann aber noch ab und zu in Concerten. Sie hatte sich am\n11. Juni 1800 mit Jos. Rosenbaum, Eszterhazy'schen Beamten, vermählt.\nNach dem fast gleichzeitigen Tod der beiden Gatten zogen sich die Schwestern\ngänzlich ins Privatleben zurück und pflegten die Kunst mit gleichgestimmten\nVerehrern. Therese starb am 6. Oct. 1837 im 63. Lebensjahre. Die Wittwe\nG. überlebte ihren Mann volle 39 Jahre und genoß durch diese lange Zeit als\neine der ersten die Segnungen des von ihrem Manne gegründeten Unterstützungs-\nvereins.\n                                                                                C. F. Pohl.\n\nGaßmann: Polychromius G., Theolog, geb. zu Mainz am 21. August\n1740, † nach 1822, legte am 30. April 1758 zu Andernach das Ordensgelübde\nbei den Franciscanern ab, bekleidete verschiedene Aemter in seinem Orden, war",
+  "records": [
+    {
+      "name": "Maria Anna",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1852,
+        "month": 8,
+        "day": 29,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Therese",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": {
+        "year": 1837,
+        "month": 10,
+        "day": 6,
+        "approximate": false
+      },
+      "death_place": null,
+      "evidence": null
+    },
+    {
+      "name": "Polychromius G.",
+      "birth_date": {
+        "year": 1740,
+        "month": 8,
+        "day": 21,
+        "approximate": false
+      },
+      "birth_place": "Mainz",
+      "death_date": null,
+      "death_place": null,
+      "evidence": null
+    }
+  ],
+  "latency_s": 19.867078683993896,
+  "cost_usd": 0.030424,
+  "cost_basis": "API list price",
+  "tokens_in": 3942,
+  "tokens_out": 2254,
+  "error": null,
+  "raw": {
+    "content": "{\"text\":\"Gaßmann.                                                                                      405\\n\\n(Italien 1759) — „Issipile“ (Italien 1760) — „Ezio“ (Italien 1761) —\\n„Catone in Utica“ (Italien 1761) — „L'Olimpiade“ (Wien 1764) — „Il\\nmondo della luna“ (Venedig 1765) — „Il trionfo d'amore“ (Schönbrunn, zur\\nVermählung Josephs II., 1767 in Venedig) — „Amor e Psyche“ (Wien 1767)\\n— „Gli Uccellatori“ (Venedig 1768) — „Il filosofo inamorato“ (Venedig 1768,\\nWien 1771) — „La notte critica“ (Wien 1768, deutsch: „Die unruhige Nacht“\\n1783) — „I viaggiatori ridicoli“ (Wien 1769) — „Un pazzo ne fà cento“\\n(Venedig 1769) — „La contessina“ (Mährisch-Neustadt 1770, Wien 1771;\\ndeutsch von Hiller: „Die junge Gräfin“) — „L'amor artigiano“ (Rom, Wien\\n1770; deutsch von Reese: „Die Liebe unter den Handwerksleuten“, Wien 1779)\\n— „Le Pescatrici“ (Wien 1771) — „I Rovinati“ (Wien 1772) — „L'amore\\ne venere“ (Wien 1772) — „La casa di Campagna“ (Wien 1773). Im Mu-\\nseum der Gesellschaft der Musikfreunde zu Wien befindet sich Gaßmann's Gyps-\\nbüste, ein ausdrucksvoller schöner Kopf und sein in Oel gemaltes Bild. Der\\nHaydn-Verein besitzt sein nach einer Zeichnung von Antonius Hickel in Kupfer\\ngestochenes Porträt von J. Balzer. G. hatte sich im September 1768 mit Bar-\\nbara Damm, der Tochter eines gebildeten, aus adelichem Geschlecht entsprossenen\\nGewerbsmannes vermählt. Dieser Ehe entsprossen ein Sohn und zwei Töchter.\\nDer Sohn starb im ersten Lebensjahre; die zweite Tochter kam erst nach des\\nVaters Tode zur Welt. Für letztere erbot sich die Kaiserin selbst als Taufpathe\\nund sorgte überhaupt für die Familie mit kaiserlicher Großmuth. Die Töchter\\nwurden zuerst von Karl Friberth, Capellmeister am Jesuiten-Collegium im Gesang\\nunterrichtet, später aber von Joseph II. Salieri zur höheren Ausbildung zu-\\ngewiesen. Salieri, Gaßmann's würdigster Schüler, wurde somit Gelegenheit\\ngeboten, die Liebe seines Lehrers, der ihm in Italien hülfreiche Hand geleistet\\nund für sein künstlerisches Wirken väterlich gesorgt hatte, auf die schönste Weise\\nan dessen Töchtern zu entgelten. Beide wurden im Herbst 1790 am Hoftheater\\nfür kleinere Singparthien angestellt; die ältere, Maria Anna, blieb hier bis\\n1807 in einer mehr untergeordneten Stellung, verehelichte sich mit dem Violi-\\nnisten, Hofmusikus Peter Fux und starb am 29. Aug. 1852 im 81. Lebensjahre.\\nTherese, die jüngere und begabtere, sang gleichzeitig in der italienischen und\\ndeutschen Oper, erlangte einige Bedeutung aber erst bei der ersten Aufführung\\nder Zauberflöte in der inneren Stadt (Kärnthnerthor-Theater) am 24. Februar\\n1801. Sie sang damals mit Erfolg die „Königin der Nacht“ und trat dann\\nin noch mehreren großen Rollen auf, als „Gräfin“ (Figaro's Hochzeit), „Elvira“\\n(Don Juan, Opferfest), „Maria“ (Maria von Montalban), „Vitellia“ (Titus),\\nsang auch in Schuppanzigh's Augarten-Concerten und wurde von der hohen\\nAristokratie und der Kaiserin vielfach ausgezeichnet. Daß Haydn sie nicht in\\nseinen beiden großen Oratorien singen ließ, sondern ihre Nebenbuhlerin, Mlle.\\nSaal, und bei den fürstlichen Privataufführungen Mlle. Gherardi vorzog, konnte\\nsie nicht verschmerzen. Ihr Stern glänzte nur kurze Zeit; sie sang bis 1808\\nin der Oper, dann aber noch ab und zu in Concerten. Sie hatte sich am\\n11. Juni 1800 mit Jos. Rosenbaum, Eszterhazy'schen Beamten, vermählt.\\nNach dem fast gleichzeitigen Tod der beiden Gatten zogen sich die Schwestern\\ngänzlich ins Privatleben zurück und pflegten die Kunst mit gleichgestimmten\\nVerehrern. Therese starb am 6. Oct. 1837 im 63. Lebensjahre. Die Wittwe\\nG. überlebte ihren Mann volle 39 Jahre und genoß durch diese lange Zeit als\\neine der ersten die Segnungen des von ihrem Manne gegründeten Unterstützungs-\\nvereins.\\n                                                                                C. F. Pohl.\\n\\nGaßmann: Polychromius G., Theolog, geb. zu Mainz am 21. August\\n1740, † nach 1822, legte am 30. April 1758 zu Andernach das Ordensgelübde\\nbei den Franciscanern ab, bekleidete verschiedene Aemter in seinem Orden, war\",\"persons\":[{\"name\":\"Maria Anna\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"1852-08-29\",\"death_place\":null},{\"name\":\"Therese\",\"birth_date\":null,\"birth_place\":null,\"death_date\":\"1837-10-06\",\"death_place\":null},{\"name\":\"Polychromius G.\",\"birth_date\":\"1740-08-21\",\"birth_place\":\"Mainz\",\"death_date\":null,\"death_place\":null}]}",
+    "warnings": [],
+    "request_id": "msg_011ChcfphhQYLjv3exHpB7qp"
+  }
+}
