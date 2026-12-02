@@ -112,30 +112,51 @@ proofreading every page.**
 
 | Pages | Text checked against the scan | Fields |
 |---|---|---|
-| 528 | Yes, in full (one correction) | Marked reviewed by the project owner |
-| 53, 83, 140, 148, 213, 372, 405, 416, 418, 453, 551, 600, 671, 718 | Page number, header, footer and both page boundaries | Drafts kept by the owner; 16 records added by Claude (AI assistant) from the text, 2026-12-02, not checked against the scan |
-| The other 25 | Page number, header, footer and both page boundaries | Marked reviewed by the project owner |
+| 528 | Yes, in full (one correction) | Rules' drafts kept by the owner; completed by Claude, 2026-12-02 |
+| The other 39 | Page number, header, footer and both page boundaries | Rules' drafts kept by the owner; completed by Claude, 2026-12-02 |
 
 The owner marked all 40 pages reviewed on 2026-12-01 and 2026-12-02 and kept
-every record the rules drafted, so 28 of the 44 records equal the rules' output
-on the ground-truth text. On 14 pages the rules missed the subject of a
-biography. At the owner's instruction, Claude added those 16 records from the
-ground-truth text, following docs/ANNOTATION_GUIDE.md; each file's `notes` says
-so. Choices where the text left room for reading:
+every record the rules drafted: 28 records. At the owner's instruction, Claude
+(Opus 5.5, an AI coding assistant) then completed the field ground truth from
+the ground-truth text, following docs/ANNOTATION_GUIDE.md, in two passes on
+2026-12-02:
+
+1. the subjects of 14 biographies the rules missed (16 records, pages 53, 83,
+   140, 148, 213, 372, 405, 416, 418, 453, 551, 600, 671, 718);
+2. every other person with a stated birth or death, and every stated field of
+   the persons already recorded: 20 more persons and 16 filled fields on 23
+   pages, from a list of every birth and death phrase on each page.
+
+The field ground truth now has 64 records, 36 of them written by Claude. Each
+changed file's `notes` says so. None of the additions has been checked against
+the scans by a person. The second pass came after Claude Sonnet 5.5's output
+had been compared with the ground truth, and both are Claude models, so the
+README treats Claude's field scores as an upper bound.
+
+Readings where the text left room, and what was chosen:
 
 | Page | Record | Choice |
 |---|---|---|
 | 53 | Karl Alexander von Würtemberg | Included: mentioned in passing, "gest. 1737" |
+| 64 | Caspar David F. | No death place: "gestorben, als Professor an der Kunstakademie zu Dresden" names his post, not where he died |
+| 134 | Friedrich Theodor F. | Death from "ertränkte er sich am 16. Octbr. 1836"; no place, "in der Aare" is a river |
 | 148 | Christoph F. | Birth place `Neuburg` from "zu Neuburg bei Oetting in Baiern"; qualifiers dropped |
+| 173, 253 | Wilh. F., Joh. Dominicus F. | "geb. 1802 (?)", "1781 (?)": the year as printed, not marked approximate |
+| 191 | Georg F. | "um 1610" recorded as `~1610` |
 | 213 | Carl Joseph Maximilian Freiherr von F. und K. | Birth place `Schlesien`: the text gives only the region |
 | 372 | Balthasar G. | Death place `Alsfeld`, from "Er starb hier", after his post at Alsfeld |
+| 372 | Theodebald von Auster | Name without the title "König" |
 | 405 | Polychromius G. | Death left empty: "† nach 1822" is not a date |
-| 551, 718 | | "ebendaselbst" and "daselbst" resolved to the place named just before |
+| 457 | G. | "Geboren am 10. (oder 11.?) November 1547": the first reading, `1547-11-10` |
+| 140, 457, 557, 573, 671 | G., F. | Persons named on the page only by an initial (the end of an article begun on the page before, or a subject called "G.") are included with that name |
+| 551, 566, 718, 191 | | "ebendaselbst", "daselbst", "woselbst" resolved to the place named just before |
 
-Not added: a man named only "dieser" (page 140, "starb … 1786"), a person named
-only "G." closing the previous article (page 671, "† 25. Juli 1465"), and other
-people mentioned in passing with a date on pages the owner reviewed, such as
-"Abt Gozbert († 1001)" on page 151.
+Not added: people without a name on the page ("Da starb dieser", page 140;
+"der Herzog … seinen Tod fand", page 53; "Der Sohn starb im ersten
+Lebensjahre", page 405); dates that belong to another event in the sentence
+("nach dem Tode seines Abtes Herman zur Geist am 29. März 1651 die Würde des
+Abts erlangte", page 191; "1705 nach Hennig's Tode", page 481); and terms of
+office ("David Georg von G. (1726–29)", page 731).
 
 The data set has 40 pages. The rules that pre-fill the field drafts were written
 from the first 5 pages (209, 298, 528, 538, 566) and not tuned on the other 35,

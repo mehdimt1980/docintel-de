@@ -5,9 +5,10 @@ Turn scanned German-language historical pages into clean structured records
 on the same pages with one re-runnable evaluation.
 
 > Status: 40 pages, both paths run and evaluated: Tesseract, a local vision
-> model and Claude Sonnet 5.5 over the API. The field ground truth is incomplete
-> and partly written by an AI assistant (see the failure analysis), so the field
-> scores understate the vision models.
+> model and Claude Sonnet 5.5 over the API. More than half of the field ground
+> truth was written by an AI assistant (a Claude model) from the text and is not
+> yet checked against the scans; see the failure analysis before trusting the
+> Claude field scores.
 
 ## Problem
 
@@ -98,22 +99,20 @@ on 38 of 40 pages.
 
 | Extractor | Precision | Recall | F1 | F1, fuzzy names and places |
 |---|---:|---:|---:|---:|
-| Claude Sonnet 5.5 | 0.69 | 0.96 | 0.80 | 0.81 |
-| `qwen3.5:4b` | 0.31 | 0.49 | 0.38 | 0.39 |
-| `frk` + rules | 0.76 | 0.21 | 0.33 | 0.38 |
-| `Fraktur` + rules | 0.74 | 0.11 | 0.19 | 0.23 |
-| `deu` + rules | 0.32 | 0.06 | 0.10 | 0.11 |
+| Claude Sonnet 5.5 | 0.97 | 0.93 | 0.95 | 0.96 |
+| `qwen3.5:4b` | 0.40 | 0.43 | 0.42 | 0.43 |
+| `frk` + rules | 0.76 | 0.14 | 0.24 | 0.28 |
+| `Fraktur` + rules | 0.74 | 0.08 | 0.14 | 0.16 |
+| `deu` + rules | 0.32 | 0.04 | 0.07 | 0.08 |
 
 Micro-averaged over name, birth date and place, death date and place; dates must
-match exactly. The ground truth has 44 persons with a birth or death. 28 are the
-rules' drafts on the clean text, kept in review; 16, on 14 pages where the rules
-missed the subject of a biography, were added from the text by an AI assistant at
-the owner's request and are not yet checked against the scan (see the failure
-analysis). The rules are precise but find few people; the local model finds
-half of them and names and dates them loosely; Claude finds 43 of the 44. Most of
-Claude's "false positives" are facts the ground truth lacks (see the failure
-analysis), so its precision is understated. Local cost is compute time;
-`docintel eval --compute-usd-per-hour RATE` turns it into money.
+match exactly. The ground truth has 64 persons with a birth or death: 28 drafted
+by the rules and kept in review by the owner, 36 added by an AI assistant from
+the text at the owner's request, which also filled 16 missing fields of the 28
+(see the failure analysis). The rules are precise but find few people; the local
+model finds less than half of them and names and dates them loosely; Claude
+finds almost all of them with almost every field right. Local cost is compute
+time; `docintel eval --compute-usd-per-hour RATE` turns it into money.
 
 ```bash
 uv run docintel run tesseract --lang frk   # path A: OCR, then rules (seconds)
@@ -200,44 +199,50 @@ image's text area would catch both.
 
 **The vision model's records are noisy in ways the schema does not prevent.** Of
 365 records it returned, 298 have no birth or death and are dropped by the
-annotation rules (page 209 alone had 12 "persons"). Of the 67 left, 32 pair with
-one of the 44 ground-truth persons. What goes wrong:
+annotation rules (page 209 alone had 12 "persons"). Of the 67 left, 42 pair with
+one of the 64 ground-truth persons. What goes wrong:
 
 - **It names people its own way.** "Geiger, Franz Xav.", "Gebhardi" or
   "Frommann" where the page prints "Franz Xav. G.", "Heinrich Brandanus G." or
   "C. F. E. F." These fall below the 0.7 name similarity used to pair records,
-  so a correct person counts as one miss and one extra. 11 of its 12 misses are
-  people it did find, with matching dates, under another name. Asking for the
-  name as printed in the prompt, or pairing on dates as well as names, would
-  recover most of its recall.
+  so a correct person counts as one miss and one extra. 13 of its 22 misses are
+  people it did find, with matching dates, under another name. Prompt v2 asks
+  for the name as printed; its full run is pending.
 - **It lists one person twice**, under the surname and under the full name
   (pages 551 and 718).
 - **It hedges dates.** Where it and the ground truth both give a date for the
-  same person, 16 differ: 12 exact dates marked approximate, 2 full dates cut to
-  the year, and 2 misread digits (1833 for 1853, 1689 for 1669).
+  same person, 21 differ: 14 exact dates marked approximate, 4 full dates cut to
+  the year, 2 misread digits (1833 for 1853, 1689 for 1669), and one year taken
+  from a nearby sentence (page 405).
 
 **Claude Sonnet 5.5 is close to the ground truth, and its errors are the hard
-kind.** It transcribes most pages almost exactly (median 0.3% CER) and finds 43
-of the 44 ground-truth persons. What goes wrong:
+kind.** It transcribes most pages almost exactly (median 0.3% CER) and finds 59
+of the 64 ground-truth persons; its one extra is a person the ground truth names
+differently ("Theodebald" for "Theodebald von Auster"). What goes wrong:
 
 - **It stopped halfway through page 148** at a sentence end and reported a normal
   finish (52% CER on that page). As with the local model, the loss is silent.
-- **It adds precision the page does not have**: "† 1249" became `1249-08-09`
-  (page 298). This is the most dangerous error in the set, because it looks like
-  a careful reading.
+- **It misses people whose article began on the previous page**, named on this
+  page only by an initial ("G. starb am 22. März 1868 zu Königsberg", page 557),
+  and people mentioned in passing ("Nach dessen Tode im J. 1227", page 298).
+- **It adds what the page only implies**: Dresden as Caspar David Friedrich's
+  place of death, where the page says he died "als Professor an der
+  Kunstakademie zu Dresden" (page 64), and the river Aare as a place of death
+  (page 134).
 - **It modernizes now and then**: "Würtemberg" as "Württemberg" (page 53), and
   "Altenfähren" read as "Altensähren" (page 298), an f taken for a long s.
 
-**Most of Claude's "false positives" are facts the ground truth lacks.** Its 17
-extra persons and most of its field disagreements are stated on the page:
-deaths the rules missed for persons already in the ground truth ("† am. 1. Dec.
-1729", page 481; "verstarb er den 9. März 1877", page 64), births ("geb. in
-Heilbronn am 8. Nov. 1755", page 557), and other people mentioned with a date
-("G. starb im Januar 477", page 573; "Johann Daniel G.", the annotation guide's
-own example on page 528). The ground truth records only what the rules drafted
-plus the missing subjects added later, so it is complete for subjects, not for
-every person and field. Completing it would raise Claude's and the local model's
-precision, not the rules'.
+**Most of Claude's first "false positives" were facts the ground truth lacked.**
+Against the rules' drafts plus the missing subjects, Claude scored precision
+0.69: its 17 extra persons and most of its field disagreements were stated on
+the page, such as deaths the rules missed ("† am. 1. Dec. 1729", page 481),
+births ("geb. in Heilbronn am 8. Nov. 1755", page 557) and other people with a
+date ("Johann Daniel G.", the annotation guide's own example, page 528). One
+disagreement looked like invented precision ("† 1249" against Claude's
+`1249-08-09`, page 298) until the same page turned out to say "am 9. August
+1249" further down. Completing the ground truth raised Claude's precision to
+0.97 and the local model's to 0.40, and lowered the rules' recall, since the
+rules had drafted the original.
 
 **Path A's field errors are partly the rules, partly OCR.** On the clean text the
 rules find 28 of the 44 persons: they miss common word orders such as place
@@ -248,19 +253,21 @@ all pairing with a ground-truth person; the rest are lost because a heading or a
 "geb." was misread. With the `Fraktur` model only 7 survive, and with `deu` 7
 of 10.
 
-**The field ground truth is partly unchecked.** The 28 records the rules drafted
-were kept in review. On 14 pages (53, 83, 140, 148, 213, 372, 405, 416, 418, 453,
-551, 600, 671, 718) the drafts had no record for the subject of the biography, so
-16 records were added from the ground-truth text by an AI assistant (Claude),
-following [the annotation guide](docs/ANNOTATION_GUIDE.md), at the owner's
-request. Each file says so in its notes. These records are not yet checked
-against the scan by a person; where the text was open to reading, the choices
-are listed in [DATA.md](DATA.md). People mentioned only in passing with a date
-("Abt Gozbert († 1001)", page 151) and some deaths of persons already recorded
-are still missing. One caution for reading the Claude row: the 16 added records
-were written by a Claude model (Opus 5.5, from the ground-truth text, not from
-Claude Sonnet's output). A shared reading habit could favour Claude Sonnet on
-those records; checking them against the scans would remove that doubt.
+**The field ground truth is mostly unchecked, and partly written by the
+family of one of the systems it scores.** The 28 records the rules drafted were
+kept in review by the owner. The other 36 records, and 16 missing fields of the
+28, were added by an AI assistant, Claude Opus 5.5, at the owner's request, in
+two passes on 2026-12-02: first the subjects of 14 biographies the rules had
+missed, then every other person and field the text states. Both passes worked
+from the ground-truth text and [the annotation guide](docs/ANNOTATION_GUIDE.md),
+listing every birth and death phrase on each page, not from Claude Sonnet's
+records. But the second pass came after Claude Sonnet's results had been
+examined, and both are Claude models. Shared reading habits, or knowing where
+Sonnet disagreed, could favour the Claude row. The places where the text left
+room for reading are listed in [DATA.md](DATA.md); several go against Sonnet's
+reading (pages 64, 134 and 213). A person checking the 64 records against the
+scans would settle it; until then, read Claude's 0.95 as an upper bound and its
+0.80 against the earlier, incomplete ground truth as a lower one.
 
 **The ground truth needed fixing too.** Comparing outputs with it found a
 transcription error in Wikisource, a printer's signature line Wikisource leaves

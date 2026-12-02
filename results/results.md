@@ -20,21 +20,21 @@ Scored on the 40 of 40 pages whose field ground truth has been reviewed. Micro-a
 
 | Extractor | Pages | Precision | Recall | F1 | F1 fuzzy | Dropped (no event) |
 |---|---:|---:|---:|---:|---:|---:|
-| `api:claude-sonnet-5-5@1920px:prompt-v2:effort-low` | 40 | 0.69 | 0.96 | 0.80 | 0.81 | 0 |
-| `ocr:tesseract:Fraktur:psm3+rules` | 40 | 0.74 | 0.11 | 0.19 | 0.23 | 0 |
-| `ocr:tesseract:deu:psm3+rules` | 40 | 0.32 | 0.06 | 0.10 | 0.11 | 0 |
-| `ocr:tesseract:frk:psm3+rules` | 40 | 0.76 | 0.21 | 0.33 | 0.38 | 0 |
-| `vlm:qwen3.5:4b@1600px` | 40 | 0.31 | 0.49 | 0.38 | 0.39 | 298 |
+| `api:claude-sonnet-5-5@1920px:prompt-v2:effort-low` | 40 | 0.97 | 0.93 | 0.95 | 0.96 | 0 |
+| `ocr:tesseract:Fraktur:psm3+rules` | 40 | 0.74 | 0.08 | 0.14 | 0.16 | 0 |
+| `ocr:tesseract:deu:psm3+rules` | 40 | 0.32 | 0.04 | 0.07 | 0.08 | 0 |
+| `ocr:tesseract:frk:psm3+rules` | 40 | 0.76 | 0.14 | 0.24 | 0.28 | 0 |
+| `vlm:qwen3.5:4b@1600px` | 40 | 0.40 | 0.43 | 0.42 | 0.43 | 298 |
 
 F1 per field (exact):
 
 | Extractor | name | birth_date | birth_place | death_date | death_place |
 |---|---:|---:|---:|---:|---:|
-| `api:claude-sonnet-5-5@1920px:prompt-v2:effort-low` | 0.81 | 0.86 | 0.83 | 0.72 | 0.76 |
-| `ocr:tesseract:Fraktur:psm3+rules` | 0.16 | 0.26 | 0.26 | 0.12 | 0.13 |
-| `ocr:tesseract:deu:psm3+rules` | 0.04 | 0.23 | 0.14 | n/a | n/a |
-| `ocr:tesseract:frk:psm3+rules` | 0.32 | 0.41 | 0.32 | 0.18 | 0.47 |
-| `vlm:qwen3.5:4b@1600px` | 0.43 | 0.26 | 0.35 | 0.46 | 0.38 |
+| `api:claude-sonnet-5-5@1920px:prompt-v2:effort-low` | 0.94 | 1.00 | 0.95 | 0.95 | 0.90 |
+| `ocr:tesseract:Fraktur:psm3+rules` | 0.11 | 0.20 | 0.21 | 0.07 | 0.09 |
+| `ocr:tesseract:deu:psm3+rules` | 0.03 | 0.18 | 0.12 | n/a | n/a |
+| `ocr:tesseract:frk:psm3+rules` | 0.23 | 0.33 | 0.26 | 0.11 | 0.32 |
+| `vlm:qwen3.5:4b@1600px` | 0.46 | 0.32 | 0.36 | 0.52 | 0.40 |
 
 ## Per page (CER normalized)
 
