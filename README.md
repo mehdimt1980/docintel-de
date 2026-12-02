@@ -211,7 +211,8 @@ one of the 64 ground-truth persons. What goes wrong:
   "C. F. E. F." These fall below the 0.7 name similarity used to pair records,
   so a correct person counts as one miss and one extra. 13 of its 22 misses are
   people it did find, with matching dates, under another name. Prompt v2 asks
-  for the name as printed; its full run is pending.
+  for the name as printed; on the 5 development pages it raised field F1 only
+  from 0.57 to 0.60, and its full run is paused.
 - **It lists one person twice**, under the surname and under the full name
   (pages 551 and 718).
 - **It hedges dates.** Where it and the ground truth both give a date for the
@@ -523,7 +524,8 @@ zuordnen. Was schiefgeht:
   Datensätze zugeordnet werden; eine richtige Person zählt dann als ein Fehlen
   und ein Zuviel. 13 seiner 22 Fehlstellen sind Personen, die es mit passenden
   Daten unter anderem Namen gefunden hat. Prompt v2 verlangt den Namen wie
-  gedruckt; sein vollständiger Lauf steht noch aus.
+  gedruckt; auf den 5 Entwicklungsseiten hob er den Feld-F1 nur von 0,57 auf
+  0,60, und sein vollständiger Lauf ist angehalten.
 - **Es führt eine Person doppelt**, einmal unter dem Nachnamen und einmal unter
   dem vollen Namen (Seiten 551 und 718).
 - **Es macht Daten unschärfer.** Wo es und die Referenz für dieselbe Person ein
