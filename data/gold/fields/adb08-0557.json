@@ -6,10 +6,24 @@
   "records": [
     {
       "name": "Otto Freiherr von G.",
-      "birth_date": null,
-      "birth_place": null,
+      "birth_date": "1755-11-08",
+      "birth_place": "Heilbronn",
       "death_date": "1836-03-15",
       "death_place": null
+    },
+    {
+      "name": "Eberhard Friedrich Freiherr von G.",
+      "birth_date": "1726-11-05",
+      "birth_place": "Heilbronn",
+      "death_date": "1791-01-19",
+      "death_place": "Stuttgart"
+    },
+    {
+      "name": "G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1868-03-22",
+      "death_place": "Königsberg"
     }
   ],
   "review_hints": [
@@ -18,5 +32,5 @@
     "…toriograph hervorthaten, geb. in Heilbronn am 5. Nov. 1726, gest. in Stuttgart am 19. Jan. 1791. Wurde 1748 würtembergischer …",
     "…Gemmingen-Hornberg: Otto Freiherr von G., geb. in Heilbronn am 8. Nov. 1755, studirte Jura, hat auch einig…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

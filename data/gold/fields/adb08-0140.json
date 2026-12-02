@@ -10,6 +10,13 @@
       "birth_place": "Züllichau",
       "death_date": null,
       "death_place": null
+    },
+    {
+      "name": "F.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1774-10-01",
+      "death_place": "Klosterbergen"
     }
   ],
   "review_hints": [
@@ -17,5 +24,5 @@
     "…ommann: C. F. E. F., ist am 14. September 1765 zu Züllichau geboren, wo sein Großvater seit 1726, sein Vater seit 1757 die Buch…",
     "…sse zu besuchen und ihm dann fortan zur Seite zu stehen. Da starb dieser plötzlich am 5. März 1786 mit Hinterlassung seiner W…"
   ],
-  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person. Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

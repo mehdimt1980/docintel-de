@@ -6,8 +6,8 @@
   "records": [
     {
       "name": "Joh. Dominicus F.",
-      "birth_date": null,
-      "birth_place": null,
+      "birth_date": "1781",
+      "birth_place": "Düren",
       "death_date": "1860-01-31",
       "death_place": "Lüttich"
     }
@@ -15,5 +15,5 @@
   "review_hints": [
     "…Fuß: Joh. Dominicus F., Philolog und Dichter, geb. zu Düren 1781 (?), † am 31. Jan. 1860 zu Lüttich, 78 Jahre …"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

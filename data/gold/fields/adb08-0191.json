@@ -8,8 +8,15 @@
       "name": "Wilhelm F.",
       "birth_date": "1839-07-18",
       "birth_place": "Münster",
-      "death_date": null,
-      "death_place": null
+      "death_date": "1870-11-17",
+      "death_place": "Münster"
+    },
+    {
+      "name": "Georg F.",
+      "birth_date": "~1610",
+      "birth_place": "Münster",
+      "death_date": "1668-09-06",
+      "death_place": "Liesborn"
     }
   ],
   "review_hints": [
@@ -17,5 +24,5 @@
     "…Fuisting: Georg F., geb. zu Münster um 1610, gest. zu Liesborn am 6. Septbr. 1668, trat am letztgenannten Orte…",
     "…, Botaniker, geb. am 18. Juli 1839 zu Münster in Westfalen, gest. ebendaselbst am 17. Novbr. 1870, Sohn des Justizrathes Edmu…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

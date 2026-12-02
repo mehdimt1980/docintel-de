@@ -8,12 +8,12 @@
       "name": "Sjeerp G.",
       "birth_date": "1528",
       "birth_place": null,
-      "death_date": null,
+      "death_date": "1581",
       "death_place": null
     }
   ],
   "review_hints": [
     "… in die Utrechter Union Antheil. Bald nachher, 1581, ist er gestorben.…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

@@ -10,6 +10,13 @@
       "birth_place": "Frankenberg",
       "death_date": "1598-10-30",
       "death_place": "Alsfeld"
+    },
+    {
+      "name": "Theodebald von Auster",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "555",
+      "death_place": null
     }
   ],
   "review_hints": [
@@ -17,5 +24,5 @@
     "…althasar G., zu Frankenberg in Oberhessen am 25. April 1550 geboren, besuchte die Schule zu Kassel, wo er am Hofe des Landgrafe…",
     "…visitationsgeschäfte des gleichnamigen Bezirks besorgte. Er starb hier am 30. Octbr. 1598. Außer mehreren Casualreden hinterl…"
   ],
-  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person. Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

@@ -7,11 +7,11 @@
     {
       "name": "Wilh. F.",
       "birth_date": "1802",
-      "birth_place": null,
+      "birth_place": "Leutschau",
       "death_date": "1853-01-28",
       "death_place": "Belgrad"
     }
   ],
   "review_hints": [],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

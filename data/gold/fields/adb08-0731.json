@@ -10,6 +10,27 @@
       "birth_place": "Wismar",
       "death_date": "1758",
       "death_place": "Stettin"
+    },
+    {
+      "name": "Joachim Henning G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1725",
+      "death_place": null
+    },
+    {
+      "name": "Philipp Balthasar G.",
+      "birth_date": "1680",
+      "birth_place": "Greifswald",
+      "death_date": "1736-11",
+      "death_place": null
+    },
+    {
+      "name": "Friedrich G.",
+      "birth_date": "1634",
+      "birth_place": null,
+      "death_date": "1696",
+      "death_place": null
     }
   ],
   "review_hints": [
@@ -19,5 +40,5 @@
     "… Sohn des Professors und Hofgerichtsdirectors Friedrich G., geb. 1634, gest. 1696, eines namhaften Juristen, dessen Schrifte…",
     "…rofessors und Hofgerichtsdirectors Friedrich G., geb. 1634, gest. 1696, eines namhaften Juristen, dessen Schriften Augustin B…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

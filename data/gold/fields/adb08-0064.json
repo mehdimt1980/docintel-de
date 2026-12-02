@@ -8,14 +8,14 @@
       "name": "Andreas F.",
       "birth_date": "1798-01-17",
       "birth_place": "Rappoltsweiler",
-      "death_date": null,
+      "death_date": "1877-03-09",
       "death_place": null
     },
     {
       "name": "Caspar David F.",
       "birth_date": "1774-09-05",
       "birth_place": "Greifswald",
-      "death_date": null,
+      "death_date": "1840-05-07",
       "death_place": null
     }
   ],
@@ -24,5 +24,5 @@
     "…eder. – Von Alter und anderen Heimsuchungen tiefgebeugt, verstarb er den 9. März 1877.…",
     "…aspar David F., geboren am 5. September 1774 zu Greifswald, gestorben, als Professor an der Kunstakademie zu Dresden, am 7. Mai 1…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

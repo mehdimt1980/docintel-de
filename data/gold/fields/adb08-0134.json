@@ -6,9 +6,16 @@
   "records": [
     {
       "name": "Johann F. von Gott",
-      "birth_date": null,
-      "birth_place": null,
+      "birth_date": "1780-03-01",
+      "birth_place": "Markt Bissingen",
       "death_date": "1849-01-31",
+      "death_place": null
+    },
+    {
+      "name": "Friedrich Theodor F.",
+      "birth_date": "1803-02-25",
+      "birth_place": "Brugg",
+      "death_date": "1836-10-16",
       "death_place": null
     }
   ],
@@ -16,5 +23,5 @@
     "…Fröhlich: Friedrich Theodor F., geb. zu Brugg im Canton Aargau den 25. Febr. 1803, besuchte seit…",
     "…Fröhlich: Johann F. von Gott, Philolog und Schulmann, geb. zu Markt Bissingen in Schwaben am 1. März 1780, † am 31. Ja…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

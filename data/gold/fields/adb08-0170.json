@@ -9,11 +9,11 @@
       "birth_date": "1640-12-15",
       "birth_place": "Stettin",
       "death_date": "1704-08-07",
-      "death_place": null
+      "death_place": "Malchow"
     }
   ],
   "review_hints": [
     "…ng derselben, da er vor erfolgtem Abdrucke der Holzschnitte starb. Ueber den Verbleib des Manuscriptes ist nichts bekannt gew…"
   ],
-  "notes": ""
+  "notes": "Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }

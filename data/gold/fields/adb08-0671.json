@@ -10,6 +10,13 @@
       "birth_place": "Schleusingen",
       "death_date": null,
       "death_place": null
+    },
+    {
+      "name": "G.",
+      "birth_date": null,
+      "birth_place": null,
+      "death_date": "1465-07-25",
+      "death_place": "Hartenberg"
     }
   ],
   "review_hints": [
@@ -19,5 +26,5 @@
     "…nneberg-Schleusingen, wurde am 27. Mai 1511 zu Schleusingen geboren. Seine Eltern waren Wilhelm VI. von Henneberg-Schleusingen …",
     "… Nachkommenschaft hatte, also mit ihm das Haus Henneberg ausstarb, der Ordnung der Verhältnisse seines Landes nach seinem Tod…"
   ],
-  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person."
+  "notes": "Records added on 2026-12-02 by Claude (AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction. Not checked against the scan by a person. Completed on 2026-12-02 by Claude (Opus 5.5, AI coding assistant) from the ground-truth text, following docs/ANNOTATION_GUIDE.md, at the owner's instruction: every person with a stated birth or death, and every stated field. Not checked against the scan by a person."
 }
