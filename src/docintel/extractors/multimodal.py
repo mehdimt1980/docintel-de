@@ -22,7 +22,7 @@ from docintel.schema import Page, PageResult, PartialDate, PersonRecord
 DEFAULT_MODEL = "qwen3.5:4b"
 DEFAULT_HOST = "http://localhost:11434"
 
-PROMPT = """\
+PROMPT_V1 = """\
 This is a scanned page of a German-language historical print.
 
 1. "text": transcribe the whole page exactly, line by line. Keep historical
@@ -35,6 +35,35 @@ This is a scanned page of a German-language historical print.
    - "birth_place", "death_place": the place as printed, or null
    Only report what the page states. Never guess.
 """
+
+# v2 spells out the annotation guide (docs/ANNOTATION_GUIDE.md). Its examples come
+# from the guide and the development pages only, not from the 35 test pages.
+PROMPT_V2 = """\
+This is a scanned page of a German-language historical print.
+
+1. "text": transcribe the whole page exactly, line by line. Keep historical
+   spelling and letterforms (for example the long s). Do not modernize or correct.
+
+2. "persons": every person for whom the page states a birth (geb., geboren, *)
+   or a death (gest., gestorben, starb, †). Leave out people with neither.
+   List each person once.
+   - "name": copy the name exactly as the page prints it, with abbreviations.
+     Articles abbreviate their own surname to its initial: for
+     "Geißler: Johann Gottfried G., geb. ..." the name is "Johann Gottfried G.".
+     Do not include the heading word before the colon, do not expand initials,
+     do not add the surname from the heading.
+   - "birth_date", "death_date": "YYYY", "YYYY-MM" or "YYYY-MM-DD", exactly as
+     precise as the page. Prefix "~" only when the page itself says "um", "ca."
+     or "etwa"; a stated date is never approximate. Baptism (getauft) and
+     burial (begraben) are not birth or death. null when not stated.
+   - "birth_place", "death_place": the settlement only, without the preposition
+     and without regional additions: "zu Langenau in der Oberlausitz" is
+     "Langenau". null when not stated.
+   Only report what the page states. Never guess.
+"""
+
+PROMPTS = {"v1": PROMPT_V1, "v2": PROMPT_V2}
+DEFAULT_PROMPT = "v2"
 
 _DATE = {"type": ["string", "null"]}
 _PLACE = {"type": ["string", "null"]}
@@ -117,12 +146,18 @@ class OllamaVisionExtractor:
         model: str = DEFAULT_MODEL,
         host: str = DEFAULT_HOST,
         max_side_px: int = 1600,
+        prompt: str = DEFAULT_PROMPT,
         timeout_s: float = 1800,
         client: httpx.Client | None = None,
     ) -> None:
         self.model = model
         self.max_side_px = max_side_px
-        self.name = f"vlm:{model}@{max_side_px}px"
+        if prompt not in PROMPTS:
+            raise ValueError(f"unknown prompt {prompt!r}; choose from {sorted(PROMPTS)}")
+        self.prompt = prompt
+        # v1 keeps its original name so its stored results stay attached to it.
+        suffix = "" if prompt == "v1" else f":prompt-{prompt}"
+        self.name = f"vlm:{model}@{max_side_px}px{suffix}"
         self._client = client or httpx.Client(base_url=host, timeout=timeout_s)
 
     def request_body(self, page: Page) -> dict[str, Any]:
@@ -135,7 +170,7 @@ class OllamaVisionExtractor:
             "messages": [
                 {
                     "role": "user",
-                    "content": PROMPT,
+                    "content": PROMPTS[self.prompt],
                     "images": [encode_image(page.image_path, self.max_side_px)],
                 }
             ],

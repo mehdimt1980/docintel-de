@@ -4,7 +4,7 @@ docintel data select --count 5   add sampled pages to data/manifest.yaml
 docintel data fetch              download page images into data/raw/
 docintel data gold               build ground-truth text into data/gold/text/
 docintel data draft-fields       pre-fill field ground truth for review
-docintel run tesseract|vlm       run an extractor; results into results/runs/
+docintel run tesseract|vlm|claude run an extractor; results into results/runs/
 docintel eval                    score stored results into results/results.md
 docintel review                  review field ground truth in the browser
 """
@@ -30,7 +30,14 @@ from docintel.data.wikisource import (
 )
 from docintel.eval.report import markdown, summarize
 from docintel.extractors.base import Extractor
-from docintel.extractors.multimodal import DEFAULT_MODEL, OllamaVisionExtractor
+from docintel.extractors.claude import DEFAULT_MODEL as CLAUDE_DEFAULT_MODEL
+from docintel.extractors.claude import PRICES_USD_PER_MTOK, ClaudeVisionExtractor
+from docintel.extractors.multimodal import (
+    DEFAULT_MODEL,
+    DEFAULT_PROMPT,
+    PROMPTS,
+    OllamaVisionExtractor,
+)
 from docintel.extractors.pipeline import OcrThenFields
 from docintel.extractors.tesseract import TesseractExtractor
 from docintel.fields.rules import extract_records
@@ -130,7 +137,11 @@ def _make_extractor(args: argparse.Namespace) -> Extractor:
     if args.extractor == "tesseract":
         ocr = TesseractExtractor(lang=args.lang, psm=args.psm)
         return OcrThenFields(ocr, extract_records, "rules") if args.fields == "rules" else ocr
-    return OllamaVisionExtractor(model=args.model, max_side_px=args.max_side)
+    if args.extractor == "claude":
+        return ClaudeVisionExtractor(
+            model=args.model, prompt=args.prompt, max_side_px=args.max_side, effort=args.effort
+        )
+    return OllamaVisionExtractor(model=args.model, max_side_px=args.max_side, prompt=args.prompt)
 
 
 def _run(args: argparse.Namespace) -> int:
@@ -202,7 +213,7 @@ def build_parser() -> argparse.ArgumentParser:
     run.add_argument("--data-dir", type=Path, default=Path("data"))
     run.add_argument("--runs-dir", type=Path, default=Path("results/runs"))
     run.add_argument("--force", action="store_true", help="re-run pages that have results")
-    run.add_argument("--pages", nargs="*", help="only these page ids")
+    run.add_argument("--pages", nargs="*", help="only these page ids (end the list with --)")
     run_commands = run.add_subparsers(dest="extractor", required=True)
     tess = run_commands.add_parser("tesseract", help="classic OCR (path A, text only)")
     tess.add_argument("--lang", default="Fraktur")
@@ -214,7 +225,25 @@ def build_parser() -> argparse.ArgumentParser:
     vlm = run_commands.add_parser("vlm", help="local vision model in Ollama (path B)")
     vlm.add_argument("--model", default=DEFAULT_MODEL)
     vlm.add_argument("--max-side", type=int, default=1600)
+    vlm.add_argument(
+        "--prompt",
+        choices=sorted(PROMPTS),
+        default=DEFAULT_PROMPT,
+        help="v1: the first run; v2: names, dates and places as the annotation guide",
+    )
     vlm.set_defaults(func=_run)
+    claude = run_commands.add_parser(
+        "claude", help="Claude vision model over the Anthropic API (paid; needs ANTHROPIC_API_KEY)"
+    )
+    claude.add_argument(
+        "--model", default=CLAUDE_DEFAULT_MODEL, choices=sorted(PRICES_USD_PER_MTOK)
+    )
+    claude.add_argument("--max-side", type=int, default=1920)
+    claude.add_argument("--prompt", choices=sorted(PROMPTS), default=DEFAULT_PROMPT)
+    claude.add_argument(
+        "--effort", choices=["low", "medium", "high", "xhigh", "max"], default="low"
+    )
+    claude.set_defaults(func=_run)
 
     rev = commands.add_parser("review", help="review field ground truth in the browser")
     rev.add_argument("--manifest", type=Path, default=Path("data/manifest.yaml"))

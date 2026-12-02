@@ -40,7 +40,9 @@ def test_encode_image_limits_the_longer_side(page: Page) -> None:
 def test_extractor_sends_image_schema_and_deterministic_options(page: Page) -> None:
     seen: list[dict[str, Any]] = []
     content = json.dumps({"text": "Leipzig", "persons": []})
-    extractor = OllamaVisionExtractor(max_side_px=500, client=_fake_ollama(content, seen))
+    extractor = OllamaVisionExtractor(
+        max_side_px=500, prompt="v1", client=_fake_ollama(content, seen)
+    )
     assert isinstance(extractor, Extractor)
 
     result = run_timed(extractor, page)
@@ -122,3 +124,21 @@ def test_partial_date_from_iso(value: str, expected: PartialDate) -> None:
 def test_partial_date_from_iso_rejects_other_forms(value: str) -> None:
     with pytest.raises(ValueError):
         PartialDate.from_iso(value)
+
+
+def test_prompt_versions_have_their_own_names_and_text(page: Page) -> None:
+    seen: list[dict[str, Any]] = []
+    content = json.dumps({"text": "", "persons": []})
+    v1 = OllamaVisionExtractor(prompt="v1", client=_fake_ollama(content, seen))
+    v2 = OllamaVisionExtractor(prompt="v2", client=_fake_ollama(content, seen))
+    v1.run(page)
+    v2.run(page)
+    assert v1.name == "vlm:qwen3.5:4b@1600px"  # unchanged, so stored v1 results still match
+    assert v2.name == "vlm:qwen3.5:4b@1600px:prompt-v2"
+    assert seen[0]["messages"][0]["content"] != seen[1]["messages"][0]["content"]
+    assert "Johann Gottfried G." in seen[1]["messages"][0]["content"]
+
+
+def test_unknown_prompt_is_refused() -> None:
+    with pytest.raises(ValueError, match="unknown prompt"):
+        OllamaVisionExtractor(prompt="v9")
